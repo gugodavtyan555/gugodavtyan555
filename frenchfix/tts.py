@@ -5,7 +5,7 @@ ep = sys.argv[1]
 S = json.load(open(f"{ep}/script.json"))
 VO = {"en": ("JBFqnCBsd6RMkjVDRZzb", "eleven_multilingual_v2", None),
       "fr": ("nPczCjzI2devNBz1zQrb", "eleven_multilingual_v2", None),
-      "frf": ("XB0fDUnXU5powFXDhCwa", "eleven_turbo_v2_5", "fr")}
+      "frf": ("cgSgspJ2msm6clMCkdW9", "eleven_multilingual_v2", None)}
 def tts(text, lang):
     vid, model, lc = VO[lang]
     h = hashlib.md5(f"{vid}{model}{text}".encode()).hexdigest()[:10]

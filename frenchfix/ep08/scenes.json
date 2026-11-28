@@ -1,0 +1,67 @@
+{
+ "mode": "dialogue",
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI pour la suite"
+ },
+ "theme": {
+  "g1": "#16a34a",
+  "g2": "#14532d",
+  "dk": "#071a0c",
+  "awn": "#dc2626",
+  "awd": "#7f1d1d",
+  "c1": "#f1f5f9",
+  "c2": "#94a3b8",
+  "c3": "#475569",
+  "items": [
+   "🎄",
+   "🎁",
+   "🍷"
+  ]
+ },
+ "cover": {
+  "pill": "🎄 MARCHÉ DE NOËL",
+  "a": "Léa a dit :",
+  "b": "LA TURQUIE ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "1b": "Oui, [[je suis froide !]]",
+  "1c": "Froide ? Tu n'as pas de cœur ? On dit : {{j'ai froid.}}",
+  "2b": "Oui, [[j'ai un présent]] pour ma mère.",
+  "2c": "Un présent ? C'est le temps du verbe ! On dit : {{un cadeau.}}",
+  "3b": "Je mange [[la Turquie !]]",
+  "3c": "La Turquie ? C'est un pays ! L'animal, c'est {{la dinde.}}",
+  "4b": "[[Bonne année !]]",
+  "4c": "Le vingt-quatre ? Trop tôt ! On dit : {{joyeux Noël.}}",
+  "5b": "Oui, j'ai écrit au [[Papa Noël !]]",
+  "5c": "Papa Noël ? Non ! On dit : {{le Père Noël.}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Je suis froide",
+   "right": "J'ai froid"
+  },
+  {
+   "wrong": "Un présent",
+   "right": "Un cadeau"
+  },
+  {
+   "wrong": "La Turquie",
+   "right": "La dinde"
+  },
+  {
+   "wrong": "Bonne année !",
+   "right": "Joyeux Noël !"
+  },
+  {
+   "wrong": "Papa Noël",
+   "right": "Père Noël"
+  }
+ ]
+}

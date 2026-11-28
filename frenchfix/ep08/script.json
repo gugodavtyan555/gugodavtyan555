@@ -1,0 +1,108 @@
+{
+ "lead": 1.05,
+ "tail": 3.3,
+ "segments": [
+  {
+   "id": "h",
+   "lang": "fr",
+   "text": "Cette cliente veut manger un pays à Noël. Écoutez bien ce qu'elle dit.",
+   "pause": 0.6
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bienvenue au marché de Noël ! Il fait froid, non ?",
+   "pause": 0.5
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui, je suis froide !",
+   "pause": 0.45
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Froide ? Tu n'as pas de cœur ? On dit : j'ai froid.",
+   "pause": 1.0
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Tu as acheté des cadeaux ?",
+   "pause": 0.5
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, j'ai un présent pour ma mère.",
+   "pause": 0.45
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Un présent ? C'est le temps du verbe ! On dit : un cadeau.",
+   "pause": 1.0
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et pour le dîner de Noël ?",
+   "pause": 0.5
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Je mange la Turquie !",
+   "pause": 0.45
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "La Turquie ? C'est un pays ! L'animal, c'est la dinde.",
+   "pause": 1.0
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Tu pars avant le vingt-cinq. Alors, au revoir !",
+   "pause": 0.5
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Bonne année !",
+   "pause": 0.45
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Le vingt-quatre ? Trop tôt ! On dit : joyeux Noël.",
+   "pause": 1.0
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Dernière question. As-tu écrit au Père Noël ?",
+   "pause": 0.5
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Oui, j'ai écrit au Papa Noël !",
+   "pause": 0.45
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Papa Noël ? Non ! On dit : le Père Noël.",
+   "pause": 1.0
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Joyeux Noël, Léa ! Et toi, quelle erreur as-tu faite ? Dis-le en commentaire, et abonne-toi !",
+   "pause": 0
+  }
+ ]
+}

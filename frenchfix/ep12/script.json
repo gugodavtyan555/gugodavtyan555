@@ -1,0 +1,108 @@
+{
+ "lead": 1.05,
+ "tail": 3.3,
+ "segments": [
+  {
+   "id": "h",
+   "lang": "fr",
+   "text": "Cette cliente veut un lit de mariage, et elle cherche la toilette. Écoutez bien !",
+   "pause": 0.6
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonsoir madame, bienvenue à l'hôtel ! Vous avez une réservation ?",
+   "pause": 0.5
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui, j'ai réservé sur mon nom.",
+   "pause": 0.45
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Sur votre nom ? Vous dormez sur votre nom ? On dit : à mon nom, ou au nom de Léa.",
+   "pause": 1.0
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Très bien. Quel type de lit voulez-vous ?",
+   "pause": 0.5
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Un lit de mariage, s'il vous plaît.",
+   "pause": 0.45
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Un lit de mariage ? Je ne savais pas que vous vous mariez ! On dit : un lit double.",
+   "pause": 1.0
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et pour la chambre, une préférence ?",
+   "pause": 0.5
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, avec une vue de la mer.",
+   "pause": 0.45
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Presque ! Pour une vue, on dit sur : une chambre avec vue sur la mer.",
+   "pause": 1.0
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Vous mangez à l'hôtel demain matin ?",
+   "pause": 0.5
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Oui, je veux le déjeuner à huit heures.",
+   "pause": 0.45
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Le déjeuner, en France, c'est à midi ! Le matin, on dit : le petit-déjeuner.",
+   "pause": 1.0
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Autre chose, madame ?",
+   "pause": 0.5
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Oui, où est la toilette ?",
+   "pause": 0.45
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "La toilette ? Vous voulez vous laver ? Pour le WC, on dit : les toilettes, au pluriel !",
+   "pause": 1.0
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Et toi, quelle erreur as-tu déjà faite ? Dis-le en commentaire, et abonne-toi !",
+   "pause": 0
+  }
+ ]
+}

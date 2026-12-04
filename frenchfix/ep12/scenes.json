@@ -1,0 +1,75 @@
+{
+ "mode": "dialogue",
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI pour la suite"
+ },
+ "theme": {
+  "g1": "#d4a017",
+  "g2": "#1e3a5f",
+  "dk": "#0a1628",
+  "awn": "#d4a017",
+  "awd": "#8a6a00",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🛎️",
+   "🗝️",
+   "🛏️"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🙈",
+  "🤭",
+  "😅",
+  "🛎️"
+ ],
+ "cover": {
+  "pill": "🛎️ À L'HÔTEL",
+  "a": "Léa a dit :",
+  "b": "LA TOILETTE ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "1b": "Oui, j'ai réservé [[sur mon nom.]]",
+  "1c": "Sur votre nom ? Vous dormez sur votre nom ? On dit : {{à mon nom,}} ou au nom de Léa.",
+  "2b": "[[Un lit de mariage,]] s'il vous plaît.",
+  "2c": "Un lit de mariage ? Je ne savais pas que vous vous mariez ! On dit : {{un lit double.}}",
+  "3b": "Oui, avec [[une vue de la mer.]]",
+  "3c": "Presque ! Pour une vue, on dit sur : {{une chambre avec vue sur la mer.}}",
+  "4b": "Oui, je veux [[le déjeuner à huit heures.]]",
+  "4c": "Le déjeuner, en France, c'est à midi ! Le matin, on dit : {{le petit-déjeuner.}}",
+  "5b": "Oui, où est [[la toilette ?]]",
+  "5c": "La toilette ? Vous voulez vous laver ? Pour le WC, on dit : {{les toilettes,}} au pluriel !"
+ },
+ "dlg": [
+  {
+   "wrong": "Sur mon nom",
+   "right": "À mon nom"
+  },
+  {
+   "wrong": "Un lit de mariage",
+   "right": "Un lit double"
+  },
+  {
+   "wrong": "Une vue de la mer",
+   "right": "Vue sur la mer"
+  },
+  {
+   "wrong": "Le déjeuner à 8 h",
+   "right": "Le petit-déjeuner"
+  },
+  {
+   "wrong": "La toilette",
+   "right": "Les toilettes"
+  }
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "lead": 0.6,
+ "tail": 6.0,
+ "segments": [
+  {
+   "id": "h",
+   "lang": "fr",
+   "text": "Bonjour à tous ! Aujourd'hui, Léa va se présenter en français. Neuf phrases, neuf erreurs que presque tous les apprenants font. Et attention : la dernière peut vraiment te mettre très mal à l'aise. Regarde bien, répète à voix haute, et à la fin, dis-moi laquelle tu faisais déjà !",
+   "pause": 0.4
+  },
+  {
+   "id": "hl",
+   "lang": "frf",
+   "text": "Bonjour ! Je suis prête. Je vais me présenter… parfaitement, j'espère !",
+   "pause": 0.5
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Situation numéro un. À une soirée, on te présente quelqu'un. Que dis-tu, Léa ?",
+   "pause": 0.25
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Plaisir de vous rencontrer !",
+   "pause": 0.35
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "On comprend, mais c'est une traduction directe de l'anglais. Un Français dit simplement : enchanté, ou enchantée si tu es une femme. Un seul mot, et c'est parfait. Si c'est très formel, tu peux ajouter : ravie de faire votre connaissance. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "1e",
+   "lang": "frf",
+   "text": "Enchantée !",
+   "pause": 3.2
+  },
+  {
+   "id": "1f",
+   "lang": "frf",
+   "text": "Enchantée !",
+   "pause": 3.2
+  },
+  {
+   "id": "1g",
+   "lang": "frf",
+   "text": "Enchantée !",
+   "pause": 3.2
+  },
+  {
+   "id": "1x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "1h",
+   "lang": "frf",
+   "text": "Enchantée ! Moi, c'est Léa, une amie de Julie.",
+   "pause": 1.4
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Situation numéro deux. On te demande ton prénom.",
+   "pause": 0.25
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Mon nom est Léa.",
+   "pause": 0.35
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Ce n'est pas faux, mais à l'oral, presque personne ne dit ça. On dit : je m'appelle Léa. En français, mon nom, c'est souvent le nom de famille. Donc si tu dis : mon nom est Léa, on peut croire que Léa est ton nom de famille ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "2e",
+   "lang": "frf",
+   "text": "Je m'appelle Léa.",
+   "pause": 3.2
+  },
+  {
+   "id": "2f",
+   "lang": "frf",
+   "text": "Je m'appelle Léa.",
+   "pause": 3.2
+  },
+  {
+   "id": "2g",
+   "lang": "frf",
+   "text": "Je m'appelle Léa.",
+   "pause": 3.2
+  },
+  {
+   "id": "2x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "2h",
+   "lang": "frf",
+   "text": "Bonjour, je m'appelle Léa, et voici mon frère, Marc.",
+   "pause": 1.4
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Situation numéro trois. On te demande ton âge.",
+   "pause": 0.25
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Je suis vingt-cinq ans.",
+   "pause": 0.35
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Attention ! En français, on n'est pas un âge, on a un âge. On utilise le verbe avoir : j'ai vingt-cinq ans. C'est une des erreurs les plus fréquentes chez les débutants. Retiens bien : avoir pour l'âge, comme pour la faim et la soif. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "3e",
+   "lang": "frf",
+   "text": "J'ai vingt-cinq ans.",
+   "pause": 3.2
+  },
+  {
+   "id": "3f",
+   "lang": "frf",
+   "text": "J'ai vingt-cinq ans.",
+   "pause": 3.2
+  },
+  {
+   "id": "3g",
+   "lang": "frf",
+   "text": "J'ai vingt-cinq ans.",
+   "pause": 3.2
+  },
+  {
+   "id": "3x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "3h",
+   "lang": "frf",
+   "text": "J'ai vingt-cinq ans, et mon frère a trente ans.",
+   "pause": 1.4
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Situation numéro quatre. Tu dis d'où tu viens. Tu es italienne.",
+   "pause": 0.25
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Je viens de Italie.",
+   "pause": 0.35
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Presque ! Mais devant une voyelle, de devient d' : d'Italie, d'Espagne, d'Allemagne. C'est l'élision. Les Français la font automatiquement, et sans elle, la phrase sonne vraiment bizarre. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "4e",
+   "lang": "frf",
+   "text": "Je viens d'Italie.",
+   "pause": 3.2
+  },
+  {
+   "id": "4f",
+   "lang": "frf",
+   "text": "Je viens d'Italie.",
+   "pause": 3.2
+  },
+  {
+   "id": "4g",
+   "lang": "frf",
+   "text": "Je viens d'Italie.",
+   "pause": 3.2
+  },
+  {
+   "id": "4x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "4h",
+   "lang": "frf",
+   "text": "Je viens d'Italie, mais ma mère vient d'Espagne.",
+   "pause": 1.4
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Situation numéro cinq. Tu expliques où tu habites maintenant.",
+   "pause": 0.25
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "J'habite à France, à Paris.",
+   "pause": 0.35
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Pour une ville, on dit à : à Paris, à Lyon. Mais pour un pays féminin, comme la France, on dit en : en France, en Italie. Et pour un pays masculin, on dit au : au Canada, au Japon. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "5e",
+   "lang": "frf",
+   "text": "J'habite en France, à Paris.",
+   "pause": 3.2
+  },
+  {
+   "id": "5f",
+   "lang": "frf",
+   "text": "J'habite en France, à Paris.",
+   "pause": 3.2
+  },
+  {
+   "id": "5g",
+   "lang": "frf",
+   "text": "J'habite en France, à Paris.",
+   "pause": 3.2
+  },
+  {
+   "id": "5x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "5h",
+   "lang": "frf",
+   "text": "J'habite en France, à Paris, mais je travaille au Luxembourg.",
+   "pause": 1.4
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Situation numéro six. On te demande ton métier. Tu es infirmière.",
+   "pause": 0.25
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Je suis une infirmière.",
+   "pause": 0.35
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "En français, après je suis, on ne met pas d'article devant le métier. On dit simplement : je suis infirmière, je suis professeur, je suis médecin. L'article revient seulement avec un adjectif : je suis une infirmière formidable ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "6e",
+   "lang": "frf",
+   "text": "Je suis infirmière.",
+   "pause": 3.2
+  },
+  {
+   "id": "6f",
+   "lang": "frf",
+   "text": "Je suis infirmière.",
+   "pause": 3.2
+  },
+  {
+   "id": "6g",
+   "lang": "frf",
+   "text": "Je suis infirmière.",
+   "pause": 3.2
+  },
+  {
+   "id": "6x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "6h",
+   "lang": "frf",
+   "text": "Je suis infirmière dans un grand hôpital de Paris.",
+   "pause": 1.4
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Situation numéro sept. Tu es arrivée en France il y a deux ans, et tu y vis toujours.",
+   "pause": 0.25
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Je suis en France pour deux ans.",
+   "pause": 0.35
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Pour deux ans, ça veut dire que tu vas rester deux ans, dans le futur. Pour une action qui a commencé dans le passé et qui continue aujourd'hui, on utilise depuis : je suis en France depuis deux ans. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "7e",
+   "lang": "frf",
+   "text": "Je suis en France depuis deux ans.",
+   "pause": 3.2
+  },
+  {
+   "id": "7f",
+   "lang": "frf",
+   "text": "Je suis en France depuis deux ans.",
+   "pause": 3.2
+  },
+  {
+   "id": "7g",
+   "lang": "frf",
+   "text": "Je suis en France depuis deux ans.",
+   "pause": 3.2
+  },
+  {
+   "id": "7x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "7h",
+   "lang": "frf",
+   "text": "J'apprends le français depuis trois ans.",
+   "pause": 1.4
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Situation numéro huit. Tu parles de tes loisirs.",
+   "pause": 0.25
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "J'aime faire du cuisine.",
+   "pause": 0.35
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Cuisine est un mot féminin, donc ce n'est jamais du cuisine. L'expression correcte, c'est : faire la cuisine. On dit aussi tout simplement : j'aime cuisiner. C'est plus court, et c'est très naturel. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "8e",
+   "lang": "frf",
+   "text": "J'aime faire la cuisine.",
+   "pause": 3.2
+  },
+  {
+   "id": "8f",
+   "lang": "frf",
+   "text": "J'aime faire la cuisine.",
+   "pause": 3.2
+  },
+  {
+   "id": "8g",
+   "lang": "frf",
+   "text": "J'aime faire la cuisine.",
+   "pause": 3.2
+  },
+  {
+   "id": "8x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "8h",
+   "lang": "frf",
+   "text": "Le week-end, j'aime faire la cuisine avec mes amis.",
+   "pause": 1.4
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "Dernière situation. Tu es très contente de rencontrer tout le monde. Attention, c'est le piège le plus dangereux !",
+   "pause": 0.25
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "Je suis très excitée de vous rencontrer !",
+   "pause": 0.35
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "Aïe, aïe, aïe ! En français, excitée a souvent un sens… sexuel. Tout le monde va rire, ou rougir. Pour dire que tu es contente, dis : je suis ravie de vous rencontrer. Et pour un événement futur, dis : j'ai hâte ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "9e",
+   "lang": "frf",
+   "text": "Je suis ravie de vous rencontrer !",
+   "pause": 3.2
+  },
+  {
+   "id": "9f",
+   "lang": "frf",
+   "text": "Je suis ravie de vous rencontrer !",
+   "pause": 3.2
+  },
+  {
+   "id": "9g",
+   "lang": "frf",
+   "text": "Je suis ravie de vous rencontrer !",
+   "pause": 3.2
+  },
+  {
+   "id": "9x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "9h",
+   "lang": "frf",
+   "text": "Je suis ravie de vous rencontrer, j'ai hâte de visiter Paris !",
+   "pause": 1.4
+  },
+  {
+   "id": "rc",
+   "lang": "fr",
+   "text": "Récapitulons ! Je te donne la situation, et toi, tu dis la phrase correcte. Prêt ? C'est parti !",
+   "pause": 0.4
+  },
+  {
+   "id": "q1",
+   "lang": "fr",
+   "text": "Quelqu'un te présente.",
+   "pause": 0.25
+  },
+  {
+   "id": "q1r",
+   "lang": "frf",
+   "text": "Enchantée !",
+   "pause": 3.6
+  },
+  {
+   "id": "q2",
+   "lang": "fr",
+   "text": "Ton prénom.",
+   "pause": 0.25
+  },
+  {
+   "id": "q2r",
+   "lang": "frf",
+   "text": "Je m'appelle Léa.",
+   "pause": 3.6
+  },
+  {
+   "id": "q3",
+   "lang": "fr",
+   "text": "Ton âge.",
+   "pause": 0.25
+  },
+  {
+   "id": "q3r",
+   "lang": "frf",
+   "text": "J'ai vingt-cinq ans.",
+   "pause": 3.6
+  },
+  {
+   "id": "q4",
+   "lang": "fr",
+   "text": "Ton pays.",
+   "pause": 0.25
+  },
+  {
+   "id": "q4r",
+   "lang": "frf",
+   "text": "Je viens d'Italie.",
+   "pause": 3.6
+  },
+  {
+   "id": "q5",
+   "lang": "fr",
+   "text": "Où tu habites.",
+   "pause": 0.25
+  },
+  {
+   "id": "q5r",
+   "lang": "frf",
+   "text": "J'habite en France, à Paris.",
+   "pause": 3.6
+  },
+  {
+   "id": "q6",
+   "lang": "fr",
+   "text": "Ton métier.",
+   "pause": 0.25
+  },
+  {
+   "id": "q6r",
+   "lang": "frf",
+   "text": "Je suis infirmière.",
+   "pause": 3.6
+  },
+  {
+   "id": "q7",
+   "lang": "fr",
+   "text": "Depuis quand ?",
+   "pause": 0.25
+  },
+  {
+   "id": "q7r",
+   "lang": "frf",
+   "text": "Je suis en France depuis deux ans.",
+   "pause": 3.6
+  },
+  {
+   "id": "q8",
+   "lang": "fr",
+   "text": "Tes loisirs.",
+   "pause": 0.25
+  },
+  {
+   "id": "q8r",
+   "lang": "frf",
+   "text": "J'aime faire la cuisine.",
+   "pause": 3.6
+  },
+  {
+   "id": "q9",
+   "lang": "fr",
+   "text": "Tu es contente.",
+   "pause": 0.25
+  },
+  {
+   "id": "q9r",
+   "lang": "frf",
+   "text": "Je suis ravie de vous rencontrer !",
+   "pause": 3.6
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Bravo Léa ! Et toi, quelle erreur faisais-tu déjà ? Écris-la en commentaire, et abonne-toi pour la prochaine leçon. À bientôt !",
+   "pause": 0.3
+  },
+  {
+   "id": "outl",
+   "lang": "frf",
+   "text": "Merci Pierre ! À bientôt !",
+   "pause": 0
+  }
+ ]
+}

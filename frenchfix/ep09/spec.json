@@ -1,0 +1,104 @@
+{
+ "intro": "Bonjour à tous ! Aujourd'hui, Léa va se présenter en français. Neuf phrases, neuf erreurs que presque tous les apprenants font. Et attention : la dernière peut vraiment te mettre très mal à l'aise. Regarde bien, répète à voix haute, et à la fin, dis-moi laquelle tu faisais déjà !",
+ "intro_l": "Bonjour ! Je suis prête. Je vais me présenter… parfaitement, j'espère !",
+ "outro": "Bravo Léa ! Et toi, quelle erreur faisais-tu déjà ? Écris-la en commentaire, et abonne-toi pour la prochaine leçon. À bientôt !",
+ "outro_l": "Merci Pierre ! À bientôt !",
+ "theme": {
+  "g1": "#7c3aed",
+  "g2": "#4c1d95",
+  "dk": "#140a2e",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🤝",
+   "🎉",
+   "🥂"
+  ]
+ },
+ "items": [
+  {
+   "chip": "🤝 SALUER",
+   "a": "Situation numéro un. À une soirée, on te présente quelqu'un. Que dis-tu, Léa ?",
+   "wrong": "Plaisir de vous rencontrer !",
+   "c": "On comprend, mais c'est une traduction directe de l'anglais. Un Français dit simplement : {{enchanté}}, ou enchantée si tu es une femme. Un seul mot, et c'est parfait. Si c'est très formel, tu peux ajouter : ravie de faire votre connaissance.",
+   "right": "Enchantée !",
+   "recap": "Quelqu'un te présente.",
+   "ex": "Enchantée ! Moi, c'est Léa, une amie de Julie."
+  },
+  {
+   "chip": "📛 TON PRÉNOM",
+   "a": "Situation numéro deux. On te demande ton prénom.",
+   "wrong": "Mon nom est Léa.",
+   "c": "Ce n'est pas faux, mais à l'oral, presque personne ne dit ça. On dit : {{je m'appelle Léa}}. En français, mon nom, c'est souvent le nom de famille. Donc si tu dis : mon nom est Léa, on peut croire que Léa est ton nom de famille !",
+   "right": "Je m'appelle Léa.",
+   "recap": "Ton prénom.",
+   "ex": "Bonjour, je m'appelle Léa, et voici mon frère, Marc."
+  },
+  {
+   "chip": "🎂 TON ÂGE",
+   "a": "Situation numéro trois. On te demande ton âge.",
+   "wrong": "Je suis vingt-cinq ans.",
+   "c": "Attention ! En français, on n'est pas un âge, on {{a}} un âge. On utilise le verbe avoir : j'ai vingt-cinq ans. C'est une des erreurs les plus fréquentes chez les débutants. Retiens bien : avoir pour l'âge, comme pour la faim et la soif.",
+   "right": "J'ai vingt-cinq ans.",
+   "recap": "Ton âge.",
+   "ex": "J'ai vingt-cinq ans, et mon frère a trente ans."
+  },
+  {
+   "chip": "🌍 TON PAYS",
+   "a": "Situation numéro quatre. Tu dis d'où tu viens. Tu es italienne.",
+   "wrong": "Je viens de Italie.",
+   "c": "Presque ! Mais devant une voyelle, de devient {{d'}} : d'Italie, d'Espagne, d'Allemagne. C'est l'élision. Les Français la font automatiquement, et sans elle, la phrase sonne vraiment bizarre.",
+   "right": "Je viens d'Italie.",
+   "recap": "Ton pays.",
+   "ex": "Je viens d'Italie, mais ma mère vient d'Espagne."
+  },
+  {
+   "chip": "🏙️ OÙ TU HABITES",
+   "a": "Situation numéro cinq. Tu expliques où tu habites maintenant.",
+   "wrong": "J'habite à France, à Paris.",
+   "c": "Pour une ville, on dit à : à Paris, à Lyon. Mais pour un pays féminin, comme la France, on dit {{en}} : en France, en Italie. Et pour un pays masculin, on dit au : au Canada, au Japon.",
+   "right": "J'habite en France, à Paris.",
+   "recap": "Où tu habites.",
+   "ex": "J'habite en France, à Paris, mais je travaille au Luxembourg."
+  },
+  {
+   "chip": "💼 TON MÉTIER",
+   "a": "Situation numéro six. On te demande ton métier. Tu es infirmière.",
+   "wrong": "Je suis une infirmière.",
+   "c": "En français, après je suis, on ne met pas d'article devant le métier. On dit simplement : {{je suis infirmière}}, je suis professeur, je suis médecin. L'article revient seulement avec un adjectif : je suis une infirmière formidable !",
+   "right": "Je suis infirmière.",
+   "recap": "Ton métier.",
+   "ex": "Je suis infirmière dans un grand hôpital de Paris."
+  },
+  {
+   "chip": "⏳ DEPUIS QUAND",
+   "a": "Situation numéro sept. Tu es arrivée en France il y a deux ans, et tu y vis toujours.",
+   "wrong": "Je suis en France pour deux ans.",
+   "c": "Pour deux ans, ça veut dire que tu vas rester deux ans, dans le futur. Pour une action qui a commencé dans le passé et qui continue aujourd'hui, on utilise {{depuis}} : je suis en France depuis deux ans.",
+   "right": "Je suis en France depuis deux ans.",
+   "recap": "Depuis quand ?",
+   "ex": "J'apprends le français depuis trois ans."
+  },
+  {
+   "chip": "🍳 TES LOISIRS",
+   "a": "Situation numéro huit. Tu parles de tes loisirs.",
+   "wrong": "J'aime faire du cuisine.",
+   "c": "Cuisine est un mot féminin, donc ce n'est jamais du cuisine. L'expression correcte, c'est : {{faire la cuisine}}. On dit aussi tout simplement : j'aime cuisiner. C'est plus court, et c'est très naturel.",
+   "right": "J'aime faire la cuisine.",
+   "recap": "Tes loisirs.",
+   "ex": "Le week-end, j'aime faire la cuisine avec mes amis."
+  },
+  {
+   "chip": "😳 LE DERNIER PIÈGE",
+   "a": "Dernière situation. Tu es très contente de rencontrer tout le monde. Attention, c'est le piège le plus dangereux !",
+   "wrong": "Je suis très excitée de vous rencontrer !",
+   "c": "Aïe, aïe, aïe ! En français, excitée a souvent un sens… sexuel. Tout le monde va rire, ou rougir. Pour dire que tu es contente, dis : je suis {{ravie}} de vous rencontrer. Et pour un événement futur, dis : j'ai hâte !",
+   "right": "Je suis ravie de vous rencontrer !",
+   "recap": "Tu es contente.",
+   "ex": "Je suis ravie de vous rencontrer, j'ai hâte de visiter Paris !"
+  }
+ ]
+}

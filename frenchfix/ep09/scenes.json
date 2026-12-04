@@ -1,0 +1,148 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#7c3aed",
+  "g2": "#4c1d95",
+  "dk": "#140a2e",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🤝",
+   "🎉",
+   "🥂"
+  ]
+ },
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "🤝 SALUER",
+  "📛 TON PRÉNOM",
+  "🎂 TON ÂGE",
+  "🌍 TON PAYS",
+  "🏙️ OÙ TU HABITES",
+  "💼 TON MÉTIER",
+  "⏳ DEPUIS QUAND",
+  "🍳 TES LOISIRS",
+  "😳 LE DERNIER PIÈGE"
+ ],
+ "disp": {
+  "1h": "{{Enchantée ! Moi, c'est Léa, une amie de Julie.}}",
+  "1b": "[[Plaisir de vous rencontrer !]]",
+  "1c": "On comprend, mais c'est une traduction directe de l'anglais. Un Français dit simplement : {{enchanté}}, ou enchantée si tu es une femme. Un seul mot, et c'est parfait. Si c'est très formel, tu peux ajouter : ravie de faire votre connaissance. Répète après moi :",
+  "1e": "{{Enchantée !}}",
+  "1f": "{{Enchantée !}}",
+  "1g": "{{Enchantée !}}",
+  "2h": "{{Bonjour, je m'appelle Léa, et voici mon frère, Marc.}}",
+  "2b": "[[Mon nom est Léa.]]",
+  "2c": "Ce n'est pas faux, mais à l'oral, presque personne ne dit ça. On dit : {{je m'appelle Léa}}. En français, mon nom, c'est souvent le nom de famille. Donc si tu dis : mon nom est Léa, on peut croire que Léa est ton nom de famille ! Répète après moi :",
+  "2e": "{{Je m'appelle Léa.}}",
+  "2f": "{{Je m'appelle Léa.}}",
+  "2g": "{{Je m'appelle Léa.}}",
+  "3h": "{{J'ai vingt-cinq ans, et mon frère a trente ans.}}",
+  "3b": "[[Je suis vingt-cinq ans.]]",
+  "3c": "Attention ! En français, on n'est pas un âge, on {{a}} un âge. On utilise le verbe avoir : j'ai vingt-cinq ans. C'est une des erreurs les plus fréquentes chez les débutants. Retiens bien : avoir pour l'âge, comme pour la faim et la soif. Répète après moi :",
+  "3e": "{{J'ai vingt-cinq ans.}}",
+  "3f": "{{J'ai vingt-cinq ans.}}",
+  "3g": "{{J'ai vingt-cinq ans.}}",
+  "4h": "{{Je viens d'Italie, mais ma mère vient d'Espagne.}}",
+  "4b": "[[Je viens de Italie.]]",
+  "4c": "Presque ! Mais devant une voyelle, de devient {{d'}} : d'Italie, d'Espagne, d'Allemagne. C'est l'élision. Les Français la font automatiquement, et sans elle, la phrase sonne vraiment bizarre. Répète après moi :",
+  "4e": "{{Je viens d'Italie.}}",
+  "4f": "{{Je viens d'Italie.}}",
+  "4g": "{{Je viens d'Italie.}}",
+  "5h": "{{J'habite en France, à Paris, mais je travaille au Luxembourg.}}",
+  "5b": "[[J'habite à France, à Paris.]]",
+  "5c": "Pour une ville, on dit à : à Paris, à Lyon. Mais pour un pays féminin, comme la France, on dit {{en}} : en France, en Italie. Et pour un pays masculin, on dit au : au Canada, au Japon. Répète après moi :",
+  "5e": "{{J'habite en France, à Paris.}}",
+  "5f": "{{J'habite en France, à Paris.}}",
+  "5g": "{{J'habite en France, à Paris.}}",
+  "6h": "{{Je suis infirmière dans un grand hôpital de Paris.}}",
+  "6b": "[[Je suis une infirmière.]]",
+  "6c": "En français, après je suis, on ne met pas d'article devant le métier. On dit simplement : {{je suis infirmière}}, je suis professeur, je suis médecin. L'article revient seulement avec un adjectif : je suis une infirmière formidable ! Répète après moi :",
+  "6e": "{{Je suis infirmière.}}",
+  "6f": "{{Je suis infirmière.}}",
+  "6g": "{{Je suis infirmière.}}",
+  "7h": "{{J'apprends le français depuis trois ans.}}",
+  "7b": "[[Je suis en France pour deux ans.]]",
+  "7c": "Pour deux ans, ça veut dire que tu vas rester deux ans, dans le futur. Pour une action qui a commencé dans le passé et qui continue aujourd'hui, on utilise {{depuis}} : je suis en France depuis deux ans. Répète après moi :",
+  "7e": "{{Je suis en France depuis deux ans.}}",
+  "7f": "{{Je suis en France depuis deux ans.}}",
+  "7g": "{{Je suis en France depuis deux ans.}}",
+  "8h": "{{Le week-end, j'aime faire la cuisine avec mes amis.}}",
+  "8b": "[[J'aime faire du cuisine.]]",
+  "8c": "Cuisine est un mot féminin, donc ce n'est jamais du cuisine. L'expression correcte, c'est : {{faire la cuisine}}. On dit aussi tout simplement : j'aime cuisiner. C'est plus court, et c'est très naturel. Répète après moi :",
+  "8e": "{{J'aime faire la cuisine.}}",
+  "8f": "{{J'aime faire la cuisine.}}",
+  "8g": "{{J'aime faire la cuisine.}}",
+  "9h": "{{Je suis ravie de vous rencontrer, j'ai hâte de visiter Paris !}}",
+  "9b": "[[Je suis très excitée de vous rencontrer !]]",
+  "9c": "Aïe, aïe, aïe ! En français, excitée a souvent un sens… sexuel. Tout le monde va rire, ou rougir. Pour dire que tu es contente, dis : je suis {{ravie}} de vous rencontrer. Et pour un événement futur, dis : j'ai hâte ! Répète après moi :",
+  "9e": "{{Je suis ravie de vous rencontrer !}}",
+  "9f": "{{Je suis ravie de vous rencontrer !}}",
+  "9g": "{{Je suis ravie de vous rencontrer !}}",
+  "q1r": "{{Enchantée !}}",
+  "q2r": "{{Je m'appelle Léa.}}",
+  "q3r": "{{J'ai vingt-cinq ans.}}",
+  "q4r": "{{Je viens d'Italie.}}",
+  "q5r": "{{J'habite en France, à Paris.}}",
+  "q6r": "{{Je suis infirmière.}}",
+  "q7r": "{{Je suis en France depuis deux ans.}}",
+  "q8r": "{{J'aime faire la cuisine.}}",
+  "q9r": "{{Je suis ravie de vous rencontrer !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Plaisir de vous rencontrer ",
+   "right": "Enchantée "
+  },
+  {
+   "wrong": "Mon nom est Léa",
+   "right": "Je m'appelle Léa"
+  },
+  {
+   "wrong": "Je suis vingt-cinq ans",
+   "right": "J'ai vingt-cinq ans"
+  },
+  {
+   "wrong": "Je viens de Italie",
+   "right": "Je viens d'Italie"
+  },
+  {
+   "wrong": "J'habite à France, à Paris",
+   "right": "J'habite en France, à Paris"
+  },
+  {
+   "wrong": "Je suis une infirmière",
+   "right": "Je suis infirmière"
+  },
+  {
+   "wrong": "Je suis en France pour deux ans",
+   "right": "Je suis en France depuis deux ans"
+  },
+  {
+   "wrong": "J'aime faire du cuisine",
+   "right": "J'aime faire la cuisine"
+  },
+  {
+   "wrong": "Je suis très excitée de vous rencontrer ",
+   "right": "Je suis ravie de vous rencontrer "
+  }
+ ]
+}

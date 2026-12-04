@@ -1,0 +1,630 @@
+{
+ "lead": 0.6,
+ "tail": 3.0,
+ "segments": [
+  {
+   "id": "h",
+   "lang": "fr",
+   "text": "Tu as appris le français dans les livres ? Alors attention : dans la rue, les Français ne parlent pas du tout comme ça ! Aujourd'hui, avec Léa, voici neuf phrases du livre, et comment on les dit vraiment. Et la dernière, tu vas l'entendre partout. Regarde bien, et répète à voix haute !",
+   "pause": 0.4
+  },
+  {
+   "id": "hl",
+   "lang": "frf",
+   "text": "J'ai tout appris dans les livres… Je suis prête !",
+   "pause": 0.5
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Situation numéro un. On te pose une question, et tu ne connais pas la réponse. Dans un livre, on dit :",
+   "pause": 0.25
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Je ne sais pas.",
+   "pause": 0.35
+  },
+  {
+   "id": "1q",
+   "lang": "fr",
+   "text": "Et dans la rue ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Dans la rue, on entend plutôt : chais pas. Le ne disparaît, et je sais se transforme en chais. C'est très naturel entre amis. Mais attention : dans un entretien d'embauche, garde la version du livre ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "1e",
+   "lang": "frf",
+   "text": "Chais pas.",
+   "pause": 3.2
+  },
+  {
+   "id": "1f",
+   "lang": "frf",
+   "text": "Chais pas.",
+   "pause": 3.2
+  },
+  {
+   "id": "1g",
+   "lang": "frf",
+   "text": "Chais pas.",
+   "pause": 3.2
+  },
+  {
+   "id": "1x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "1h",
+   "lang": "frf",
+   "text": "Chais pas où il est, moi !",
+   "pause": 1.4
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Situation numéro deux. Tu arrives à une fête. Dans un livre, on dit :",
+   "pause": 0.25
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Il y a beaucoup de monde.",
+   "pause": 0.35
+  },
+  {
+   "id": "2q",
+   "lang": "fr",
+   "text": "Et dans la rue ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Dans la rue, il y a devient y'a, et beaucoup de devient souvent plein de. On dit : y'a plein de monde ! C'est plus court, plus rapide, et c'est exactement ce que tu vas entendre à Paris. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "2e",
+   "lang": "frf",
+   "text": "Y'a plein de monde !",
+   "pause": 3.2
+  },
+  {
+   "id": "2f",
+   "lang": "frf",
+   "text": "Y'a plein de monde !",
+   "pause": 3.2
+  },
+  {
+   "id": "2g",
+   "lang": "frf",
+   "text": "Y'a plein de monde !",
+   "pause": 3.2
+  },
+  {
+   "id": "2x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "2h",
+   "lang": "frf",
+   "text": "Waouh, y'a plein de monde ce soir !",
+   "pause": 1.4
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Situation numéro trois. Tu demandes à un ami s'il a faim. Dans un livre :",
+   "pause": 0.25
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Est-ce que tu as faim ?",
+   "pause": 0.35
+  },
+  {
+   "id": "3q",
+   "lang": "fr",
+   "text": "Et dans la rue ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "À l'oral, on oublie souvent est-ce que, et tu as devient t'as. La question se fait juste avec l'intonation : la voix monte à la fin. T'as faim ? T'as vu ? T'as compris ? Tu vas l'entendre cent fois par jour. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "3e",
+   "lang": "frf",
+   "text": "T'as faim ?",
+   "pause": 3.2
+  },
+  {
+   "id": "3f",
+   "lang": "frf",
+   "text": "T'as faim ?",
+   "pause": 3.2
+  },
+  {
+   "id": "3g",
+   "lang": "frf",
+   "text": "T'as faim ?",
+   "pause": 3.2
+  },
+  {
+   "id": "3x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "3h",
+   "lang": "frf",
+   "text": "T'as faim ? On mange une pizza ?",
+   "pause": 1.4
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Situation numéro quatre. Tu proposes une sortie. Dans un livre :",
+   "pause": 0.25
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Nous allons au cinéma.",
+   "pause": 0.35
+  },
+  {
+   "id": "4q",
+   "lang": "fr",
+   "text": "Et dans la rue ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "À l'oral, presque personne ne dit nous allons. On dit on va. Et beaucoup de mots se raccourcissent : le cinéma devient le ciné, le restaurant devient le resto. On va au ciné, c'est parfait ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "4e",
+   "lang": "frf",
+   "text": "On va au ciné !",
+   "pause": 3.2
+  },
+  {
+   "id": "4f",
+   "lang": "frf",
+   "text": "On va au ciné !",
+   "pause": 3.2
+  },
+  {
+   "id": "4g",
+   "lang": "frf",
+   "text": "On va au ciné !",
+   "pause": 3.2
+  },
+  {
+   "id": "4x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "4h",
+   "lang": "frf",
+   "text": "Ce soir, on va au ciné avec Marc.",
+   "pause": 1.4
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Situation numéro cinq. Ton ami s'excuse, et tu veux le rassurer. Dans un livre :",
+   "pause": 0.25
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Ce n'est pas grave.",
+   "pause": 0.35
+  },
+  {
+   "id": "5q",
+   "lang": "fr",
+   "text": "Et dans la rue ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Dans la rue, le ne disparaît presque toujours. On dit : c'est pas grave. Pareil pour je ne veux pas, qui devient je veux pas, ou il ne vient pas, qui devient il vient pas. C'est la règle numéro un du français parlé ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "5e",
+   "lang": "frf",
+   "text": "C'est pas grave !",
+   "pause": 3.2
+  },
+  {
+   "id": "5f",
+   "lang": "frf",
+   "text": "C'est pas grave !",
+   "pause": 3.2
+  },
+  {
+   "id": "5g",
+   "lang": "frf",
+   "text": "C'est pas grave !",
+   "pause": 3.2
+  },
+  {
+   "id": "5x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "5h",
+   "lang": "frf",
+   "text": "T'inquiète, c'est pas grave !",
+   "pause": 1.4
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Situation numéro six. Tu as travaillé toute la journée. Dans un livre :",
+   "pause": 0.25
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Je suis très fatiguée.",
+   "pause": 0.35
+  },
+  {
+   "id": "6q",
+   "lang": "fr",
+   "text": "Et dans la rue ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Les Français disent souvent : je suis crevée. Ou, encore plus fort : je suis épuisée, ou je suis morte de fatigue. Crevé, c'est familier, mais tout le monde l'utilise, même entre collègues. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "6e",
+   "lang": "frf",
+   "text": "Je suis crevée !",
+   "pause": 3.2
+  },
+  {
+   "id": "6f",
+   "lang": "frf",
+   "text": "Je suis crevée !",
+   "pause": 3.2
+  },
+  {
+   "id": "6g",
+   "lang": "frf",
+   "text": "Je suis crevée !",
+   "pause": 3.2
+  },
+  {
+   "id": "6x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "6h",
+   "lang": "frf",
+   "text": "Je suis crevée, je vais me coucher.",
+   "pause": 1.4
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Situation numéro sept. Tu as adoré un film. Dans un livre :",
+   "pause": 0.25
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "C'est très bien !",
+   "pause": 0.35
+  },
+  {
+   "id": "7q",
+   "lang": "fr",
+   "text": "Et dans la rue ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Dans la rue, surtout chez les jeunes, très devient souvent trop. C'est trop bien ! C'est trop beau ! Et pour dire que c'est génial, tu entendras aussi : c'est top, ou c'est ouf. Ouf, c'est fou, à l'envers ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "7e",
+   "lang": "frf",
+   "text": "C'est trop bien !",
+   "pause": 3.2
+  },
+  {
+   "id": "7f",
+   "lang": "frf",
+   "text": "C'est trop bien !",
+   "pause": 3.2
+  },
+  {
+   "id": "7g",
+   "lang": "frf",
+   "text": "C'est trop bien !",
+   "pause": 3.2
+  },
+  {
+   "id": "7x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "7h",
+   "lang": "frf",
+   "text": "Ce film, c'est trop bien !",
+   "pause": 1.4
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Situation numéro huit. Tu présentes ton meilleur ami. Dans un livre :",
+   "pause": 0.25
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "C'est mon ami, Marc.",
+   "pause": 0.35
+  },
+  {
+   "id": "8q",
+   "lang": "fr",
+   "text": "Et dans la rue ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Entre amis, on dit très souvent : mon pote. C'est mon pote ! Une amie, c'est une copine, et ton groupe d'amis, ce sont tes potes. Attention : copine peut aussi vouloir dire petite amie. Tout dépend du contexte ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "8e",
+   "lang": "frf",
+   "text": "C'est mon pote, Marc.",
+   "pause": 3.2
+  },
+  {
+   "id": "8f",
+   "lang": "frf",
+   "text": "C'est mon pote, Marc.",
+   "pause": 3.2
+  },
+  {
+   "id": "8g",
+   "lang": "frf",
+   "text": "C'est mon pote, Marc.",
+   "pause": 3.2
+  },
+  {
+   "id": "8x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "8h",
+   "lang": "frf",
+   "text": "Je te présente Marc, c'est mon pote.",
+   "pause": 1.4
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "Dernière situation. Tu quittes tes amis. Dans un livre :",
+   "pause": 0.25
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "Au revoir, à bientôt.",
+   "pause": 0.35
+  },
+  {
+   "id": "9q",
+   "lang": "fr",
+   "text": "Et dans la rue ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "Entre amis, au revoir est un peu formel. On dit plutôt : salut, ou à plus ! Et dans les messages, tu verras souvent la lettre A, suivie du signe plus. Tu vas le voir partout sur ton téléphone ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "9e",
+   "lang": "frf",
+   "text": "Salut, à plus !",
+   "pause": 3.2
+  },
+  {
+   "id": "9f",
+   "lang": "frf",
+   "text": "Salut, à plus !",
+   "pause": 3.2
+  },
+  {
+   "id": "9g",
+   "lang": "frf",
+   "text": "Salut, à plus !",
+   "pause": 3.2
+  },
+  {
+   "id": "9x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "9h",
+   "lang": "frf",
+   "text": "Allez, salut tout le monde, à plus !",
+   "pause": 1.4
+  },
+  {
+   "id": "rc",
+   "lang": "fr",
+   "text": "Récapitulons ! Je dis la phrase du livre, et toi, tu la dis comme dans la rue. Prêt ? C'est parti !",
+   "pause": 0.4
+  },
+  {
+   "id": "q1",
+   "lang": "fr",
+   "text": "Je ne sais pas.",
+   "pause": 0.25
+  },
+  {
+   "id": "q1r",
+   "lang": "frf",
+   "text": "Chais pas.",
+   "pause": 3.4
+  },
+  {
+   "id": "q2",
+   "lang": "fr",
+   "text": "Il y a beaucoup de monde.",
+   "pause": 0.25
+  },
+  {
+   "id": "q2r",
+   "lang": "frf",
+   "text": "Y'a plein de monde !",
+   "pause": 3.4
+  },
+  {
+   "id": "q3",
+   "lang": "fr",
+   "text": "Est-ce que tu as faim ?",
+   "pause": 0.25
+  },
+  {
+   "id": "q3r",
+   "lang": "frf",
+   "text": "T'as faim ?",
+   "pause": 3.4
+  },
+  {
+   "id": "q4",
+   "lang": "fr",
+   "text": "Nous allons au cinéma.",
+   "pause": 0.25
+  },
+  {
+   "id": "q4r",
+   "lang": "frf",
+   "text": "On va au ciné !",
+   "pause": 3.4
+  },
+  {
+   "id": "q5",
+   "lang": "fr",
+   "text": "Ce n'est pas grave.",
+   "pause": 0.25
+  },
+  {
+   "id": "q5r",
+   "lang": "frf",
+   "text": "C'est pas grave !",
+   "pause": 3.4
+  },
+  {
+   "id": "q6",
+   "lang": "fr",
+   "text": "Je suis très fatiguée.",
+   "pause": 0.25
+  },
+  {
+   "id": "q6r",
+   "lang": "frf",
+   "text": "Je suis crevée !",
+   "pause": 3.4
+  },
+  {
+   "id": "q7",
+   "lang": "fr",
+   "text": "C'est très bien !",
+   "pause": 0.25
+  },
+  {
+   "id": "q7r",
+   "lang": "frf",
+   "text": "C'est trop bien !",
+   "pause": 3.4
+  },
+  {
+   "id": "q8",
+   "lang": "fr",
+   "text": "C'est mon ami, Marc.",
+   "pause": 0.25
+  },
+  {
+   "id": "q8r",
+   "lang": "frf",
+   "text": "C'est mon pote, Marc.",
+   "pause": 3.4
+  },
+  {
+   "id": "q9",
+   "lang": "fr",
+   "text": "Au revoir, à bientôt.",
+   "pause": 0.25
+  },
+  {
+   "id": "q9r",
+   "lang": "frf",
+   "text": "Salut, à plus !",
+   "pause": 3.4
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Bravo Léa ! Et toi, quelle phrase de la rue tu connaissais déjà ? Écris-la en commentaire, et abonne-toi pour la prochaine leçon. À plus !",
+   "pause": 0.3
+  },
+  {
+   "id": "outl",
+   "lang": "frf",
+   "text": "Merci Pierre ! Allez, à plus !",
+   "pause": 0
+  }
+ ]
+}

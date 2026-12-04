@@ -1,0 +1,169 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#f97316",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#2563eb",
+  "awd": "#1e3a8a",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "📘",
+   "🗣️",
+   "🥖"
+  ]
+ },
+ "cards": {
+  "r": {
+   "p": "📘 LIVRE : ",
+   "bg": "#2563eb",
+   "bd": "#93c5fd"
+  },
+  "g": {
+   "p": "🗣️ RUE : ",
+   "bg": "#f97316",
+   "tx": "#ea580c"
+  }
+ },
+ "react": [
+  "😎",
+  "🔥",
+  "😂",
+  "🤙",
+  "😳",
+  "🗣️"
+ ],
+ "chip0": "📘 LIVRE  vs  🗣️ RUE",
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "🤷 JE NE SAIS PAS",
+  "👥 IL Y A",
+  "🍕 TU AS",
+  "🎬 ON VA",
+  "👌 C'EST PAS GRAVE",
+  "😴 CREVÉE",
+  "🤩 TROP BIEN",
+  "🤜🤛 MON POTE",
+  "👋 À PLUS"
+ ],
+ "disp": {
+  "1h": "{{Chais pas où il est, moi !}}",
+  "1b": "[[Je ne sais pas.]]",
+  "1c": "Dans la rue, on entend plutôt : {{chais pas}}. Le ne disparaît, et je sais se transforme en chais. C'est très naturel entre amis. Mais attention : dans un entretien d'embauche, garde la version du livre ! Répète après moi :",
+  "1e": "{{Chais pas.}}",
+  "1f": "{{Chais pas.}}",
+  "1g": "{{Chais pas.}}",
+  "2h": "{{Waouh, y'a plein de monde ce soir !}}",
+  "2b": "[[Il y a beaucoup de monde.]]",
+  "2c": "Dans la rue, il y a devient {{y'a}}, et beaucoup de devient souvent plein de. On dit : y'a plein de monde ! C'est plus court, plus rapide, et c'est exactement ce que tu vas entendre à Paris. Répète après moi :",
+  "2e": "{{Y'a plein de monde !}}",
+  "2f": "{{Y'a plein de monde !}}",
+  "2g": "{{Y'a plein de monde !}}",
+  "3h": "{{T'as faim ? On mange une pizza ?}}",
+  "3b": "[[Est-ce que tu as faim ?]]",
+  "3c": "À l'oral, on oublie souvent est-ce que, et tu as devient {{t'as}}. La question se fait juste avec l'intonation : la voix monte à la fin. T'as faim ? T'as vu ? T'as compris ? Tu vas l'entendre cent fois par jour. Répète après moi :",
+  "3e": "{{T'as faim ?}}",
+  "3f": "{{T'as faim ?}}",
+  "3g": "{{T'as faim ?}}",
+  "4h": "{{Ce soir, on va au ciné avec Marc.}}",
+  "4b": "[[Nous allons au cinéma.]]",
+  "4c": "À l'oral, presque personne ne dit nous allons. On dit {{on va}}. Et beaucoup de mots se raccourcissent : le cinéma devient le ciné, le restaurant devient le resto. On va au ciné, c'est parfait ! Répète après moi :",
+  "4e": "{{On va au ciné !}}",
+  "4f": "{{On va au ciné !}}",
+  "4g": "{{On va au ciné !}}",
+  "5h": "{{T'inquiète, c'est pas grave !}}",
+  "5b": "[[Ce n'est pas grave.]]",
+  "5c": "Dans la rue, le ne disparaît presque toujours. On dit : {{c'est pas grave}}. Pareil pour je ne veux pas, qui devient je veux pas, ou il ne vient pas, qui devient il vient pas. C'est la règle numéro un du français parlé ! Répète après moi :",
+  "5e": "{{C'est pas grave !}}",
+  "5f": "{{C'est pas grave !}}",
+  "5g": "{{C'est pas grave !}}",
+  "6h": "{{Je suis crevée, je vais me coucher.}}",
+  "6b": "[[Je suis très fatiguée.]]",
+  "6c": "Les Français disent souvent : je suis {{crevée}}. Ou, encore plus fort : je suis épuisée, ou je suis morte de fatigue. Crevé, c'est familier, mais tout le monde l'utilise, même entre collègues. Répète après moi :",
+  "6e": "{{Je suis crevée !}}",
+  "6f": "{{Je suis crevée !}}",
+  "6g": "{{Je suis crevée !}}",
+  "7h": "{{Ce film, c'est trop bien !}}",
+  "7b": "[[C'est très bien !]]",
+  "7c": "Dans la rue, surtout chez les jeunes, très devient souvent {{trop}}. C'est trop bien ! C'est trop beau ! Et pour dire que c'est génial, tu entendras aussi : c'est top, ou c'est ouf. Ouf, c'est fou, à l'envers ! Répète après moi :",
+  "7e": "{{C'est trop bien !}}",
+  "7f": "{{C'est trop bien !}}",
+  "7g": "{{C'est trop bien !}}",
+  "8h": "{{Je te présente Marc, c'est mon pote.}}",
+  "8b": "[[C'est mon ami, Marc.]]",
+  "8c": "Entre amis, on dit très souvent : {{mon pote}}. C'est mon pote ! Une amie, c'est une copine, et ton groupe d'amis, ce sont tes potes. Attention : copine peut aussi vouloir dire petite amie. Tout dépend du contexte ! Répète après moi :",
+  "8e": "{{C'est mon pote, Marc.}}",
+  "8f": "{{C'est mon pote, Marc.}}",
+  "8g": "{{C'est mon pote, Marc.}}",
+  "9h": "{{Allez, salut tout le monde, à plus !}}",
+  "9b": "[[Au revoir, à bientôt.]]",
+  "9c": "Entre amis, au revoir est un peu formel. On dit plutôt : salut, ou {{à plus}} ! Et dans les messages, tu verras souvent la lettre A, suivie du signe plus. Tu vas le voir partout sur ton téléphone ! Répète après moi :",
+  "9e": "{{Salut, à plus !}}",
+  "9f": "{{Salut, à plus !}}",
+  "9g": "{{Salut, à plus !}}",
+  "q1r": "{{Chais pas.}}",
+  "q2r": "{{Y'a plein de monde !}}",
+  "q3r": "{{T'as faim ?}}",
+  "q4r": "{{On va au ciné !}}",
+  "q5r": "{{C'est pas grave !}}",
+  "q6r": "{{Je suis crevée !}}",
+  "q7r": "{{C'est trop bien !}}",
+  "q8r": "{{C'est mon pote, Marc.}}",
+  "q9r": "{{Salut, à plus !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Je ne sais pas",
+   "right": "Chais pas"
+  },
+  {
+   "wrong": "Il y a beaucoup de monde",
+   "right": "Y'a plein de monde "
+  },
+  {
+   "wrong": "Est-ce que tu as faim ",
+   "right": "T'as faim ?"
+  },
+  {
+   "wrong": "Nous allons au cinéma",
+   "right": "On va au ciné "
+  },
+  {
+   "wrong": "Ce n'est pas grave",
+   "right": "C'est pas grave "
+  },
+  {
+   "wrong": "Je suis très fatiguée",
+   "right": "Je suis crevée "
+  },
+  {
+   "wrong": "C'est très bien ",
+   "right": "C'est trop bien "
+  },
+  {
+   "wrong": "C'est mon ami, Marc",
+   "right": "C'est mon pote, Marc"
+  },
+  {
+   "wrong": "Au revoir, à bientôt",
+   "right": "Salut, à plus "
+  }
+ ]
+}

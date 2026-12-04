@@ -1,0 +1,127 @@
+{
+ "intro": "Tu as appris le français dans les livres ? Alors attention : dans la rue, les Français ne parlent pas du tout comme ça ! Aujourd'hui, avec Léa, voici neuf phrases du livre, et comment on les dit vraiment. Et la dernière, tu vas l'entendre partout. Regarde bien, et répète à voix haute !",
+ "intro_l": "J'ai tout appris dans les livres… Je suis prête !",
+ "quiz": "Et dans la rue ? À ton avis ?",
+ "recap_intro": "Récapitulons ! Je dis la phrase du livre, et toi, tu la dis comme dans la rue. Prêt ? C'est parti !",
+ "outro": "Bravo Léa ! Et toi, quelle phrase de la rue tu connaissais déjà ? Écris-la en commentaire, et abonne-toi pour la prochaine leçon. À plus !",
+ "outro_l": "Merci Pierre ! Allez, à plus !",
+ "chip0": "📘 LIVRE  vs  🗣️ RUE",
+ "cards": {
+  "r": {
+   "p": "📘 LIVRE : ",
+   "bg": "#2563eb",
+   "bd": "#93c5fd"
+  },
+  "g": {
+   "p": "🗣️ RUE : ",
+   "bg": "#f97316",
+   "tx": "#ea580c"
+  }
+ },
+ "react": [
+  "😎",
+  "🔥",
+  "😂",
+  "🤙",
+  "😳",
+  "🗣️"
+ ],
+ "theme": {
+  "g1": "#f97316",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#2563eb",
+  "awd": "#1e3a8a",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "📘",
+   "🗣️",
+   "🥖"
+  ]
+ },
+ "items": [
+  {
+   "chip": "🤷 JE NE SAIS PAS",
+   "a": "Situation numéro un. On te pose une question, et tu ne connais pas la réponse. Dans un livre, on dit :",
+   "wrong": "Je ne sais pas.",
+   "c": "Dans la rue, on entend plutôt : {{chais pas}}. Le ne disparaît, et je sais se transforme en chais. C'est très naturel entre amis. Mais attention : dans un entretien d'embauche, garde la version du livre !",
+   "right": "Chais pas.",
+   "recap": "Je ne sais pas.",
+   "ex": "Chais pas où il est, moi !"
+  },
+  {
+   "chip": "👥 IL Y A",
+   "a": "Situation numéro deux. Tu arrives à une fête. Dans un livre, on dit :",
+   "wrong": "Il y a beaucoup de monde.",
+   "c": "Dans la rue, il y a devient {{y'a}}, et beaucoup de devient souvent plein de. On dit : y'a plein de monde ! C'est plus court, plus rapide, et c'est exactement ce que tu vas entendre à Paris.",
+   "right": "Y'a plein de monde !",
+   "recap": "Il y a beaucoup de monde.",
+   "ex": "Waouh, y'a plein de monde ce soir !"
+  },
+  {
+   "chip": "🍕 TU AS",
+   "a": "Situation numéro trois. Tu demandes à un ami s'il a faim. Dans un livre :",
+   "wrong": "Est-ce que tu as faim ?",
+   "c": "À l'oral, on oublie souvent est-ce que, et tu as devient {{t'as}}. La question se fait juste avec l'intonation : la voix monte à la fin. T'as faim ? T'as vu ? T'as compris ? Tu vas l'entendre cent fois par jour.",
+   "right": "T'as faim ?",
+   "recap": "Est-ce que tu as faim ?",
+   "ex": "T'as faim ? On mange une pizza ?"
+  },
+  {
+   "chip": "🎬 ON VA",
+   "a": "Situation numéro quatre. Tu proposes une sortie. Dans un livre :",
+   "wrong": "Nous allons au cinéma.",
+   "c": "À l'oral, presque personne ne dit nous allons. On dit {{on va}}. Et beaucoup de mots se raccourcissent : le cinéma devient le ciné, le restaurant devient le resto. On va au ciné, c'est parfait !",
+   "right": "On va au ciné !",
+   "recap": "Nous allons au cinéma.",
+   "ex": "Ce soir, on va au ciné avec Marc."
+  },
+  {
+   "chip": "👌 C'EST PAS GRAVE",
+   "a": "Situation numéro cinq. Ton ami s'excuse, et tu veux le rassurer. Dans un livre :",
+   "wrong": "Ce n'est pas grave.",
+   "c": "Dans la rue, le ne disparaît presque toujours. On dit : {{c'est pas grave}}. Pareil pour je ne veux pas, qui devient je veux pas, ou il ne vient pas, qui devient il vient pas. C'est la règle numéro un du français parlé !",
+   "right": "C'est pas grave !",
+   "recap": "Ce n'est pas grave.",
+   "ex": "T'inquiète, c'est pas grave !"
+  },
+  {
+   "chip": "😴 CREVÉE",
+   "a": "Situation numéro six. Tu as travaillé toute la journée. Dans un livre :",
+   "wrong": "Je suis très fatiguée.",
+   "c": "Les Français disent souvent : je suis {{crevée}}. Ou, encore plus fort : je suis épuisée, ou je suis morte de fatigue. Crevé, c'est familier, mais tout le monde l'utilise, même entre collègues.",
+   "right": "Je suis crevée !",
+   "recap": "Je suis très fatiguée.",
+   "ex": "Je suis crevée, je vais me coucher."
+  },
+  {
+   "chip": "🤩 TROP BIEN",
+   "a": "Situation numéro sept. Tu as adoré un film. Dans un livre :",
+   "wrong": "C'est très bien !",
+   "c": "Dans la rue, surtout chez les jeunes, très devient souvent {{trop}}. C'est trop bien ! C'est trop beau ! Et pour dire que c'est génial, tu entendras aussi : c'est top, ou c'est ouf. Ouf, c'est fou, à l'envers !",
+   "right": "C'est trop bien !",
+   "recap": "C'est très bien !",
+   "ex": "Ce film, c'est trop bien !"
+  },
+  {
+   "chip": "🤜🤛 MON POTE",
+   "a": "Situation numéro huit. Tu présentes ton meilleur ami. Dans un livre :",
+   "wrong": "C'est mon ami, Marc.",
+   "c": "Entre amis, on dit très souvent : {{mon pote}}. C'est mon pote ! Une amie, c'est une copine, et ton groupe d'amis, ce sont tes potes. Attention : copine peut aussi vouloir dire petite amie. Tout dépend du contexte !",
+   "right": "C'est mon pote, Marc.",
+   "recap": "C'est mon ami, Marc.",
+   "ex": "Je te présente Marc, c'est mon pote."
+  },
+  {
+   "chip": "👋 À PLUS",
+   "a": "Dernière situation. Tu quittes tes amis. Dans un livre :",
+   "wrong": "Au revoir, à bientôt.",
+   "c": "Entre amis, au revoir est un peu formel. On dit plutôt : salut, ou {{à plus}} ! Et dans les messages, tu verras souvent la lettre A, suivie du signe plus. Tu vas le voir partout sur ton téléphone !",
+   "right": "Salut, à plus !",
+   "recap": "Au revoir, à bientôt.",
+   "ex": "Allez, salut tout le monde, à plus !"
+  }
+ ]
+}

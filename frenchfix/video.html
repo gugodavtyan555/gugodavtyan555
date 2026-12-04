@@ -60,7 +60,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0b1030;font-family:'
 #bub:after{content:"";position:absolute;bottom:-46px;border:34px solid transparent;border-top:50px solid #fff;border-bottom:0}
 #bub.L:after{left:150px}#bub.R:after{right:150px}
 #bub .w{display:inline-block;margin:0 .16em;transition:none}#bub .bad{color:#d62828;text-decoration:underline wavy #d62828}#bub .good{color:#0a9b57}
-.dcard{position:absolute;left:70px;width:940px;border-radius:36px;padding:24px 30px;font-weight:900;font-size:60px;text-align:center;z-index:7;box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.dcard{position:absolute;left:70px;width:940px;border-radius:36px;padding:22px 30px;font-weight:900;font-size:54px;text-align:center;z-index:7;box-shadow:0 18px 44px rgba(0,0,0,.45)}
 #card-r{top:1565px;background:#fff;color:#c81e1e;border:8px solid #ef4135}#card-g{top:1705px;background:#12b76a;color:#fff}
 
 #cover.dc{background:radial-gradient(900px 700px at 50% 62%,#e8791c 0%,transparent 70%),linear-gradient(180deg,#3a1a0a 0%,#6b2a10 45%,#2b1409 100%)}
@@ -208,6 +208,7 @@ if(SC.mode==='dialogue'){
   const showR=!inRc&&k>0&&!outP&&t>=S[k+'b'].start-.1,showG=outP||(inRc&&q>0&&t>=S['q'+q+'r'].start-.1)||(!inRc&&k>0&&t>=gt[k]-.15);
   R.style.display=showR?'':'none';G.style.display=showG?'':'none';
   if(showR){R.textContent='❌ '+SC.dlg[k-1].wrong;pop(R,t,S[k+'b'].start-.1,.3)}
+  if(showR&&showG&&!LAND){const Rh=R.offsetHeight,Gh=G.offsetHeight,tp=Math.min(1565,1895-Rh-16-Gh);R.style.top=tp+'px';G.style.top=(tp+Rh+16)+'px'}else{R.style.top='';G.style.top=''}
   if(showG){G.textContent=outP?'➕ '+SC.outro.cta:'✅ '+SC.dlg[(inRc?q:k)-1].right;pop(G,t,outP?S.out.start:inRc?S['q'+q+'r'].start-.1:gt[k]-.15,.3)}
   if(LAND){$('#chip').textContent=outP?'🇫🇷 À BIENTÔT !':inRc?'🔁 RÉCAPITULATIF':(SC.chips[k-1]?SC.chips[k-1]+'  ·  '+k+'/'+K:'🇫🇷 LA POLITESSE EN FRANÇAIS');$('#chip').style.display=''}
   document.querySelectorAll('#prog i').forEach((el,i)=>{const a=S[(i+1)+'a'].start,b=i<K-1?S[(i+2)+'a'].start:S.out.start;el.style.width=100*c01((t-a)/(b-a))+'%'});

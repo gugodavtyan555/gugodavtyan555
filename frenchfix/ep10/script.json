@@ -1,0 +1,108 @@
+{
+ "lead": 1.05,
+ "tail": 3.3,
+ "segments": [
+  {
+   "id": "h",
+   "lang": "fr",
+   "text": "Cette cliente veut que je lui coupe… son seul cheveu. Écoutez bien !",
+   "pause": 0.6
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour madame ! Qu'est-ce que je peux faire pour vous ?",
+   "pause": 0.5
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Je veux couper mes cheveux.",
+   "pause": 0.45
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Vous voulez les couper vous-même ? Alors pourquoi venir ici ? On dit : je voudrais me faire couper les cheveux.",
+   "pause": 1.0
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Très bien. On commence par le shampoing ?",
+   "pause": 0.5
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, pouvez-vous laver ma tête ?",
+   "pause": 0.45
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Toute la tête ? Avec les oreilles ? On dit : pouvez-vous me laver les cheveux ?",
+   "pause": 1.0
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Alors, quel est le problème ?",
+   "pause": 0.5
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Mon cheveu est très long.",
+   "pause": 0.45
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Votre cheveu ? Vous n'en avez qu'un ? On dit : mes cheveux sont très longs.",
+   "pause": 1.0
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Je coupe combien ?",
+   "pause": 0.5
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Juste les points, s'il vous plaît.",
+   "pause": 0.45
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Les points ? Ce n'est pas une dictée ! On dit : juste les pointes.",
+   "pause": 1.0
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Et voilà ! Vous êtes magnifique.",
+   "pause": 0.5
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Merci ! Combien c'est cher ?",
+   "pause": 0.45
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Très cher, si vous parlez comme ça ! On dit : ça fait combien ?",
+   "pause": 1.0
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Et toi, quelle erreur as-tu déjà faite ? Dis-le en commentaire, et abonne-toi !",
+   "pause": 0
+  }
+ ]
+}

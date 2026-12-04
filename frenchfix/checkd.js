@@ -6,5 +6,6 @@ pg.on('pageerror',e=>console.log('PAGEERR',e.message));await pg.goto('file://'+p
 let bad=0;await pg.evaluate(()=>render(0));
 const c=await pg.evaluate(()=>['.ta','.tb span','.pill span','.stp'].map(s=>{const r=document.querySelector('#cover '+s).getBoundingClientRect();return[s,Math.round(r.left),Math.round(r.right)]}));
 c.forEach(x=>{if(x[1]<0||x[2]>1080){console.log('COVER OVERFLOW',x);bad++}});
-for(const s of D.timeline.segments){await pg.evaluate(t=>render(t),s.end-.05);const r=await pg.evaluate(()=>{const e=document.querySelector('#bub').getBoundingClientRect();return Math.round(e.bottom)});if(r>880){console.log('BUBBLE LOW',s.id,r);bad++}}
+for(const s of D.timeline.segments){await pg.evaluate(t=>render(t),s.end-.05);const r=await pg.evaluate(()=>{const e=document.querySelector('#bub').getBoundingClientRect();return Math.round(e.bottom)});if(r>880){console.log('BUBBLE LOW',s.id,r);bad++}
+ const o=await pg.evaluate(()=>{const R=document.querySelector('#card-r'),G=document.querySelector('#card-g');if(R.style.display=='none'||G.style.display=='none')return 0;return Math.max(R.offsetTop+R.offsetHeight-G.offsetTop,G.offsetTop+G.offsetHeight-1910)});if(o>0){console.log('CARDS OVERLAP',s.id,o);bad++}}
 console.log(bad?'ISSUES '+bad:'layout ok');await b.close()})();

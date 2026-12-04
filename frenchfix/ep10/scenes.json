@@ -1,0 +1,67 @@
+{
+ "mode": "dialogue",
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI pour la suite"
+ },
+ "theme": {
+  "g1": "#ec4899",
+  "g2": "#9d174d",
+  "dk": "#2a0a1a",
+  "awn": "#ec4899",
+  "awd": "#9d174d",
+  "c1": "#f1f5f9",
+  "c2": "#cbd5e1",
+  "c3": "#64748b",
+  "items": [
+   "💇",
+   "✂️",
+   "🪞"
+  ]
+ },
+ "cover": {
+  "pill": "💇 CHEZ LE COIFFEUR",
+  "a": "Léa a dit :",
+  "b": "MON CHEVEU ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "1b": "[[Je veux couper mes cheveux.]]",
+  "1c": "Vous voulez les couper vous-même ? Alors pourquoi venir ici ? On dit : {{je voudrais me faire couper les cheveux.}}",
+  "2b": "Oui, [[pouvez-vous laver ma tête ?]]",
+  "2c": "Toute la tête ? Avec les oreilles ? On dit : {{pouvez-vous me laver les cheveux ?}}",
+  "3b": "[[Mon cheveu est]] très long.",
+  "3c": "Votre cheveu ? Vous n'en avez qu'un ? On dit : {{mes cheveux sont très longs.}}",
+  "4b": "Juste [[les points,]] s'il vous plaît.",
+  "4c": "Les points ? Ce n'est pas une dictée ! On dit : {{juste les pointes.}}",
+  "5b": "Merci ! [[Combien c'est cher ?]]",
+  "5c": "Très cher, si vous parlez comme ça ! On dit : {{ça fait combien ?}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Je veux couper mes cheveux",
+   "right": "Me faire couper les cheveux"
+  },
+  {
+   "wrong": "Laver ma tête",
+   "right": "Me laver les cheveux"
+  },
+  {
+   "wrong": "Mon cheveu est long",
+   "right": "Mes cheveux sont longs"
+  },
+  {
+   "wrong": "Les points",
+   "right": "Les pointes"
+  },
+  {
+   "wrong": "Combien c'est cher ?",
+   "right": "Ça fait combien ?"
+  }
+ ]
+}

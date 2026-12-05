@@ -118,9 +118,7 @@ def main(lid):
         wt = word_times(plain, al); segs.append((ln, toks, wt, mp3, dur))
     n = len(segs)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-        *sum([["-i", s[3]] for s in segs], []), "-filter_complex",
-        "".join(f"[{k+1}:a]apad=pad_dur={GAP}[a{k}];" for k in range(n)) + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[a]",
-        "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", f"out/{lid}.mp4"], stdin=subprocess.PIPE)
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", f"work/{lid}_v.mp4"], stdin=subprocess.PIPE)
     global BG; BG = scenes.SCENES[L.get("scene", os.environ.get("SCENE", "hollywood_deluxe"))]()
     chip_state = None; t0 = 0; BL = {w: blinks(w, 999) for w in "TL"}; prev = None
     for si, (ln, toks, wt, mp3, dur) in enumerate(segs):
@@ -152,5 +150,11 @@ def main(lid):
             if ln.get("sticker"): sticker(im, ln["sticker"])
             ff.stdin.write(im.tobytes())
         t0 += dur; prev = ln["w"]
-    ff.stdin.close(); ff.wait(); print(f"out/{lid}.mp4")
+    ff.stdin.close(); ff.wait()
+    # mux: each segment's audio padded/trimmed to exactly its frame count, so lips stay in sync
+    flt = "".join(f"[{k+1}:a]aresample=44100,apad,atrim=0:{int(s[4] * FPS) / FPS}[a{k}];" for k, s in enumerate(segs))
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", f"work/{lid}_v.mp4", *sum([["-i", s[3]] for s in segs], []),
+        "-filter_complex", flt + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[a]",
+        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", f"out/{lid}.mp4"])
+    print(f"out/{lid}.mp4")
 if __name__ == "__main__": main(sys.argv[1])

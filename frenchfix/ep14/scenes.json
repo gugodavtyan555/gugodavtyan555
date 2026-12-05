@@ -1,0 +1,82 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.2,
+ "hookTxt": "Elle l'a friendzoné 😳",
+ "teaser": {
+  "wrong": "Je t'aime bien",
+  "n": 5
+ },
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI pour la suite"
+ },
+ "theme": {
+  "g1": "#e11d48",
+  "g2": "#7f1d1d",
+  "dk": "#1a0509",
+  "awn": "#e11d48",
+  "awd": "#881337",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🌹",
+   "🍷",
+   "🕯️"
+  ]
+ },
+ "react": [
+  "😂",
+  "💔",
+  "😳",
+  "🙈",
+  "🌹",
+  "😅"
+ ],
+ "cover": {
+  "pill": "🌹 PREMIER RENDEZ-VOUS",
+  "a": "Léa a dit :",
+  "b": "JE T'AIME BIEN ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "[[Je t'aime bien !]]",
+  "1b": "Merci pour [[la date !]]",
+  "1c": "La date ? Comme le fruit ? En français, une date, c'est un jour du calendrier, ou un fruit ! On dit : {{un rendez-vous.}}",
+  "2b": "[[Tu es une belle homme.]]",
+  "2c": "Une belle homme ? Homme est masculin, et devant une voyelle, beau devient bel. On dit : {{un bel homme.}}",
+  "3b": "Oui, [[j'ai passé un bon temps !]]",
+  "3c": "Un bon temps ? Comme la météo ? On dit : {{j'ai passé un bon moment.}}",
+  "4b": "Oui, [[je suis amoureuse avec toi.]]",
+  "4c": "Avec moi ? On n'est pas amoureux avec quelqu'un. On dit : {{amoureuse de toi.}}",
+  "5b": "[[Je t'aime bien !]]",
+  "5c": "Bien ?! Je t'aime bien, c'est pour un ami ! Pour l'amour, on dit simplement : {{je t'aime.}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Merci pour la date",
+   "right": "Un rendez-vous"
+  },
+  {
+   "wrong": "Une belle homme",
+   "right": "Un bel homme"
+  },
+  {
+   "wrong": "Un bon temps",
+   "right": "Un bon moment"
+  },
+  {
+   "wrong": "Amoureuse avec toi",
+   "right": "Amoureuse de toi"
+  },
+  {
+   "wrong": "Je t'aime bien",
+   "right": "Je t'aime"
+  }
+ ]
+}

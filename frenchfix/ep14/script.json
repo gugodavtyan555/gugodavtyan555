@@ -1,0 +1,120 @@
+{
+ "lead": 0.35,
+ "tail": 3.3,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Je t'aime bien !",
+   "pause": 0.2
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Bien ?! Donc… on est juste amis ?!",
+   "pause": 0.3
+  },
+  {
+   "id": "h",
+   "lang": "fr",
+   "text": "Cinq erreurs de rendez-vous que tu fais sûrement aussi. Regarde !",
+   "pause": 0.5
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonsoir Léa ! Merci d'être venue.",
+   "pause": 0.5
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Merci pour la date !",
+   "pause": 0.45
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "La date ? Comme le fruit ? En français, une date, c'est un jour du calendrier, ou un fruit ! On dit : un rendez-vous.",
+   "pause": 1.0
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Alors, comment tu me trouves ?",
+   "pause": 0.5
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Tu es une belle homme.",
+   "pause": 0.45
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Une belle homme ? Homme est masculin, et devant une voyelle, beau devient bel. On dit : un bel homme.",
+   "pause": 1.0
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Tu as aimé le dîner ?",
+   "pause": 0.5
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, j'ai passé un bon temps !",
+   "pause": 0.45
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Un bon temps ? Comme la météo ? On dit : j'ai passé un bon moment.",
+   "pause": 1.0
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Et… tu ressens quelque chose pour moi ?",
+   "pause": 0.5
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Oui, je suis amoureuse avec toi.",
+   "pause": 0.45
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Avec moi ? On n'est pas amoureux avec quelqu'un. On dit : amoureuse de toi.",
+   "pause": 1.0
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Alors, dis-moi la vérité. Tu m'aimes ?",
+   "pause": 0.5
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Je t'aime bien !",
+   "pause": 0.45
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Bien ?! Je t'aime bien, c'est pour un ami ! Pour l'amour, on dit simplement : je t'aime.",
+   "pause": 1.0
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Et toi, quelle erreur as-tu déjà faite ? Dis-le en commentaire, et abonne-toi !",
+   "pause": 0
+  }
+ ]
+}

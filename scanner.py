@@ -39,6 +39,8 @@ CFG = {
     "max_value": env_float("MAX_VALUE", 0.25),  # higher is usually a stale/erroneous line
     "state_file": os.getenv("STATE_FILE") or ".state/seen.json",
     "sharp": "pinnacle",
+    "bookmakers": {b.strip().lower() for b in (os.getenv("BOOKMAKERS") or "").split(",") if b.strip()},
+    "seen_books": set(),
 }
 
 
@@ -119,7 +121,10 @@ def find_values(events: list[dict]) -> list[dict]:
             true = {(o["name"], o.get("point")): p
                     for o, p in zip(outs, remove_vig([o["price"] for o in outs]))}
             for key, book in books.items():
+                CFG["seen_books"].add(key)
                 if key == CFG["sharp"]:
+                    continue
+                if CFG["bookmakers"] and key not in CFG["bookmakers"]:
                     continue
                 bm = next((m for m in book["markets"] if m["key"] == mkt["key"]), None)
                 if not bm:
@@ -224,6 +229,7 @@ def main() -> int:
     bud["used"] += USED["credits"]
     state["_budget"] = bud
     save_state(state)
+    log.info("Bookmakers seen (use keys in BOOKMAKERS var): %s", ", ".join(sorted(CFG["seen_books"])))
     log.info("Done. Alerts sent: %d", sent)
     return 0
 

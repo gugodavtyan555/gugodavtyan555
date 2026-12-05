@@ -34,3 +34,8 @@ def test_find_arbs():
     assert len(r) == 1 and abs(r[0]["profit"] - 0.05) < 1e-9
     assert abs(sum(l["stake"] for l in r[0]["legs"]) - 100) < 0.02
     assert "SUREBET" in s.format_arb(r[0])
+
+
+def test_mode_ok():
+    assert s.mode_ok({"live": True}, "live") and not s.mode_ok({"live": False}, "live")
+    assert s.mode_ok({"live": False}, "pre") and s.mode_ok({"live": True}, "all")

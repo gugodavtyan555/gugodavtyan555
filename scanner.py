@@ -241,6 +241,55 @@ def send_telegram(text: str) -> None:
     r.raise_for_status()
 
 
+# ---------------------------------------------------------------- bot buttons
+MODES = {"all": "🌐 All", "live": "🔴 Live only", "pre": "📅 Pre-match only"}
+
+
+def tg(method: str, **payload):
+    r = requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/{method}",
+                      json=payload, timeout=30)
+    r.raise_for_status()
+    return r.json()["result"]
+
+
+def menu(mode: str) -> None:
+    kb = [[{"text": ("✅ " if k == mode else "") + v, "callback_data": f"mode:{k}"}] for k, v in MODES.items()]
+    tg("sendMessage", chat_id=os.environ["TELEGRAM_CHAT_ID"],
+       text=f"Mode: <b>{MODES[mode]}</b>\nTap to change (applied at the next scan, ≤15 min).",
+       parse_mode="HTML", reply_markup={"inline_keyboard": kb})
+
+
+def process_updates(state: dict) -> None:
+    """Handle button presses / /start sent to the bot since the last run."""
+    chat = str(os.environ["TELEGRAM_CHAT_ID"])
+    try:
+        updates = tg("getUpdates", offset=state.get("_offset", 0), timeout=0, allowed_updates=["message", "callback_query"])
+    except requests.RequestException as e:
+        log.warning("getUpdates failed: %s", e)
+        return
+    show = False
+    for u in updates:
+        state["_offset"] = u["update_id"] + 1
+        cb, msg = u.get("callback_query"), u.get("message")
+        if cb and str(cb["message"]["chat"]["id"]) == chat and cb.get("data", "").startswith("mode:"):
+            m = cb["data"][5:]
+            if m in MODES:
+                state["_mode"] = m
+                show = True
+            try:
+                tg("answerCallbackQuery", callback_query_id=cb["id"], text=f"{MODES.get(m, m)} ✓")
+            except requests.RequestException:
+                pass
+        elif msg and str(msg["chat"]["id"]) == chat:
+            show = True
+    if show:
+        menu(state.get("_mode", "all"))
+
+
+def mode_ok(b: dict, mode: str) -> bool:
+    return mode == "all" or (mode == "live") == bool(b.get("live"))
+
+
 # ---------------------------------------------------------------- state
 def load_state() -> dict:
     p = Path(CFG["state_file"])
@@ -249,7 +298,7 @@ def load_state() -> dict:
     except (OSError, ValueError):
         return {}
     cutoff = time.time() - 86400
-    return {k: t for k, t in data.items() if k == "_budget" or t > cutoff}
+    return {k: t for k, t in data.items() if k.startswith("_") or t > cutoff}
 
 
 def save_state(state: dict) -> None:
@@ -266,6 +315,8 @@ def main() -> int:
         log.error("Missing env vars: %s", ", ".join(missing))
         return 1
     state = load_state()
+    process_updates(state)
+    mode = state.get("_mode", "all")
     now = datetime.now(timezone.utc)
     bud = state.get("_budget") or {}
     if bud.get("day") != now.strftime("%Y-%m-%d"):
@@ -274,13 +325,15 @@ def main() -> int:
     allowed = CFG["daily_budget"] * (now.hour * 60 + now.minute + 15) / 1440
     if bud["used"] >= max(allowed, 1) or bud["used"] >= CFG["daily_budget"]:
         log.info("Credit pacing: used %s, allowed %.1f -> skip", bud["used"], allowed)
+        save_state(state)
         return 0
     sent = 0
     for sport in list_sports():
         if bud["used"] + USED["credits"] >= CFG["daily_budget"]:
             break
         events = fetch_odds(sport)
-        for b, fmt in [(x, format_alert) for x in find_values(events)] + [(x, format_arb) for x in find_arbs(events)]:
+        for b, fmt in [(x, format_alert) for x in find_values(events) if mode_ok(x, mode)] + (
+                [(x, format_arb) for x in find_arbs(events)] if mode != "live" else []):
             if b["id"] in state:
                 continue
             send_telegram(fmt(b))

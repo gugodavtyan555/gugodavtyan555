@@ -22,10 +22,11 @@ def env_float(name: str, default: float) -> float:
 
 
 CFG = {
-    "regions": os.getenv("REGIONS") or "eu,uk,us,au",
+    "regions": os.getenv("REGIONS") or "eu",
     "markets": os.getenv("MARKETS") or "h2h",
     "sports": os.getenv("SPORTS") or "all",  # "all" or comma list of sport keys
-    "max_sports": int(os.getenv("MAX_SPORTS") or 8),
+    "max_sports": int(os.getenv("MAX_SPORTS") or 2),
+    "daily_budget": env_float("DAILY_CREDIT_BUDGET", 15),  # free plan: 500/month ~ 16/day,
     "min_value": env_float("MIN_VALUE", 0.03),
     "kelly_fraction": env_float("KELLY_FRACTION", 0.25),
     "bankroll": env_float("BANKROLL", 1000),
@@ -62,10 +63,14 @@ def kelly_stake(true_p: float, odds: float, bankroll: float, fraction: float, ca
 
 
 # ---------------------------------------------------------------- API
+USED = {"credits": 0}
+
+
 def api_get(path: str, **params):
     params["apiKey"] = os.environ["ODDS_API_KEY"]
     r = requests.get(f"{API}{path}", params=params, timeout=30)
     r.raise_for_status()
+    USED["credits"] += int(r.headers.get("x-requests-last") or 0)
     log.info("%s -> credits remaining: %s", path, r.headers.get("x-requests-remaining"))
     return r.json()
 
@@ -172,7 +177,7 @@ def load_state() -> dict:
     except (OSError, ValueError):
         return {}
     cutoff = time.time() - 86400
-    return {k: t for k, t in data.items() if t > cutoff}
+    return {k: t for k, t in data.items() if k == "_budget" or t > cutoff}
 
 
 def save_state(state: dict) -> None:
@@ -189,8 +194,19 @@ def main() -> int:
         log.error("Missing env vars: %s", ", ".join(missing))
         return 1
     state = load_state()
+    now = datetime.now(timezone.utc)
+    bud = state.get("_budget") or {}
+    if bud.get("day") != now.strftime("%Y-%m-%d"):
+        bud = {"day": now.strftime("%Y-%m-%d"), "used": 0}
+    # pace credits evenly over the UTC day so the monthly quota lasts
+    allowed = CFG["daily_budget"] * (now.hour * 60 + now.minute + 15) / 1440
+    if bud["used"] >= max(allowed, 1) or bud["used"] >= CFG["daily_budget"]:
+        log.info("Credit pacing: used %s, allowed %.1f -> skip", bud["used"], allowed)
+        return 0
     sent = 0
     for sport in list_sports():
+        if bud["used"] + USED["credits"] >= CFG["daily_budget"]:
+            break
         for b in find_values(fetch_odds(sport)):
             if b["id"] in state:
                 continue
@@ -198,6 +214,8 @@ def main() -> int:
             state[b["id"]] = time.time()
             sent += 1
             time.sleep(1)
+    bud["used"] += USED["credits"]
+    state["_budget"] = bud
     save_state(state)
     log.info("Done. Alerts sent: %d", sent)
     return 0

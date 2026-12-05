@@ -3,7 +3,7 @@
 Ավտոմատ սկաներ, որը **Pinnacle**-ի գործակիցները համարում է «sharp» չափանիշ, հանում է մարժան (vig), հաշվում իրական հավանականությունները և համեմատում մյուս բուկմեյքերների հետ։ Եթե Value ≥ **+3%**՝ հաշվում է **Quarter-Kelly** խաղադրույքի չափը և ուղարկում Telegram։
 
 ## Ինչպես է աշխատում
-1. [The Odds API](https://the-odds-api.com)-ից վերցնում է գործակիցները (`regions=eu,uk,us,au`, `h2h`)։
+1. [The Odds API](https://the-odds-api.com)-ից վերցնում է գործակիցները (`regions=eu`, `h2h`; Pinnacle eu-ում է)։
 2. Pinnacle-ի գործակիցներից հանում է vig-ը (համամասնական նորմալացում) → true probability։
 3. `Value = true_p × odds − 1`։ Ազդանշան, եթե `3% ≤ Value ≤ 25%` (չափազանց մեծ արժեքը սովորաբար հնացած/սխալ գիծ է)։
 4. `Stake = bankroll × min(¼ × Kelly, 5%)`, որտեղ `Kelly = (p·odds − 1)/(odds − 1)`։
@@ -17,6 +17,8 @@
    `ODDS_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`։
 5. (Ըստ ցանկության) **Variables**՝ `BANKROLL` (կանխ. 1000), `SPORTS` (օր.՝ `soccer_epl,basketball_nba`; կանխ. `all`), `MAX_SPORTS` (կանխ. 8), `REGIONS`, `MARKETS` (օր.՝ `h2h,totals`)։
 6. **Actions** → *Value Bet Scanner* → **Run workflow**՝ ձեռքով փորձարկման համար։ Հետո աշխատում է ամեն 15 րոպեն մեկ։
+
+> ✅ **Credit-ների խնայողություն.** Կանխադրված՝ `REGIONS=eu`, `MAX_SPORTS=2`, օրական բյուջե `DAILY_CREDIT_BUDGET=15` (≈450/ամիս), որը հավասար բաշխվում է օրվա մեջ։ Վճարովի պլանի դեպքում բարձրացրու բյուջեն։
 
 > ⚠️ **Credit-ների ծախս.** Յուրաքանչյուր հարցում ≈ `regions × markets` credit յուրաքանչյուր սպորտի համար։ 15 րոպեն մեկ աշխատելիս անվճար պլանը արագ կվերջանա. նեղացրեք `SPORTS`/`REGIONS`-ը կամ օգտվեք վճարովի պլանից։ GitHub-ի cron-ը կարող է ուշանալ մի քանի րոպե։
 

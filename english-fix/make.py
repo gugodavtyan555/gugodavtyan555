@@ -104,6 +104,44 @@ def sticker(im, text):
     d.rectangle(((W-w)/2, 30, (W+w)/2, 130), fill=(255, 215, 40)); d.text(((W-w)/2+40, 48), text, font=f, fill=(20, 20, 20))
     im.paste(t.rotate(-3, resample=Image.BICUBIC), (0, 1380), t.rotate(-3, resample=Image.BICUBIC))
 
+COVER_SEC = 1.0
+
+def cover(L):
+    """Eye-catching thumbnail: scene + big title + mascots + wrong/right cards. Shown first ~1s, saved as out/<id>_cover.png."""
+    from PIL import ImageFilter
+    c = L.get("cover", {}); first_bad = next((x["chip"] for x in L["lines"] if "chip" in x), "")
+    first_ok = next((x["chip_ok"] for x in L["lines"] if "chip_ok" in x), "")
+    top, sub = c.get("top", "STOP SAYING THIS!"), c.get("sub", "COMMON ENGLISH MISTAKE")
+    bad, good = c.get("bad", first_bad), c.get("good", first_ok)
+    im = BG.copy()
+    shade = Image.new("L", (W, H), 0); ImageDraw.Draw(shade).rectangle((0, 0, W, 640), fill=150)
+    im = Image.composite(Image.new("RGB", (W, H), (20, 10, 40)), im, shade.filter(ImageFilter.GaussianBlur(60)))
+    d = ImageDraw.Draw(im)
+    def fit(text, size, maxw):
+        while d.textlength(text, font=F(size)) > maxw and size > 40: size -= 4
+        return F(size)
+    ft = fit(top, 170, W - 80); tw = d.textlength(top, font=ft)
+    t = Image.new("RGBA", (W, 260), (0, 0, 0, 0)); td = ImageDraw.Draw(t)
+    td.text(((W - tw) / 2 + 8, 30 + 10), top, font=ft, fill=(120, 20, 40))
+    td.text(((W - tw) / 2, 30), top, font=ft, fill=(255, 215, 40), stroke_width=10, stroke_fill=(30, 20, 60))
+    t = t.rotate(3, resample=Image.BICUBIC); im.paste(t, (0, 150), t)
+    fs = fit(sub, 80, W - 120); sw = d.textlength(sub, font=fs)
+    d.rounded_rectangle(((W - sw) / 2 - 30, 440, (W + sw) / 2 + 30, 440 + fs.size + 40), 24, fill=(215, 35, 55))
+    d.text(((W - sw) / 2, 455), sub, font=fs, fill="white")
+    for who, cx, sc, st in (("T", 255, .7, dict(mouth=.9, brow=1, arm=-80, head_rot=-6)),
+                            ("L", 830, .7, dict(mouth=1, brow=1, look=-1, head_rot=8, round=1, arm=-20, arm2=40))):
+        p = puppets.draw(who, st); p = p.resize((int(p.width * sc * 2), int(p.height * sc * 2)), Image.LANCZOS)
+        im.paste(p, (int(cx - p.width / 2), 1540 - p.height), p)
+    d = ImageDraw.Draw(im)
+    for i, (txt, ok) in enumerate(((bad, False), (good, True))):
+        if not txt: continue
+        f = fit(txt, 64, W - 300); w = d.textlength(txt, font=f) + 170; x0 = (W - w) / 2; y0 = 1560 + i * 140
+        d.rounded_rectangle((x0, y0, x0 + w, y0 + 120), 30, fill="white", outline=(30, 160, 80) if ok else (215, 35, 55), width=8)
+        d.text((x0 + 35, y0 + 22), "✓" if ok else "✗", font=F(70), fill=(30, 160, 80) if ok else (215, 35, 55))
+        d.text((x0 + 130, y0 + (120 - f.size) / 2 - 4), txt, font=f, fill=(30, 30, 50))
+        if not ok: d.line((x0 + 125, y0 + 62, x0 + w - 30, y0 + 62), fill=(215, 35, 55), width=7)
+    return im
+
 def main(lid):
     L = next(l for l in json.load(open("lessons.json")) if l["id"] == lid)
     os.makedirs("work", exist_ok=True); os.makedirs("out", exist_ok=True)
@@ -123,6 +161,8 @@ def main(lid):
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", f"work/{lid}_v.mp4"], stdin=subprocess.PIPE)
     global BG; BG = scenes.SCENES[L.get("scene", os.environ.get("SCENE", "hollywood_deluxe"))]()
     chip_state = None; t0 = 0; BL = {w: blinks(w, 999) for w in "TL"}; prev = None
+    cv = cover(L); cv.save(f"out/{lid}_cover.png")
+    for k in range(int(COVER_SEC * FPS)): ff.stdin.write(cv.tobytes())
     for si, (ln, toks, wt, mp3, dur) in enumerate(segs):
         if "chip" in ln: chip_state = (ln["chip"], False)
         if "chip_ok" in ln: chip_state = (ln["chip_ok"], True)
@@ -154,9 +194,9 @@ def main(lid):
         t0 += dur; prev = ln["w"]
     ff.stdin.close(); ff.wait()
     # mux: each segment's audio padded/trimmed to exactly its frame count, so lips stay in sync
-    flt = "".join(f"[{k+1}:a]aresample=44100,apad,atrim=0:{int(s[4] * FPS) / FPS}[a{k}];" for k, s in enumerate(segs))
+    flt = f"anullsrc=r=44100:cl=mono,atrim=0:{COVER_SEC}[sil];" + "".join(f"[{k+1}:a]aresample=44100,apad,atrim=0:{int(s[4] * FPS) / FPS}[a{k}];" for k, s in enumerate(segs))
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", f"work/{lid}_v.mp4", *sum([["-i", s[3]] for s in segs], []),
-        "-filter_complex", flt + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[a]",
+        "-filter_complex", flt + "[sil]" + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n + 1}:v=0:a=1[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", f"out/{lid}.mp4"])
     print(f"out/{lid}.mp4")
 if __name__ == "__main__": main(sys.argv[1])

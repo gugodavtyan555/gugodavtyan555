@@ -47,6 +47,7 @@ CFG = {
     "tips_min_value": env_float("TIPS_MIN_VALUE", -0.03),  # accept slightly below fair price
     "express_legs": int(os.getenv("EXPRESS_LEGS") or 3),
     "express_stake_pct": env_float("EXPRESS_STAKE_PCT", 0.01),
+    "live_sports": int(os.getenv("LIVE_SPORTS") or 4),
     "tips_max": int(os.getenv("TIPS_MAX") or 5),
     "arb_total": env_float("ARB_TOTAL", 100),
     "arb_min": env_float("ARB_MIN_PROFIT", 0.005),
@@ -78,7 +79,7 @@ def kelly_stake(true_p: float, odds: float, bankroll: float, fraction: float, ca
 
 
 # ---------------------------------------------------------------- API
-USED = {"credits": 0}
+USED = {"credits": 0, "left": "?"}
 
 
 def api_get(path: str, **params):
@@ -86,6 +87,7 @@ def api_get(path: str, **params):
     r = requests.get(f"{API}{path}", params=params, timeout=30)
     r.raise_for_status()
     USED["credits"] += int(r.headers.get("x-requests-last") or 0)
+    USED["left"] = r.headers.get("x-requests-remaining") or USED["left"]
     log.info("%s -> credits remaining: %s", path, r.headers.get("x-requests-remaining"))
     return r.json()
 
@@ -97,7 +99,7 @@ def list_sports() -> list[str]:
     else:
         keys = [s.strip() for s in CFG["sports"].split(",") if s.strip()]
     # rotate through the pool so every sport gets scanned over the day
-    n, now = CFG["max_sports"], datetime.now(timezone.utc)
+    n, now = (CFG["live_sports"] if os.getenv("MODE") in ("live", "tipslive", "express") else CFG["max_sports"]), datetime.now(timezone.utc)
     start = ((now.hour * 4 + now.minute // 15) * n) % len(keys)
     return [keys[(start + i) % len(keys)] for i in range(min(n, len(keys)))]
 
@@ -410,10 +412,12 @@ def main() -> int:
         return 0
     sent = 0
     all_tips = []
+    scanned = []
     for sport in list_sports():
         if bud["used"] + USED["credits"] >= CFG["daily_budget"]:
             break
         events = fetch_odds(sport)
+        scanned.append(sport.split("_", 1)[-1])
         if mode in ("tips", "tipslive", "express"):
             all_tips += find_tips(events, live=(mode != "tips"))
             continue
@@ -438,6 +442,9 @@ def main() -> int:
             state[t["id"]] = time.time()
             sent += 1
             time.sleep(1)
+    if os.getenv("MODE") in MODES and sent == 0:
+        send_telegram(f"ℹ️ {MODES[mode]}: nothing found right now "
+                      f"(scanned {len(scanned)} leagues: {', '.join(scanned) or '-'}; credits left ≈ {USED['left']}).")
     bud["used"] += USED["credits"]
     state["_budget"] = bud
     save_state(state)

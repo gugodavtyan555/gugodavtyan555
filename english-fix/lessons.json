@@ -1,16 +1,17 @@
 [
- {"id":"agree","hook":"STOP SAYING THIS!","wrong":"I am agree","right":"I agree",
-  "segments":[
-   "Stop saying I am agree. It sounds wrong to native speakers.",
-   "Agree is a verb, not an adjective. So we don't need am.",
-   "Just say: I agree with you.",
-   "Try it in a sentence: Do you like this plan? Yes, I totally agree!",
-   "Follow for more English fixes."]},
- {"id":"boring","hook":"STOP INSULTING YOURSELF!","wrong":"I am boring","right":"I am bored",
-  "segments":[
-   "Stop insulting yourself. Don't say I am boring.",
-   "Boring describes a thing or a person who makes others bored.",
-   "Bored describes how you feel. Say: I am bored.",
-   "Example: This movie is boring, so I am bored.",
-   "Follow for more English fixes."]}
+ {"id":"agree","title":"ENGLISH FIX",
+  "lines":[
+   {"w":"L","t":"Hey! [[I am agree]] with you!","chip":"I am agree"},
+   {"w":"T","t":"Five mistakes you probably make too. Let's fix them!","sticker":"MISTAKE #1"},
+   {"w":"T","t":"I am agree? Agree is a verb, not an adjective. So no am!"},
+   {"w":"T","t":"Just say: I agree.","chip_ok":"I agree"},
+   {"w":"L","t":"Oh! I agree with you!"},
+   {"w":"T","t":"Perfect. Follow for more English Fix!"}]},
+ {"id":"boring","title":"ENGLISH FIX",
+  "lines":[
+   {"w":"L","t":"This movie is so long. [[I am boring]]!","chip":"I am boring"},
+   {"w":"T","t":"Boring? So you are a boring person?","sticker":"STOP INSULTING YOURSELF"},
+   {"w":"L","t":"No! I just don't like the film!"},
+   {"w":"T","t":"Boring describes the thing. Bored describes how you feel. Say: I am bored.","chip_ok":"I am bored"},
+   {"w":"T","t":"Follow for more English Fix!"}]}
 ]

@@ -38,6 +38,14 @@ def bg():
         d.pieslice((x, 230, x+135, 370), 0, 180, fill=(220, 30, 50) if i % 2 == 0 else "white")
     return im
 BG = bg()
+SPR = {w: Image.open(f"brand/{n}.png").convert("RGBA") for w, n in (("T", "boy"), ("L", "girl"))}
+
+def sprite(im, who, cx, base, h, speaking, t):
+    sp = SPR[who]; k = h / sp.height
+    if speaking: k *= 1 + 0.04 * math.sin(t * 18)  # squash-stretch while talking
+    w2, h2 = int(sp.width * k * (1 - (0.03 * math.sin(t * 18) if speaking else 0))), int(sp.height * k)
+    r = sp.resize((w2, h2), Image.LANCZOS); y = base - h2 - (abs(math.sin(t * 9)) * 18 if speaking else 0)
+    im.paste(r, (int(cx - w2 / 2), int(y)), r)
 
 def face(d, cx, cy, s, who, mouth, blink, tilt=0):
     # shirt stripes
@@ -126,8 +134,8 @@ def main(lid):
             for tk, (a, b) in zip(toks, wt): tk["on"] = a <= t
             speaking = any(a <= t <= b for a, b in wt); ph = math.sin(t * 22) * .5 + .5
             for who, cx in (("T", 300), ("L", 780)):
-                act = ln["w"] == who; s = 140 if act else 105; cy = 1000 if act else 1130
-                face(d, cx, cy, s, who, (ph if speaking else 0) if act else 0, (int(t*20) % 60) < 2)
+                act = ln["w"] == who
+                sprite(im, who, cx, 1420, 560 if act else 420, speaking and act, t)
             bubble(d, im, toks, 300 if ln["w"] == "T" else 780, 780)
             if chip_state: chip(d, *chip_state)
             if ln.get("sticker"): sticker(im, ln["sticker"])

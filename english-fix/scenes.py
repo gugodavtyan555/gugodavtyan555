@@ -208,3 +208,93 @@ def coffee_shop():
     return im
 
 SCENES.update({"diner_counter": diner_counter, "hollywood": hollywood, "brooklyn": brooklyn, "coffee_shop": coffee_shop})
+
+def hollywood_deluxe():
+    """Richer LA sunset: glowing sky, layered hills, HOLLYWOOD sign on poles, curved palms,
+    distant skyline, pink clouds, birds, vintage lamps, Walk of Fame stars, red convertible. Drawn 2x then downscaled."""
+    import math
+    S = 2; r = random.Random(21)
+    im = Image.new("RGB", (W * S, H * S)); d = ImageDraw.Draw(im)
+    def Q(*v): return [x * S for x in v]
+    def grad(y0, y1, stops):
+        for y in range(y0 * S, y1 * S):
+            k = (y / S - y0) / (y1 - y0); i = min(int(k * (len(stops) - 1)), len(stops) - 2); f = k * (len(stops) - 1) - i
+            d.line((0, y, W * S, y), fill=tuple(int(a + (b - a) * f) for a, b in zip(stops[i], stops[i + 1])))
+    grad(0, 760, [(58, 40, 120), (150, 60, 140), (240, 95, 110), (255, 150, 90), (255, 205, 120)])
+    # sun with halo
+    sx, sy = 700, 560
+    halo = Image.new("L", im.size, 0); hd = ImageDraw.Draw(halo); hd.ellipse(Q(sx - 330, sy - 330, sx + 330, sy + 330), fill=170)
+    im = Image.composite(Image.new("RGB", im.size, (255, 225, 150)), im, halo.filter(ImageFilter.GaussianBlur(120 * S))); d = ImageDraw.Draw(im)
+    d.ellipse(Q(sx - 130, sy - 130, sx + 130, sy + 130), fill=(255, 238, 185))
+    # pink clouds
+    for cx, cy, sc in ((210, 250, 1.0), (820, 170, .8), (520, 360, .6)):
+        for dx, dy, rr in ((0, 0, 70), (70, -25, 80), (150, 0, 65), (75, 20, 70)):
+            d.ellipse(Q(cx + (dx - rr) * sc, cy + (dy - rr * .55) * sc, cx + (dx + rr) * sc, cy + (dy + rr * .55) * sc), fill=(255, 170, 170))
+        d.ellipse(Q(cx - 20 * sc, cy + 5 * sc, cx + 220 * sc, cy + 45 * sc), fill=(235, 130, 150))
+    # birds
+    for bx, by in ((330, 470), (370, 500), (300, 520), (900, 330), (940, 350)):
+        d.arc(Q(bx - 16, by - 8, bx, by + 8), 200, 340, fill=(80, 40, 80), width=3 * S); d.arc(Q(bx, by - 8, bx + 16, by + 8), 200, 340, fill=(80, 40, 80), width=3 * S)
+    # far hills (hazy) with HOLLYWOOD sign
+    d.polygon(Q(0, 640, 160, 560, 330, 600, 520, 500, 720, 560, 900, 520, W, 560, W, 900, 0, 900), fill=(190, 110, 140))
+    f = ImageFont.truetype(BF, 64 * S); x = 170
+    for i, ch in enumerate("HOLLYWOOD"):
+        y = 548 - 22 * math.sin(i / 8 * math.pi)
+        d.line(Q(x + 22, y + 60, x + 22, y + 92), fill=(110, 60, 90), width=3 * S)
+        d.text(Q(x + 4, y + 4), ch, font=f, fill=(120, 60, 90)); d.text(Q(x, y), ch, font=f, fill=(255, 250, 245)); x += 80
+    d.polygon(Q(0, 760, 220, 690, 470, 740, 700, 670, 900, 720, W, 680, W, 1000, 0, 1000), fill=(150, 75, 115))
+    # distant LA skyline
+    x = 560
+    for bw, bh in ((40, 120), (55, 190), (35, 150), (60, 240), (45, 170), (50, 130), (30, 90)):
+        d.rectangle(Q(x, 860 - bh, x + bw, 860), fill=(120, 60, 100))
+        for wy in range(860 - bh + 12, 850, 22):
+            if r.random() < .5: d.rectangle(Q(x + 10, wy, x + 16, wy + 8), fill=(255, 210, 140))
+        x += bw + 6
+    d.polygon(Q(0, 880, 300, 820, 640, 870, W, 800, W, 1300, 0, 1300), fill=(105, 50, 90))
+    # curved palms
+    def palm(bx, base, h, lean, sc=1.0):
+        pts = [(bx + lean * (t / 40) ** 2, base - h * t / 40) for t in range(41)]
+        for i, (px, py) in enumerate(pts):
+            w = (26 - i * .3) * sc; d.ellipse(Q(px - w, py - 14, px + w, py + 14), fill=(95, 55, 60) if i % 3 == 0 else (120, 75, 72))
+        tx, ty = pts[-1]
+        for a in range(0, 360, 36):
+            ang = math.radians(a); L = 190 * sc; pl = []
+            for t in range(11):
+                u = t / 10; pl.append((tx + math.cos(ang) * L * u, ty + math.sin(ang) * L * u * .45 + 90 * sc * u * u - 25 * sc * u))
+            d.line([c * S for p in pl for c in p], fill=(40, 95, 70), width=int(9 * sc * S), joint="curve")
+            for t in range(2, 10):
+                px, py = pl[t]; nx, ny = pl[t + 1]; dx, dy = nx - px, ny - py; n = math.hypot(dx, dy) or 1
+                ll = 42 * sc * (1 - t / 12)
+                for sgn in (1, -1): d.line(Q(px, py, px - dy / n * ll * sgn + dx / n * 15, py + dx / n * ll * sgn + 18 * sc), fill=(55, 125, 85), width=int(6 * sc * S))
+        d.ellipse(Q(tx - 22 * sc, ty - 8, tx + 22 * sc, ty + 30 * sc), fill=(70, 45, 40))
+    palm(990, 1300, 880, 80, .8); palm(110, 1300, 820, -100, .8)
+    # sidewalk with Walk of Fame
+    d.rectangle(Q(0, 1250, W, 1500), fill=(225, 190, 165))
+    for x in range(-60, W + 60, 180):
+        d.rectangle(Q(x + 8, 1300, x + 172, 1460), fill=(60, 45, 60), outline=(200, 160, 90), width=4 * S)
+        cx, cy = x + 90, 1380; pts = []
+        for k in range(10):
+            rr = 52 if k % 2 == 0 else 22; a = math.radians(-90 + k * 36); pts += [cx + rr * math.cos(a), cy + rr * math.sin(a)]
+        d.polygon(Q(*pts), fill=(250, 165, 185), outline=(220, 180, 90))
+    d.rectangle(Q(0, 1240, W, 1262), fill=(240, 215, 195))
+    # vintage lamps
+    for lx in (200, 880):
+        d.rectangle(Q(lx - 7, 980, lx + 7, 1300), fill=(40, 40, 50)); d.rectangle(Q(lx - 20, 1280, lx + 20, 1300), fill=(40, 40, 50))
+        d.ellipse(Q(lx - 30, 930, lx + 30, 990), fill=(255, 235, 170), outline=(40, 40, 50), width=4 * S)
+    lamp = Image.new("L", im.size, 0); ld = ImageDraw.Draw(lamp)
+    for lx in (200, 880): ld.ellipse(Q(lx - 80, 880, lx + 80, 1040), fill=140)
+    im = Image.composite(Image.new("RGB", im.size, (255, 225, 160)), im, lamp.filter(ImageFilter.GaussianBlur(30 * S))); d = ImageDraw.Draw(im)
+    # road + red convertible
+    d.rectangle(Q(0, 1500, W, H), fill=(58, 55, 70)); d.rectangle(Q(0, 1492, W, 1512), fill=(240, 215, 195))
+    for x in range(0, W, 220): d.rounded_rectangle(Q(x, 1840, x + 120, 1856), 6 * S, fill=(250, 215, 80))
+    cx = 560
+    d.rounded_rectangle(Q(cx, 1730, cx + 520, 1820), 40 * S, fill=(215, 35, 50)); d.polygon(Q(cx + 120, 1735, cx + 200, 1680, cx + 330, 1680, cx + 380, 1735), fill=(215, 35, 50))
+    d.polygon(Q(cx + 300, 1690, cx + 330, 1640, cx + 345, 1640, cx + 330, 1690), fill=(190, 225, 245))
+    d.ellipse(Q(cx + 500, 1745, cx + 530, 1775), fill=(255, 220, 120))
+    d.rectangle(Q(cx + 10, 1760, cx + 510, 1772), fill=(240, 240, 245))
+    for wx in (cx + 110, cx + 410): d.ellipse(Q(wx - 50, 1780, wx + 50, 1880), fill=(25, 25, 30)); d.ellipse(Q(wx - 30, 1800, wx + 30, 1860), fill=(240, 240, 240)); d.ellipse(Q(wx - 16, 1814, wx + 16, 1846), fill=(170, 170, 180))
+    im = im.resize((W, H), Image.LANCZOS)
+    # warm vignette
+    v = Image.new("L", (W, H), 0); ImageDraw.Draw(v).ellipse((-300, -200, W + 300, H + 200), fill=255)
+    return Image.composite(im, Image.new("RGB", (W, H), (60, 20, 50)), v.filter(ImageFilter.GaussianBlur(160)).point(lambda p: 150 + p * 105 // 255))
+
+SCENES["hollywood_deluxe"] = hollywood_deluxe

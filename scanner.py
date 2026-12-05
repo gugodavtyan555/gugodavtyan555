@@ -29,7 +29,7 @@ CFG = {
     "markets": os.getenv("MARKETS") or "h2h",
     "sports": os.getenv("SPORTS") or DEFAULT_SPORTS,  # "all" or comma list of sport keys
     "max_sports": int(os.getenv("MAX_SPORTS") or 2),
-    "daily_budget": env_float("DAILY_CREDIT_BUDGET", 15),  # free plan: 500/month ~ 16/day,
+    "daily_budget": env_float("DAILY_CREDIT_BUDGET", 30),  # free plan: 500/month ~ 16/day avg,
     "min_value": env_float("MIN_VALUE", 0.03),
     "kelly_fraction": env_float("KELLY_FRACTION", 0.25),
     "bankroll": env_float("BANKROLL", 1000),
@@ -325,7 +325,8 @@ def main() -> int:
     if bud.get("day") != now.strftime("%Y-%m-%d"):
         bud = {"day": now.strftime("%Y-%m-%d"), "used": 0}
     # pace credits evenly over the UTC day so the monthly quota lasts
-    allowed = CFG["daily_budget"] * (now.hour * 60 + now.minute + 15) / 1440
+    # on-demand runs (MODE set by a button) skip pacing and only obey the daily cap
+    allowed = CFG["daily_budget"] if os.getenv("MODE") in MODES else CFG["daily_budget"] * (now.hour * 60 + now.minute + 15) / 1440
     if bud["used"] >= max(allowed, 1) or bud["used"] >= CFG["daily_budget"]:
         log.info("Credit pacing: used %s, allowed %.1f -> skip", bud["used"], allowed)
         save_state(state)

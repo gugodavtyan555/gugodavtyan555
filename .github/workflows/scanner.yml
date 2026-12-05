@@ -1,8 +1,10 @@
 name: Value Bet Scanner
 
 on:
-  schedule:
-    - cron: "*/15 * * * *"
+  # Automatic schedule disabled: scan runs only on manual start.
+  # To re-enable every 15 minutes, uncomment:
+  # schedule:
+  #   - cron: "*/15 * * * *"
   workflow_dispatch:
 
 concurrency:

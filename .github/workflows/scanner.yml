@@ -36,6 +36,7 @@ jobs:
           MAX_SPORTS: ${{ vars.MAX_SPORTS }}
           REGIONS: ${{ vars.REGIONS }}
           MARKETS: ${{ vars.MARKETS }}
+          BOOKMAKERS: ${{ vars.BOOKMAKERS }}
           DAILY_CREDIT_BUDGET: ${{ vars.DAILY_CREDIT_BUDGET }}
         run: python scanner.py
       - name: Save sent-alerts state

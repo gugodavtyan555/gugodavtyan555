@@ -39,3 +39,15 @@ def test_find_arbs():
 def test_mode_ok():
     assert s.mode_ok({"live": True}, "live") and not s.mode_ok({"live": False}, "live")
     assert s.mode_ok({"live": False}, "pre") and s.mode_ok({"live": True}, "all")
+
+
+def test_find_tips():
+    ev = {"id": "3", "sport_title": "X", "home_team": "A", "away_team": "B",
+          "commence_time": "2099-01-01T00:00:00Z", "bookmakers": [
+        {"key": "pinnacle", "title": "Pinnacle", "markets": [{"key": "h2h", "outcomes": [
+            {"name": "A", "price": 1.40}, {"name": "B", "price": 3.20}]}]},
+        {"key": "bk", "title": "BK", "markets": [{"key": "h2h", "outcomes": [
+            {"name": "A", "price": 1.45}, {"name": "B", "price": 2.9}]}]}]}
+    r = s.find_tips([ev])
+    assert len(r) == 1 and r[0]["pick"] == "A" and r[0]["true_p"] > 0.6
+    assert "TIP" in s.format_tip(r[0])

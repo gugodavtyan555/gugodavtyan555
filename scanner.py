@@ -43,6 +43,9 @@ CFG = {
     "seen_books": set(),
     # arbitrage: bookmakers to combine (default = BOOKMAKERS filter, or all if empty)
     "arb_books": {b.strip().lower() for b in (os.getenv("ARB_BOOKMAKERS") or os.getenv("BOOKMAKERS") or "").split(",") if b.strip()},
+    "tips_min_prob": env_float("TIPS_MIN_PROB", 0.60),
+    "tips_min_value": env_float("TIPS_MIN_VALUE", -0.03),  # accept slightly below fair price
+    "tips_max": int(os.getenv("TIPS_MAX") or 5),
     "arb_total": env_float("ARB_TOTAL", 100),
     "arb_min": env_float("ARB_MIN_PROFIT", 0.005),
     "arb_max": env_float("ARB_MAX_PROFIT", 0.10),  # larger is usually an error/stale line
@@ -159,6 +162,48 @@ def find_values(events: list[dict]) -> list[dict]:
     return sorted(found, key=lambda x: -x["value"])
 
 
+def find_tips(events: list[dict]) -> list[dict]:
+    """Most probable outcome per match (Pinnacle de-vigged) with the best allowed bookmaker price."""
+    now = datetime.now(timezone.utc)
+    tips = []
+    for ev in events:
+        start = datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00"))
+        if start <= now:
+            continue
+        books = {b["key"]: b for b in ev.get("bookmakers", [])}
+        sharp = books.get(CFG["sharp"])
+        mkt = sharp and next((m for m in sharp["markets"] if m["key"] == "h2h"), None)
+        if not mkt or len(mkt["outcomes"]) < 2:
+            continue
+        probs = remove_vig([o["price"] for o in mkt["outcomes"]])
+        name, p = max(zip((o["name"] for o in mkt["outcomes"]), probs), key=lambda x: x[1])
+        if p < CFG["tips_min_prob"]:
+            continue
+        best = None
+        for key, book in books.items():
+            if key == CFG["sharp"] or (CFG["bookmakers"] and key not in CFG["bookmakers"]):
+                continue
+            bm = next((m for m in book["markets"] if m["key"] == "h2h"), None)
+            for o in (bm["outcomes"] if bm else []):
+                if o["name"] == name and (best is None or o["price"] > best[1]):
+                    best = (book["title"], o["price"])
+        if not best or best[1] < CFG["min_odds"] or edge(p, best[1]) < CFG["tips_min_value"]:
+            continue
+        tips.append({"id": f"tip|{ev['id']}|{name}", "sport": ev["sport_title"],
+                     "match": f"{ev['home_team']} vs {ev['away_team']}", "start": start, "pick": name,
+                     "book": best[0], "odds": best[1], "true_p": p, "value": edge(p, best[1])})
+    return sorted(tips, key=lambda x: -x["true_p"])
+
+
+def format_tip(t: dict) -> str:
+    e = html.escape
+    return (f"🎯 <b>TIP: {e(t['pick'])} to win</b>\n🏆 {e(t['sport'])}\n⚽ <b>{e(t['match'])}</b>\n"
+            f"🕒 {t['start'].strftime('%d.%m %H:%M UTC')}\n\n"
+            f"📊 Win chance (Pinnacle): <b>{t['true_p']*100:.0f}%</b>\n"
+            f"🏦 {e(t['book'])}: <b>{t['odds']:.2f}</b> (value {t['value']*100:+.1f}%)\n"
+            f"⚠️ Not a guarantee: ~{(1-t['true_p'])*100:.0f}% of such picks lose.")
+
+
 def find_arbs(events: list[dict]) -> list[dict]:
     """Surebets: best odds per outcome across bookmakers with sum(1/odds) < 1."""
     found = []
@@ -242,7 +287,7 @@ def send_telegram(text: str) -> None:
 
 
 # ---------------------------------------------------------------- bot buttons
-MODES = {"all": "🌐 All", "live": "🔴 Live only", "pre": "📅 Pre-match only"}
+MODES = {"all": "🌐 All", "live": "🔴 Live only", "pre": "📅 Pre-match only", "tips": "🎯 Tips"}
 
 
 def tg(method: str, **payload):
@@ -332,16 +377,26 @@ def main() -> int:
         save_state(state)
         return 0
     sent = 0
+    all_tips = []
     for sport in list_sports():
         if bud["used"] + USED["credits"] >= CFG["daily_budget"]:
             break
         events = fetch_odds(sport)
+        if mode == "tips":
+            all_tips += find_tips(events)
+            continue
         for b, fmt in [(x, format_alert) for x in find_values(events) if mode_ok(x, mode)] + (
                 [(x, format_arb) for x in find_arbs(events)] if mode != "live" else []):
             if b["id"] in state:
                 continue
             send_telegram(fmt(b))
             state[b["id"]] = time.time()
+            sent += 1
+            time.sleep(1)
+    for t in sorted(all_tips, key=lambda x: -x["true_p"])[: CFG["tips_max"]]:
+        if t["id"] not in state:
+            send_telegram(format_tip(t))
+            state[t["id"]] = time.time()
             sent += 1
             time.sleep(1)
     bud["used"] += USED["credits"]

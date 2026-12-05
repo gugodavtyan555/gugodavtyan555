@@ -6,6 +6,7 @@ import json, sys, os, re, base64, math, subprocess, requests
 from PIL import Image, ImageDraw, ImageFont
 W, H, FPS, GAP = 1080, 1920, 25, 0.45
 MIN_SEC = 60
+MUSIC_VOL = float(os.environ.get("MUSIC_VOL", "0.18"))  # background music level (0 = off)
 VOICES = {"T": "pNInz6obpgDQGcFmaJgB", "L": "EXAVITQu4vr4xnSDxMaL"}  # Adam / Sarah (free premade)
 B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 F = lambda s: ImageFont.truetype(B, s)
@@ -195,8 +196,14 @@ def main(lid):
     ff.stdin.close(); ff.wait()
     # mux: each segment's audio padded/trimmed to exactly its frame count, so lips stay in sync
     flt = f"anullsrc=r=44100:cl=mono,atrim=0:{COVER_SEC}[sil];" + "".join(f"[{k+1}:a]aresample=44100,apad,atrim=0:{int(s[4] * FPS) / FPS}[a{k}];" for k, s in enumerate(segs))
-    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", f"work/{lid}_v.mp4", *sum([["-i", s[3]] for s in segs], []),
-        "-filter_complex", flt + "[sil]" + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n + 1}:v=0:a=1[a]",
+    import music
+    total_v = COVER_SEC + sum(int(s[4] * FPS) / FPS for s in segs)
+    mus = music.music(f"work/{lid}_music.wav", total_v)
+    # voice track, then music ducked under the voice (sidechain) at a low level
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", f"work/{lid}_v.mp4", *sum([["-i", s[3]] for s in segs], []), "-i", mus,
+        "-filter_complex", flt + "[sil]" + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n + 1}:v=0:a=1,aformat=channel_layouts=stereo,asplit[v1][v2];"
+        f"[{n + 1}:a]volume={MUSIC_VOL}[m];[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];"
+        "[v1][md]amix=inputs=2:duration=first:normalize=0[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", f"out/{lid}.mp4"])
     print(f"out/{lid}.mp4")
 if __name__ == "__main__": main(sys.argv[1])

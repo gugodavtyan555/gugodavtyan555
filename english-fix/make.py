@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """English Fix video maker (French Fix style: 2 cartoon characters, speech bubble, red-X chip).
 Usage: python3 make.py <lesson_id> -> out/<id>.mp4 (1080x1920). Line markup: [[wrong words]] get red underline."""
+import puppets, random, numpy as np
 import json, sys, os, re, base64, math, subprocess, requests
 from PIL import Image, ImageDraw, ImageFont
-W, H, FPS, GAP = 1080, 1920, 20, 0.3
+W, H, FPS, GAP = 1080, 1920, 25, 0.3
 VOICES = {"T": "pNInz6obpgDQGcFmaJgB", "L": "EXAVITQu4vr4xnSDxMaL"}  # Adam / Sarah (free premade)
 B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 F = lambda s: ImageFont.truetype(B, s)
 RED, NAVY, SKIN = (214, 40, 57), (30, 40, 110), (240, 200, 160)
 
 def tts(lid, i, who, text):
-    p = f"work/{lid}_{i}"
+    import hashlib
+    p = "work/" + hashlib.md5(f"{VOICES[who]}|{text}".encode()).hexdigest()[:12]
     if not os.path.exists(p + ".json"):
         r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICES[who]}/with-timestamps",
             json={"text": text, "model_id": "eleven_multilingual_v2"}, timeout=120)
@@ -38,14 +40,18 @@ def bg():
         d.pieslice((x, 230, x+135, 370), 0, 180, fill=(220, 30, 50) if i % 2 == 0 else "white")
     return im
 BG = bg()
-SPR = {w: Image.open(f"brand/{n}.png").convert("RGBA") for w, n in (("T", "boy"), ("L", "girl"))}
+def envelope(mp3, n):
+    pcm = np.frombuffer(subprocess.check_output(["ffmpeg", "-v", "error", "-i", mp3, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"]), np.int16) / 32768
+    hop = 16000 // FPS; e = np.array([np.sqrt(np.mean(pcm[i*hop:(i+1)*hop]**2)) if i*hop < len(pcm) else 0 for i in range(n)])
+    e = np.clip((e - 0.01) / 0.12, 0, 1)
+    return np.convolve(e, [0.25, 0.5, 0.25], 'same')
 
-def sprite(im, who, cx, base, h, speaking, t):
-    sp = SPR[who]; k = h / sp.height
-    if speaking: k *= 1 + 0.04 * math.sin(t * 18)  # squash-stretch while talking
-    w2, h2 = int(sp.width * k * (1 - (0.03 * math.sin(t * 18) if speaking else 0))), int(sp.height * k)
-    r = sp.resize((w2, h2), Image.LANCZOS); y = base - h2 - (abs(math.sin(t * 9)) * 18 if speaking else 0)
-    im.paste(r, (int(cx - w2 / 2), int(y)), r)
+def blinks(seed, T):
+    r = random.Random(seed); t, out = 0.5, []
+    while t < T: t += r.uniform(2.2, 4.5); out.append(t)
+    return out
+
+
 
 def face(d, cx, cy, s, who, mouth, blink, tilt=0):
     # shirt stripes
@@ -122,23 +128,35 @@ def main(lid):
         *sum([["-i", s[3]] for s in segs], []), "-filter_complex",
         "".join(f"[{k+1}:a]apad=pad_dur={GAP}[a{k}];" for k in range(n)) + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", f"out/{lid}.mp4"], stdin=subprocess.PIPE)
-    chip_state = None
+    chip_state = None; t0 = 0; BL = {w: blinks(w, 999) for w in "TL"}; prev = None
     for si, (ln, toks, wt, mp3, dur) in enumerate(segs):
         if "chip" in ln: chip_state = (ln["chip"], False)
         if "chip_ok" in ln: chip_state = (ln["chip_ok"], True)
-        for k in range(int(dur * FPS)):
-            t = k / FPS; im = BG.copy(); d = ImageDraw.Draw(im)
+        nf = int(dur * FPS); env = envelope(mp3, nf)
+        for k in range(nf):
+            t = k / FPS; T0 = t0 + t; a = env[k]; im = BG.copy(); d = ImageDraw.Draw(im)
             d.text((W/2 - d.textlength("ENGLISH FIX", font=F(30))/2, 100), "ENGLISH FIX", font=F(30), fill="white")
             for j in range(n):  # story progress bar
                 d.rounded_rectangle((40+j*(W-80)/n, 50, 40+(j+1)*(W-80)/n-8, 58), 4, fill="white" if j <= si else (120, 70, 80))
-            for tk, (a, b) in zip(toks, wt): tk["on"] = a <= t
-            speaking = any(a <= t <= b for a, b in wt); ph = math.sin(t * 22) * .5 + .5
-            for who, cx in (("T", 300), ("L", 780)):
-                act = ln["w"] == who
-                sprite(im, who, cx, 1420, 560 if act else 420, speaking and act, t)
+            for tk, (wa, _) in zip(toks, wt): tk["on"] = wa <= t
+            speaking = any(x <= t <= y for x, y in wt); ph = math.sin(t * 22) * .5 + .5
+            for who, cx in (("T", 290), ("L", 790)):
+                act = ln["w"] == who; was = prev == who
+                g = min(1, t / 0.3); sc = (0.62 if act else 0.5) if prev is None else (0.5 + 0.12 * (g if act else 1 - g) if act != was else (0.62 if act else 0.5))
+                st = dict(blink=any(0 <= T0 - b < 0.12 for b in BL[who]), breathe=math.sin(T0 * 2 + (who == "L")) * 4,
+                          look=(0.8 if who == "T" else -0.8) if not act else 0.3 * math.sin(T0 * 0.7))
+                if act:
+                    st.update(mouth=a, head_rot=math.sin(T0 * 6) * 4 * a + math.sin(T0 * 1.3) * 2, head_dy=-8 * a,
+                              brow=a * 0.8, arm=-35 * a - 25 * max(0, math.sin(T0 * 3.1)) * a, arm2=10 * math.sin(T0 * 2.3) * a,
+                              round=0.5 + 0.5 * math.sin(T0 * 11))
+                else:
+                    st.update(head_rot=math.sin(T0 * 1.1 + 1) * 2 + (3 * math.sin(T0 * 5) if 0.5 < (T0 % 4) < 1.1 else 0))
+                p = puppets.draw(who, st); p = p.resize((int(p.width * sc * 2), int(p.height * sc * 2)), Image.LANCZOS)
+                im.paste(p, (int(cx - p.width / 2), int(1500 - p.height)), p)
             bubble(d, im, toks, 300 if ln["w"] == "T" else 780, 780)
             if chip_state: chip(d, *chip_state)
             if ln.get("sticker"): sticker(im, ln["sticker"])
             ff.stdin.write(im.tobytes())
+        t0 += dur; prev = ln["w"]
     ff.stdin.close(); ff.wait(); print(f"out/{lid}.mp4")
 main(sys.argv[1])

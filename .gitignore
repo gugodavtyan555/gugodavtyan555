@@ -1,5 +1,3 @@
-bot/config.json
-*.db
+.state/
 __pycache__/
-mek-dram.zip
-node_modules/
+.pytest_cache/

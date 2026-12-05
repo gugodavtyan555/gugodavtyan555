@@ -1,0 +1,158 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#06b6d4",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🤔",
+   "💡",
+   "🇫🇷"
+  ]
+ },
+ "cards": null,
+ "react": [
+  "😳",
+  "🤔",
+  "😂",
+  "💡",
+  "🙈",
+  "👀"
+ ],
+ "chip0": "🤔 C'EST ou IL EST ?",
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "👫 PRÉSENTER",
+  "😊 DÉCRIRE",
+  "🩺 LE MÉTIER",
+  "🇫🇷 LA NATIONALITÉ",
+  "🕗 L'HEURE",
+  "📱 AU TÉLÉPHONE",
+  "🚪 QUI EST LÀ ?",
+  "📚 UNE IDÉE",
+  "👍 D'ACCORD"
+ ],
+ "disp": {
+  "1h": "{{C'est mon ami Marc, et c'est un super cuisinier.}}",
+  "1b": "[[Il est mon ami Marc.]]",
+  "1c": "Quand il y a un déterminant, comme mon, un, le ou cette, on utilise {{c'est}}. C'est mon ami, c'est un collègue, c'est le frère de Julie. Il est, jamais devant un déterminant. C'est la règle la plus importante ! Répète après moi :",
+  "1e": "{{C'est mon ami Marc.}}",
+  "1f": "{{C'est mon ami Marc.}}",
+  "1g": "{{C'est mon ami Marc.}}",
+  "2h": "{{Il est très gentil, et il est drôle aussi.}}",
+  "2b": "[[C'est très gentil, Marc.]]",
+  "2c": "Attention, piège ! C'est très gentil veut dire : c'est une action gentille, comme merci pour le cadeau. Pour décrire une personne avec un adjectif seul, on dit {{il est}} : il est gentil, elle est drôle, ils sont sympas. Répète après moi :",
+  "2e": "{{Il est très gentil, Marc.}}",
+  "2f": "{{Il est très gentil, Marc.}}",
+  "2g": "{{Il est très gentil, Marc.}}",
+  "3h": "{{Il est médecin, et c'est un très bon médecin.}}",
+  "3b": "[[Il est un médecin.]]",
+  "3c": "Deux possibilités correctes. Sans article : {{il est médecin}}. Avec un article : c'est un médecin. Mais jamais : il est un médecin. Et avec un adjectif, on garde c'est : c'est un très bon médecin. Répète après moi :",
+  "3e": "{{Il est médecin.}}",
+  "3f": "{{Il est médecin.}}",
+  "3g": "{{Il est médecin.}}",
+  "4h": "{{Il est français, mais sa mère est italienne.}}",
+  "4b": "[[Il est un Français.]]",
+  "4c": "Même logique ! Sans article, la nationalité est un adjectif, avec une minuscule : {{il est français}}. Avec un article, c'est un nom, avec une majuscule : c'est un Français. Mais il est un Français, c'est faux. Répète après moi :",
+  "4e": "{{Il est français.}}",
+  "4f": "{{Il est français.}}",
+  "4g": "{{Il est français.}}",
+  "5h": "{{Vite, il est huit heures, on est en retard !}}",
+  "5b": "[[C'est huit heures.]]",
+  "5c": "Pour l'heure, c'est toujours {{il est}}. Il est huit heures, il est midi, il est tard. C'est une expression fixe, sans exception. Et pour demander l'heure, on dit : quelle heure est-il ? Répète après moi :",
+  "5e": "{{Il est huit heures.}}",
+  "5f": "{{Il est huit heures.}}",
+  "5g": "{{Il est huit heures.}}",
+  "6h": "{{Allô ? Ah, c'est Marc ! Salut !}}",
+  "6b": "[[Il est Marc au téléphone.]]",
+  "6c": "Devant un prénom ou un nom propre, on utilise {{c'est}} : c'est Marc, c'est Julie, c'est Madame Dupont. Il est Marc, ça ne marche jamais. Répète après moi :",
+  "6e": "{{C'est Marc au téléphone.}}",
+  "6f": "{{C'est Marc au téléphone.}}",
+  "6g": "{{C'est Marc au téléphone.}}",
+  "7h": "{{Ouvre, c'est moi, Léa !}}",
+  "7b": "[[Il est moi !]]",
+  "7c": "Avec les pronoms toniques, moi, toi, lui, elle, nous, on dit toujours {{c'est}} : c'est moi, c'est lui, c'est nous. C'est la réponse parfaite derrière une porte ! Répète après moi :",
+  "7e": "{{C'est moi !}}",
+  "7f": "{{C'est moi !}}",
+  "7g": "{{C'est moi !}}",
+  "8h": "{{C'est difficile, mais c'est passionnant !}}",
+  "8b": "[[Apprendre le français, il est difficile.]]",
+  "8c": "Pour une idée générale, une action ou une situation, on utilise {{c'est}} : apprendre le français, c'est difficile. Le pronom il remplace une chose ou une personne précise, pas une idée. Répète après moi :",
+  "8e": "{{Apprendre le français, c'est difficile.}}",
+  "8f": "{{Apprendre le français, c'est difficile.}}",
+  "8g": "{{Apprendre le français, c'est difficile.}}",
+  "9h": "{{C'est vrai, tu as raison !}}",
+  "9b": "[[Il est vrai !]]",
+  "9c": "Pour réagir à ce que quelqu'un dit, on utilise {{c'est}} : c'est vrai, c'est génial, c'est dommage. Il est vrai existe, mais seulement dans une phrase plus longue, souvent à l'écrit : il est vrai que. Répète après moi :",
+  "9e": "{{C'est vrai !}}",
+  "9f": "{{C'est vrai !}}",
+  "9g": "{{C'est vrai !}}",
+  "q1r": "{{C'est mon ami Marc.}}",
+  "q2r": "{{Il est très gentil, Marc.}}",
+  "q3r": "{{Il est médecin.}}",
+  "q4r": "{{Il est français.}}",
+  "q5r": "{{Il est huit heures.}}",
+  "q6r": "{{C'est Marc au téléphone.}}",
+  "q7r": "{{C'est moi !}}",
+  "q8r": "{{Apprendre le français, c'est difficile.}}",
+  "q9r": "{{C'est vrai !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Il est mon ami Marc",
+   "right": "C'est mon ami Marc"
+  },
+  {
+   "wrong": "C'est très gentil, Marc",
+   "right": "Il est très gentil, Marc"
+  },
+  {
+   "wrong": "Il est un médecin",
+   "right": "Il est médecin"
+  },
+  {
+   "wrong": "Il est un Français",
+   "right": "Il est français"
+  },
+  {
+   "wrong": "C'est huit heures",
+   "right": "Il est huit heures"
+  },
+  {
+   "wrong": "Il est Marc au téléphone",
+   "right": "C'est Marc au téléphone"
+  },
+  {
+   "wrong": "Il est moi ",
+   "right": "C'est moi "
+  },
+  {
+   "wrong": "Apprendre le français, il est difficile",
+   "right": "Apprendre le français, c'est difficile"
+  },
+  {
+   "wrong": "Il est vrai ",
+   "right": "C'est vrai "
+  }
+ ]
+}

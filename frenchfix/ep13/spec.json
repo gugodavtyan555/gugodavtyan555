@@ -1,0 +1,114 @@
+{
+ "intro": "C'est ou il est ? C'est la question que tous les apprenants se posent, et presque tout le monde se trompe. Aujourd'hui, Léa présente son ami Marc, et elle va faire neuf erreurs. À chaque fois, essaie de trouver la bonne réponse avant moi. Prêt ? C'est parti !",
+ "intro_l": "Je vais présenter mon ami Marc… sans erreur, j'espère !",
+ "quiz": "C'est ou il est ? À ton avis ?",
+ "outro": "Bravo Léa ! Et toi, tu sais maintenant choisir entre c'est et il est ? Écris un exemple en commentaire, et abonne-toi pour la prochaine leçon. À bientôt !",
+ "outro_l": "Merci Pierre ! À bientôt !",
+ "chip0": "🤔 C'EST ou IL EST ?",
+ "react": [
+  "😳",
+  "🤔",
+  "😂",
+  "💡",
+  "🙈",
+  "👀"
+ ],
+ "theme": {
+  "g1": "#06b6d4",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🤔",
+   "💡",
+   "🇫🇷"
+  ]
+ },
+ "items": [
+  {
+   "chip": "👫 PRÉSENTER",
+   "a": "Situation numéro un. Léa présente son ami à une soirée.",
+   "wrong": "Il est mon ami Marc.",
+   "c": "Quand il y a un déterminant, comme mon, un, le ou cette, on utilise {{c'est}}. C'est mon ami, c'est un collègue, c'est le frère de Julie. Il est, jamais devant un déterminant. C'est la règle la plus importante !",
+   "right": "C'est mon ami Marc.",
+   "recap": "Tu présentes ton ami.",
+   "ex": "C'est mon ami Marc, et c'est un super cuisinier."
+  },
+  {
+   "chip": "😊 DÉCRIRE",
+   "a": "Situation numéro deux. Léa veut dire que Marc est gentil.",
+   "wrong": "C'est très gentil, Marc.",
+   "c": "Attention, piège ! C'est très gentil veut dire : c'est une action gentille, comme merci pour le cadeau. Pour décrire une personne avec un adjectif seul, on dit {{il est}} : il est gentil, elle est drôle, ils sont sympas.",
+   "right": "Il est très gentil, Marc.",
+   "recap": "Tu décris Marc.",
+   "ex": "Il est très gentil, et il est drôle aussi."
+  },
+  {
+   "chip": "🩺 LE MÉTIER",
+   "a": "Situation numéro trois. Léa explique le métier de Marc.",
+   "wrong": "Il est un médecin.",
+   "c": "Deux possibilités correctes. Sans article : {{il est médecin}}. Avec un article : c'est un médecin. Mais jamais : il est un médecin. Et avec un adjectif, on garde c'est : c'est un très bon médecin.",
+   "right": "Il est médecin.",
+   "recap": "Le métier de Marc.",
+   "ex": "Il est médecin, et c'est un très bon médecin."
+  },
+  {
+   "chip": "🇫🇷 LA NATIONALITÉ",
+   "a": "Situation numéro quatre. Léa parle de la nationalité de Marc.",
+   "wrong": "Il est un Français.",
+   "c": "Même logique ! Sans article, la nationalité est un adjectif, avec une minuscule : {{il est français}}. Avec un article, c'est un nom, avec une majuscule : c'est un Français. Mais il est un Français, c'est faux.",
+   "right": "Il est français.",
+   "recap": "La nationalité de Marc.",
+   "ex": "Il est français, mais sa mère est italienne."
+  },
+  {
+   "chip": "🕗 L'HEURE",
+   "a": "Situation numéro cinq. Marc demande l'heure.",
+   "wrong": "C'est huit heures.",
+   "c": "Pour l'heure, c'est toujours {{il est}}. Il est huit heures, il est midi, il est tard. C'est une expression fixe, sans exception. Et pour demander l'heure, on dit : quelle heure est-il ?",
+   "right": "Il est huit heures.",
+   "recap": "On te demande l'heure.",
+   "ex": "Vite, il est huit heures, on est en retard !"
+  },
+  {
+   "chip": "📱 AU TÉLÉPHONE",
+   "a": "Situation numéro six. Le téléphone sonne. Léa dit qui appelle.",
+   "wrong": "Il est Marc au téléphone.",
+   "c": "Devant un prénom ou un nom propre, on utilise {{c'est}} : c'est Marc, c'est Julie, c'est Madame Dupont. Il est Marc, ça ne marche jamais.",
+   "right": "C'est Marc au téléphone.",
+   "recap": "Marc t'appelle.",
+   "ex": "Allô ? Ah, c'est Marc ! Salut !"
+  },
+  {
+   "chip": "🚪 QUI EST LÀ ?",
+   "a": "Situation numéro sept. Quelqu'un frappe à la porte et demande : qui est là ? Léa répond.",
+   "wrong": "Il est moi !",
+   "c": "Avec les pronoms toniques, moi, toi, lui, elle, nous, on dit toujours {{c'est}} : c'est moi, c'est lui, c'est nous. C'est la réponse parfaite derrière une porte !",
+   "right": "C'est moi !",
+   "recap": "Qui est là ?",
+   "ex": "Ouvre, c'est moi, Léa !"
+  },
+  {
+   "chip": "📚 UNE IDÉE",
+   "a": "Situation numéro huit. Léa parle de son apprentissage du français.",
+   "wrong": "Apprendre le français, il est difficile.",
+   "c": "Pour une idée générale, une action ou une situation, on utilise {{c'est}} : apprendre le français, c'est difficile. Le pronom il remplace une chose ou une personne précise, pas une idée.",
+   "right": "Apprendre le français, c'est difficile.",
+   "recap": "Ton avis sur le français.",
+   "ex": "C'est difficile, mais c'est passionnant !"
+  },
+  {
+   "chip": "👍 D'ACCORD",
+   "a": "Dernière situation. Marc dit quelque chose de juste, et Léa est d'accord.",
+   "wrong": "Il est vrai !",
+   "c": "Pour réagir à ce que quelqu'un dit, on utilise {{c'est}} : c'est vrai, c'est génial, c'est dommage. Il est vrai existe, mais seulement dans une phrase plus longue, souvent à l'écrit : il est vrai que.",
+   "right": "C'est vrai !",
+   "recap": "Tu es d'accord.",
+   "ex": "C'est vrai, tu as raison !"
+  }
+ ]
+}

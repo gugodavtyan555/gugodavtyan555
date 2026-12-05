@@ -1,0 +1,630 @@
+{
+ "lead": 0.6,
+ "tail": 3.0,
+ "segments": [
+  {
+   "id": "h",
+   "lang": "fr",
+   "text": "C'est ou il est ? C'est la question que tous les apprenants se posent, et presque tout le monde se trompe. Aujourd'hui, Léa présente son ami Marc, et elle va faire neuf erreurs. À chaque fois, essaie de trouver la bonne réponse avant moi. Prêt ? C'est parti !",
+   "pause": 0.4
+  },
+  {
+   "id": "hl",
+   "lang": "frf",
+   "text": "Je vais présenter mon ami Marc… sans erreur, j'espère !",
+   "pause": 0.5
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Situation numéro un. Léa présente son ami à une soirée.",
+   "pause": 0.25
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Il est mon ami Marc.",
+   "pause": 0.35
+  },
+  {
+   "id": "1q",
+   "lang": "fr",
+   "text": "C'est ou il est ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Quand il y a un déterminant, comme mon, un, le ou cette, on utilise c'est. C'est mon ami, c'est un collègue, c'est le frère de Julie. Il est, jamais devant un déterminant. C'est la règle la plus importante ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "1e",
+   "lang": "frf",
+   "text": "C'est mon ami Marc.",
+   "pause": 3.2
+  },
+  {
+   "id": "1f",
+   "lang": "frf",
+   "text": "C'est mon ami Marc.",
+   "pause": 3.2
+  },
+  {
+   "id": "1g",
+   "lang": "frf",
+   "text": "C'est mon ami Marc.",
+   "pause": 3.2
+  },
+  {
+   "id": "1x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "1h",
+   "lang": "frf",
+   "text": "C'est mon ami Marc, et c'est un super cuisinier.",
+   "pause": 1.4
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Situation numéro deux. Léa veut dire que Marc est gentil.",
+   "pause": 0.25
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "C'est très gentil, Marc.",
+   "pause": 0.35
+  },
+  {
+   "id": "2q",
+   "lang": "fr",
+   "text": "C'est ou il est ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Attention, piège ! C'est très gentil veut dire : c'est une action gentille, comme merci pour le cadeau. Pour décrire une personne avec un adjectif seul, on dit il est : il est gentil, elle est drôle, ils sont sympas. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "2e",
+   "lang": "frf",
+   "text": "Il est très gentil, Marc.",
+   "pause": 3.2
+  },
+  {
+   "id": "2f",
+   "lang": "frf",
+   "text": "Il est très gentil, Marc.",
+   "pause": 3.2
+  },
+  {
+   "id": "2g",
+   "lang": "frf",
+   "text": "Il est très gentil, Marc.",
+   "pause": 3.2
+  },
+  {
+   "id": "2x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "2h",
+   "lang": "frf",
+   "text": "Il est très gentil, et il est drôle aussi.",
+   "pause": 1.4
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Situation numéro trois. Léa explique le métier de Marc.",
+   "pause": 0.25
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Il est un médecin.",
+   "pause": 0.35
+  },
+  {
+   "id": "3q",
+   "lang": "fr",
+   "text": "C'est ou il est ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Deux possibilités correctes. Sans article : il est médecin. Avec un article : c'est un médecin. Mais jamais : il est un médecin. Et avec un adjectif, on garde c'est : c'est un très bon médecin. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "3e",
+   "lang": "frf",
+   "text": "Il est médecin.",
+   "pause": 3.2
+  },
+  {
+   "id": "3f",
+   "lang": "frf",
+   "text": "Il est médecin.",
+   "pause": 3.2
+  },
+  {
+   "id": "3g",
+   "lang": "frf",
+   "text": "Il est médecin.",
+   "pause": 3.2
+  },
+  {
+   "id": "3x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "3h",
+   "lang": "frf",
+   "text": "Il est médecin, et c'est un très bon médecin.",
+   "pause": 1.4
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Situation numéro quatre. Léa parle de la nationalité de Marc.",
+   "pause": 0.25
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Il est un Français.",
+   "pause": 0.35
+  },
+  {
+   "id": "4q",
+   "lang": "fr",
+   "text": "C'est ou il est ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Même logique ! Sans article, la nationalité est un adjectif, avec une minuscule : il est français. Avec un article, c'est un nom, avec une majuscule : c'est un Français. Mais il est un Français, c'est faux. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "4e",
+   "lang": "frf",
+   "text": "Il est français.",
+   "pause": 3.2
+  },
+  {
+   "id": "4f",
+   "lang": "frf",
+   "text": "Il est français.",
+   "pause": 3.2
+  },
+  {
+   "id": "4g",
+   "lang": "frf",
+   "text": "Il est français.",
+   "pause": 3.2
+  },
+  {
+   "id": "4x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "4h",
+   "lang": "frf",
+   "text": "Il est français, mais sa mère est italienne.",
+   "pause": 1.4
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Situation numéro cinq. Marc demande l'heure.",
+   "pause": 0.25
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "C'est huit heures.",
+   "pause": 0.35
+  },
+  {
+   "id": "5q",
+   "lang": "fr",
+   "text": "C'est ou il est ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Pour l'heure, c'est toujours il est. Il est huit heures, il est midi, il est tard. C'est une expression fixe, sans exception. Et pour demander l'heure, on dit : quelle heure est-il ? Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "5e",
+   "lang": "frf",
+   "text": "Il est huit heures.",
+   "pause": 3.2
+  },
+  {
+   "id": "5f",
+   "lang": "frf",
+   "text": "Il est huit heures.",
+   "pause": 3.2
+  },
+  {
+   "id": "5g",
+   "lang": "frf",
+   "text": "Il est huit heures.",
+   "pause": 3.2
+  },
+  {
+   "id": "5x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "5h",
+   "lang": "frf",
+   "text": "Vite, il est huit heures, on est en retard !",
+   "pause": 1.4
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Situation numéro six. Le téléphone sonne. Léa dit qui appelle.",
+   "pause": 0.25
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Il est Marc au téléphone.",
+   "pause": 0.35
+  },
+  {
+   "id": "6q",
+   "lang": "fr",
+   "text": "C'est ou il est ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Devant un prénom ou un nom propre, on utilise c'est : c'est Marc, c'est Julie, c'est Madame Dupont. Il est Marc, ça ne marche jamais. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "6e",
+   "lang": "frf",
+   "text": "C'est Marc au téléphone.",
+   "pause": 3.2
+  },
+  {
+   "id": "6f",
+   "lang": "frf",
+   "text": "C'est Marc au téléphone.",
+   "pause": 3.2
+  },
+  {
+   "id": "6g",
+   "lang": "frf",
+   "text": "C'est Marc au téléphone.",
+   "pause": 3.2
+  },
+  {
+   "id": "6x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "6h",
+   "lang": "frf",
+   "text": "Allô ? Ah, c'est Marc ! Salut !",
+   "pause": 1.4
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Situation numéro sept. Quelqu'un frappe à la porte et demande : qui est là ? Léa répond.",
+   "pause": 0.25
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Il est moi !",
+   "pause": 0.35
+  },
+  {
+   "id": "7q",
+   "lang": "fr",
+   "text": "C'est ou il est ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Avec les pronoms toniques, moi, toi, lui, elle, nous, on dit toujours c'est : c'est moi, c'est lui, c'est nous. C'est la réponse parfaite derrière une porte ! Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "7e",
+   "lang": "frf",
+   "text": "C'est moi !",
+   "pause": 3.2
+  },
+  {
+   "id": "7f",
+   "lang": "frf",
+   "text": "C'est moi !",
+   "pause": 3.2
+  },
+  {
+   "id": "7g",
+   "lang": "frf",
+   "text": "C'est moi !",
+   "pause": 3.2
+  },
+  {
+   "id": "7x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "7h",
+   "lang": "frf",
+   "text": "Ouvre, c'est moi, Léa !",
+   "pause": 1.4
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Situation numéro huit. Léa parle de son apprentissage du français.",
+   "pause": 0.25
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "Apprendre le français, il est difficile.",
+   "pause": 0.35
+  },
+  {
+   "id": "8q",
+   "lang": "fr",
+   "text": "C'est ou il est ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Pour une idée générale, une action ou une situation, on utilise c'est : apprendre le français, c'est difficile. Le pronom il remplace une chose ou une personne précise, pas une idée. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "8e",
+   "lang": "frf",
+   "text": "Apprendre le français, c'est difficile.",
+   "pause": 3.2
+  },
+  {
+   "id": "8f",
+   "lang": "frf",
+   "text": "Apprendre le français, c'est difficile.",
+   "pause": 3.2
+  },
+  {
+   "id": "8g",
+   "lang": "frf",
+   "text": "Apprendre le français, c'est difficile.",
+   "pause": 3.2
+  },
+  {
+   "id": "8x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "8h",
+   "lang": "frf",
+   "text": "C'est difficile, mais c'est passionnant !",
+   "pause": 1.4
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "Dernière situation. Marc dit quelque chose de juste, et Léa est d'accord.",
+   "pause": 0.25
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "Il est vrai !",
+   "pause": 0.35
+  },
+  {
+   "id": "9q",
+   "lang": "fr",
+   "text": "C'est ou il est ? À ton avis ?",
+   "pause": 3.3
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "Pour réagir à ce que quelqu'un dit, on utilise c'est : c'est vrai, c'est génial, c'est dommage. Il est vrai existe, mais seulement dans une phrase plus longue, souvent à l'écrit : il est vrai que. Répète après moi :",
+   "pause": 0.4
+  },
+  {
+   "id": "9e",
+   "lang": "frf",
+   "text": "C'est vrai !",
+   "pause": 3.2
+  },
+  {
+   "id": "9f",
+   "lang": "frf",
+   "text": "C'est vrai !",
+   "pause": 3.2
+  },
+  {
+   "id": "9g",
+   "lang": "frf",
+   "text": "C'est vrai !",
+   "pause": 3.2
+  },
+  {
+   "id": "9x",
+   "lang": "fr",
+   "text": "Maintenant, une phrase complète !",
+   "pause": 0.3
+  },
+  {
+   "id": "9h",
+   "lang": "frf",
+   "text": "C'est vrai, tu as raison !",
+   "pause": 1.4
+  },
+  {
+   "id": "rc",
+   "lang": "fr",
+   "text": "Récapitulons ! Je te donne la situation, et toi, tu dis la phrase correcte. Prêt ? C'est parti !",
+   "pause": 0.4
+  },
+  {
+   "id": "q1",
+   "lang": "fr",
+   "text": "Tu présentes ton ami.",
+   "pause": 0.25
+  },
+  {
+   "id": "q1r",
+   "lang": "frf",
+   "text": "C'est mon ami Marc.",
+   "pause": 3.4
+  },
+  {
+   "id": "q2",
+   "lang": "fr",
+   "text": "Tu décris Marc.",
+   "pause": 0.25
+  },
+  {
+   "id": "q2r",
+   "lang": "frf",
+   "text": "Il est très gentil, Marc.",
+   "pause": 3.4
+  },
+  {
+   "id": "q3",
+   "lang": "fr",
+   "text": "Le métier de Marc.",
+   "pause": 0.25
+  },
+  {
+   "id": "q3r",
+   "lang": "frf",
+   "text": "Il est médecin.",
+   "pause": 3.4
+  },
+  {
+   "id": "q4",
+   "lang": "fr",
+   "text": "La nationalité de Marc.",
+   "pause": 0.25
+  },
+  {
+   "id": "q4r",
+   "lang": "frf",
+   "text": "Il est français.",
+   "pause": 3.4
+  },
+  {
+   "id": "q5",
+   "lang": "fr",
+   "text": "On te demande l'heure.",
+   "pause": 0.25
+  },
+  {
+   "id": "q5r",
+   "lang": "frf",
+   "text": "Il est huit heures.",
+   "pause": 3.4
+  },
+  {
+   "id": "q6",
+   "lang": "fr",
+   "text": "Marc t'appelle.",
+   "pause": 0.25
+  },
+  {
+   "id": "q6r",
+   "lang": "frf",
+   "text": "C'est Marc au téléphone.",
+   "pause": 3.4
+  },
+  {
+   "id": "q7",
+   "lang": "fr",
+   "text": "Qui est là ?",
+   "pause": 0.25
+  },
+  {
+   "id": "q7r",
+   "lang": "frf",
+   "text": "C'est moi !",
+   "pause": 3.4
+  },
+  {
+   "id": "q8",
+   "lang": "fr",
+   "text": "Ton avis sur le français.",
+   "pause": 0.25
+  },
+  {
+   "id": "q8r",
+   "lang": "frf",
+   "text": "Apprendre le français, c'est difficile.",
+   "pause": 3.4
+  },
+  {
+   "id": "q9",
+   "lang": "fr",
+   "text": "Tu es d'accord.",
+   "pause": 0.25
+  },
+  {
+   "id": "q9r",
+   "lang": "frf",
+   "text": "C'est vrai !",
+   "pause": 3.4
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Bravo Léa ! Et toi, tu sais maintenant choisir entre c'est et il est ? Écris un exemple en commentaire, et abonne-toi pour la prochaine leçon. À bientôt !",
+   "pause": 0.3
+  },
+  {
+   "id": "outl",
+   "lang": "frf",
+   "text": "Merci Pierre ! À bientôt !",
+   "pause": 0
+  }
+ ]
+}

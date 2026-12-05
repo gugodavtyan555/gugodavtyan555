@@ -121,7 +121,7 @@ def main(lid):
         *sum([["-i", s[3]] for s in segs], []), "-filter_complex",
         "".join(f"[{k+1}:a]apad=pad_dur={GAP}[a{k}];" for k in range(n)) + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", f"out/{lid}.mp4"], stdin=subprocess.PIPE)
-    global BG; BG = scenes.SCENES[L.get("scene", os.environ.get("SCENE", "diner"))]()
+    global BG; BG = scenes.SCENES[L.get("scene", os.environ.get("SCENE", "hollywood_deluxe"))]()
     chip_state = None; t0 = 0; BL = {w: blinks(w, 999) for w in "TL"}; prev = None
     for si, (ln, toks, wt, mp3, dur) in enumerate(segs):
         if "chip" in ln: chip_state = (ln["chip"], False)

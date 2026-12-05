@@ -1,17 +1,134 @@
 [
- {"id":"agree","title":"ENGLISH FIX",
-  "lines":[
-   {"w":"L","t":"Hey! [[I am agree]] with you!","chip":"I am agree"},
-   {"w":"T","t":"Five mistakes you probably make too. Let's fix them!","sticker":"MISTAKE #1"},
-   {"w":"T","t":"I am agree? Agree is a verb, not an adjective. So no am!"},
-   {"w":"T","t":"Just say: I agree.","chip_ok":"I agree"},
-   {"w":"L","t":"Oh! I agree with you!"},
-   {"w":"T","t":"Perfect. Follow for more English Fix!"}]},
- {"id":"boring","title":"ENGLISH FIX",
-  "lines":[
-   {"w":"L","t":"This movie is so long. [[I am boring]]!","chip":"I am boring"},
-   {"w":"T","t":"Boring? So you are a boring person?","sticker":"STOP INSULTING YOURSELF"},
-   {"w":"L","t":"No! I just don't like the film!"},
-   {"w":"T","t":"Boring describes the thing. Bored describes how you feel. Say: I am bored.","chip_ok":"I am bored"},
-   {"w":"T","t":"Follow for more English Fix!"}]}
+ {
+  "id": "agree",
+  "title": "ENGLISH FIX",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Hey! [[I am agree]] with you!",
+    "chip": "I am agree"
+   },
+   {
+    "w": "T",
+    "t": "Five mistakes you probably make too. Let's fix them!",
+    "sticker": "MISTAKE #1"
+   },
+   {
+    "w": "T",
+    "t": "I am agree? Agree is a verb, not an adjective. So no am!"
+   },
+   {
+    "w": "T",
+    "t": "Just say: I agree.",
+    "chip_ok": "I agree"
+   },
+   {
+    "w": "L",
+    "t": "Oh! I agree with you!"
+   },
+   {
+    "w": "T",
+    "t": "Perfect. Follow for more English Fix!"
+   }
+  ]
+ },
+ {
+  "id": "boring",
+  "title": "ENGLISH FIX",
+  "lines": [
+   {
+    "w": "L",
+    "t": "This movie is so long. [[I am boring]]!",
+    "chip": "I am boring"
+   },
+   {
+    "w": "T",
+    "t": "Boring? So you are a boring person?",
+    "sticker": "STOP INSULTING YOURSELF"
+   },
+   {
+    "w": "L",
+    "t": "No! I just don't like the film!"
+   },
+   {
+    "w": "T",
+    "t": "Boring describes the thing. Bored describes how you feel. Say: I am bored.",
+    "chip_ok": "I am bored"
+   },
+   {
+    "w": "T",
+    "t": "Follow for more English Fix!"
+   }
+  ]
+ },
+ {
+  "id": "hollywood5",
+  "title": "ENGLISH FIX",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Hi! Sorry, [[I am here since two hours]]!",
+    "chip": "I am here since two hours"
+   },
+   {
+    "w": "T",
+    "t": "Two hours? Wait... Five mistakes you probably make too. Watch!",
+    "sticker": "5 MISTAKES"
+   },
+   {
+    "w": "T",
+    "t": "Say: I've been here for two hours. Since is for a point in time, like since three o'clock.",
+    "chip_ok": "I've been here for two hours"
+   },
+   {
+    "w": "L",
+    "t": "Okay! [[Yesterday I have seen]] a famous actor here!",
+    "chip": "Yesterday I have seen"
+   },
+   {
+    "w": "T",
+    "t": "Yesterday is finished time. So use the past simple: Yesterday I saw.",
+    "chip_ok": "Yesterday I saw"
+   },
+   {
+    "w": "L",
+    "t": "Cool! Can you [[explain me]] this sign?",
+    "chip": "Explain me"
+   },
+   {
+    "w": "T",
+    "t": "Not explain me. Say: Can you explain it to me?",
+    "chip_ok": "Explain it to me"
+   },
+   {
+    "w": "L",
+    "t": "And [[how do you call]] this tree in English?",
+    "chip": "How do you call this?"
+   },
+   {
+    "w": "T",
+    "t": "We ask: What do you call this? And it's a palm tree!",
+    "chip_ok": "What do you call this?"
+   },
+   {
+    "w": "L",
+    "t": "Okay, I'm tired now. [[I am boring]]!",
+    "chip": "I am boring",
+    "sticker": "STOP INSULTING YOURSELF"
+   },
+   {
+    "w": "T",
+    "t": "Boring is the thing. Bored is how you feel. Say: I'm bored.",
+    "chip_ok": "I'm bored"
+   },
+   {
+    "w": "L",
+    "t": "Wow, thanks! I'm not bored anymore!"
+   },
+   {
+    "w": "T",
+    "t": "Follow English Fix for more!"
+   }
+  ]
+ }
 ]

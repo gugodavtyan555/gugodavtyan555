@@ -61,3 +61,10 @@ def test_find_tips_live():
         {"key": "bk", "title": "BK", "markets": [{"key": "h2h", "outcomes": [
             {"name": "A", "price": 1.45}, {"name": "B", "price": 2.9}]}]}]}
     assert len(s.find_tips([ev], live=True)) == 1 and not s.find_tips([ev])
+
+
+def test_express():
+    tips = [{"id": f"t{i}", "match": f"M{i}", "pick": "A", "book": "BK", "odds": 1.5, "true_p": 0.7 - i * 0.01} for i in range(4)]
+    x = s.build_express(tips)
+    assert len(x["legs"]) == 3 and abs(x["odds"] - 1.5 ** 3) < 1e-9
+    assert "EXPRESS" in s.format_express(x) and s.build_express(tips[:1]) is None

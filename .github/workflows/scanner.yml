@@ -6,6 +6,10 @@ on:
   # schedule:
   #   - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "all / live / pre"
+        default: ""
 
 concurrency:
   group: scanner
@@ -39,6 +43,7 @@ jobs:
           REGIONS: ${{ vars.REGIONS }}
           MARKETS: ${{ vars.MARKETS }}
           ARB_BOOKMAKERS: ${{ vars.ARB_BOOKMAKERS }}
+          MODE: ${{ inputs.mode }}
           BOOKMAKERS: ${{ vars.BOOKMAKERS }}
           DAILY_CREDIT_BUDGET: ${{ vars.DAILY_CREDIT_BUDGET }}
         run: python scanner.py

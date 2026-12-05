@@ -315,8 +315,11 @@ def main() -> int:
         log.error("Missing env vars: %s", ", ".join(missing))
         return 1
     state = load_state()
-    process_updates(state)
-    mode = state.get("_mode", "all")
+    if os.getenv("MODE") in MODES:  # set by the Cloudflare worker buttons
+        mode = os.environ["MODE"]
+    else:
+        process_updates(state)
+        mode = state.get("_mode", "all")
     now = datetime.now(timezone.utc)
     bud = state.get("_budget") or {}
     if bud.get("day") != now.strftime("%Y-%m-%d"):

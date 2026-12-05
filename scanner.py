@@ -41,6 +41,11 @@ CFG = {
     "sharp": "pinnacle",
     "bookmakers": {b.strip().lower() for b in (os.getenv("BOOKMAKERS") or "").split(",") if b.strip()},
     "seen_books": set(),
+    # arbitrage: bookmakers to combine (default = BOOKMAKERS filter, or all if empty)
+    "arb_books": {b.strip().lower() for b in (os.getenv("ARB_BOOKMAKERS") or os.getenv("BOOKMAKERS") or "").split(",") if b.strip()},
+    "arb_total": env_float("ARB_TOTAL", 100),
+    "arb_min": env_float("ARB_MIN_PROFIT", 0.005),
+    "arb_max": env_float("ARB_MAX_PROFIT", 0.10),  # larger is usually an error/stale line
 }
 
 
@@ -154,6 +159,61 @@ def find_values(events: list[dict]) -> list[dict]:
     return sorted(found, key=lambda x: -x["value"])
 
 
+def find_arbs(events: list[dict]) -> list[dict]:
+    """Surebets: best odds per outcome across bookmakers with sum(1/odds) < 1."""
+    found = []
+    for ev in events:
+        start = datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00"))
+        if start <= datetime.now(timezone.utc):
+            continue
+        groups: dict = {}  # (market, point) -> {book_title: {name: price}}
+        for book in ev.get("bookmakers", []):
+            if CFG["arb_books"] and book["key"] not in CFG["arb_books"]:
+                continue
+            for m in book["markets"]:
+                if m["key"] not in ("h2h", "totals"):
+                    continue
+                by_point: dict = {}
+                for o in m["outcomes"]:
+                    pt = o.get("point") if m["key"] == "totals" else None
+                    by_point.setdefault(pt, {})[o["name"]] = o["price"]
+                for pt, outs in by_point.items():
+                    groups.setdefault((m["key"], pt), {})[book["title"]] = outs
+        for (mk, pt), books in groups.items():
+            sizes = [len(o) for o in books.values()]
+            if len(books) < 2 or len(set(sizes)) != 1 or sizes[0] < 2:
+                continue
+            best = {}
+            for title, outs in books.items():
+                for name, price in outs.items():
+                    if name not in best or price > best[name][1]:
+                        best[name] = (title, price)
+            if len(best) != sizes[0]:
+                continue
+            inv = sum(1 / p for _, p in best.values())
+            profit = 1 / inv - 1
+            if not (CFG["arb_min"] <= profit <= CFG["arb_max"]):
+                continue
+            legs = [{"pick": n + (f" {pt:g}" if pt is not None else ""), "book": t, "odds": p,
+                     "stake": round(CFG["arb_total"] * (1 / p) / inv, 2)} for n, (t, p) in best.items()]
+            found.append({
+                "id": f"arb|{ev['id']}|{mk}|{pt}|" + "|".join(f"{l['book']}:{l['odds']}" for l in legs),
+                "sport": ev["sport_title"], "match": f"{ev['home_team']} vs {ev['away_team']}",
+                "start": start, "market": mk, "profit": profit, "legs": legs,
+                "payout": round(CFG["arb_total"] / inv, 2),
+            })
+    return sorted(found, key=lambda x: -x["profit"])
+
+
+def format_arb(a: dict) -> str:
+    e = html.escape
+    lines = "\n".join(f"🎯 <b>{e(l['pick'])}</b> @ {e(l['book'])}: <b>{l['odds']:.2f}</b> → stake <b>{l['stake']:.2f}</b>"
+                      for l in a["legs"])
+    return (f"🔁 <b>SUREBET (вилка) +{a['profit']*100:.2f}%</b>\n🏆 {e(a['sport'])}\n"
+            f"⚽ <b>{e(a['match'])}</b>\n🕒 {a['start'].strftime('%d.%m %H:%M UTC')} ({e(a['market'])})\n\n"
+            f"{lines}\n\n💵 Total {CFG['arb_total']:.0f} → guaranteed payout {a['payout']:.2f}")
+
+
 # ---------------------------------------------------------------- telegram
 def format_alert(b: dict) -> str:
     e = html.escape
@@ -219,10 +279,11 @@ def main() -> int:
     for sport in list_sports():
         if bud["used"] + USED["credits"] >= CFG["daily_budget"]:
             break
-        for b in find_values(fetch_odds(sport)):
+        events = fetch_odds(sport)
+        for b, fmt in [(x, format_alert) for x in find_values(events)] + [(x, format_arb) for x in find_arbs(events)]:
             if b["id"] in state:
                 continue
-            send_telegram(format_alert(b))
+            send_telegram(fmt(b))
             state[b["id"]] = time.time()
             sent += 1
             time.sleep(1)

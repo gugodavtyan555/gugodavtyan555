@@ -51,3 +51,13 @@ def test_find_tips():
     r = s.find_tips([ev])
     assert len(r) == 1 and r[0]["pick"] == "A" and r[0]["true_p"] > 0.6
     assert "TIP" in s.format_tip(r[0])
+
+
+def test_find_tips_live():
+    ev = {"id": "4", "sport_title": "X", "home_team": "A", "away_team": "B",
+          "commence_time": "2000-01-01T00:00:00Z", "bookmakers": [
+        {"key": "pinnacle", "title": "Pinnacle", "markets": [{"key": "h2h", "outcomes": [
+            {"name": "A", "price": 1.40}, {"name": "B", "price": 3.20}]}]},
+        {"key": "bk", "title": "BK", "markets": [{"key": "h2h", "outcomes": [
+            {"name": "A", "price": 1.45}, {"name": "B", "price": 2.9}]}]}]}
+    assert len(s.find_tips([ev], live=True)) == 1 and not s.find_tips([ev])

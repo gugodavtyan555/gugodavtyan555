@@ -1,6 +1,6 @@
 // Cloudflare Worker: Telegram buttons -> start the GitHub "Value Bet Scanner" workflow.
 // Secrets: BOT_TOKEN, GH_TOKEN, WEBHOOK_SECRET, CHAT_ID. Vars: GH_REPO, GH_REF.
-const MODES = { tips: "🎯 Tips (favorites)", live: "🔴 Live now", pre: "📅 Pre-match now", all: "🌐 Value bets now" };
+const MODES = { tips: "🎯 Tips (favorites)", tipslive: "🔴🎯 Tips live", live: "🔴 Live now", pre: "📅 Pre-match now", all: "🌐 Value bets now" };
 
 const tg = (env, method, body) =>
   fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/${method}`, {

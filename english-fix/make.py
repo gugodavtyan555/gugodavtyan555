@@ -4,7 +4,8 @@ Usage: python3 make.py <lesson_id> -> out/<id>.mp4 (1080x1920). Line markup: [[w
 import puppets, random, numpy as np
 import json, sys, os, re, base64, math, subprocess, requests
 from PIL import Image, ImageDraw, ImageFont
-W, H, FPS, GAP = 1080, 1920, 25, 0.3
+W, H, FPS, GAP = 1080, 1920, 25, 0.45
+MIN_SEC = 60
 VOICES = {"T": "pNInz6obpgDQGcFmaJgB", "L": "EXAVITQu4vr4xnSDxMaL"}  # Adam / Sarah (free premade)
 B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 F = lambda s: ImageFont.truetype(B, s)
@@ -116,7 +117,8 @@ def main(lid):
             toks.append({"w": w.replace("[[", "").replace("]]", ""), "bad": bad, "on": False})
             if w.endswith("]]"): bad = False
         wt = word_times(plain, al); segs.append((ln, toks, wt, mp3, dur))
-    n = len(segs)
+    n = len(segs); total = sum(s[4] for s in segs)
+    if total < MIN_SEC: sys.exit(f"Too short: {total:.1f}s < {MIN_SEC}s — add lines to '{lid}' in lessons.json")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", f"work/{lid}_v.mp4"], stdin=subprocess.PIPE)
     global BG; BG = scenes.SCENES[L.get("scene", os.environ.get("SCENE", "hollywood_deluxe"))]()

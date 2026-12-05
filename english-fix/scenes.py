@@ -222,26 +222,26 @@ def hollywood_deluxe():
             d.line((0, y, W * S, y), fill=tuple(int(a + (b - a) * f) for a, b in zip(stops[i], stops[i + 1])))
     grad(0, 760, [(58, 40, 120), (150, 60, 140), (240, 95, 110), (255, 150, 90), (255, 205, 120)])
     # sun with halo
-    sx, sy = 700, 560
+    sx, sy = 700, 330
     halo = Image.new("L", im.size, 0); hd = ImageDraw.Draw(halo); hd.ellipse(Q(sx - 330, sy - 330, sx + 330, sy + 330), fill=170)
     im = Image.composite(Image.new("RGB", im.size, (255, 225, 150)), im, halo.filter(ImageFilter.GaussianBlur(120 * S))); d = ImageDraw.Draw(im)
     d.ellipse(Q(sx - 130, sy - 130, sx + 130, sy + 130), fill=(255, 238, 185))
     # pink clouds
-    for cx, cy, sc in ((210, 250, 1.0), (820, 170, .8), (520, 360, .6)):
+    for cx, cy, sc in ((150, 150, .7), (860, 120, .6), (480, 190, .45)):
         for dx, dy, rr in ((0, 0, 70), (70, -25, 80), (150, 0, 65), (75, 20, 70)):
             d.ellipse(Q(cx + (dx - rr) * sc, cy + (dy - rr * .55) * sc, cx + (dx + rr) * sc, cy + (dy + rr * .55) * sc), fill=(255, 170, 170))
         d.ellipse(Q(cx - 20 * sc, cy + 5 * sc, cx + 220 * sc, cy + 45 * sc), fill=(235, 130, 150))
     # birds
-    for bx, by in ((330, 470), (370, 500), (300, 520), (900, 330), (940, 350)):
+    for bx, by in ((330, 210), (370, 230), (300, 240), (900, 200), (940, 215)):
         d.arc(Q(bx - 16, by - 8, bx, by + 8), 200, 340, fill=(80, 40, 80), width=3 * S); d.arc(Q(bx, by - 8, bx + 16, by + 8), 200, 340, fill=(80, 40, 80), width=3 * S)
     # far hills (hazy) with HOLLYWOOD sign
-    d.polygon(Q(0, 640, 160, 560, 330, 600, 520, 500, 720, 560, 900, 520, W, 560, W, 900, 0, 900), fill=(190, 110, 140))
+    d.polygon(Q(0, 360, 160, 290, 330, 320, 520, 230, 720, 290, 900, 250, W, 290, W, 900, 0, 900), fill=(190, 110, 140))
     f = ImageFont.truetype(BF, 64 * S); x = 170
     for i, ch in enumerate("HOLLYWOOD"):
-        y = 548 - 22 * math.sin(i / 8 * math.pi)
+        y = 262 - 18 * math.sin(i / 8 * math.pi)
         d.line(Q(x + 22, y + 60, x + 22, y + 92), fill=(110, 60, 90), width=3 * S)
         d.text(Q(x + 4, y + 4), ch, font=f, fill=(120, 60, 90)); d.text(Q(x, y), ch, font=f, fill=(255, 250, 245)); x += 80
-    d.polygon(Q(0, 760, 220, 690, 470, 740, 700, 670, 900, 720, W, 680, W, 1000, 0, 1000), fill=(150, 75, 115))
+    d.polygon(Q(0, 520, 220, 450, 470, 500, 700, 430, 900, 480, W, 440, W, 1000, 0, 1000), fill=(150, 75, 115))
     # distant LA skyline
     x = 560
     for bw, bh in ((40, 120), (55, 190), (35, 150), (60, 240), (45, 170), (50, 130), (30, 90)):

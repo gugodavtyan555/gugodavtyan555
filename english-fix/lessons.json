@@ -82,6 +82,10 @@
    },
    {
     "w": "L",
+    "t": "Oh! I've been here for two hours. Got it!"
+   },
+   {
+    "w": "L",
     "t": "Okay! [[Yesterday I have seen]] a famous actor here!",
     "chip": "Yesterday I have seen"
    },
@@ -92,6 +96,14 @@
    },
    {
     "w": "L",
+    "t": "Yesterday I saw a famous actor. Better?"
+   },
+   {
+    "w": "T",
+    "t": "Much better!"
+   },
+   {
+    "w": "L",
     "t": "Cool! Can you [[explain me]] this sign?",
     "chip": "Explain me"
    },
@@ -99,6 +111,14 @@
     "w": "T",
     "t": "Not explain me. Say: Can you explain it to me?",
     "chip_ok": "Explain it to me"
+   },
+   {
+    "w": "L",
+    "t": "Can you explain it to me?"
+   },
+   {
+    "w": "T",
+    "t": "Perfect!"
    },
    {
     "w": "L",
@@ -127,7 +147,12 @@
    },
    {
     "w": "T",
-    "t": "Follow English Fix for more!"
+    "t": "Now a quick test for you. Which one is correct: I'm boring, or I'm bored? Write your answer in the comments!",
+    "sticker": "QUICK TEST"
+   },
+   {
+    "w": "T",
+    "t": "Follow English Fix, and see you next time!"
    }
   ]
  }

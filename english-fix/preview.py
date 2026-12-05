@@ -2,7 +2,10 @@
 import os, make, scenes, puppets
 from PIL import Image, ImageDraw
 os.makedirs("out", exist_ok=True); tiles = []
-for name, fn in scenes.SCENES.items():
+import sys
+names = sys.argv[1:] or list(scenes.SCENES)
+for name in names:
+    fn = scenes.SCENES[name]
     im = fn(); d = ImageDraw.Draw(im)
     for who, cx, sc, mo in (("T", 290, .62, .7), ("L", 790, .5, 0)):
         p = puppets.draw(who, dict(mouth=mo, look=.8 if who == "L" else 0, arm=-30 if who == "T" else 0))
@@ -12,4 +15,4 @@ for name, fn in scenes.SCENES.items():
     tiles.append(im.resize((540, 960)))
 sheet = Image.new("RGB", (540 * len(tiles) + 20 * (len(tiles) - 1), 960), "white")
 for i, t in enumerate(tiles): sheet.paste(t, (i * 560, 0))
-sheet.save("out/scenes.png"); print("out/scenes.png")
+o = "out/scenes_" + "_".join(n[:3] for n in names) + ".png" if sys.argv[1:] else "out/scenes.png"; sheet.save(o); print(o)

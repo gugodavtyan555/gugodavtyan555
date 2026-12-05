@@ -105,3 +105,106 @@ def suburb():
     return im
 
 SCENES = {"diner": diner, "times_square": times_square, "classroom": classroom, "suburb": suburb}
+
+def vgrad(d, x0, y0, x1, y1, c0, c1):
+    for y in range(y0, y1):
+        k = (y - y0) / max(1, y1 - y0 - 1); d.line((x0, y, x1, y), fill=tuple(int(a + (b - a) * k) for a, b in zip(c0, c1)))
+
+def diner_counter():
+    """50s diner interior: chrome counter + red stools, pie case, jukebox, neon EAT."""
+    im = Image.new("RGB", (W, H)); d = ImageDraw.Draw(im)
+    vgrad(d, 0, 0, W, 1250, (255, 214, 220), (250, 170, 185))
+    for y in range(240, 1250, 60):  # pastel wall tiles
+        for x in range((y // 60 % 2) * 30, W, 60): d.rectangle((x, y, x + 56, y + 56), outline=(255, 235, 238), width=3)
+    d.rounded_rectangle((90, 240, 990, 330), 20, fill=(30, 160, 170)); d.text((W / 2 - 250, 250), "AMERICAN DINER", font=F(64), fill=(255, 250, 230))
+    # menu boards
+    for x in (90, 560):
+        d.rounded_rectangle((x, 380, x + 430, 640), 16, fill=(35, 35, 40), outline=(200, 200, 205), width=8)
+        for i, t in enumerate((["BURGER  $5", "FRIES   $2", "SHAKE   $3"] if x == 90 else ["PANCAKES $4", "COFFEE  $1", "APPLE PIE $3"])):
+            d.text((x + 30, 410 + i * 70), t, font=F(42), fill=(255, 230, 140))
+    # jukebox
+    jx = 820; d.rounded_rectangle((jx, 820, jx + 200, 1250), 90, fill=(200, 60, 40)); d.rounded_rectangle((jx + 25, 860, jx + 175, 1010), 70, fill=(255, 200, 80))
+    for i in range(5): d.line((jx + 40, 1040 + i * 30, jx + 160, 1040 + i * 30), fill=(255, 230, 170), width=8)
+    # pie case on counter
+    d.rectangle((90, 1050, 360, 1180), fill=(220, 240, 250), outline=(200, 200, 205), width=6)
+    for cx in (150, 300): d.chord((cx - 45, 1110, cx + 45, 1190), 180, 360, fill=(220, 140, 60))
+    # counter
+    d.rectangle((0, 1180, W, 1240), fill=(235, 238, 242)); d.rectangle((0, 1240, W, 1380), fill=(30, 160, 170))
+    for x in range(0, W, 40): d.line((x, 1240, x, 1380), fill=(25, 140, 150), width=3)
+    d.rectangle((0, 1380, W, 1400), fill=(200, 205, 210))
+    for sx in (130, 540, 950):  # stools
+        d.rectangle((sx - 10, 1400, sx + 10, 1500), fill=(190, 195, 200)); d.ellipse((sx - 70, 1370, sx + 70, 1420), fill=(220, 40, 55))
+    checker(d, 1500, (220, 40, 55), (245, 245, 240)); d.rectangle((0, 1495, W, 1505), fill=(200, 205, 210))
+    return glow(im, lambda g, c: (g.rounded_rectangle((410, 680, 670, 800), 24, outline=c, width=10), g.text((455, 692), "EAT", font=F(90), fill=c)), (255, 60, 90))
+
+def hollywood():
+    """LA sunset: palms, hills with HOLLYWOOD sign, boulevard."""
+    r = random.Random(11); im = Image.new("RGB", (W, H)); d = ImageDraw.Draw(im)
+    vgrad(d, 0, 0, W, 600, (255, 120, 90), (255, 210, 120)); d.ellipse((620, 250, 860, 490), fill=(255, 240, 180))
+    vgrad(d, 0, 0, W, 300, (110, 70, 160), (255, 120, 90))
+    d.polygon([(0, 560), (200, 430), (420, 500), (650, 400), (880, 470), (W, 420), (W, 1200), (0, 1200)], fill=(160, 90, 110))
+    f = F(66); x = 190
+    for ch in "HOLLYWOOD": d.text((x, 450 - (x - 190) * 0.05), ch, font=f, fill="white"); x += 76
+    d.polygon([(0, 700), (300, 620), (600, 680), (W, 600), (W, 1260), (0, 1260)], fill=(120, 60, 90))
+    for px, ph in ((90, 640), (980, 700), (760, 520)):  # palms
+        top = 1300 - ph; d.line((px, 1300, px + 20, top), fill=(70, 40, 60), width=18)
+        for a in range(0, 360, 45):
+            import math
+            ex, ey = px + 20 + math.cos(math.radians(a)) * 150, top + math.sin(math.radians(a)) * 70 + 40
+            d.line((px + 20, top, (px + 20 + ex) / 2, top - 30 if math.sin(math.radians(a)) < 0 else top + 10), fill=(50, 90, 70), width=20)
+            d.line(((px + 20 + ex) / 2, top - 30 if math.sin(math.radians(a)) < 0 else top + 10, ex, ey), fill=(50, 90, 70), width=16)
+    d.rectangle((0, 1260, W, 1500), fill=(235, 200, 160))  # sidewalk
+    for x in range(0, W, 135): d.line((x, 1260, x, 1500), fill=(215, 175, 135), width=4)
+    for x in range(40, W, 270):  # walk of fame stars
+        d.rectangle((x, 1330, x + 150, 1440), fill=(70, 60, 70)); d.text((x + 38, 1335), "★", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 80), fill=(250, 180, 190))
+    d.rectangle((0, 1500, W, H), fill=(60, 60, 70)); d.rectangle((0, 1495, W, 1510), fill=(200, 190, 180))
+    for x in range(0, W, 200): d.rectangle((x, 1700, x + 110, 1716), fill=(250, 210, 60))
+    return im
+
+def brooklyn():
+    """NYC brownstones: stoop, fire escapes, street lamp, yellow cab."""
+    r = random.Random(4); im = Image.new("RGB", (W, H)); d = ImageDraw.Draw(im)
+    vgrad(d, 0, 0, W, 400, (150, 200, 240), (220, 235, 245))
+    for bx, col in ((-40, (150, 80, 60)), (360, (175, 100, 70)), (760, (140, 75, 65))):
+        d.rectangle((bx, 120, bx + 400, 1500), fill=col); d.rectangle((bx, 110, bx + 400, 150), fill=(90, 50, 40))
+        for ry in (220, 480, 740, 1000):
+            for wx in (bx + 50, bx + 170, bx + 290):
+                d.rectangle((wx, ry, wx + 80, ry + 150), fill=(60, 80, 100)); d.rectangle((wx - 8, ry - 14, wx + 88, ry), fill=(230, 220, 200))
+                d.rectangle((wx + 6, ry + 6, wx + 74, ry + 70), fill=(250, 220, 140) if r.random() < .4 else (90, 115, 140))
+        for ry in (380, 640, 900):  # fire escape
+            d.rectangle((bx + 30, ry, bx + 370, ry + 10), fill=(30, 30, 35))
+            for x in range(bx + 30, bx + 370, 24): d.line((x, ry - 60, x, ry), fill=(30, 30, 35), width=3)
+            d.line((bx + 30, ry - 60, bx + 370, ry - 60), fill=(30, 30, 35), width=5)
+    for s in range(6):  # stoop
+        d.rectangle((420 - s * 18, 1260 + s * 40, 660 + s * 18, 1300 + s * 40), fill=(120, 100, 90), outline=(95, 80, 70), width=3)
+    d.rectangle((470, 1130, 610, 1260), fill=(60, 35, 30))
+    d.line((980, 900, 980, 1500), fill=(35, 40, 45), width=14); d.ellipse((945, 870, 1015, 940), fill=(255, 230, 150))
+    d.rectangle((0, 1500, W, 1580), fill=(190, 190, 195)); d.rectangle((0, 1580, W, H), fill=(60, 60, 68))
+    d.rounded_rectangle((640, 1640, 1080, 1780), 30, fill=(250, 200, 30)); d.rectangle((740, 1580, 960, 1650), fill=(250, 200, 30))
+    for wx in (720, 1000): d.ellipse((wx - 45, 1740, wx + 45, 1830), fill=(25, 25, 25))
+    d.text((800, 1665), "TAXI", font=F(44), fill=(20, 20, 20))
+    return im
+
+def coffee_shop():
+    """Cozy American coffee shop: brick wall, chalk menu, window to street, plants, pendant lamps."""
+    im = Image.new("RGB", (W, H)); d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, W, 1500), fill=(170, 85, 60))
+    for j, y in enumerate(range(0, 1500, 50)):
+        for x in range(-((j % 2) * 60), W, 120): d.rectangle((x + 3, y + 3, x + 117, y + 47), fill=(185, 95, 68))
+    d.rounded_rectangle((80, 300, 600, 600), 20, fill=(30, 35, 32), outline=(120, 80, 50), width=16)
+    d.text((140, 330), "COFFEE", font=F(80), fill=(255, 250, 240))
+    for i, t in enumerate(["Latte ...... $4", "Donut ...... $2"]): d.text((130, 440 + i * 70), t, font=F(44), fill=(240, 220, 160))
+    d.rectangle((660, 300, 1000, 1000), fill=(170, 215, 240)); vgrad(d, 660, 300, 1000, 1000, (170, 215, 240), (230, 240, 245))
+    skyline(d, random.Random(9), 660, 1000, 1000, 200, 500, (120, 140, 170), (230, 240, 250))
+    d.rectangle((660, 300, 1000, 1000), outline=(60, 45, 35), width=18); d.line((830, 300, 830, 1000), fill=(60, 45, 35), width=10)
+    for lx in (240, 540, 840):  # pendant lamps
+        d.line((lx, 0, lx, 170), fill=(30, 30, 30), width=4); d.chord((lx - 60, 140, lx + 60, 260), 180, 360, fill=(40, 40, 45)); d.ellipse((lx - 18, 182, lx + 18, 218), fill=(255, 230, 150))
+    for px in (90, 990):  # plants
+        d.rectangle((px - 50, 1300, px + 50, 1500), fill=(230, 230, 225))
+        for a in range(-60, 70, 25): d.ellipse((px + a - 40, 1150 - abs(a), px + a + 40, 1320 - abs(a)), fill=(60, 140, 80))
+    d.rectangle((0, 1150, W, 1170), fill=(110, 70, 45))
+    d.rectangle((0, 1500, W, H), fill=(140, 95, 65))
+    for y in range(1500, H, 60): d.line((0, y, W, y), fill=(120, 80, 55), width=3)
+    return im
+
+SCENES.update({"diner_counter": diner_counter, "hollywood": hollywood, "brooklyn": brooklyn, "coffee_shop": coffee_shop})

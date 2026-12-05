@@ -22,7 +22,9 @@ def env_float(name: str, default: float) -> float:
 
 
 DEFAULT_SPORTS = ("soccer_epl,soccer_spain_la_liga,soccer_germany_bundesliga,soccer_italy_serie_a,"
-                  "soccer_france_ligue_one,soccer_uefa_champs_league,basketball_nba")
+                  "soccer_france_ligue_one,soccer_uefa_champs_league,soccer_uefa_europa_league,"
+                  "soccer_netherlands_eredivisie,soccer_portugal_primeira_liga,soccer_efl_champ,"
+                  "soccer_turkey_super_league,soccer_brazil_campeonato,basketball_nba")
 
 CFG = {
     "regions": os.getenv("REGIONS") or "eu",
@@ -47,7 +49,7 @@ CFG = {
     "tips_min_value": env_float("TIPS_MIN_VALUE", -0.03),  # accept slightly below fair price
     "express_legs": int(os.getenv("EXPRESS_LEGS") or 3),
     "express_stake_pct": env_float("EXPRESS_STAKE_PCT", 0.01),
-    "live_sports": int(os.getenv("LIVE_SPORTS") or 4),
+    "live_sports": int(os.getenv("LIVE_SPORTS") or 6),
     "tips_max": int(os.getenv("TIPS_MAX") or 5),
     "arb_total": env_float("ARB_TOTAL", 100),
     "arb_min": env_float("ARB_MIN_PROFIT", 0.005),
@@ -98,6 +100,11 @@ def list_sports() -> list[str]:
         keys = [s["key"] for s in sports if s.get("active") and not s.get("has_outrights")]
     else:
         keys = [s.strip() for s in CFG["sports"].split(",") if s.strip()]
+        try:  # /sports is free: keep only leagues that are in season
+            active = {x["key"] for x in api_get("/sports") if x.get("active")}
+            keys = [k for k in keys if k in active] or keys
+        except requests.RequestException:
+            pass
     # rotate through the pool so every sport gets scanned over the day
     n, now = (CFG["live_sports"] if os.getenv("MODE") in ("live", "tipslive", "express") else CFG["max_sports"]), datetime.now(timezone.utc)
     start = ((now.hour * 4 + now.minute // 15) * n) % len(keys)

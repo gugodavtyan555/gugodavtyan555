@@ -1,0 +1,207 @@
+#!/usr/bin/env python3
+"""Value Betting scanner: Pinnacle (sharp) vs. other bookmakers, alerts via Telegram."""
+from __future__ import annotations
+
+import html
+import json
+import logging
+import os
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+import requests
+
+API = "https://api.the-odds-api.com/v4"
+log = logging.getLogger("scanner")
+
+
+def env_float(name: str, default: float) -> float:
+    return float(os.getenv(name) or default)
+
+
+CFG = {
+    "regions": os.getenv("REGIONS") or "eu,uk,us,au",
+    "markets": os.getenv("MARKETS") or "h2h",
+    "sports": os.getenv("SPORTS") or "all",  # "all" or comma list of sport keys
+    "max_sports": int(os.getenv("MAX_SPORTS") or 8),
+    "min_value": env_float("MIN_VALUE", 0.03),
+    "kelly_fraction": env_float("KELLY_FRACTION", 0.25),
+    "bankroll": env_float("BANKROLL", 1000),
+    "max_stake_pct": env_float("MAX_STAKE_PCT", 0.05),
+    "min_odds": env_float("MIN_ODDS", 1.3),
+    "max_odds": env_float("MAX_ODDS", 8.0),
+    "max_value": env_float("MAX_VALUE", 0.25),  # higher is usually a stale/erroneous line
+    "state_file": os.getenv("STATE_FILE") or ".state/seen.json",
+    "sharp": "pinnacle",
+}
+
+
+# ---------------------------------------------------------------- math
+def remove_vig(odds: list[float]) -> list[float]:
+    """Proportional de-vig: implied probs normalised to sum to 1."""
+    implied = [1 / o for o in odds]
+    total = sum(implied)
+    return [p / total for p in implied]
+
+
+def edge(true_p: float, odds: float) -> float:
+    """Expected value per 1 unit staked."""
+    return true_p * odds - 1
+
+
+def kelly_stake(true_p: float, odds: float, bankroll: float, fraction: float, cap_pct: float) -> float:
+    b = odds - 1
+    if b <= 0:
+        return 0.0
+    f = (true_p * odds - 1) / b
+    if f <= 0:
+        return 0.0
+    return round(bankroll * min(f * fraction, cap_pct), 2)
+
+
+# ---------------------------------------------------------------- API
+def api_get(path: str, **params):
+    params["apiKey"] = os.environ["ODDS_API_KEY"]
+    r = requests.get(f"{API}{path}", params=params, timeout=30)
+    r.raise_for_status()
+    log.info("%s -> credits remaining: %s", path, r.headers.get("x-requests-remaining"))
+    return r.json()
+
+
+def list_sports() -> list[str]:
+    if CFG["sports"] != "all":
+        return [s.strip() for s in CFG["sports"].split(",") if s.strip()]
+    sports = api_get("/sports")
+    keys = [s["key"] for s in sports if s.get("active") and not s.get("has_outrights")]
+    return keys[: CFG["max_sports"]]
+
+
+def fetch_odds(sport: str) -> list[dict]:
+    try:
+        return api_get(
+            f"/sports/{sport}/odds",
+            regions=CFG["regions"], markets=CFG["markets"], oddsFormat="decimal",
+        )
+    except requests.HTTPError as e:
+        log.warning("skip %s: %s", sport, e)
+        return []
+
+
+# ---------------------------------------------------------------- logic
+def find_values(events: list[dict]) -> list[dict]:
+    now = datetime.now(timezone.utc)
+    found = []
+    for ev in events:
+        start = datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00"))
+        books = {b["key"]: b for b in ev.get("bookmakers", [])}
+        sharp = books.get(CFG["sharp"])
+        if not sharp:
+            continue
+        live = start <= now
+        for mkt in sharp["markets"]:
+            outs = mkt["outcomes"]
+            if len(outs) < 2:
+                continue
+            true = {(o["name"], o.get("point")): p
+                    for o, p in zip(outs, remove_vig([o["price"] for o in outs]))}
+            for key, book in books.items():
+                if key == CFG["sharp"]:
+                    continue
+                bm = next((m for m in book["markets"] if m["key"] == mkt["key"]), None)
+                if not bm:
+                    continue
+                for o in bm["outcomes"]:
+                    k = (o["name"], o.get("point"))
+                    if k not in true:
+                        continue
+                    price, p = o["price"], true[k]
+                    v = edge(p, price)
+                    if not (CFG["min_value"] <= v <= CFG["max_value"]):
+                        continue
+                    if not (CFG["min_odds"] <= price <= CFG["max_odds"]):
+                        continue
+                    stake = kelly_stake(p, price, CFG["bankroll"], CFG["kelly_fraction"], CFG["max_stake_pct"])
+                    if stake <= 0:
+                        continue
+                    found.append({
+                        "id": f"{ev['id']}|{mkt['key']}|{k[0]}|{k[1]}|{key}",
+                        "sport": ev["sport_title"], "match": f"{ev['home_team']} vs {ev['away_team']}",
+                        "start": start, "live": live, "market": mkt["key"],
+                        "pick": o["name"] + (f" {o['point']:+g}" if o.get("point") is not None else ""),
+                        "book": book["title"], "odds": price,
+                        "pinnacle_odds": next(x["price"] for x in outs if (x["name"], x.get("point")) == k),
+                        "true_p": p, "value": v, "stake": stake,
+                    })
+    return sorted(found, key=lambda x: -x["value"])
+
+
+# ---------------------------------------------------------------- telegram
+def format_alert(b: dict) -> str:
+    e = html.escape
+    when = "🔴 LIVE" if b["live"] else b["start"].strftime("%d.%m %H:%M UTC")
+    return (
+        f"💰 <b>VALUE BET +{b['value']*100:.1f}%</b>\n"
+        f"🏆 {e(b['sport'])}\n"
+        f"⚽ <b>{e(b['match'])}</b>\n"
+        f"🕒 {when}\n\n"
+        f"🎯 Pick: <b>{e(b['pick'])}</b> ({e(b['market'])})\n"
+        f"🏦 {e(b['book'])}: <b>{b['odds']:.2f}</b>\n"
+        f"📌 Pinnacle: {b['pinnacle_odds']:.2f} → fair {1/b['true_p']:.2f} "
+        f"(true prob {b['true_p']*100:.1f}%)\n\n"
+        f"💵 Stake (¼ Kelly): <b>{b['stake']:.2f}</b> of bankroll {CFG['bankroll']:.0f}"
+    )
+
+
+def send_telegram(text: str) -> None:
+    r = requests.post(
+        f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendMessage",
+        json={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": text,
+              "parse_mode": "HTML", "disable_web_page_preview": True},
+        timeout=30,
+    )
+    r.raise_for_status()
+
+
+# ---------------------------------------------------------------- state
+def load_state() -> dict:
+    p = Path(CFG["state_file"])
+    try:
+        data = json.loads(p.read_text())
+    except (OSError, ValueError):
+        return {}
+    cutoff = time.time() - 86400
+    return {k: t for k, t in data.items() if t > cutoff}
+
+
+def save_state(state: dict) -> None:
+    p = Path(CFG["state_file"])
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(state))
+
+
+# ---------------------------------------------------------------- main
+def main() -> int:
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
+    missing = [v for v in ("ODDS_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID") if not os.getenv(v)]
+    if missing:
+        log.error("Missing env vars: %s", ", ".join(missing))
+        return 1
+    state = load_state()
+    sent = 0
+    for sport in list_sports():
+        for b in find_values(fetch_odds(sport)):
+            if b["id"] in state:
+                continue
+            send_telegram(format_alert(b))
+            state[b["id"]] = time.time()
+            sent += 1
+            time.sleep(1)
+    save_state(state)
+    log.info("Done. Alerts sent: %d", sent)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

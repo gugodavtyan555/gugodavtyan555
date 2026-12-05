@@ -1,17 +1,35 @@
-# 🎰 Lucky Spin Club
+# Value Betting Scanner
 
-Информационный гид по онлайн-казино для новичков — простыми словами о бонусах, вейджере, слотах, платежах и ответственной игре.
+Ավտոմատ սկաներ, որը **Pinnacle**-ի գործակիցները համարում է «sharp» չափանիշ, հանում է մարժան (vig), հաշվում իրական հավանականությունները և համեմատում մյուս բուկմեյքերների հետ։ Եթե Value ≥ **+3%**՝ հաշվում է **Quarter-Kelly** խաղադրույքի չափը և ուղարկում Telegram։
 
-**Сайт:** [lucky-spin-ru.netlify.app](https://lucky-spin-ru.netlify.app/)
+## Ինչպես է աշխատում
+1. [The Odds API](https://the-odds-api.com)-ից վերցնում է գործակիցները (`regions=eu,uk,us,au`, `h2h`)։
+2. Pinnacle-ի գործակիցներից հանում է vig-ը (համամասնական նորմալացում) → true probability։
+3. `Value = true_p × odds − 1`։ Ազդանշան, եթե `3% ≤ Value ≤ 25%` (չափազանց մեծ արժեքը սովորաբար հնացած/սխալ գիծ է)։
+4. `Stake = bankroll × min(¼ × Kelly, 5%)`, որտեղ `Kelly = (p·odds − 1)/(odds − 1)`։
+5. Նույն ազդանշանը 24 ժամում կրկնակի չի ուղարկվում (state՝ GitHub Actions cache-ում)։
 
-- 📚 [Все статьи по темам](https://lucky-spin-ru.netlify.app/stati.html)
-- 🧮 [Калькулятор вейджера](https://lucky-spin-ru.netlify.app/kalkulyator.html) — сколько нужно отыграть и выгоден ли бонус
-- 📊 [Калькулятор банкролла](https://lucky-spin-ru.netlify.app/kalkulyator-bankrolla.html) — на сколько спинов хватит бюджета
-- ❓ [Тест «Миф или факт»](https://lucky-spin-ru.netlify.app/viktorina.html)
-- 📖 [Словарь казино](https://lucky-spin-ru.netlify.app/articles/slovar-kazino.html)
+## Կարգավորում
+1. **Fork / push** այս ռեպոն GitHub։
+2. **Odds API key**՝ the-odds-api.com-ում (անվճար պլան՝ 500 credit/ամիս)։
+3. **Telegram bot**՝ գրեք [@BotFather](https://t.me/BotFather)-ին `/newbot` → `TELEGRAM_BOT_TOKEN`։ Գրեք բոտին որևէ հաղորդագրություն, բացեք `https://api.telegram.org/bot<TOKEN>/getUpdates` → `chat.id` = `TELEGRAM_CHAT_ID`։
+4. Repo → **Settings → Secrets and variables → Actions → Secrets**՝ ավելացրեք.
+   `ODDS_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`։
+5. (Ըստ ցանկության) **Variables**՝ `BANKROLL` (կանխ. 1000), `SPORTS` (օր.՝ `soccer_epl,basketball_nba`; կանխ. `all`), `MAX_SPORTS` (կանխ. 8), `REGIONS`, `MARKETS` (օր.՝ `h2h,totals`)։
+6. **Actions** → *Value Bet Scanner* → **Run workflow**՝ ձեռքով փորձարկման համար։ Հետո աշխատում է ամեն 15 րոպեն մեկ։
 
-Также на испанском ([es](https://lucky-spin-ru.netlify.app/es/)), португальском ([pt](https://lucky-spin-ru.netlify.app/pt/)) и английском ([en](https://lucky-spin-ru.netlify.app/en/)).
+> ⚠️ **Credit-ների ծախս.** Յուրաքանչյուր հարցում ≈ `regions × markets` credit յուրաքանչյուր սպորտի համար։ 15 րոպեն մեկ աշխատելիս անվճար պլանը արագ կվերջանա. նեղացրեք `SPORTS`/`REGIONS`-ը կամ օգտվեք վճարովի պլանից։ GitHub-ի cron-ը կարող է ուշանալ մի քանի րոպե։
 
-Telegram-канал: [@luckyspinclub_ru](https://t.me/luckyspinclub_ru)
+## Լոկալ գործարկում
+```bash
+pip install -r requirements.txt pytest
+export ODDS_API_KEY=... TELEGRAM_BOT_TOKEN=... TELEGRAM_CHAT_ID=...
+python scanner.py
+pytest -q
+```
 
-> 18+. Азартные игры — это развлечение, а не способ заработка. Играйте ответственно.
+## Այլ պարամետրեր (env)
+`MIN_VALUE=0.03`, `KELLY_FRACTION=0.25`, `MAX_STAKE_PCT=0.05`, `MIN_ODDS=1.3`, `MAX_ODDS=8`, `MAX_VALUE=0.25`, `STATE_FILE`։
+
+## Զգուշացում
+Value betting-ը շահույթ չի երաշխավորում. բուկմեյքերները կարող են սահմանափակել հաշիվը։ Խաղացեք պատասխանատու, միայն օրինական հարթակներում։

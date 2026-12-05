@@ -1,0 +1,82 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.2,
+ "hookTxt": "Elle a raté l'entretien 😳",
+ "teaser": {
+  "wrong": "Très sensible",
+  "n": 4
+ },
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI pour la suite"
+ },
+ "theme": {
+  "g1": "#3b82f6",
+  "g2": "#1e293b",
+  "dk": "#0b1220",
+  "awn": "#3b82f6",
+  "awd": "#1e3a8a",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💼",
+   "📄",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "😬",
+  "🙈",
+  "💼",
+  "😅"
+ ],
+ "cover": {
+  "pill": "💼 ENTRETIEN D'EMBAUCHE",
+  "a": "Léa a dit :",
+  "b": "TRÈS SENSIBLE ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Je suis quelqu'un de [[très sensible.]]",
+  "1b": "[[J'ai appliqué]] pour le poste.",
+  "1c": "Appliqué ? Comme une crème ? En français, on dit : {{j'ai postulé}} pour le poste.",
+  "2b": "Je suis [[graduée]] de l'université de Lyon.",
+  "2c": "Graduée ? On ne dit pas ça en français. On dit : {{je suis diplômée}} de l'université de Lyon.",
+  "3b": "J'ai cinq ans d'expérience [[dans ce champ.]]",
+  "3c": "Un champ ? Vous êtes agricultrice ? On dit : {{dans ce domaine.}}",
+  "4b": "Je suis quelqu'un de [[très sensible.]]",
+  "4c": "Sensible, c'est quelqu'un qui pleure facilement ! Si vous voulez dire réfléchie, on dit : {{je suis quelqu'un de raisonnable.}}",
+  "5b": "Je peux commencer [[la prochaine semaine.]]",
+  "5c": "Presque ! Pour parler de la semaine qui vient, prochaine se met après. On dit : {{la semaine prochaine.}}"
+ },
+ "dlg": [
+  {
+   "wrong": "J'ai appliqué",
+   "right": "J'ai postulé"
+  },
+  {
+   "wrong": "Je suis graduée",
+   "right": "Je suis diplômée"
+  },
+  {
+   "wrong": "Dans ce champ",
+   "right": "Dans ce domaine"
+  },
+  {
+   "wrong": "Très sensible",
+   "right": "Raisonnable"
+  },
+  {
+   "wrong": "La prochaine semaine",
+   "right": "La semaine prochaine"
+  }
+ ]
+}

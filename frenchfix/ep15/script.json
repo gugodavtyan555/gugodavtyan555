@@ -1,0 +1,120 @@
+{
+ "lead": 0.35,
+ "tail": 3.3,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Je suis quelqu'un de très sensible.",
+   "pause": 0.2
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Sensible ?! Vous pleurez au travail ?!",
+   "pause": 0.3
+  },
+  {
+   "id": "h",
+   "lang": "fr",
+   "text": "Cinq erreurs d'entretien qui peuvent te coûter le poste. Regarde !",
+   "pause": 0.5
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour, asseyez-vous. Pourquoi êtes-vous ici ?",
+   "pause": 0.5
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "J'ai appliqué pour le poste.",
+   "pause": 0.45
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Appliqué ? Comme une crème ? En français, on dit : j'ai postulé pour le poste.",
+   "pause": 1.0
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Parlez-moi de vos études.",
+   "pause": 0.5
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Je suis graduée de l'université de Lyon.",
+   "pause": 0.45
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Graduée ? On ne dit pas ça en français. On dit : je suis diplômée de l'université de Lyon.",
+   "pause": 1.0
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et votre expérience ?",
+   "pause": 0.5
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "J'ai cinq ans d'expérience dans ce champ.",
+   "pause": 0.45
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Un champ ? Vous êtes agricultrice ? On dit : dans ce domaine.",
+   "pause": 1.0
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Quelle est votre plus grande qualité ?",
+   "pause": 0.5
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Je suis quelqu'un de très sensible.",
+   "pause": 0.45
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Sensible, c'est quelqu'un qui pleure facilement ! Si vous voulez dire réfléchie, on dit : je suis quelqu'un de raisonnable.",
+   "pause": 1.0
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Quand pouvez-vous commencer ?",
+   "pause": 0.5
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Je peux commencer la prochaine semaine.",
+   "pause": 0.45
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Presque ! Pour parler de la semaine qui vient, prochaine se met après. On dit : la semaine prochaine.",
+   "pause": 1.0
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Et toi, quelle erreur as-tu déjà faite ? Dis-le en commentaire, et abonne-toi !",
+   "pause": 0
+  }
+ ]
+}

@@ -32,12 +32,44 @@ def word_times(plain, al):
     return out
 
 def bg():
-    im = Image.new("RGB", (W, H), (60, 5, 15)); d = ImageDraw.Draw(im)
-    for r in range(900, 0, -30):  # spotlight
-        k = r / 900; d.ellipse((W/2-r, 700-r, W/2+r, 700+r), fill=(int(150-100*k), int(15-10*k), int(30-15*k)))
-    for i in range(9):  # awning
-        x = i * 135; d.rectangle((x, 150, x+135, 300), fill=(220, 30, 50) if i % 2 == 0 else "white")
-        d.pieslice((x, 230, x+135, 370), 0, 180, fill=(220, 30, 50) if i % 2 == 0 else "white")
+    """American diner at dusk: flag bunting, window with NYC skyline, neon sign, checkered floor."""
+    from PIL import ImageFilter
+    r = random.Random(7); im = Image.new("RGB", (W, H), (150, 212, 200)); d = ImageDraw.Draw(im)
+    d.rectangle((0, 1180, W, 1500), fill=(196, 34, 52)); d.rectangle((0, 1170, W, 1190), fill=(225, 228, 232))  # red wainscot + chrome trim
+    for y in range(330, 1130):  # window: dusk sky
+        k = (y - 330) / 800; d.line((70, y, W - 70, y), fill=(int(40 + 215 * k), int(40 + 90 * k), int(110 - 20 * k)))
+    for i in range(40): x = r.randint(80, W - 80); y = r.randint(340, 600); d.ellipse((x, y, x + 3, y + 3), fill="white")
+    x = 70
+    while x < W - 70:  # skyline
+        bw, bh = min(r.randint(60, 140), W - 70 - x), r.randint(250, 650); top = 1130 - bh
+        d.rectangle((x, top, x + bw, 1130), fill=(35, 30, 60))
+        if r.random() < .2: d.polygon([(x + bw/2 - 6, top - 90), (x + bw/2 + 6, top - 90), (x + bw/2, top - 150)], fill=(35, 30, 60)); d.rectangle((x + bw/2 - 15, top - 90, x + bw/2 + 15, top), fill=(35, 30, 60))
+        for wy in range(top + 20, 1110, 34):
+            for wx in range(x + 12, x + bw - 14, 26):
+                if r.random() < .45: d.rectangle((wx, wy, wx + 12, wy + 16), fill=(255, 214, 110))
+        x += bw + r.randint(0, 12)
+    d.rectangle((90, 1100, 250, 1130), fill=(250, 200, 30)); d.rectangle((120, 1080, 215, 1102), fill=(250, 200, 30))  # yellow cab
+    for wx in (120, 215): d.ellipse((wx - 16, 1115, wx + 16, 1145), fill=(20, 20, 20))
+    d.rectangle((70, 320, W - 70, 1140), outline=(225, 228, 232), width=18); d.line((W/2, 320, W/2, 1140), fill=(225, 228, 232), width=12)
+    sz = 90  # checkered floor
+    for j, y in enumerate(range(1500, H, sz // 2 + 15)):
+        for i in range(-1, W // sz + 2):
+            if (i + j) % 2 == 0: d.rectangle((i * sz, y, i * sz + sz, y + sz // 2 + 15), fill=(25, 25, 30))
+            else: d.rectangle((i * sz, y, i * sz + sz, y + sz // 2 + 15), fill=(240, 240, 235))
+    d.rectangle((0, 1490, W, 1505), fill=(225, 228, 232))
+    # flag bunting
+    d.rectangle((0, 140, W, 175), fill=(30, 45, 110))
+    for i in range(10): d.text((20 + i * 108, 140), "★", font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 30), fill="white")
+    for i in range(6):
+        x0 = i * 180
+        for k, c in enumerate([(196, 34, 52), "white", (196, 34, 52), "white", (196, 34, 52)]):
+            o = k * 16; d.chord((x0 - 10 + o, 60 + o, x0 + 190 - o, 300 - o), 0, 180, fill=c)
+    # neon "OPEN" sign glow
+    g = Image.new("RGB", (W, H), (0, 0, 0)); gd = ImageDraw.Draw(g)
+    gd.rounded_rectangle((W - 350, 345, W - 110, 455), 30, outline=(255, 60, 160), width=10)
+    gd.text((W - 320, 358), "OPEN", font=F(72), fill=(255, 90, 180))
+    im = Image.composite(Image.new("RGB", (W, H), (255, 140, 210)), im, g.filter(ImageFilter.GaussianBlur(14)).convert("L").point(lambda v: min(255, v * 2)))
+    ImageDraw.Draw(im).text((W - 320, 358), "OPEN", font=F(72), fill=(255, 235, 245))
     return im
 BG = bg()
 def envelope(mp3, n):
@@ -135,7 +167,7 @@ def main(lid):
         nf = int(dur * FPS); env = envelope(mp3, nf)
         for k in range(nf):
             t = k / FPS; T0 = t0 + t; a = env[k]; im = BG.copy(); d = ImageDraw.Draw(im)
-            d.text((W/2 - d.textlength("ENGLISH FIX", font=F(30))/2, 100), "ENGLISH FIX", font=F(30), fill="white")
+            d.text((W/2 - d.textlength("ENGLISH FIX", font=F(30))/2, 100), "ENGLISH FIX", font=F(30), fill="white", stroke_width=3, stroke_fill=(30, 45, 110))
             for j in range(n):  # story progress bar
                 d.rounded_rectangle((40+j*(W-80)/n, 50, 40+(j+1)*(W-80)/n-8, 58), 4, fill="white" if j <= si else (120, 70, 80))
             for tk, (wa, _) in zip(toks, wt): tk["on"] = wa <= t

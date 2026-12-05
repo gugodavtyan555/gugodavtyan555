@@ -1,0 +1,72 @@
+{
+ "teaser": {
+  "ep": "ep06",
+  "id": "5b",
+  "react": "Des drogues ?! Madame, ici, c'est une pharmacie !"
+ },
+ "intro": "Trente-cinq erreurs, sept situations de la vie quotidienne. Essaie de trouver la bonne réponse avant moi. C'est parti !",
+ "quiz": "À ton avis ? Quelle est la bonne phrase ?",
+ "outro": "Et toi, quelle erreur as-tu déjà faite ? Dis-le en commentaire, et abonne-toi !",
+ "outro_l": "Merci Pierre ! À bientôt !",
+ "chip0": "🇫🇷 35 ERREURS DU QUOTIDIEN",
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "theme": {
+  "g1": "#e63946",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "scenes": [
+  {
+   "ep": "ep05",
+   "title": "🥖 BOULANGERIE",
+   "intro": "Scène un : à la boulangerie."
+  },
+  {
+   "ep": "ep06",
+   "title": "💊 PHARMACIE",
+   "intro": "Scène deux : à la pharmacie."
+  },
+  {
+   "ep": "ep10",
+   "title": "💇 COIFFEUR",
+   "intro": "Scène trois : chez le coiffeur."
+  },
+  {
+   "ep": "ep12",
+   "title": "🛎️ HÔTEL",
+   "intro": "Scène quatre : à l'hôtel."
+  },
+  {
+   "ep": "ep14",
+   "title": "🌹 RENDEZ-VOUS",
+   "intro": "Scène cinq : le premier rendez-vous."
+  },
+  {
+   "ep": "ep15",
+   "title": "💼 ENTRETIEN",
+   "intro": "Scène six : l'entretien d'embauche."
+  },
+  {
+   "ep": "ep08",
+   "title": "🎄 MARCHÉ DE NOËL",
+   "intro": "Et pour finir, scène sept : au marché de Noël."
+  }
+ ]
+}

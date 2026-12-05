@@ -1,0 +1,918 @@
+{
+ "lead": 0.35,
+ "tail": 3.0,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Je cherche des drogues pour la toux.",
+   "pause": 0.2
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Des drogues ?! Madame, ici, c'est une pharmacie !",
+   "pause": 0.3
+  },
+  {
+   "id": "h",
+   "lang": "fr",
+   "text": "Trente-cinq erreurs, sept situations de la vie quotidienne. Essaie de trouver la bonne réponse avant moi. C'est parti !",
+   "pause": 0.5
+  },
+  {
+   "id": "s1",
+   "lang": "fr",
+   "text": "Scène un : à la boulangerie.",
+   "pause": 0.4
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour madame ! Comment allez-vous aujourd'hui ?",
+   "pause": 0.3
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Je suis bonne, merci !",
+   "pause": 0.35
+  },
+  {
+   "id": "1q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Euh... merci, madame. Mais en français, on dit : je vais bien.",
+   "pause": 1.0
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Très bien ! C'est pour l'anniversaire de qui, ce gâteau ?",
+   "pause": 0.3
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "C'est pour moi ! Je suis vingt-cinq ans !",
+   "pause": 0.35
+  },
+  {
+   "id": "2q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Vous êtes... vingt-cinq ans ? Non, madame. En français, on a un âge. On dit : j'ai vingt-cinq ans.",
+   "pause": 1.0
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Vous avez l'air épuisée, madame.",
+   "pause": 0.3
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, je suis très fatigante aujourd'hui !",
+   "pause": 0.35
+  },
+  {
+   "id": "3q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Fatigante ? Pour les autres, peut-être ! Pour vous, on dit : je suis fatiguée.",
+   "pause": 1.0
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Il y a la queue, excusez-moi. Vous patientez ?",
+   "pause": 0.3
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Pas de problème, je suis ennuyeuse.",
+   "pause": 0.35
+  },
+  {
+   "id": "4q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Ennuyeuse ? Jamais, madame ! Pour dire que vous vous ennuyez, on dit : je m'ennuie.",
+   "pause": 1.0
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Voilà, huit euros cinquante.",
+   "pause": 0.3
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Pardon, je suis confuse.",
+   "pause": 0.35
+  },
+  {
+   "id": "5q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Confuse ? Vous n'avez pas à avoir honte ! Pour dire que vous ne comprenez pas, on dit : je ne comprends pas.",
+   "pause": 1.0
+  },
+  {
+   "id": "s2",
+   "lang": "fr",
+   "text": "Scène deux : à la pharmacie.",
+   "pause": 0.4
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Bonjour madame, je peux vous aider ?",
+   "pause": 0.3
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Oui, j'ai une recette du docteur.",
+   "pause": 0.35
+  },
+  {
+   "id": "6q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Une recette ? Du gâteau au chocolat ? Non, madame. On dit : une ordonnance.",
+   "pause": 1.0
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Très bien. Qu'est-ce qui ne va pas ?",
+   "pause": 0.3
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "J'ai mal à ma tête.",
+   "pause": 0.35
+  },
+  {
+   "id": "7q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Vous avez mal à la tête de quelqu'un d'autre ? En français, on dit : j'ai mal à la tête.",
+   "pause": 1.0
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Je vois. Et vous toussez aussi ?",
+   "pause": 0.3
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "Oui, et j'ai un froid depuis hier.",
+   "pause": 0.35
+  },
+  {
+   "id": "8q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Un froid ? Non, madame. On dit : j'ai un rhume.",
+   "pause": 1.0
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "D'accord. Vous avez des allergies ?",
+   "pause": 0.3
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "Oui, je suis allergique de la poussière.",
+   "pause": 0.35
+  },
+  {
+   "id": "9q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "Allergique de la poussière ? Non, on est allergique à quelque chose. On dit : je suis allergique à la poussière.",
+   "pause": 1.0
+  },
+  {
+   "id": "10a",
+   "lang": "fr",
+   "text": "Alors, que cherchez-vous aujourd'hui ?",
+   "pause": 0.3
+  },
+  {
+   "id": "10b",
+   "lang": "frf",
+   "text": "Je cherche des drogues pour la toux.",
+   "pause": 0.35
+  },
+  {
+   "id": "10q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "10c",
+   "lang": "fr",
+   "text": "Des drogues ?! Madame, ici, c'est une pharmacie ! On dit : des médicaments.",
+   "pause": 1.0
+  },
+  {
+   "id": "s3",
+   "lang": "fr",
+   "text": "Scène trois : chez le coiffeur.",
+   "pause": 0.4
+  },
+  {
+   "id": "11a",
+   "lang": "fr",
+   "text": "Bonjour madame ! Qu'est-ce que je peux faire pour vous ?",
+   "pause": 0.3
+  },
+  {
+   "id": "11b",
+   "lang": "frf",
+   "text": "Je veux couper mes cheveux.",
+   "pause": 0.35
+  },
+  {
+   "id": "11q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "11c",
+   "lang": "fr",
+   "text": "Vous voulez les couper vous-même ? Alors pourquoi venir ici ? On dit : je voudrais me faire couper les cheveux.",
+   "pause": 1.0
+  },
+  {
+   "id": "12a",
+   "lang": "fr",
+   "text": "Très bien. On commence par le shampoing ?",
+   "pause": 0.3
+  },
+  {
+   "id": "12b",
+   "lang": "frf",
+   "text": "Oui, pouvez-vous laver ma tête ?",
+   "pause": 0.35
+  },
+  {
+   "id": "12q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "12c",
+   "lang": "fr",
+   "text": "Toute la tête ? Avec les oreilles ? On dit : pouvez-vous me laver les cheveux ?",
+   "pause": 1.0
+  },
+  {
+   "id": "13a",
+   "lang": "fr",
+   "text": "Alors, quel est le problème ?",
+   "pause": 0.3
+  },
+  {
+   "id": "13b",
+   "lang": "frf",
+   "text": "Mon cheveu est très long.",
+   "pause": 0.35
+  },
+  {
+   "id": "13q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "13c",
+   "lang": "fr",
+   "text": "Votre cheveu ? Vous n'en avez qu'un ? On dit : mes cheveux sont très longs.",
+   "pause": 1.0
+  },
+  {
+   "id": "14a",
+   "lang": "fr",
+   "text": "Je coupe combien ?",
+   "pause": 0.3
+  },
+  {
+   "id": "14b",
+   "lang": "frf",
+   "text": "Juste les points, s'il vous plaît.",
+   "pause": 0.35
+  },
+  {
+   "id": "14q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "14c",
+   "lang": "fr",
+   "text": "Les points ? Ce n'est pas une dictée ! On dit : juste les pointes.",
+   "pause": 1.0
+  },
+  {
+   "id": "15a",
+   "lang": "fr",
+   "text": "Et voilà ! Vous êtes magnifique.",
+   "pause": 0.3
+  },
+  {
+   "id": "15b",
+   "lang": "frf",
+   "text": "Merci ! Combien c'est cher ?",
+   "pause": 0.35
+  },
+  {
+   "id": "15q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "15c",
+   "lang": "fr",
+   "text": "Très cher, si vous parlez comme ça ! On dit : ça fait combien ?",
+   "pause": 1.0
+  },
+  {
+   "id": "s4",
+   "lang": "fr",
+   "text": "Scène quatre : à l'hôtel.",
+   "pause": 0.4
+  },
+  {
+   "id": "16a",
+   "lang": "fr",
+   "text": "Bonsoir madame, bienvenue à l'hôtel ! Vous avez une réservation ?",
+   "pause": 0.3
+  },
+  {
+   "id": "16b",
+   "lang": "frf",
+   "text": "Oui, j'ai réservé sur mon nom.",
+   "pause": 0.35
+  },
+  {
+   "id": "16q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "16c",
+   "lang": "fr",
+   "text": "Sur votre nom ? Vous dormez sur votre nom ? On dit : à mon nom, ou au nom de Léa.",
+   "pause": 1.0
+  },
+  {
+   "id": "17a",
+   "lang": "fr",
+   "text": "Très bien. Quel type de lit voulez-vous ?",
+   "pause": 0.3
+  },
+  {
+   "id": "17b",
+   "lang": "frf",
+   "text": "Un lit de mariage, s'il vous plaît.",
+   "pause": 0.35
+  },
+  {
+   "id": "17q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "17c",
+   "lang": "fr",
+   "text": "Un lit de mariage ? Je ne savais pas que vous vous mariez ! On dit : un lit double.",
+   "pause": 1.0
+  },
+  {
+   "id": "18a",
+   "lang": "fr",
+   "text": "Et pour la chambre, une préférence ?",
+   "pause": 0.3
+  },
+  {
+   "id": "18b",
+   "lang": "frf",
+   "text": "Oui, avec une vue de la mer.",
+   "pause": 0.35
+  },
+  {
+   "id": "18q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "18c",
+   "lang": "fr",
+   "text": "Presque ! Pour une vue, on dit sur : une chambre avec vue sur la mer.",
+   "pause": 1.0
+  },
+  {
+   "id": "19a",
+   "lang": "fr",
+   "text": "Vous mangez à l'hôtel demain matin ?",
+   "pause": 0.3
+  },
+  {
+   "id": "19b",
+   "lang": "frf",
+   "text": "Oui, je veux le déjeuner à huit heures.",
+   "pause": 0.35
+  },
+  {
+   "id": "19q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "19c",
+   "lang": "fr",
+   "text": "Le déjeuner, en France, c'est à midi ! Le matin, on dit : le petit-déjeuner.",
+   "pause": 1.0
+  },
+  {
+   "id": "20a",
+   "lang": "fr",
+   "text": "Autre chose, madame ?",
+   "pause": 0.3
+  },
+  {
+   "id": "20b",
+   "lang": "frf",
+   "text": "Oui, où est la toilette ?",
+   "pause": 0.35
+  },
+  {
+   "id": "20q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "20c",
+   "lang": "fr",
+   "text": "La toilette ? Vous voulez vous laver ? Pour le WC, on dit : les toilettes, au pluriel !",
+   "pause": 1.0
+  },
+  {
+   "id": "s5",
+   "lang": "fr",
+   "text": "Scène cinq : le premier rendez-vous.",
+   "pause": 0.4
+  },
+  {
+   "id": "21a",
+   "lang": "fr",
+   "text": "Bonsoir Léa ! Merci d'être venue.",
+   "pause": 0.3
+  },
+  {
+   "id": "21b",
+   "lang": "frf",
+   "text": "Merci pour la date !",
+   "pause": 0.35
+  },
+  {
+   "id": "21q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "21c",
+   "lang": "fr",
+   "text": "La date ? Comme le fruit ? En français, une date, c'est un jour du calendrier, ou un fruit ! On dit : un rendez-vous.",
+   "pause": 1.0
+  },
+  {
+   "id": "22a",
+   "lang": "fr",
+   "text": "Alors, comment tu me trouves ?",
+   "pause": 0.3
+  },
+  {
+   "id": "22b",
+   "lang": "frf",
+   "text": "Tu es une belle homme.",
+   "pause": 0.35
+  },
+  {
+   "id": "22q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "22c",
+   "lang": "fr",
+   "text": "Une belle homme ? Homme est masculin, et devant une voyelle, beau devient bel. On dit : un bel homme.",
+   "pause": 1.0
+  },
+  {
+   "id": "23a",
+   "lang": "fr",
+   "text": "Tu as aimé le dîner ?",
+   "pause": 0.3
+  },
+  {
+   "id": "23b",
+   "lang": "frf",
+   "text": "Oui, j'ai passé un bon temps !",
+   "pause": 0.35
+  },
+  {
+   "id": "23q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "23c",
+   "lang": "fr",
+   "text": "Un bon temps ? Comme la météo ? On dit : j'ai passé un bon moment.",
+   "pause": 1.0
+  },
+  {
+   "id": "24a",
+   "lang": "fr",
+   "text": "Et… tu ressens quelque chose pour moi ?",
+   "pause": 0.3
+  },
+  {
+   "id": "24b",
+   "lang": "frf",
+   "text": "Oui, je suis amoureuse avec toi.",
+   "pause": 0.35
+  },
+  {
+   "id": "24q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "24c",
+   "lang": "fr",
+   "text": "Avec moi ? On n'est pas amoureux avec quelqu'un. On dit : amoureuse de toi.",
+   "pause": 1.0
+  },
+  {
+   "id": "25a",
+   "lang": "fr",
+   "text": "Alors, dis-moi la vérité. Tu m'aimes ?",
+   "pause": 0.3
+  },
+  {
+   "id": "25b",
+   "lang": "frf",
+   "text": "Je t'aime bien !",
+   "pause": 0.35
+  },
+  {
+   "id": "25q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "25c",
+   "lang": "fr",
+   "text": "Bien ?! Je t'aime bien, c'est pour un ami ! Pour l'amour, on dit simplement : je t'aime.",
+   "pause": 1.0
+  },
+  {
+   "id": "s6",
+   "lang": "fr",
+   "text": "Scène six : l'entretien d'embauche.",
+   "pause": 0.4
+  },
+  {
+   "id": "26a",
+   "lang": "fr",
+   "text": "Bonjour, asseyez-vous. Pourquoi êtes-vous ici ?",
+   "pause": 0.3
+  },
+  {
+   "id": "26b",
+   "lang": "frf",
+   "text": "J'ai appliqué pour le poste.",
+   "pause": 0.35
+  },
+  {
+   "id": "26q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "26c",
+   "lang": "fr",
+   "text": "Appliqué ? Comme une crème ? En français, on dit : j'ai postulé pour le poste.",
+   "pause": 1.0
+  },
+  {
+   "id": "27a",
+   "lang": "fr",
+   "text": "Parlez-moi de vos études.",
+   "pause": 0.3
+  },
+  {
+   "id": "27b",
+   "lang": "frf",
+   "text": "Je suis graduée de l'université de Lyon.",
+   "pause": 0.35
+  },
+  {
+   "id": "27q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "27c",
+   "lang": "fr",
+   "text": "Graduée ? On ne dit pas ça en français. On dit : je suis diplômée de l'université de Lyon.",
+   "pause": 1.0
+  },
+  {
+   "id": "28a",
+   "lang": "fr",
+   "text": "Et votre expérience ?",
+   "pause": 0.3
+  },
+  {
+   "id": "28b",
+   "lang": "frf",
+   "text": "J'ai cinq ans d'expérience dans ce champ.",
+   "pause": 0.35
+  },
+  {
+   "id": "28q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "28c",
+   "lang": "fr",
+   "text": "Un champ ? Vous êtes agricultrice ? On dit : dans ce domaine.",
+   "pause": 1.0
+  },
+  {
+   "id": "29a",
+   "lang": "fr",
+   "text": "Quelle est votre plus grande qualité ?",
+   "pause": 0.3
+  },
+  {
+   "id": "29b",
+   "lang": "frf",
+   "text": "Je suis quelqu'un de très sensible.",
+   "pause": 0.35
+  },
+  {
+   "id": "29q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "29c",
+   "lang": "fr",
+   "text": "Sensible, c'est quelqu'un qui pleure facilement ! Si vous voulez dire réfléchie, on dit : je suis quelqu'un de raisonnable.",
+   "pause": 1.0
+  },
+  {
+   "id": "30a",
+   "lang": "fr",
+   "text": "Quand pouvez-vous commencer ?",
+   "pause": 0.3
+  },
+  {
+   "id": "30b",
+   "lang": "frf",
+   "text": "Je peux commencer la prochaine semaine.",
+   "pause": 0.35
+  },
+  {
+   "id": "30q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "30c",
+   "lang": "fr",
+   "text": "Presque ! Pour parler de la semaine qui vient, prochaine se met après. On dit : la semaine prochaine.",
+   "pause": 1.0
+  },
+  {
+   "id": "s7",
+   "lang": "fr",
+   "text": "Et pour finir, scène sept : au marché de Noël.",
+   "pause": 0.4
+  },
+  {
+   "id": "31a",
+   "lang": "fr",
+   "text": "Bienvenue au marché de Noël ! Il fait froid, non ?",
+   "pause": 0.3
+  },
+  {
+   "id": "31b",
+   "lang": "frf",
+   "text": "Oui, je suis froide !",
+   "pause": 0.35
+  },
+  {
+   "id": "31q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "31c",
+   "lang": "fr",
+   "text": "Froide ? Tu n'as pas de cœur ? On dit : j'ai froid.",
+   "pause": 1.0
+  },
+  {
+   "id": "32a",
+   "lang": "fr",
+   "text": "Tu as acheté des cadeaux ?",
+   "pause": 0.3
+  },
+  {
+   "id": "32b",
+   "lang": "frf",
+   "text": "Oui, j'ai un présent pour ma mère.",
+   "pause": 0.35
+  },
+  {
+   "id": "32q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "32c",
+   "lang": "fr",
+   "text": "Un présent ? C'est le temps du verbe ! On dit : un cadeau.",
+   "pause": 1.0
+  },
+  {
+   "id": "33a",
+   "lang": "fr",
+   "text": "Et pour le dîner de Noël ?",
+   "pause": 0.3
+  },
+  {
+   "id": "33b",
+   "lang": "frf",
+   "text": "Je mange la Turquie !",
+   "pause": 0.35
+  },
+  {
+   "id": "33q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "33c",
+   "lang": "fr",
+   "text": "La Turquie ? C'est un pays ! L'animal, c'est la dinde.",
+   "pause": 1.0
+  },
+  {
+   "id": "34a",
+   "lang": "fr",
+   "text": "Tu pars avant le vingt-cinq. Alors, au revoir !",
+   "pause": 0.3
+  },
+  {
+   "id": "34b",
+   "lang": "frf",
+   "text": "Bonne année !",
+   "pause": 0.35
+  },
+  {
+   "id": "34q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "34c",
+   "lang": "fr",
+   "text": "Le vingt-quatre ? Trop tôt ! On dit : joyeux Noël.",
+   "pause": 1.0
+  },
+  {
+   "id": "35a",
+   "lang": "fr",
+   "text": "Dernière question. As-tu écrit au Père Noël ?",
+   "pause": 0.3
+  },
+  {
+   "id": "35b",
+   "lang": "frf",
+   "text": "Oui, j'ai écrit au Papa Noël !",
+   "pause": 0.35
+  },
+  {
+   "id": "35q",
+   "lang": "fr",
+   "text": "À ton avis ? Quelle est la bonne phrase ?",
+   "pause": 3.3
+  },
+  {
+   "id": "35c",
+   "lang": "fr",
+   "text": "Papa Noël ? Non ! On dit : le Père Noël.",
+   "pause": 1.0
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Et toi, quelle erreur as-tu déjà faite ? Dis-le en commentaire, et abonne-toi !",
+   "pause": 0.3
+  },
+  {
+   "id": "outl",
+   "lang": "frf",
+   "text": "Merci Pierre ! À bientôt !",
+   "pause": 0
+  }
+ ]
+}

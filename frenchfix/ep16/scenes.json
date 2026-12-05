@@ -1,0 +1,329 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#e63946",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "chip0": "🇫🇷 35 ERREURS DU QUOTIDIEN",
+ "scenes": [
+  [
+   1,
+   "🥖 BOULANGERIE"
+  ],
+  [
+   2,
+   "💊 PHARMACIE"
+  ],
+  [
+   3,
+   "💇 COIFFEUR"
+  ],
+  [
+   4,
+   "🛎️ HÔTEL"
+  ],
+  [
+   5,
+   "🌹 RENDEZ-VOUS"
+  ],
+  [
+   6,
+   "💼 ENTRETIEN"
+  ],
+  [
+   7,
+   "🎄 MARCHÉ DE NOËL"
+  ]
+ ],
+ "teaser": {
+  "wrong": "Je cherche des drogues",
+  "n": null
+ },
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "🥖 BOULANGERIE",
+  "🥖 BOULANGERIE",
+  "🥖 BOULANGERIE",
+  "🥖 BOULANGERIE",
+  "🥖 BOULANGERIE",
+  "💊 PHARMACIE",
+  "💊 PHARMACIE",
+  "💊 PHARMACIE",
+  "💊 PHARMACIE",
+  "💊 PHARMACIE",
+  "💇 COIFFEUR",
+  "💇 COIFFEUR",
+  "💇 COIFFEUR",
+  "💇 COIFFEUR",
+  "💇 COIFFEUR",
+  "🛎️ HÔTEL",
+  "🛎️ HÔTEL",
+  "🛎️ HÔTEL",
+  "🛎️ HÔTEL",
+  "🛎️ HÔTEL",
+  "🌹 RENDEZ-VOUS",
+  "🌹 RENDEZ-VOUS",
+  "🌹 RENDEZ-VOUS",
+  "🌹 RENDEZ-VOUS",
+  "🌹 RENDEZ-VOUS",
+  "💼 ENTRETIEN",
+  "💼 ENTRETIEN",
+  "💼 ENTRETIEN",
+  "💼 ENTRETIEN",
+  "💼 ENTRETIEN",
+  "🎄 MARCHÉ DE NOËL",
+  "🎄 MARCHÉ DE NOËL",
+  "🎄 MARCHÉ DE NOËL",
+  "🎄 MARCHÉ DE NOËL",
+  "🎄 MARCHÉ DE NOËL"
+ ],
+ "disp": {
+  "tz": "Je cherche [[des drogues]] pour la toux.",
+  "1b": "Je [[suis bonne,]] merci !",
+  "1c": "Euh... merci, madame. Mais en français, on dit : {{je vais bien.}}",
+  "2b": "C'est pour moi ! [[Je suis vingt-cinq ans !]]",
+  "2c": "Vous êtes... vingt-cinq ans ? Non, madame. En français, on a un âge. On dit : {{j'ai vingt-cinq ans.}}",
+  "3b": "Oui, [[je suis très fatigante]] aujourd'hui !",
+  "3c": "Fatigante ? Pour les autres, peut-être ! Pour vous, on dit : {{je suis fatiguée.}}",
+  "4b": "Pas de problème, [[je suis ennuyeuse.]]",
+  "4c": "Ennuyeuse ? Jamais, madame ! Pour dire que vous vous ennuyez, on dit : {{je m'ennuie.}}",
+  "5b": "Pardon, [[je suis confuse.]]",
+  "5c": "Confuse ? Vous n'avez pas à avoir honte ! Pour dire que vous ne comprenez pas, on dit : {{je ne comprends pas.}}",
+  "6b": "Oui, [[j'ai une recette]] du docteur.",
+  "6c": "Une recette ? Du gâteau au chocolat ? Non, madame. On dit : {{une ordonnance.}}",
+  "7b": "[[J'ai mal à ma tête.]]",
+  "7c": "Vous avez mal à la tête de quelqu'un d'autre ? En français, on dit : {{j'ai mal à la tête.}}",
+  "8b": "Oui, et [[j'ai un froid]] depuis hier.",
+  "8c": "Un froid ? Non, madame. On dit : {{j'ai un rhume.}}",
+  "9b": "Oui, [[je suis allergique de la poussière.]]",
+  "9c": "Allergique de la poussière ? Non, on est allergique à quelque chose. On dit : {{je suis allergique à la poussière.}}",
+  "10b": "Je cherche [[des drogues]] pour la toux.",
+  "10c": "Des drogues ?! Madame, ici, c'est une pharmacie ! On dit : {{des médicaments.}}",
+  "11b": "[[Je veux couper mes cheveux.]]",
+  "11c": "Vous voulez les couper vous-même ? Alors pourquoi venir ici ? On dit : {{je voudrais me faire couper les cheveux.}}",
+  "12b": "Oui, [[pouvez-vous laver ma tête ?]]",
+  "12c": "Toute la tête ? Avec les oreilles ? On dit : {{pouvez-vous me laver les cheveux ?}}",
+  "13b": "[[Mon cheveu est]] très long.",
+  "13c": "Votre cheveu ? Vous n'en avez qu'un ? On dit : {{mes cheveux sont très longs.}}",
+  "14b": "Juste [[les points,]] s'il vous plaît.",
+  "14c": "Les points ? Ce n'est pas une dictée ! On dit : {{juste les pointes.}}",
+  "15b": "Merci ! [[Combien c'est cher ?]]",
+  "15c": "Très cher, si vous parlez comme ça ! On dit : {{ça fait combien ?}}",
+  "16b": "Oui, j'ai réservé [[sur mon nom.]]",
+  "16c": "Sur votre nom ? Vous dormez sur votre nom ? On dit : {{à mon nom,}} ou au nom de Léa.",
+  "17b": "[[Un lit de mariage,]] s'il vous plaît.",
+  "17c": "Un lit de mariage ? Je ne savais pas que vous vous mariez ! On dit : {{un lit double.}}",
+  "18b": "Oui, avec [[une vue de la mer.]]",
+  "18c": "Presque ! Pour une vue, on dit sur : {{une chambre avec vue sur la mer.}}",
+  "19b": "Oui, je veux [[le déjeuner à huit heures.]]",
+  "19c": "Le déjeuner, en France, c'est à midi ! Le matin, on dit : {{le petit-déjeuner.}}",
+  "20b": "Oui, où est [[la toilette ?]]",
+  "20c": "La toilette ? Vous voulez vous laver ? Pour le WC, on dit : {{les toilettes,}} au pluriel !",
+  "21b": "Merci pour [[la date !]]",
+  "21c": "La date ? Comme le fruit ? En français, une date, c'est un jour du calendrier, ou un fruit ! On dit : {{un rendez-vous.}}",
+  "22b": "[[Tu es une belle homme.]]",
+  "22c": "Une belle homme ? Homme est masculin, et devant une voyelle, beau devient bel. On dit : {{un bel homme.}}",
+  "23b": "Oui, [[j'ai passé un bon temps !]]",
+  "23c": "Un bon temps ? Comme la météo ? On dit : {{j'ai passé un bon moment.}}",
+  "24b": "Oui, [[je suis amoureuse avec toi.]]",
+  "24c": "Avec moi ? On n'est pas amoureux avec quelqu'un. On dit : {{amoureuse de toi.}}",
+  "25b": "[[Je t'aime bien !]]",
+  "25c": "Bien ?! Je t'aime bien, c'est pour un ami ! Pour l'amour, on dit simplement : {{je t'aime.}}",
+  "26b": "[[J'ai appliqué]] pour le poste.",
+  "26c": "Appliqué ? Comme une crème ? En français, on dit : {{j'ai postulé}} pour le poste.",
+  "27b": "Je suis [[graduée]] de l'université de Lyon.",
+  "27c": "Graduée ? On ne dit pas ça en français. On dit : {{je suis diplômée}} de l'université de Lyon.",
+  "28b": "J'ai cinq ans d'expérience [[dans ce champ.]]",
+  "28c": "Un champ ? Vous êtes agricultrice ? On dit : {{dans ce domaine.}}",
+  "29b": "Je suis quelqu'un de [[très sensible.]]",
+  "29c": "Sensible, c'est quelqu'un qui pleure facilement ! Si vous voulez dire réfléchie, on dit : {{je suis quelqu'un de raisonnable.}}",
+  "30b": "Je peux commencer [[la prochaine semaine.]]",
+  "30c": "Presque ! Pour parler de la semaine qui vient, prochaine se met après. On dit : {{la semaine prochaine.}}",
+  "31b": "Oui, [[je suis froide !]]",
+  "31c": "Froide ? Tu n'as pas de cœur ? On dit : {{j'ai froid.}}",
+  "32b": "Oui, [[j'ai un présent]] pour ma mère.",
+  "32c": "Un présent ? C'est le temps du verbe ! On dit : {{un cadeau.}}",
+  "33b": "Je mange [[la Turquie !]]",
+  "33c": "La Turquie ? C'est un pays ! L'animal, c'est {{la dinde.}}",
+  "34b": "[[Bonne année !]]",
+  "34c": "Le vingt-quatre ? Trop tôt ! On dit : {{joyeux Noël.}}",
+  "35b": "Oui, j'ai écrit au [[Papa Noël !]]",
+  "35c": "Papa Noël ? Non ! On dit : {{le Père Noël.}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Je suis bonne",
+   "right": "Je vais bien"
+  },
+  {
+   "wrong": "Je suis 25 ans",
+   "right": "J'ai 25 ans"
+  },
+  {
+   "wrong": "Je suis fatigante",
+   "right": "Je suis fatiguée"
+  },
+  {
+   "wrong": "Je suis ennuyeuse",
+   "right": "Je m'ennuie"
+  },
+  {
+   "wrong": "Je suis confuse",
+   "right": "Je ne comprends pas"
+  },
+  {
+   "wrong": "J'ai une recette",
+   "right": "Une ordonnance"
+  },
+  {
+   "wrong": "J'ai mal à ma tête",
+   "right": "J'ai mal à la tête"
+  },
+  {
+   "wrong": "J'ai un froid",
+   "right": "J'ai un rhume"
+  },
+  {
+   "wrong": "Allergique de la poussière",
+   "right": "Allergique à la poussière"
+  },
+  {
+   "wrong": "Je cherche des drogues",
+   "right": "Des médicaments"
+  },
+  {
+   "wrong": "Je veux couper mes cheveux",
+   "right": "Me faire couper les cheveux"
+  },
+  {
+   "wrong": "Laver ma tête",
+   "right": "Me laver les cheveux"
+  },
+  {
+   "wrong": "Mon cheveu est long",
+   "right": "Mes cheveux sont longs"
+  },
+  {
+   "wrong": "Les points",
+   "right": "Les pointes"
+  },
+  {
+   "wrong": "Combien c'est cher ?",
+   "right": "Ça fait combien ?"
+  },
+  {
+   "wrong": "Sur mon nom",
+   "right": "À mon nom"
+  },
+  {
+   "wrong": "Un lit de mariage",
+   "right": "Un lit double"
+  },
+  {
+   "wrong": "Une vue de la mer",
+   "right": "Vue sur la mer"
+  },
+  {
+   "wrong": "Le déjeuner à 8 h",
+   "right": "Le petit-déjeuner"
+  },
+  {
+   "wrong": "La toilette",
+   "right": "Les toilettes"
+  },
+  {
+   "wrong": "Merci pour la date",
+   "right": "Un rendez-vous"
+  },
+  {
+   "wrong": "Une belle homme",
+   "right": "Un bel homme"
+  },
+  {
+   "wrong": "Un bon temps",
+   "right": "Un bon moment"
+  },
+  {
+   "wrong": "Amoureuse avec toi",
+   "right": "Amoureuse de toi"
+  },
+  {
+   "wrong": "Je t'aime bien",
+   "right": "Je t'aime"
+  },
+  {
+   "wrong": "J'ai appliqué",
+   "right": "J'ai postulé"
+  },
+  {
+   "wrong": "Je suis graduée",
+   "right": "Je suis diplômée"
+  },
+  {
+   "wrong": "Dans ce champ",
+   "right": "Dans ce domaine"
+  },
+  {
+   "wrong": "Très sensible",
+   "right": "Raisonnable"
+  },
+  {
+   "wrong": "La prochaine semaine",
+   "right": "La semaine prochaine"
+  },
+  {
+   "wrong": "Je suis froide",
+   "right": "J'ai froid"
+  },
+  {
+   "wrong": "Un présent",
+   "right": "Un cadeau"
+  },
+  {
+   "wrong": "La Turquie",
+   "right": "La dinde"
+  },
+  {
+   "wrong": "Bonne année !",
+   "right": "Joyeux Noël !"
+  },
+  {
+   "wrong": "Papa Noël",
+   "right": "Père Noël"
+  }
+ ]
+}

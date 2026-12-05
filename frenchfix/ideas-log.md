@@ -25,3 +25,4 @@ Format: date · status · title · hook · formula/theme
 2026-12-05 · PRODUCED (ep13, LONG 8:26) · «C'est ou il est ?» · il est mon ami→c'est, c'est gentil→il est gentil, il est un médecin→il est médecin, il est un Français→il est français, c'est 8h→il est 8h, il est Marc→c'est Marc, il est moi→c'est moi, il est difficile (idée)→c'est, il est vrai→c'est vrai
 2026-12-05 · PRODUCED (ep14, DIALOGUE, new instant hook) · «Premier rendez-vous» · la date→un rendez-vous, une belle homme→un bel homme, un bon temps→un bon moment, amoureuse avec→amoureuse de, je t'aime bien→je t'aime
 2026-12-05 · PRODUCED (ep15, DIALOGUE, instant hook) · «Entretien d'embauche» · appliqué→postulé, graduée→diplômée, champ→domaine, sensible→raisonnable, la prochaine semaine→la semaine prochaine
+2026-12-05 · PRODUCED (ep16, LONG 11:11 COMPILATION) · «35 erreurs du quotidien» · scenes from ep05, ep06, ep10, ep12, ep14, ep15, ep08 with quiz countdowns

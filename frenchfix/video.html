@@ -207,6 +207,7 @@ if(SC.mode==='dialogue'){
  const hk=document.createElement('div');hk.id='hk';hk.style.cssText='position:absolute;left:30px;width:1020px;top:1590px;text-align:center;z-index:10;font-family:Anton,"Noto Color Emoji";font-size:96px;line-height:1.08;text-transform:uppercase;display:none';hk.innerHTML=SC.hookTxt?`<span style="display:inline-block;background:#ffd43b;color:#0b1024;padding:10px 34px 16px;transform:rotate(-2deg);box-shadow:0 12px 0 #e63946,0 26px 50px rgba(0,0,0,.5)">${SC.hookTxt}</span>`:'';$('#dlg').appendChild(hk);
  let fitDone=false;
  const bursts=[],reacts=[],trans=[];for(let k=1;k<=K;k++){bursts.push(gt[k]);reacts.push(S[k+'c'].start);trans.push([S[k+'a'].start,(LAND&&SC.chips&&SC.chips[k-1])?SC.chips[k-1]:'N°'+k])}
+ if(SC.scenes){trans.length=0;SC.scenes.forEach(([si,ti])=>{if(S['s'+si])trans.push([S['s'+si].start,ti])})}
  if(S.rc){trans.push([S.rc.start,'🔁 RÉCAP']);for(let k=1;k<=K;k++)if(S['q'+k+'r'])bursts.push(S['q'+k+'r'].start)}
  bursts.sort((a,b)=>a-b);
  const REM=SC.react||['😂','😳','🤯','🔥','😎','🙈'];
@@ -245,11 +246,12 @@ if(SC.mode==='dialogue'){
   const inRc=!!S.rc&&t>=S.rc.start-.05&&!outP;let q=0;if(inRc)for(let i=1;i<=K;i++)if(S['q'+i]&&t>=S['q'+i].start-.05)q=i;
   const inTz=!!S.tz&&t<S.h.start-.05&&t>=S.tz.start-.1;
   const showR=(inTz&&LAND)||(!inRc&&k>0&&!outP&&t>=S[k+'b'].start-.1),showG=outP||(inRc&&q>0&&t>=S['q'+q+'r'].start-.1)||(!inRc&&k>0&&t>=gt[k]-.15);
-  R.style.display=showR?'':'none';G.style.display=showG?'':'none';
+  let inSc=false;if(SC.scenes)SC.scenes.forEach(([si])=>{const s=S['s'+si];if(s&&t>=s.start-.1&&(k===0||s.start>S[k+'a'].start))inSc=true});
+  R.style.display=(showR&&!inSc)?'':'none';G.style.display=(showG&&!inSc)?'':'none';
   if(showR){R.textContent=(CARDS?CARDS.r.p:'❌ ')+(inTz?SC.teaser.wrong:SC.dlg[k-1].wrong);pop(R,t,inTz?S.tz.start-.1:S[k+'b'].start-.1,.3)}
   if(showG){G.textContent=outP?'➕ '+SC.outro.cta:(CARDS?CARDS.g.p:'✅ ')+SC.dlg[(inRc?q:k)-1].right;pop(G,t,outP?S.out.start:inRc?S['q'+q+'r'].start-.1:gt[k]-.15,.3)}
   if(showR&&showG){const Rh=R.offsetHeight,Gh=G.offsetHeight,tp=LAND?730:Math.min(1565,1895-Rh-16-Gh);R.style.top=tp+'px';G.style.top=(tp+Rh+(LAND?12:16))+'px'}else{R.style.top='';G.style.top=''}
-  if(LAND){$('#chip').textContent=inTz?'⚠️ ERREUR N°'+SC.teaser.n+' / '+K:outP?'🇫🇷 À BIENTÔT !':inRc?'🔁 RÉCAPITULATIF':(SC.chips[k-1]?SC.chips[k-1]+'  ·  '+k+'/'+K:(SC.chip0||'🇫🇷 FRENCH FIX'));$('#chip').style.display=''}
+  if(LAND){$('#chip').textContent=inTz?(SC.teaser.n?'⚠️ ERREUR N°'+SC.teaser.n+' / '+K:'⚠️ ERREUR !'):outP?'🇫🇷 À BIENTÔT !':inRc?'🔁 RÉCAPITULATIF':(SC.chips[k-1]?SC.chips[k-1]+'  ·  '+k+'/'+K:(SC.chip0||'🇫🇷 FRENCH FIX'));$('#chip').style.display=''}
   document.querySelectorAll('#prog i').forEach((el,i)=>{const a=S[(i+1)+'a'].start,b=i<K-1?S[(i+2)+'a'].start:S.out.start;el.style.width=100*c01((t-a)/(b-a))+'%'});
   pm(t);
   if(!LAND&&SC.hookTxt&&S.tz){const on=t>=S.tz2.start-.1&&t<S.h.end+.2;hk.style.display=on?'':'none';if(on)hk.style.transform=`scale(${back((t-S.tz2.start+.1)/.3)})`}

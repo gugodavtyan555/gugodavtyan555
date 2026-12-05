@@ -1,0 +1,16 @@
+[
+ {"id":"agree","hook":"STOP SAYING THIS!","wrong":"I am agree","right":"I agree",
+  "segments":[
+   "Stop saying I am agree. It sounds wrong to native speakers.",
+   "Agree is a verb, not an adjective. So we don't need am.",
+   "Just say: I agree with you.",
+   "Try it in a sentence: Do you like this plan? Yes, I totally agree!",
+   "Follow for more English fixes."]},
+ {"id":"boring","hook":"STOP INSULTING YOURSELF!","wrong":"I am boring","right":"I am bored",
+  "segments":[
+   "Stop insulting yourself. Don't say I am boring.",
+   "Boring describes a thing or a person who makes others bored.",
+   "Bored describes how you feel. Say: I am bored.",
+   "Example: This movie is boring, so I am bored.",
+   "Follow for more English fixes."]}
+]

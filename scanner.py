@@ -45,6 +45,8 @@ CFG = {
     "arb_books": {b.strip().lower() for b in (os.getenv("ARB_BOOKMAKERS") or os.getenv("BOOKMAKERS") or "").split(",") if b.strip()},
     "tips_min_prob": env_float("TIPS_MIN_PROB", 0.60),
     "tips_min_value": env_float("TIPS_MIN_VALUE", -0.03),  # accept slightly below fair price
+    "express_legs": int(os.getenv("EXPRESS_LEGS") or 3),
+    "express_stake_pct": env_float("EXPRESS_STAKE_PCT", 0.01),
     "tips_max": int(os.getenv("TIPS_MAX") or 5),
     "arb_total": env_float("ARB_TOTAL", 100),
     "arb_min": env_float("ARB_MIN_PROFIT", 0.005),
@@ -204,6 +206,36 @@ def format_tip(t: dict) -> str:
             f"⚠️ Not a guarantee: ~{(1-t['true_p'])*100:.0f}% of such picks lose.")
 
 
+def build_express(tips: list[dict]) -> dict | None:
+    """Accumulator of the most probable live picks from different matches."""
+    legs, seen = [], set()
+    for t in sorted(tips, key=lambda x: -x["true_p"]):
+        if t["match"] in seen:
+            continue
+        legs.append(t)
+        seen.add(t["match"])
+        if len(legs) == CFG["express_legs"]:
+            break
+    if len(legs) < 2:
+        return None
+    odds, prob = 1.0, 1.0
+    for t in legs:
+        odds *= t["odds"]
+        prob *= t["true_p"]
+    return {"id": "exp|" + "|".join(t["id"] + f":{t['odds']}" for t in legs), "legs": legs, "odds": odds,
+            "prob": prob, "value": prob * odds - 1, "stake": round(CFG["bankroll"] * CFG["express_stake_pct"], 2)}
+
+
+def format_express(x: dict) -> str:
+    e = html.escape
+    lines = "\n".join(f"{i}. <b>{e(t['pick'])}</b> ({e(t['match'])}) @ {e(t['book'])} <b>{t['odds']:.2f}</b> · {t['true_p']*100:.0f}%"
+                      for i, t in enumerate(x["legs"], 1))
+    return (f"🚀 <b>LIVE EXPRESS ({len(x['legs'])} legs)</b>\n\n{lines}\n\n"
+            f"📈 Total odds: <b>{x['odds']:.2f}</b>\n📊 Win chance: <b>{x['prob']*100:.0f}%</b> (value {x['value']*100:+.1f}%)\n"
+            f"💵 Suggested stake: <b>{x['stake']:.2f}</b>\n"
+            f"⚠️ Every leg must win; ~{(1-x['prob'])*100:.0f}% of such expresses lose. Check odds on the site first.")
+
+
 def find_arbs(events: list[dict]) -> list[dict]:
     """Surebets: best odds per outcome across bookmakers with sum(1/odds) < 1."""
     found = []
@@ -287,7 +319,7 @@ def send_telegram(text: str) -> None:
 
 
 # ---------------------------------------------------------------- bot buttons
-MODES = {"all": "🌐 All", "live": "🔴 Live only", "pre": "📅 Pre-match only", "tips": "🎯 Tips", "tipslive": "🔴🎯 Tips live"}
+MODES = {"all": "🌐 All", "live": "🔴 Live only", "pre": "📅 Pre-match only", "tips": "🎯 Tips", "tipslive": "🔴🎯 Tips live", "express": "🔴🚀 Live express"}
 
 
 def tg(method: str, **payload):
@@ -382,8 +414,8 @@ def main() -> int:
         if bud["used"] + USED["credits"] >= CFG["daily_budget"]:
             break
         events = fetch_odds(sport)
-        if mode in ("tips", "tipslive"):
-            all_tips += find_tips(events, live=(mode == "tipslive"))
+        if mode in ("tips", "tipslive", "express"):
+            all_tips += find_tips(events, live=(mode != "tips"))
             continue
         for b, fmt in [(x, format_alert) for x in find_values(events) if mode_ok(x, mode)] + (
                 [(x, format_arb) for x in find_arbs(events)] if mode != "live" else []):
@@ -393,6 +425,13 @@ def main() -> int:
             state[b["id"]] = time.time()
             sent += 1
             time.sleep(1)
+    if mode == "express":
+        x = build_express(all_tips)
+        if x and x["id"] not in state:
+            send_telegram(format_express(x))
+            state[x["id"]] = time.time()
+            sent += 1
+        all_tips = []
     for t in sorted(all_tips, key=lambda x: -x["true_p"])[: CFG["tips_max"]]:
         if t["id"] not in state:
             send_telegram(format_tip(t))

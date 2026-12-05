@@ -5,7 +5,12 @@ ep = sys.argv[1]; S = json.load(open(f"{ep}/spec.json"))
 P = lambda i, t, p=.3: {"id": i, "lang": "fr", "text": t, "pause": p}
 L = lambda i, t, p=.3: {"id": i, "lang": "frf", "text": t, "pause": p}
 REP = "Répète après moi :"
-segs = [P("h", S["intro"], .4), L("hl", S["intro_l"], .5)]
+segs = []
+if S.get("teaser"):  # cold open: the most striking mistake first, then a short intro
+    tz = S["items"][S["teaser"]["item"] - 1]
+    segs += [L("tz", tz["wrong"], .3), P("tz2", S["teaser"]["react"], .4)]
+segs.append(P("h", S["intro"], .4))
+if S.get("intro_l"): segs.append(L("hl", S["intro_l"], .5))
 disp, dlg, chips = {}, [], []
 for k, it in enumerate(S["items"], 1):
     c = it["c"]; plain = c.replace("{{", "").replace("}}", "")
@@ -24,7 +29,7 @@ for k, it in enumerate(S["items"], 1):
 segs += [P("out", S["outro"], .3), L("outl", S["outro_l"], 0)]
 json.dump({"lead": .6, "tail": 3.0, "segments": segs}, open(f"{ep}/script.json", "w"), ensure_ascii=False, indent=1)
 json.dump({"mode": "dialogue", "land": True, "hook": ["", ""], "items": [], "outro": {"q": "", "cta": "ABONNE-TOI !"},
-           "theme": S["theme"], "cards": S.get("cards"), "react": S.get("react"), "chip0": S.get("chip0"), "cover": {"pill": "", "a": "", "b": "", "stamp": ""}, "chips": chips, "disp": disp, "dlg": dlg},
+           "theme": S["theme"], "cards": S.get("cards"), "react": S.get("react"), "chip0": S.get("chip0"), "teaser": ({"wrong": S["items"][S["teaser"]["item"]-1]["wrong"].rstrip(".!?"), "n": S["teaser"]["item"]} if S.get("teaser") else None), "cover": {"pill": "", "a": "", "b": "", "stamp": ""}, "chips": chips, "disp": disp, "dlg": dlg},
           open(f"{ep}/scenes.json", "w"), ensure_ascii=False, indent=1)
 u = {(g["lang"], g["text"]): len(g["text"]) for g in segs}
 print("unique chars", sum(u.values()), "est. length s", round(sum(len(g["text"]) for g in segs) / 15.7 + sum(g["pause"] for g in segs) + 4))

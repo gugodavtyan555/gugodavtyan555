@@ -3,16 +3,22 @@
  "tail": 3.0,
  "segments": [
   {
-   "id": "h",
+   "id": "tz",
+   "lang": "frf",
+   "text": "Il est moi !",
+   "pause": 0.3
+  },
+  {
+   "id": "tz2",
    "lang": "fr",
-   "text": "C'est ou il est ? C'est la question que tous les apprenants se posent, et presque tout le monde se trompe. Aujourd'hui, Léa présente son ami Marc, et elle va faire neuf erreurs. À chaque fois, essaie de trouver la bonne réponse avant moi. Prêt ? C'est parti !",
+   "text": "Il est moi ?! Non, non, non ! Ça, c'est une des neuf erreurs d'aujourd'hui.",
    "pause": 0.4
   },
   {
-   "id": "hl",
-   "lang": "frf",
-   "text": "Je vais présenter mon ami Marc… sans erreur, j'espère !",
-   "pause": 0.5
+   "id": "h",
+   "lang": "fr",
+   "text": "C'est ou il est ? Neuf situations, neuf pièges. Essaie de trouver la réponse avant moi. C'est parti !",
+   "pause": 0.4
   },
   {
    "id": "1a",

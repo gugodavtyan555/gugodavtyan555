@@ -35,6 +35,10 @@
   "👀"
  ],
  "chip0": "🤔 C'EST ou IL EST ?",
+ "teaser": {
+  "wrong": "Il est moi ",
+  "n": 7
+ },
  "cover": {
   "pill": "",
   "a": "",

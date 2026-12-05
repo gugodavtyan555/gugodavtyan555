@@ -222,7 +222,7 @@ if(SC.mode==='dialogue'){
   let cdv=0,cdt=0;for(let k=1;k<=K;k++){const q=S[k+'q'];if(q&&t>=q.end&&t<q.end+3){cdv=3-Math.floor(t-q.end);cdt=t-q.end}}
   if(cdv){cd.style.display='flex';const fr=cdt%1;cd.style.background=`conic-gradient(#ffd43b ${(360*(1-fr)).toFixed(0)}deg, rgba(255,255,255,.18) 0)`;cd.innerHTML=`<span>${cdv}</span>`;cd.style.transform=`scale(${back(fr/.3)})`}else cd.style.display='none';
   // shock eyes on Pierre after Léa's phrase
-  let sh=0;for(let k=1;k<=K;k++){const b=S[k+'b'],c=S[k+'c'];if(t>=b.end-.1&&t<c.start+1.2)sh=1}
+  let sh=0;for(let k=1;k<=K;k++){const b=S[k+'b'],c=S[k+'c'];if(t>=b.end-.1&&t<c.start+1.2)sh=1}if(S.tz&&t>=S.tz.end-.1&&t<S.tz2.end)sh=1;
   document.querySelectorAll('#dav-m .eyew').forEach(e=>{e.setAttribute('rx',sh?21:17);e.setAttribute('ry',sh?25:20)});
   document.querySelectorAll('#dav-m .pup').forEach(e=>{if(!e.dataset.r)e.dataset.r=e.getAttribute('r');e.setAttribute('r',(e.dataset.r*(sh?.72:1)).toFixed(1))});
   const pu=rt===undefined?0:Math.max(0,1-(t-rt)/.35);$('#dlg').style.transform=`scale(${(1+.012*Math.sin(t*.35)+.03*pu).toFixed(4)})`;
@@ -236,17 +236,18 @@ if(SC.mode==='dialogue'){
   let idxs=cur.tk.map((_,i)=>i);if(LAND){const ci=Math.max(0,cur.words.findLastIndex(w=>t>=w[1]-.05));idxs=cur.groups.find(g=>g.includes(ci))||idxs}
   B.innerHTML=idxs.map(i=>{const o=cur.tk[i],w=cur.words[i],on=t>=w[1]-.05,now=on&&t<w[2]+.05;return `<span class="w${on&&o.w?' bad':''}${on&&o.r?' good':''}" style="opacity:${on?1:.2};transform:scale(${now?1.1:1})">${o.t}</span>`}).join(' ');
   const nar=envAt(t,s=>s.lang=='fr'),fem=envAt(t,s=>s.lang=='frf');
-  anim($('#dav-m'),'m',nar,t,true,0);anim($('#dav-f'),'f',fem,t,true,1.7);
+  anim($('#dav-m'),'m',nar,t,true,.5);anim($('#dav-f'),'f',fem,t,true,1.7);
   $('#dav-m').style.transform=`scale(${fm?.93:1.05})`;$('#dav-f').style.transform=`scale(${fm?1.05:.93})`;$('#dav-m').style.opacity=fm?.82:1;$('#dav-f').style.opacity=fm?1:.82;
   let k=0;for(let i=1;i<=K;i++)if(t>=S[i+'a'].start-.05)k=i;const outP=t>=S.out.start-.05;
   const R=$('#card-r'),G=$('#card-g');
   const inRc=!!S.rc&&t>=S.rc.start-.05&&!outP;let q=0;if(inRc)for(let i=1;i<=K;i++)if(S['q'+i]&&t>=S['q'+i].start-.05)q=i;
-  const showR=!inRc&&k>0&&!outP&&t>=S[k+'b'].start-.1,showG=outP||(inRc&&q>0&&t>=S['q'+q+'r'].start-.1)||(!inRc&&k>0&&t>=gt[k]-.15);
+  const inTz=!!S.tz&&t<S.h.start-.05&&t>=S.tz.start-.1;
+  const showR=inTz||(!inRc&&k>0&&!outP&&t>=S[k+'b'].start-.1),showG=outP||(inRc&&q>0&&t>=S['q'+q+'r'].start-.1)||(!inRc&&k>0&&t>=gt[k]-.15);
   R.style.display=showR?'':'none';G.style.display=showG?'':'none';
-  if(showR){R.textContent=(CARDS?CARDS.r.p:'❌ ')+SC.dlg[k-1].wrong;pop(R,t,S[k+'b'].start-.1,.3)}
+  if(showR){R.textContent=(CARDS?CARDS.r.p:'❌ ')+(inTz?SC.teaser.wrong:SC.dlg[k-1].wrong);pop(R,t,inTz?S.tz.start-.1:S[k+'b'].start-.1,.3)}
   if(showG){G.textContent=outP?'➕ '+SC.outro.cta:(CARDS?CARDS.g.p:'✅ ')+SC.dlg[(inRc?q:k)-1].right;pop(G,t,outP?S.out.start:inRc?S['q'+q+'r'].start-.1:gt[k]-.15,.3)}
   if(showR&&showG){const Rh=R.offsetHeight,Gh=G.offsetHeight,tp=LAND?730:Math.min(1565,1895-Rh-16-Gh);R.style.top=tp+'px';G.style.top=(tp+Rh+(LAND?12:16))+'px'}else{R.style.top='';G.style.top=''}
-  if(LAND){$('#chip').textContent=outP?'🇫🇷 À BIENTÔT !':inRc?'🔁 RÉCAPITULATIF':(SC.chips[k-1]?SC.chips[k-1]+'  ·  '+k+'/'+K:(SC.chip0||'🇫🇷 FRENCH FIX'));$('#chip').style.display=''}
+  if(LAND){$('#chip').textContent=inTz?'⚠️ ERREUR N°'+SC.teaser.n+' / '+K:outP?'🇫🇷 À BIENTÔT !':inRc?'🔁 RÉCAPITULATIF':(SC.chips[k-1]?SC.chips[k-1]+'  ·  '+k+'/'+K:(SC.chip0||'🇫🇷 FRENCH FIX'));$('#chip').style.display=''}
   document.querySelectorAll('#prog i').forEach((el,i)=>{const a=S[(i+1)+'a'].start,b=i<K-1?S[(i+2)+'a'].start:S.out.start;el.style.width=100*c01((t-a)/(b-a))+'%'});
   pm(t);
  };

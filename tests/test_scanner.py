@@ -22,3 +22,15 @@ def test_find_values():
     r = s.find_values([ev])
     assert len(r) == 1 and r[0]["pick"] == "A" and abs(r[0]["value"] - 0.05) < 1e-9
     assert "VALUE BET" in s.format_alert(r[0])
+
+
+def test_find_arbs():
+    def book(k, a, b):
+        return {"key": k, "title": k, "markets": [{"key": "h2h", "outcomes": [
+            {"name": "A", "price": a}, {"name": "B", "price": b}]}]}
+    ev = {"id": "2", "sport_title": "X", "home_team": "A", "away_team": "B",
+          "commence_time": "2099-01-01T00:00:00Z", "bookmakers": [book("b1", 2.10, 1.80), book("b2", 1.80, 2.10)]}
+    r = s.find_arbs([ev])
+    assert len(r) == 1 and abs(r[0]["profit"] - 0.05) < 1e-9
+    assert abs(sum(l["stake"] for l in r[0]["legs"]) - 100) < 0.02
+    assert "SUREBET" in s.format_arb(r[0])

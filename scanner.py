@@ -21,10 +21,13 @@ def env_float(name: str, default: float) -> float:
     return float(os.getenv(name) or default)
 
 
+DEFAULT_SPORTS = ("soccer_epl,soccer_spain_la_liga,soccer_germany_bundesliga,soccer_italy_serie_a,"
+                  "soccer_france_ligue_one,soccer_uefa_champs_league,basketball_nba")
+
 CFG = {
     "regions": os.getenv("REGIONS") or "eu",
     "markets": os.getenv("MARKETS") or "h2h",
-    "sports": os.getenv("SPORTS") or "all",  # "all" or comma list of sport keys
+    "sports": os.getenv("SPORTS") or DEFAULT_SPORTS,  # "all" or comma list of sport keys
     "max_sports": int(os.getenv("MAX_SPORTS") or 2),
     "daily_budget": env_float("DAILY_CREDIT_BUDGET", 15),  # free plan: 500/month ~ 16/day,
     "min_value": env_float("MIN_VALUE", 0.03),
@@ -76,11 +79,15 @@ def api_get(path: str, **params):
 
 
 def list_sports() -> list[str]:
-    if CFG["sports"] != "all":
-        return [s.strip() for s in CFG["sports"].split(",") if s.strip()]
-    sports = api_get("/sports")
-    keys = [s["key"] for s in sports if s.get("active") and not s.get("has_outrights")]
-    return keys[: CFG["max_sports"]]
+    if CFG["sports"] == "all":
+        sports = api_get("/sports")
+        keys = [s["key"] for s in sports if s.get("active") and not s.get("has_outrights")]
+    else:
+        keys = [s.strip() for s in CFG["sports"].split(",") if s.strip()]
+    # rotate through the pool so every sport gets scanned over the day
+    n, now = CFG["max_sports"], datetime.now(timezone.utc)
+    start = ((now.hour * 4 + now.minute // 15) * n) % len(keys)
+    return [keys[(start + i) % len(keys)] for i in range(min(n, len(keys)))]
 
 
 def fetch_odds(sport: str) -> list[dict]:

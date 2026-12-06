@@ -1,0 +1,108 @@
+{
+ "lead": 0.3,
+ "tail": 1.0,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui, pouvez-vous ouvrir le tronc ?",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Le tronc ?! Je n'ai pas d'arbre dans mon taxi !",
+   "pause": 0.35
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Vous avez des bagages ?",
+   "pause": 0.15
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui, pouvez-vous ouvrir le tronc ?",
+   "pause": 0.25
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Le tronc, c'est pour les arbres ! Dans une voiture, on dit : le coffre.",
+   "pause": 0.45
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Où est-ce qu'on va ?",
+   "pause": 0.15
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Au centre, et tournez à la droite.",
+   "pause": 0.25
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Pas d'article ici ! On dit simplement : tournez à droite.",
+   "pause": 0.45
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "On prend l'autoroute ?",
+   "pause": 0.15
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Non, allez directement, c'est plus court.",
+   "pause": 0.25
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Directement, ça veut dire sans s'arrêter ! Pour la direction, on dit : allez tout droit.",
+   "pause": 0.45
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Et voilà, on est arrivés !",
+   "pause": 0.15
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Super ! Combien coûte le trip ?",
+   "pause": 0.25
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Le trip ?! Ici, c'est un taxi, pas une soirée ! On dit : la course.",
+   "pause": 0.45
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Ça fait vingt euros.",
+   "pause": 0.15
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Voilà vingt-cinq. Gardez le change !",
+   "pause": 0.25
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Le change ? Je ne suis pas une banque ! On dit : gardez la monnaie. Merci !",
+   "pause": 0.2
+  }
+ ]
+}

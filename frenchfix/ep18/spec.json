@@ -1,0 +1,81 @@
+{
+ "theme": {
+  "g1": "#facc15",
+  "g2": "#1f2937",
+  "dk": "#0a0a0a",
+  "awn": "#eab308",
+  "awd": "#a16207",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🚕",
+   "🧳",
+   "💶"
+  ]
+ },
+ "react": [
+  "😂",
+  "🚕",
+  "😳",
+  "🌳",
+  "🙈",
+  "😅"
+ ],
+ "cover": {
+  "pill": "🚕 EN TAXI",
+  "b": "LE TRONC ?!"
+ },
+ "hookTxt": "Un arbre dans le taxi ?! 😳",
+ "teaser": {
+  "item": 1,
+  "react": "Le tronc ?! Je n'ai pas d'arbre dans mon taxi !"
+ },
+ "items": [
+  {
+   "a": "Bonjour ! Vous avez des bagages ?",
+   "wrong": "Oui, pouvez-vous ouvrir le tronc ?",
+   "c": "Le tronc, c'est pour les arbres ! Dans une voiture, on dit : le coffre.",
+   "dispb": "Oui, pouvez-vous ouvrir [[le tronc ?]]",
+   "dispc": "Le tronc, c'est pour les arbres ! Dans une voiture, on dit : {{le coffre.}}",
+   "cw": "Le tronc",
+   "cr": "Le coffre"
+  },
+  {
+   "a": "Où est-ce qu'on va ?",
+   "wrong": "Au centre, et tournez à la droite.",
+   "c": "Pas d'article ici ! On dit simplement : tournez à droite.",
+   "dispb": "Au centre, et [[tournez à la droite.]]",
+   "dispc": "Pas d'article ici ! On dit simplement : {{tournez à droite.}}",
+   "cw": "Tournez à la droite",
+   "cr": "Tournez à droite"
+  },
+  {
+   "a": "On prend l'autoroute ?",
+   "wrong": "Non, allez directement, c'est plus court.",
+   "c": "Directement, ça veut dire sans s'arrêter ! Pour la direction, on dit : allez tout droit.",
+   "dispb": "Non, [[allez directement,]] c'est plus court.",
+   "dispc": "Directement, ça veut dire sans s'arrêter ! Pour la direction, on dit : {{allez tout droit.}}",
+   "cw": "Allez directement",
+   "cr": "Allez tout droit"
+  },
+  {
+   "a": "Et voilà, on est arrivés !",
+   "wrong": "Super ! Combien coûte le trip ?",
+   "c": "Le trip ?! Ici, c'est un taxi, pas une soirée ! On dit : la course.",
+   "dispb": "Super ! Combien coûte [[le trip ?]]",
+   "dispc": "Le trip ?! Ici, c'est un taxi, pas une soirée ! On dit : {{la course.}}",
+   "cw": "Le trip",
+   "cr": "La course"
+  },
+  {
+   "a": "Ça fait vingt euros.",
+   "wrong": "Voilà vingt-cinq. Gardez le change !",
+   "c": "Le change ? Je ne suis pas une banque ! On dit : gardez la monnaie. Merci !",
+   "dispb": "Voilà vingt-cinq. [[Gardez le change !]]",
+   "dispc": "Le change ? Je ne suis pas une banque ! On dit : {{gardez la monnaie.}} Merci !",
+   "cw": "Gardez le change",
+   "cr": "Gardez la monnaie"
+  }
+ ]
+}

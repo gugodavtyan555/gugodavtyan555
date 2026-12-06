@@ -1,0 +1,82 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Un arbre dans le taxi ?! 😳",
+ "teaser": {
+  "wrong": "Le tronc",
+  "n": 1
+ },
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#facc15",
+  "g2": "#1f2937",
+  "dk": "#0a0a0a",
+  "awn": "#eab308",
+  "awd": "#a16207",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🚕",
+   "🧳",
+   "💶"
+  ]
+ },
+ "react": [
+  "😂",
+  "🚕",
+  "😳",
+  "🌳",
+  "🙈",
+  "😅"
+ ],
+ "cover": {
+  "pill": "🚕 EN TAXI",
+  "b": "LE TRONC ?!",
+  "a": "Léa a dit :",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui, pouvez-vous ouvrir [[le tronc ?]]",
+  "1b": "Oui, pouvez-vous ouvrir [[le tronc ?]]",
+  "1c": "Le tronc, c'est pour les arbres ! Dans une voiture, on dit : {{le coffre.}}",
+  "2b": "Au centre, et [[tournez à la droite.]]",
+  "2c": "Pas d'article ici ! On dit simplement : {{tournez à droite.}}",
+  "3b": "Non, [[allez directement,]] c'est plus court.",
+  "3c": "Directement, ça veut dire sans s'arrêter ! Pour la direction, on dit : {{allez tout droit.}}",
+  "4b": "Super ! Combien coûte [[le trip ?]]",
+  "4c": "Le trip ?! Ici, c'est un taxi, pas une soirée ! On dit : {{la course.}}",
+  "5b": "Voilà vingt-cinq. [[Gardez le change !]]",
+  "5c": "Le change ? Je ne suis pas une banque ! On dit : {{gardez la monnaie.}} Merci !"
+ },
+ "dlg": [
+  {
+   "wrong": "Le tronc",
+   "right": "Le coffre"
+  },
+  {
+   "wrong": "Tournez à la droite",
+   "right": "Tournez à droite"
+  },
+  {
+   "wrong": "Allez directement",
+   "right": "Allez tout droit"
+  },
+  {
+   "wrong": "Le trip",
+   "right": "La course"
+  },
+  {
+   "wrong": "Gardez le change",
+   "right": "Gardez la monnaie"
+  }
+ ]
+}

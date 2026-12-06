@@ -1,0 +1,88 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Elle parlait de son nez… 😳",
+ "teaser": {
+  "wrong": "Je suis constipée",
+  "n": 3
+ },
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#60a5fa",
+  "g2": "#1e3a8a",
+  "dk": "#071226",
+  "awn": "#ef4444",
+  "awd": "#991b1b",
+  "c1": "#e5e7eb",
+  "c2": "#94a3b8",
+  "c3": "#475569",
+  "items": [
+   "🩺",
+   "💊",
+   "🌡️"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤧",
+  "🙈",
+  "😅",
+  "🩺"
+ ],
+ "cover": {
+  "pill": "🩺 CHEZ LE MÉDECIN",
+  "b": "CONSTIPÉE ?!",
+  "a": "Léa a dit :",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Non, [[je suis très constipée.]]",
+  "1b": "Oui, j'ai [[un appointement]] à dix heures.",
+  "1c": "Un appointement, c'est un salaire ! On dit : {{un rendez-vous.}}",
+  "2b": "[[J'ai une température]] depuis hier.",
+  "2c": "Tout le monde a une température ! Quand elle est trop haute, on dit : {{j'ai de la fièvre.}}",
+  "3b": "Non, [[je suis très constipée.]]",
+  "3c": "Constipée ?! Ça, c'est le ventre ! Pour le nez, on dit : {{j'ai le nez bouché.}}",
+  "4b": "Oui, j'ai [[une injure]] au genou.",
+  "4c": "Une injure ? Votre genou vous a insultée ? On dit : {{une blessure.}}",
+  "5b": "Oui, [[une médecine]] contre la douleur.",
+  "5c": "La médecine, c'est ce que j'ai étudié pendant dix ans ! On dit : {{un médicament.}}",
+  "6b": "Merci ! Vous me donnez [[une prescription ?]]",
+  "6c": "Une prescription ? Pour les médicaments, on dit : {{une ordonnance.}} Reposez-vous !"
+ },
+ "dlg": [
+  {
+   "wrong": "Un appointement",
+   "right": "Un rendez-vous"
+  },
+  {
+   "wrong": "J'ai une température",
+   "right": "J'ai de la fièvre"
+  },
+  {
+   "wrong": "Je suis constipée",
+   "right": "J'ai le nez bouché"
+  },
+  {
+   "wrong": "Une injure",
+   "right": "Une blessure"
+  },
+  {
+   "wrong": "Une médecine",
+   "right": "Un médicament"
+  },
+  {
+   "wrong": "Une prescription",
+   "right": "Une ordonnance"
+  }
+ ]
+}

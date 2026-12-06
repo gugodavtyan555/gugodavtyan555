@@ -11,10 +11,10 @@ segs = [L("tz", tz["wrong"], .15), P("tz2", S["teaser"]["react"], .35)]  # hook:
 disp = {"tz": tz.get("dispb", tz["wrong"])}
 for k, x in enumerate(it, 1):
     last = k == len(it)
-    segs += [P(f"{k}a", x["a"], .15), L(f"{k}b", x["wrong"], .25), P(f"{k}c", x["c"], .2 if last else .45)]
+    segs += [P(f"{k}a", x["a"], .1), L(f"{k}b", x["wrong"], .2), P(f"{k}c", x["c"], .2 if last else .35)]
     if x.get("dispb"): disp[f"{k}b"] = x["dispb"]
     if x.get("dispc"): disp[f"{k}c"] = x["dispc"]
-json.dump({"lead": .3, "tail": 1.0, "segments": segs}, open(f"{ep}/script.json", "w"), ensure_ascii=False, indent=1)
+json.dump({"lead": .3, "tail": .6, "segments": segs}, open(f"{ep}/script.json", "w"), ensure_ascii=False, indent=1)
 json.dump({"mode": "dialogue", "coverEnd": .15, "hookTxt": S["hookTxt"], "teaser": {"wrong": tz["cw"], "n": S["teaser"]["item"]},
            "hook": ["", ""], "items": [], "outro": {"q": "", "cta": ""}, "theme": S["theme"], "react": S.get("react"),
            "cover": {**S["cover"], "a": "Léa a dit :", "stamp": "ERREUR"}, "disp": disp,

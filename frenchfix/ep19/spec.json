@@ -1,0 +1,90 @@
+{
+ "theme": {
+  "g1": "#60a5fa",
+  "g2": "#1e3a8a",
+  "dk": "#071226",
+  "awn": "#ef4444",
+  "awd": "#991b1b",
+  "c1": "#e5e7eb",
+  "c2": "#94a3b8",
+  "c3": "#475569",
+  "items": [
+   "🩺",
+   "💊",
+   "🌡️"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤧",
+  "🙈",
+  "😅",
+  "🩺"
+ ],
+ "cover": {
+  "pill": "🩺 CHEZ LE MÉDECIN",
+  "b": "CONSTIPÉE ?!"
+ },
+ "hookTxt": "Elle parlait de son nez… 😳",
+ "teaser": {
+  "item": 3,
+  "react": "Constipée ?! On parlait de votre nez !"
+ },
+ "items": [
+  {
+   "a": "Bonjour ! Je peux vous aider ?",
+   "wrong": "Oui, j'ai un appointement à dix heures.",
+   "c": "Un appointement, c'est un salaire ! On dit : un rendez-vous.",
+   "dispb": "Oui, j'ai [[un appointement]] à dix heures.",
+   "dispc": "Un appointement, c'est un salaire ! On dit : {{un rendez-vous.}}",
+   "cw": "Un appointement",
+   "cr": "Un rendez-vous"
+  },
+  {
+   "a": "Alors, qu'est-ce qui ne va pas ?",
+   "wrong": "J'ai une température depuis hier.",
+   "c": "Tout le monde a une température ! Quand elle est trop haute, on dit : j'ai de la fièvre.",
+   "dispb": "[[J'ai une température]] depuis hier.",
+   "dispc": "Tout le monde a une température ! Quand elle est trop haute, on dit : {{j'ai de la fièvre.}}",
+   "cw": "J'ai une température",
+   "cr": "J'ai de la fièvre"
+  },
+  {
+   "a": "D'accord. Et le nez, ça va ?",
+   "wrong": "Non, je suis très constipée.",
+   "c": "Constipée ?! Ça, c'est le ventre ! Pour le nez, on dit : j'ai le nez bouché.",
+   "dispb": "Non, [[je suis très constipée.]]",
+   "dispc": "Constipée ?! Ça, c'est le ventre ! Pour le nez, on dit : {{j'ai le nez bouché.}}",
+   "cw": "Je suis constipée",
+   "cr": "J'ai le nez bouché"
+  },
+  {
+   "a": "Autre chose ?",
+   "wrong": "Oui, j'ai une injure au genou.",
+   "c": "Une injure ? Votre genou vous a insultée ? On dit : une blessure.",
+   "dispb": "Oui, j'ai [[une injure]] au genou.",
+   "dispc": "Une injure ? Votre genou vous a insultée ? On dit : {{une blessure.}}",
+   "cw": "Une injure",
+   "cr": "Une blessure"
+  },
+  {
+   "a": "Vous prenez quelque chose ?",
+   "wrong": "Oui, une médecine contre la douleur.",
+   "c": "La médecine, c'est ce que j'ai étudié pendant dix ans ! On dit : un médicament.",
+   "dispb": "Oui, [[une médecine]] contre la douleur.",
+   "dispc": "La médecine, c'est ce que j'ai étudié pendant dix ans ! On dit : {{un médicament.}}",
+   "cw": "Une médecine",
+   "cr": "Un médicament"
+  },
+  {
+   "a": "Bon, c'est fini pour aujourd'hui.",
+   "wrong": "Merci ! Vous me donnez une prescription ?",
+   "c": "Une prescription ? Pour les médicaments, on dit : une ordonnance. Reposez-vous !",
+   "dispb": "Merci ! Vous me donnez [[une prescription ?]]",
+   "dispc": "Une prescription ? Pour les médicaments, on dit : {{une ordonnance.}} Reposez-vous !",
+   "cw": "Une prescription",
+   "cr": "Une ordonnance"
+  }
+ ]
+}

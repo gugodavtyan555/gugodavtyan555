@@ -174,6 +174,7 @@ if(SC.mode==='dialogue'){
  $('#dav-m').innerHTML=AVM;$('#dav-f').innerHTML=AVF;
  $('#awn').setAttribute('width',LAND?1920:1080);$('#awn').innerHTML=[...Array(LAND?22:12)].map((_,i)=>`<rect x="${i*90}" y="0" width="90" height="78" fill="${i%2?'#fff':TH.awn}"/><circle cx="${i*90+45}" cy="78" r="45" fill="${i%2?'#fff':TH.awn}"/>`).join('')+`<rect x="0" y="0" width="1080" height="10" fill="${TH.awd}"/>`;
  const segs=TL.segments;
+ if(!S.out)S.out={start:1e9,end:1e9};if(!S.h&&S.tz2)S.h={start:S.tz2.end+.25,end:S.tz2.end+.25};
  if(LAND){document.body.style.width='1920px';document.body.style.height='1080px';
   const st=document.createElement('style');st.textContent=`#bg{width:1920px;height:1080px}#dlg{width:1920px!important;height:1080px!important}#bub.L:after{left:30px!important}#bub.R:after{right:30px!important;left:auto!important}#awn{top:0!important}#prog{display:none}#brand{top:1020px!important;width:1920px!important;font-size:26px!important}
 .dav{top:500px!important;width:520px!important}.dav svg{width:520px!important;height:590px!important}#dav-m{left:60px!important}#dav-f{right:60px!important}

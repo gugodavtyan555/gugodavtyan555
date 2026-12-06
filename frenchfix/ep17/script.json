@@ -1,0 +1,108 @@
+{
+ "lead": 0.3,
+ "tail": 1.0,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui, à côté de la fenêtre !",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "La fenêtre ?! Vous voulez l'ouvrir en plein vol ?!",
+   "pause": 0.35
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Votre destination ?",
+   "pause": 0.15
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Paris, avec une connexion à Rome.",
+   "pause": 0.25
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Une connexion ? Vous cherchez le wifi ? On dit : une correspondance.",
+   "pause": 0.45
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Une préférence pour le siège ?",
+   "pause": 0.15
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, à côté de la fenêtre !",
+   "pause": 0.25
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Dans un avion, c'est un hublot ! On dit : côté hublot.",
+   "pause": 0.45
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Vous avez des bagages ?",
+   "pause": 0.15
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, une très large valise.",
+   "pause": 0.25
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Large, c'est la largeur ! Pour la taille, on dit : une grande valise.",
+   "pause": 0.45
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Oh, désolé… votre vol a un problème.",
+   "pause": 0.15
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Quoi ? Mon vol est délayé ?",
+   "pause": 0.25
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Délayé, c'est pour la peinture ! On dit : votre vol est retardé.",
+   "pause": 0.45
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Allez, c'est l'heure d'embarquer.",
+   "pause": 0.15
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "D'accord ! Où est la gate ?",
+   "pause": 0.25
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "La gate ? En français, c'est la porte d'embarquement. Bon voyage !",
+   "pause": 0.2
+  }
+ ]
+}

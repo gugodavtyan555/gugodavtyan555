@@ -1,0 +1,81 @@
+{
+ "theme": {
+  "g1": "#38bdf8",
+  "g2": "#0c4a6e",
+  "dk": "#04121f",
+  "awn": "#0ea5e9",
+  "awd": "#075985",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "✈️",
+   "🧳",
+   "🛂"
+  ]
+ },
+ "react": [
+  "😂",
+  "✈️",
+  "😳",
+  "🙈",
+  "😅",
+  "🤯"
+ ],
+ "cover": {
+  "pill": "✈️ À L'AÉROPORT",
+  "b": "LA FENÊTRE ?!"
+ },
+ "hookTxt": "Ouvrir en plein vol ?! 😳",
+ "teaser": {
+  "item": 2,
+  "react": "La fenêtre ?! Vous voulez l'ouvrir en plein vol ?!"
+ },
+ "items": [
+  {
+   "a": "Bonjour ! Votre destination ?",
+   "wrong": "Paris, avec une connexion à Rome.",
+   "c": "Une connexion ? Vous cherchez le wifi ? On dit : une correspondance.",
+   "dispb": "Paris, avec [[une connexion]] à Rome.",
+   "dispc": "Une connexion ? Vous cherchez le wifi ? On dit : {{une correspondance.}}",
+   "cw": "Une connexion",
+   "cr": "Une correspondance"
+  },
+  {
+   "a": "Une préférence pour le siège ?",
+   "wrong": "Oui, à côté de la fenêtre !",
+   "c": "Dans un avion, c'est un hublot ! On dit : côté hublot.",
+   "dispb": "Oui, à côté de [[la fenêtre !]]",
+   "dispc": "Dans un avion, c'est un hublot ! On dit : {{côté hublot.}}",
+   "cw": "La fenêtre",
+   "cr": "Côté hublot"
+  },
+  {
+   "a": "Vous avez des bagages ?",
+   "wrong": "Oui, une très large valise.",
+   "c": "Large, c'est la largeur ! Pour la taille, on dit : une grande valise.",
+   "dispb": "Oui, une très [[large valise.]]",
+   "dispc": "Large, c'est la largeur ! Pour la taille, on dit : {{une grande valise.}}",
+   "cw": "Une large valise",
+   "cr": "Une grande valise"
+  },
+  {
+   "a": "Oh, désolé… votre vol a un problème.",
+   "wrong": "Quoi ? Mon vol est délayé ?",
+   "c": "Délayé, c'est pour la peinture ! On dit : votre vol est retardé.",
+   "dispb": "Quoi ? Mon vol est [[délayé ?]]",
+   "dispc": "Délayé, c'est pour la peinture ! On dit : votre vol est {{retardé.}}",
+   "cw": "Mon vol est délayé",
+   "cr": "Mon vol est retardé"
+  },
+  {
+   "a": "Allez, c'est l'heure d'embarquer.",
+   "wrong": "D'accord ! Où est la gate ?",
+   "c": "La gate ? En français, c'est la porte d'embarquement. Bon voyage !",
+   "dispb": "D'accord ! Où est [[la gate ?]]",
+   "dispc": "La gate ? En français, c'est {{la porte d'embarquement.}} Bon voyage !",
+   "cw": "La gate",
+   "cr": "La porte d'embarquement"
+  }
+ ]
+}

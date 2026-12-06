@@ -1,0 +1,82 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Ouvrir en plein vol ?! 😳",
+ "teaser": {
+  "wrong": "La fenêtre",
+  "n": 2
+ },
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#38bdf8",
+  "g2": "#0c4a6e",
+  "dk": "#04121f",
+  "awn": "#0ea5e9",
+  "awd": "#075985",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "✈️",
+   "🧳",
+   "🛂"
+  ]
+ },
+ "react": [
+  "😂",
+  "✈️",
+  "😳",
+  "🙈",
+  "😅",
+  "🤯"
+ ],
+ "cover": {
+  "pill": "✈️ À L'AÉROPORT",
+  "b": "LA FENÊTRE ?!",
+  "a": "Léa a dit :",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui, à côté de [[la fenêtre !]]",
+  "1b": "Paris, avec [[une connexion]] à Rome.",
+  "1c": "Une connexion ? Vous cherchez le wifi ? On dit : {{une correspondance.}}",
+  "2b": "Oui, à côté de [[la fenêtre !]]",
+  "2c": "Dans un avion, c'est un hublot ! On dit : {{côté hublot.}}",
+  "3b": "Oui, une très [[large valise.]]",
+  "3c": "Large, c'est la largeur ! Pour la taille, on dit : {{une grande valise.}}",
+  "4b": "Quoi ? Mon vol est [[délayé ?]]",
+  "4c": "Délayé, c'est pour la peinture ! On dit : votre vol est {{retardé.}}",
+  "5b": "D'accord ! Où est [[la gate ?]]",
+  "5c": "La gate ? En français, c'est {{la porte d'embarquement.}} Bon voyage !"
+ },
+ "dlg": [
+  {
+   "wrong": "Une connexion",
+   "right": "Une correspondance"
+  },
+  {
+   "wrong": "La fenêtre",
+   "right": "Côté hublot"
+  },
+  {
+   "wrong": "Une large valise",
+   "right": "Une grande valise"
+  },
+  {
+   "wrong": "Mon vol est délayé",
+   "right": "Mon vol est retardé"
+  },
+  {
+   "wrong": "La gate",
+   "right": "La porte d'embarquement"
+  }
+ ]
+}

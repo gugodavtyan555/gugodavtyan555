@@ -1,0 +1,126 @@
+{
+ "lead": 0.3,
+ "tail": 0.6,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Si ! Où sont les gommes ? J'adore les mâcher.",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Des gommes ?! Vous voulez manger une gomme ?!",
+   "pause": 0.35
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Je peux vous aider ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui, je cherche de la pâte à dents.",
+   "pause": 0.2
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "De la pâte ? Vous voulez faire un gâteau ? Pour les dents, on dit : du dentifrice.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "C'est au rayon hygiène. Autre chose ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, une canne de thon.",
+   "pause": 0.2
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Une canne, c'est pour marcher, comme mon grand-père ! On dit : une boîte de thon.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et à boire ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "De l'eau avec gaz, s'il vous plaît.",
+   "pause": 0.2
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Avec gaz ? Comme une cuisinière ? On dit : de l'eau gazeuse.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Rien d'autre ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Si ! Où sont les gommes ? J'adore les mâcher.",
+   "pause": 0.2
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Une gomme, c'est pour effacer ! Pour mâcher, on dit : un chewing-gum.",
+   "pause": 0.35
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "C'est tout ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Oui. Où est le cashier ?",
+   "pause": 0.2
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Le cashier ? On est en France, madame ! On dit : la caisse. Tout droit, à gauche.",
+   "pause": 0.35
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Attention, on ferme dans cinq minutes !",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Quoi ? Le magasin est closé ?",
+   "pause": 0.2
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Closé ? Non, le magasin est fermé ! Et vous, vous êtes en retard !",
+   "pause": 0.2
+  }
+ ]
+}

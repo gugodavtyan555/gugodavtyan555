@@ -1,0 +1,90 @@
+{
+ "theme": {
+  "g1": "#22c55e",
+  "g2": "#14532d",
+  "dk": "#04140a",
+  "awn": "#16a34a",
+  "awd": "#14532d",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🛒",
+   "🥫",
+   "🦷"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🛒",
+  "🙈",
+  "😅",
+  "🤯"
+ ],
+ "cover": {
+  "pill": "🛒 AU SUPERMARCHÉ",
+  "b": "LES GOMMES ?!"
+ },
+ "hookTxt": "Elle veut mâcher une gomme 😳",
+ "teaser": {
+  "item": 4,
+  "react": "Des gommes ?! Vous voulez manger une gomme ?!"
+ },
+ "items": [
+  {
+   "a": "Bonjour ! Je peux vous aider ?",
+   "wrong": "Oui, je cherche de la pâte à dents.",
+   "c": "De la pâte ? Vous voulez faire un gâteau ? Pour les dents, on dit : du dentifrice.",
+   "dispb": "Oui, je cherche [[de la pâte à dents.]]",
+   "dispc": "De la pâte ? Vous voulez faire un gâteau ? Pour les dents, on dit : {{du dentifrice.}}",
+   "cw": "De la pâte à dents",
+   "cr": "Du dentifrice"
+  },
+  {
+   "a": "C'est au rayon hygiène. Autre chose ?",
+   "wrong": "Oui, une canne de thon.",
+   "c": "Une canne, c'est pour marcher, comme mon grand-père ! On dit : une boîte de thon.",
+   "dispb": "Oui, [[une canne de thon.]]",
+   "dispc": "Une canne, c'est pour marcher, comme mon grand-père ! On dit : {{une boîte de thon.}}",
+   "cw": "Une canne de thon",
+   "cr": "Une boîte de thon"
+  },
+  {
+   "a": "Et à boire ?",
+   "wrong": "De l'eau avec gaz, s'il vous plaît.",
+   "c": "Avec gaz ? Comme une cuisinière ? On dit : de l'eau gazeuse.",
+   "dispb": "[[De l'eau avec gaz,]] s'il vous plaît.",
+   "dispc": "Avec gaz ? Comme une cuisinière ? On dit : {{de l'eau gazeuse.}}",
+   "cw": "De l'eau avec gaz",
+   "cr": "De l'eau gazeuse"
+  },
+  {
+   "a": "Rien d'autre ?",
+   "wrong": "Si ! Où sont les gommes ? J'adore les mâcher.",
+   "c": "Une gomme, c'est pour effacer ! Pour mâcher, on dit : un chewing-gum.",
+   "dispb": "Si ! Où sont [[les gommes ?]] J'adore les mâcher.",
+   "dispc": "Une gomme, c'est pour effacer ! Pour mâcher, on dit : {{un chewing-gum.}}",
+   "cw": "Les gommes",
+   "cr": "Un chewing-gum"
+  },
+  {
+   "a": "C'est tout ?",
+   "wrong": "Oui. Où est le cashier ?",
+   "c": "Le cashier ? On est en France, madame ! On dit : la caisse. Tout droit, à gauche.",
+   "dispb": "Oui. Où est [[le cashier ?]]",
+   "dispc": "Le cashier ? On est en France, madame ! On dit : {{la caisse.}} Tout droit, à gauche.",
+   "cw": "Le cashier",
+   "cr": "La caisse"
+  },
+  {
+   "a": "Attention, on ferme dans cinq minutes !",
+   "wrong": "Quoi ? Le magasin est closé ?",
+   "c": "Closé ? Non, le magasin est fermé ! Et vous, vous êtes en retard !",
+   "dispb": "Quoi ? Le magasin [[est closé ?]]",
+   "dispc": "Closé ? Non, le magasin est {{fermé !}} Et vous, vous êtes en retard !",
+   "cw": "Le magasin est closé",
+   "cr": "Le magasin est fermé"
+  }
+ ]
+}

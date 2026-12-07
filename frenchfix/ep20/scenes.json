@@ -1,0 +1,88 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Elle veut mâcher une gomme 😳",
+ "teaser": {
+  "wrong": "Les gommes",
+  "n": 4
+ },
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#22c55e",
+  "g2": "#14532d",
+  "dk": "#04140a",
+  "awn": "#16a34a",
+  "awd": "#14532d",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🛒",
+   "🥫",
+   "🦷"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🛒",
+  "🙈",
+  "😅",
+  "🤯"
+ ],
+ "cover": {
+  "pill": "🛒 AU SUPERMARCHÉ",
+  "b": "LES GOMMES ?!",
+  "a": "Léa a dit :",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Si ! Où sont [[les gommes ?]] J'adore les mâcher.",
+  "1b": "Oui, je cherche [[de la pâte à dents.]]",
+  "1c": "De la pâte ? Vous voulez faire un gâteau ? Pour les dents, on dit : {{du dentifrice.}}",
+  "2b": "Oui, [[une canne de thon.]]",
+  "2c": "Une canne, c'est pour marcher, comme mon grand-père ! On dit : {{une boîte de thon.}}",
+  "3b": "[[De l'eau avec gaz,]] s'il vous plaît.",
+  "3c": "Avec gaz ? Comme une cuisinière ? On dit : {{de l'eau gazeuse.}}",
+  "4b": "Si ! Où sont [[les gommes ?]] J'adore les mâcher.",
+  "4c": "Une gomme, c'est pour effacer ! Pour mâcher, on dit : {{un chewing-gum.}}",
+  "5b": "Oui. Où est [[le cashier ?]]",
+  "5c": "Le cashier ? On est en France, madame ! On dit : {{la caisse.}} Tout droit, à gauche.",
+  "6b": "Quoi ? Le magasin [[est closé ?]]",
+  "6c": "Closé ? Non, le magasin est {{fermé !}} Et vous, vous êtes en retard !"
+ },
+ "dlg": [
+  {
+   "wrong": "De la pâte à dents",
+   "right": "Du dentifrice"
+  },
+  {
+   "wrong": "Une canne de thon",
+   "right": "Une boîte de thon"
+  },
+  {
+   "wrong": "De l'eau avec gaz",
+   "right": "De l'eau gazeuse"
+  },
+  {
+   "wrong": "Les gommes",
+   "right": "Un chewing-gum"
+  },
+  {
+   "wrong": "Le cashier",
+   "right": "La caisse"
+  },
+  {
+   "wrong": "Le magasin est closé",
+   "right": "Le magasin est fermé"
+  }
+ ]
+}

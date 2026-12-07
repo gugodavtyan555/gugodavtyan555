@@ -181,7 +181,7 @@ def ts(sec): return f"{int(sec // 60)}:{int(sec % 60):02d}"
 def main(lid):
     spec = json.load(open(f"long/{lid}.json")); segs = build(spec)
     c = chars(segs); n = sum(1 for s in segs if s["kind"] == "say"); cnt = sum(1 for s in segs if s["kind"] == "count")
-    est = c / (15.6 * make.SPEED) + n * 0.45 + cnt * COUNT
+    est = 0.91 * (c / (15.6 * make.SPEED) + n * 0.45 + cnt * COUNT)  # 0.91 = calibrated on trip v1 (est 7:15 vs real 6:36)
     left = None
     try:
         import requests; d = requests.get("https://api.elevenlabs.io/v1/user/subscription", timeout=15).json(); left = d["character_limit"] - d["character_count"]

@@ -54,6 +54,20 @@
     },
     {
      "w": "T",
+     "t": "Are you traveling alone?"
+    },
+    {
+     "w": "L",
+     "t": "No, with my two [[kinds]]!",
+     "chip": "My two kinds"
+    },
+    {
+     "w": "T",
+     "t": "Two kinds of what? Kind means type, or nice. A kind person. Your children are your kids.",
+     "chip_ok": "My two kids"
+    },
+    {
+     "w": "T",
      "t": "Passport control. How long will you stay in the US?"
     },
     {
@@ -89,6 +103,20 @@
     {
      "w": "T",
      "t": "Lose is for things you can't find. I lost my keys. Miss is for something you didn't catch in time."
+    },
+    {
+     "w": "L",
+     "t": "Okay, plane missed. Where is the car [[location]]?",
+     "chip": "Where is the car location?"
+    },
+    {
+     "w": "T",
+     "t": "The location is just the place where something is. When you pay to use a car, that's a car rental.",
+     "chip_ok": "Where is the car rental?"
+    },
+    {
+     "w": "T",
+     "t": "And trust me, the café after this is even worse."
     },
     {
      "ask": "And you, how would you say it? Is this the actual gate?",
@@ -130,6 +158,36 @@
      "w": "T",
      "t": "A lecture is a long talk at university. Relaxing? Not really. You love reading!",
      "chip_ok": "I love reading"
+    },
+    {
+     "w": "L",
+     "t": "Ugh, I [[attended]] the waiter for twenty minutes!",
+     "chip": "I attended the waiter"
+    },
+    {
+     "w": "T",
+     "t": "Attended? You went to the waiter like a concert? Attend means to go to an event. You waited for the waiter.",
+     "chip_ok": "I waited for the waiter"
+    },
+    {
+     "w": "L",
+     "t": "Okay, I want to pay by card. Where do I [[introduce]] my card?",
+     "chip": "Introduce my card"
+    },
+    {
+     "w": "T",
+     "t": "Introduce it? Hello machine, this is my card! You introduce people. You insert a card.",
+     "chip_ok": "Insert my card"
+    },
+    {
+     "w": "L",
+     "t": "And a donut with [[marmalade]], please.",
+     "chip": "A donut with marmalade"
+    },
+    {
+     "w": "T",
+     "t": "Marmalade is only made from oranges or lemons. Strawberry? Raspberry? That's jam.",
+     "chip_ok": "A donut with jam"
     },
     {
      "w": "L",
@@ -198,6 +256,16 @@
     },
     {
      "w": "L",
+     "t": "And I have a lot of [[experiences]] in sales.",
+     "chip": "A lot of experiences"
+    },
+    {
+     "w": "T",
+     "t": "Experiences are things that happened to you, like a trip. Skills from work are experience, with no s.",
+     "chip_ok": "A lot of experience"
+    },
+    {
+     "w": "L",
      "t": "My last [[chef]] loved me!",
      "chip": "My last chef"
     },
@@ -228,6 +296,30 @@
     },
     {
      "w": "L",
+     "t": "That project was a huge [[exit]]!",
+     "chip": "The project was a huge exit"
+    },
+    {
+     "w": "T",
+     "t": "An exit is the door out of a building. Not a great word in an interview! You mean a huge success.",
+     "chip_ok": "A huge success"
+    },
+    {
+     "w": "T",
+     "t": "Interesting. My manager will see you in her office."
+    },
+    {
+     "w": "L",
+     "t": "Great! Where is her [[cabinet]]?",
+     "chip": "Where is her cabinet?"
+    },
+    {
+     "w": "T",
+     "t": "A cabinet is furniture with doors, for cups or files. She is not in a cupboard! Where is her office?",
+     "chip_ok": "Where is her office?"
+    },
+    {
+     "w": "L",
      "t": "My CV is in my [[carpet]].",
      "chip": "My CV is in my carpet"
     },
@@ -251,6 +343,16 @@
    "intro": "And finally, the first date. Get ready to cringe, because this one is painful.",
    "scene": "restaurant",
    "lines": [
+    {
+     "w": "L",
+     "t": "I almost wore my [[smoking]] tonight!",
+     "chip": "I wore my smoking"
+    },
+    {
+     "w": "T",
+     "t": "Smoking is what you do with cigarettes! A formal black suit for men is a tuxedo.",
+     "chip_ok": "A tuxedo"
+    },
     {
      "w": "L",
      "t": "Wow, you look great in this [[costume]]!",
@@ -313,6 +415,16 @@
     },
     {
      "w": "L",
+     "t": "Don't worry, my car is in the [[parking]].",
+     "chip": "My car is in the parking"
+    },
+    {
+     "w": "T",
+     "t": "In the parking? Parking is the action. The place where you leave your car is the parking lot.",
+     "chip_ok": "In the parking lot"
+    },
+    {
+     "w": "L",
      "t": "After dinner, let's go to the [[library]] and buy a book!",
      "chip": "Buy a book at the library"
     },
@@ -334,6 +446,16 @@
     {
      "w": "T",
      "t": "Wow. Okay. This date is going great."
+    },
+    {
+     "w": "L",
+     "t": "So... can I have your [[number of telephone]]?",
+     "chip": "Your number of telephone"
+    },
+    {
+     "w": "T",
+     "t": "Number of telephone? Very romantic. In English, it's short and simple: your phone number.",
+     "chip_ok": "Your phone number"
     },
     {
      "ask": "And you, how would you say it? You look great in this costume!",

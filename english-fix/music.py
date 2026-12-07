@@ -37,3 +37,18 @@ def music(path, dur, bpm=108, seed=3):
     with wave.open(path, "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype(np.int16).tobytes())
     return path
+
+def num_sfx(path, dur, times):
+    """Short 'whoosh + ding' at each numbered transition (synthesized)."""
+    n = int(SR * dur) + SR; out = np.zeros(n); rng = np.random.default_rng(7)
+    t = np.arange(int(0.45 * SR)) / SR
+    ding = (np.sin(2 * np.pi * 1318.5 * t) + 0.6 * np.sin(2 * np.pi * 1975.5 * t) + 0.3 * np.sin(2 * np.pi * 2637 * t)) * np.exp(-t * 9) * np.minimum(1, t / 0.003)
+    tw = np.arange(int(0.18 * SR)) / SR
+    wh = np.convolve(rng.standard_normal(len(tw)), np.ones(8) / 8, "same") * np.sin(np.pi * tw / tw[-1]) ** 2
+    for s in times:
+        i = int(s * SR); j = min(n, i + len(ding)); out[i:j] += 0.5 * ding[:j - i]
+        i2 = max(0, i - len(wh) // 2); j2 = min(n, i2 + len(wh)); out[i2:j2] += 0.35 * wh[:j2 - i2]
+    out = out[:int(SR * dur)]; out = out / (np.abs(out).max() + 1e-9) * 0.7
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype(np.int16).tobytes())
+    return path

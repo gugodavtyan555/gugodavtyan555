@@ -8,6 +8,7 @@ W, H, FPS = 1080, 1920, 25
 GAP = float(os.environ.get("GAP", "0.12"))  # tight speech, no dead pauses
 SPEED = float(os.environ.get("SPEED", "1.05"))
 MIN_SEC, MAX_SEC = 65, 75
+SFX_VOL = float(os.environ.get("SFX_VOL", "0.35"))  # N° transition sound
 MUSIC_VOL = float(os.environ.get("MUSIC_VOL", "0.07"))  # background music level (0 = off)
 VOICES = {"T": "pNInz6obpgDQGcFmaJgB", "L": "EXAVITQu4vr4xnSDxMaL"}  # Adam / Sarah (free premade)
 B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -225,11 +226,16 @@ def main(lid):
     import music
     total_v = COVER_SEC + sum(int(s[4] * FPS) / FPS for s in segs)
     mus = music.music(f"work/{lid}_music.wav", total_v)
+    nt, acc = [], int(COVER_SEC * FPS) / FPS
+    for s in segs:
+        if "num" in s[0]: nt.append(acc)
+        acc += int(s[4] * FPS) / FPS
+    sfx = music.num_sfx(f"work/{lid}_sfx.wav", total_v, nt)
     # voice track, then music ducked under the voice (sidechain) at a low level
-    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", f"work/{lid}_v.mp4", *sum([["-i", s[3]] for s in segs], []), "-i", mus,
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", f"work/{lid}_v.mp4", *sum([["-i", s[3]] for s in segs], []), "-i", mus, "-i", sfx,
         "-filter_complex", flt + "[sil]" + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n + 1}:v=0:a=1,aformat=channel_layouts=stereo,asplit[v1][v2];"
         f"[{n + 1}:a]volume={MUSIC_VOL}[m];[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];"
-        "[v1][md]amix=inputs=2:duration=first:normalize=0[a]",
+        f"[{n + 2}:a]volume={SFX_VOL},aformat=channel_layouts=stereo[fx];[v1][md][fx]amix=inputs=3:duration=first:normalize=0[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", f"out/{lid}.mp4"])
     print(f"out/{lid}.mp4")
 if __name__ == "__main__": main(sys.argv[1])

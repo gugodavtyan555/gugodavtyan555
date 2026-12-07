@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hy"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Շաշկի բոտ — ռուսական շաշկի</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#3b2a4a;color:#f3ecf8;font-family:-apple-system,system-ui,sans-serif;padding:12px max(12px,env(safe-area-inset-right)) 24px max(12px,env(safe-area-inset-left));display:flex;flex-direction:column;align-items:center;gap:10px}
+h1{font-size:18px;margin:4px 0 0}
+#wrap{width:min(100%,460px)}
+#board{display:grid;grid-template-columns:repeat(8,1fr);aspect-ratio:1;border:6px solid #7a5230;border-radius:10px;overflow:hidden;touch-action:manipulation}
+.sq{position:relative;display:flex;align-items:center;justify-content:center}
+.l{background:#ecd3a8}.d{background:#a8743f}
+.sq.sel{box-shadow:inset 0 0 0 4px #4ade80}.sq.opt::after{content:"";width:28%;height:28%;border-radius:50%;background:rgba(74,222,128,.8);position:absolute}
+.sq.from{box-shadow:inset 0 0 0 4px #22c55e;background:#6b8f3a}.sq.to{box-shadow:inset 0 0 0 4px #facc15;background:#b08a2a}
+.sq.via::after{content:"";width:22%;height:22%;border-radius:50%;background:#facc15;position:absolute}
+.sq.cap::before{content:"✕";position:absolute;color:#ef4444;font-size:5vmin;font-weight:900;z-index:3;text-shadow:0 0 3px #000}
+.p{width:80%;height:80%;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:4.6vmin;box-shadow:0 2px 3px rgba(0,0,0,.6)}
+.w{background:radial-gradient(circle at 35% 30%,#fff,#d9d9d9 70%);color:#a07a00;border:3px solid #bbb}
+.b{background:radial-gradient(circle at 35% 30%,#555,#111 70%);color:#facc15;border:3px solid #000}
+.row{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center}
+button,select{font:inherit;font-size:15px;padding:9px 12px;border-radius:10px;border:0;background:#6d4a86;color:#fff}
+button.main{background:#16a34a;font-weight:700;font-size:17px;padding:12px 18px}button.on{background:#f59e0b;color:#000}
+#msg{min-height:44px;text-align:center;font-size:20px;font-weight:700;color:#fde68a}#info{font-size:13px;opacity:.8;text-align:center}
+</style></head><body>
+<h1>Շաշկի բոտ · ռուսական շաշկի</h1>
+<div id="msg">Սեղմիր «Լավագույն քայլ»</div>
+<div id="wrap"><div id="board"></div></div>
+<div class="row"><button class="main" id="go">🧠 Լավագույն քայլ</button><button id="apply">✔ Կատարել</button><button id="undo">↶ Հետ</button></div>
+<div class="row"><button id="mMove" class="on">Խաղ</button><button id="mEdit">Դասավորել</button><button id="side"></button><button id="flip">⇅ Շրջել</button></div>
+<div class="row" id="pal" style="display:none"><button data-p="1">⚪</button><button data-p="2">⚪♛</button><button data-p="-1">⚫</button><button data-p="-2">⚫♛</button><button data-p="0">🧽</button><button id="start">Սկզբնական</button><button id="clear">Մաքրել</button></div>
+<div class="row">Ժամանակ՝ <select id="tm"><option value="1000">1 վրկ</option><option value="3000">3 վրկ</option><option value="8000" selected>8 վրկ</option><option value="20000">20 վրկ</option></select></div>
+<div id="info"></div>
+<script>
+/*ENGINE*/
+let B=startBoard(),side=1,flip=false,mode='move',pal=1,sel=-1,hint=null,hist=[],busy=false,legal=[];
+const $=id=>document.getElementById(id),el=$('board');
+const nm=i=>'abcdefgh'[i&7]+((i>>3)+1);
+const mvStr=m=>m.path.map(nm).join(m.caps.length?':':'–');
+function render(){
+  el.innerHTML='';legal=genMoves(B,side);
+  const opts=sel>=0?legal.filter(m=>m.path[0]===sel).map(m=>m.path[m.path.length-1]):[];
+  for(let k=0;k<64;k++){const rr=Math.floor(k/8),cc=k%8;const r=flip?rr:7-rr,c=flip?7-cc:cc,i=r*8+c;
+    const d=document.createElement('div');let cl='sq '+((r+c)%2?'l':'d');
+    if(i===sel)cl+=' sel';if(opts.includes(i))cl+=' opt';
+    if(hint){const p=hint.path;if(i===p[0])cl+=' from';else if(i===p[p.length-1])cl+=' to';else if(p.includes(i))cl+=' via';if(hint.caps.includes(i))cl+=' cap';}
+    d.className=cl;const v=B[i];
+    if(v){const p=document.createElement('div');p.className='p '+(v>0?'w':'b');p.textContent=Math.abs(v)===2?'♛':'';d.appendChild(p);}
+    d.onclick=()=>tap(i);el.appendChild(d);}
+  $('side').textContent='Քայլը՝ '+(side>0?'⚪ Սպիտակ':'⚫ Սև');
+  if(!legal.length&&mode==='move')$('msg').textContent='Խաղն ավարտվեց — '+(side>0?'Սևը':'Սպիտակը')+' հաղթեց';
+}
+function push(){hist.push({B:B.slice(),side});}
+function doMove(m){push();const u=make(B,m);side=-side;hint=null;sel=-1;render();}
+function tap(i){
+  if(busy)return;
+  if(mode==='edit'){B[i]=pal;hint=null;render();return;}
+  if(sel>=0){const ms=legal.filter(m=>m.path[0]===sel&&m.path[m.path.length-1]===i);
+    if(ms.length){doMove(ms[0]);$('msg').textContent='Սեղմիր «Լավագույն քայլ»';return;}}
+  sel=B[i]*side>0&&legal.some(m=>m.path[0]===i)?i:-1;render();
+}
+$('go').onclick=()=>{
+  if(busy)return;if(!legal.length){render();return;}
+  busy=true;$('msg').textContent='Մտածում եմ…';hint=null;sel=-1;
+  setTimeout(()=>{const r=bestMove(B,side,+$('tm').value,40);busy=false;
+    if(!r){render();return;}hint=r.move;render();
+    const sc=r.score;let ev=Math.abs(sc)>9000?(sc>0?'հաղթանակ է':'պարտություն է'):('գնահատական '+(sc>0?'+':'')+(sc/100).toFixed(1));
+    $('msg').textContent='Քայլ՝ '+mvStr(r.move);
+    $('info').textContent=r.forced?'Միակ հնարավոր քայլը':('խորություն '+r.depth+' · '+ev+' · '+(r.nodes/1000|0)+'k դիրք');},30);
+};
+$('apply').onclick=()=>{if(hint){doMove(hint);$('msg').textContent='Հիմա հակառակորդի քայլն է՝ կատարիր տախտակի վրա';}};
+$('undo').onclick=()=>{const h=hist.pop();if(h){B=h.B;side=h.side;hint=null;sel=-1;render();}};
+$('flip').onclick=()=>{flip=!flip;render();};
+$('side').onclick=()=>{side=-side;hint=null;sel=-1;render();};
+$('mMove').onclick=()=>setMode('move');$('mEdit').onclick=()=>setMode('edit');
+function setMode(m){mode=m;sel=-1;$('mMove').className=m==='move'?'on':'';$('mEdit').className=m==='edit'?'on':'';$('pal').style.display=m==='edit'?'flex':'none';render();}
+document.querySelectorAll('#pal [data-p]').forEach(b=>b.onclick=()=>{pal=+b.dataset.p;document.querySelectorAll('#pal [data-p]').forEach(x=>x.className=x===b?'on':'');});
+$('start').onclick=()=>{push();B=startBoard();side=1;hint=null;render();};
+$('clear').onclick=()=>{push();B.fill(0);hint=null;render();};
+$('info').textContent='Տախտակի վրա նույն դիրքը դիր, ինչ խաղում է. թակիր քո քարը ու նպատակակետը, ապա հակառակորդի քայլը։';
+render();
+</script></body></html>

@@ -16,9 +16,9 @@ for k, x in enumerate(rest, 1):
     segs += [P(f"{k}a", x["a"], .1), L(f"{k}b", x["wrong"], .2), P(f"{k}c", x["c"], .2 if last else .35)]
     if x.get("dispb"): disp[f"{k}b"] = x["dispb"]
     if x.get("dispc"): disp[f"{k}c"] = x["dispc"]
-json.dump({"lead": .3, "tail": .6, "segments": segs}, open(f"{ep}/script.json", "w"), ensure_ascii=False, indent=1)
+json.dump({"lead": .3, "tail": 1.2, "segments": segs}, open(f"{ep}/script.json", "w"), ensure_ascii=False, indent=1)
 json.dump({"mode": "dialogue", "coverEnd": .15, "hookTxt": S["hookTxt"], "teaser": {"wrong": tz["cw"], "right": tz["cr"], "n": 1}, "nOffset": 1,
            "hook": ["", ""], "items": [], "outro": {"q": "", "cta": ""}, "theme": S["theme"], "react": S.get("react"),
-           "cover": {**S["cover"], "a": "Léa a dit :", "stamp": "ERREUR"}, "disp": disp,
+           "cover": {"a": "Léa a dit :", **S["cover"], "stamp": "ERREUR"}, "disp": disp,
            "dlg": [{"wrong": x["cw"], "right": x["cr"]} for x in rest]}, open(f"{ep}/scenes.json", "w"), ensure_ascii=False, indent=1)
 print("chars", sum(len(g["text"]) for g in segs), "est. s", round(sum(len(g["text"]) for g in segs) / 15.7 + sum(g["pause"] for g in segs) + 1.3))

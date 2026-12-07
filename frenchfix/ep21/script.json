@@ -1,6 +1,6 @@
 {
  "lead": 0.3,
- "tail": 0.6,
+ "tail": 1.2,
  "segments": [
   {
    "id": "tz",

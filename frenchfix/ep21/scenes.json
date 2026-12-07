@@ -27,9 +27,7 @@
   "c2": "#6e3a18",
   "c3": "#4a230d",
   "items": [
-   "🏦",
-   "⚖️",
-   "💶"
+   "⚖️"
   ]
  },
  "react": [
@@ -41,9 +39,9 @@
   "⚖️"
  ],
  "cover": {
+  "a": "Se peser",
   "pill": "🏦 À LA BANQUE",
-  "b": "MA BALANCE ?!",
-  "a": "Léa a dit :",
+  "b": "À LA BANQUE ?!",
   "stamp": "ERREUR"
  },
  "disp": {

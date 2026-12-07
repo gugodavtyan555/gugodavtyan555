@@ -9,9 +9,7 @@
   "c2": "#6e3a18",
   "c3": "#4a230d",
   "items": [
-   "🏦",
-   "⚖️",
-   "💶"
+   "⚖️"
   ]
  },
  "react": [
@@ -24,7 +22,8 @@
  ],
  "cover": {
   "pill": "🏦 À LA BANQUE",
-  "b": "MA BALANCE ?!"
+  "a": "Se peser",
+  "b": "À LA BANQUE ?!"
  },
  "hookTxt": "Se peser… à la banque ?! 😳",
  "teaser": {

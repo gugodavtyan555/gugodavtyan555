@@ -4,13 +4,13 @@
 "When Do I Become My Suitcase?" English False Friends at the Airport, Café, Job Interview & Date
 
 ## YouTube description
-Become ≠ get, fabric ≠ factory, costume ≠ suit, pathetic ≠ moving… 😳 Follow one trip full of English false friends: the airport, a café, a job interview and a very awkward first date. At the end, take the 10-question test and tell me your score in the comments!
+Become ≠ get, fabric ≠ factory, smoking ≠ tuxedo, cabinet ≠ office, pathetic ≠ moving… 😳 Follow one trip full of English false friends: the airport, a café, a job interview and a very awkward first date. At the end, take the 10-question test and tell me your score in the comments!
 
 0:00 At the Airport
-1:33 At the Café
-2:27 The Job Interview
-3:46 The First Date
-5:08 Your Test
+1:55 At the Café
+3:16 The Job Interview
+5:05 The First Date
+6:52 Your Test
 
 #learnenglish #falsefriends #englishmistakes #englishvocabulary #speakenglish
 

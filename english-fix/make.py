@@ -4,9 +4,11 @@ Usage: python3 make.py <lesson_id> -> out/<id>.mp4 (1080x1920). Line markup: [[w
 import puppets, random, numpy as np
 import json, sys, os, re, base64, math, subprocess, requests
 from PIL import Image, ImageDraw, ImageFont
-W, H, FPS, GAP = 1080, 1920, 25, 0.45
-MIN_SEC = 60
-MUSIC_VOL = float(os.environ.get("MUSIC_VOL", "0.18"))  # background music level (0 = off)
+W, H, FPS = 1080, 1920, 25
+GAP = float(os.environ.get("GAP", "0.12"))  # tight speech, no dead pauses
+SPEED = float(os.environ.get("SPEED", "1.05"))
+MIN_SEC, MAX_SEC = 65, 75
+MUSIC_VOL = float(os.environ.get("MUSIC_VOL", "0.07"))  # background music level (0 = off)
 VOICES = {"T": "pNInz6obpgDQGcFmaJgB", "L": "EXAVITQu4vr4xnSDxMaL"}  # Adam / Sarah (free premade)
 B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 F = lambda s: ImageFont.truetype(B, s)
@@ -14,10 +16,10 @@ RED, NAVY, SKIN = (214, 40, 57), (30, 40, 110), (240, 200, 160)
 
 def tts(lid, i, who, text):
     import hashlib
-    p = "work/" + hashlib.md5(f"{VOICES[who]}|{text}".encode()).hexdigest()[:12]
+    p = "work/" + hashlib.md5(f"{VOICES[who]}|{SPEED}|{text}".encode()).hexdigest()[:12]
     if not os.path.exists(p + ".json"):
         r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICES[who]}/with-timestamps",
-            json={"text": text, "model_id": "eleven_multilingual_v2"}, timeout=120)
+            json={"text": text, "model_id": "eleven_multilingual_v2", "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "speed": SPEED}}, timeout=120)
         r.raise_for_status(); d = r.json()
         open(p + ".mp3", "wb").write(base64.b64decode(d["audio_base64"])); json.dump(d["alignment"], open(p + ".json", "w"))
     return p + ".mp3", json.load(open(p + ".json"))
@@ -105,7 +107,23 @@ def sticker(im, text):
     d.rectangle(((W-w)/2, 30, (W+w)/2, 130), fill=(255, 215, 40)); d.text(((W-w)/2+40, 48), text, font=f, fill=(20, 20, 20))
     im.paste(t.rotate(-3, resample=Image.BICUBIC), (0, 1380), t.rotate(-3, resample=Image.BICUBIC))
 
-COVER_SEC = 1.0
+def hook_banner(im, text):
+    d = ImageDraw.Draw(im); size = 96
+    while d.textlength(text, font=F(size)) > W - 100: size -= 4
+    f = F(size); w = d.textlength(text, font=f); y = 1700
+    d.rectangle((0, y - 20, W, y + size + 30), fill=(20, 20, 30))
+    d.text(((W - w) / 2, y), text, font=f, fill=(255, 215, 40), stroke_width=6, stroke_fill=(20, 20, 30))
+
+def num_badge(im, n, t):
+    """Numbered transition, max 0.5s, over the speech (pop-in scale)."""
+    k = min(1, t / 0.12) * (1.15 - 0.15 * min(1, t / 0.25)); s = int(300 * k)
+    if s < 10: return
+    b = Image.new("RGBA", (320, 320), (0, 0, 0, 0)); d = ImageDraw.Draw(b)
+    d.ellipse((10, 10, 310, 310), fill=(255, 215, 40), outline=(20, 20, 30), width=12)
+    txt = f"N°{n}"; f = F(110); d.text((160 - d.textlength(txt, font=f) / 2, 95), txt, font=f, fill=(20, 20, 30))
+    b = b.resize((s, s), Image.LANCZOS).rotate(-8, resample=Image.BICUBIC); im.paste(b, (W // 2 - s // 2, 900 - s // 2), b)
+
+COVER_SEC = 0.12  # 3 frames: cover flashes, voice starts immediately
 
 def cover(L):
     """Eye-catching thumbnail: scene + big title + mascots + wrong/right cards. Shown first ~1s, saved as out/<id>_cover.png."""
@@ -144,6 +162,9 @@ def cover(L):
     return im
 
 def main(lid):
+    if os.environ.get("EST"):
+        L = next(l for l in json.load(open("lessons.json")) if l["id"] == lid); c = sum(len(x["t"].replace("[[", "").replace("]]", "")) for x in L["lines"])
+        print(f"{c} chars ≈ {c / 16.4 + 0.3 * len(L["lines"]):.0f}s"); return
     L = next(l for l in json.load(open("lessons.json")) if l["id"] == lid)
     os.makedirs("work", exist_ok=True); os.makedirs("out", exist_ok=True)
     segs = []
@@ -157,16 +178,19 @@ def main(lid):
             if w.endswith("]]"): bad = False
         wt = word_times(plain, al); segs.append((ln, toks, wt, mp3, dur))
     n = len(segs); total = sum(s[4] for s in segs)
-    if total < MIN_SEC: sys.exit(f"Too short: {total:.1f}s < {MIN_SEC}s — add lines to '{lid}' in lessons.json")
+    print(f"duration ≈ {total + COVER_SEC:.1f}s")
+    if not MIN_SEC <= total + COVER_SEC <= MAX_SEC: sys.exit(f"Out of range {MIN_SEC}-{MAX_SEC}s — edit '{lid}' in lessons.json")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", f"work/{lid}_v.mp4"], stdin=subprocess.PIPE)
     global BG; BG = scenes.SCENES[L.get("scene", os.environ.get("SCENE", "hollywood_deluxe"))]()
-    chip_state = None; t0 = 0; BL = {w: blinks(w, 999) for w in "TL"}; prev = None
+    chip_state = None; hook_state = None; t0 = 0; BL = {w: blinks(w, 999) for w in "TL"}; prev = None
     cv = cover(L); cv.save(f"out/{lid}_cover.png")
     for k in range(int(COVER_SEC * FPS)): ff.stdin.write(cv.tobytes())
     for si, (ln, toks, wt, mp3, dur) in enumerate(segs):
         if "chip" in ln: chip_state = (ln["chip"], False)
         if "chip_ok" in ln: chip_state = (ln["chip_ok"], True)
+        if "hook" in ln: hook_state = ln["hook"]
+        if "num" in ln: hook_state = None
         nf = int(dur * FPS); env = envelope(mp3, nf)
         for k in range(nf):
             t = k / FPS; T0 = t0 + t; a = env[k]; im = BG.copy(); d = ImageDraw.Draw(im)
@@ -191,6 +215,8 @@ def main(lid):
             bubble(d, im, toks, 300 if ln["w"] == "T" else 780, 780)
             if chip_state: chip(d, *chip_state)
             if ln.get("sticker"): sticker(im, ln["sticker"])
+            if hook_state: hook_banner(im, hook_state)
+            if "num" in ln and t < 0.5: num_badge(im, ln["num"], t)
             ff.stdin.write(im.tobytes())
         t0 += dur; prev = ln["w"]
     ff.stdin.close(); ff.wait()

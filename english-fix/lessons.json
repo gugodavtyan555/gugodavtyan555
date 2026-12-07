@@ -161,5 +161,134 @@
    "bad": "I am here since 2 hours",
    "good": "I've been here for 2 hours"
   }
+ },
+ {
+  "id": "doctor7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "top": "7 FALSE FRIENDS",
+   "sub": "SHE TOLD THE DOCTOR WHAT?!",
+   "bad": "I'm embarrassed",
+   "good": "I'm pregnant"
+  },
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, I went to the doctor and said: [[I'm embarrassed]]!",
+    "chip": "I'm embarrassed",
+    "hook": "SHE TOLD THE DOCTOR WHAT?!"
+   },
+   {
+    "w": "T",
+    "t": "Embarrassed means ashamed! You mean: I'm pregnant?!",
+    "chip_ok": "I'm pregnant"
+   },
+   {
+    "w": "L",
+    "t": "No! I'm not pregnant! I just have a terrible cold!"
+   },
+   {
+    "w": "T",
+    "t": "Okay. So what's wrong?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "My nose is totally [[constipated]]!",
+    "chip": "My nose is constipated"
+   },
+   {
+    "w": "T",
+    "t": "Your nose?! Constipated is about your stomach, not your nose! Say: I have a stuffy nose.",
+    "chip_ok": "I have a stuffy nose"
+   },
+   {
+    "w": "T",
+    "t": "Did he give you anything?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "Yes, a [[receipt]] for medicine!",
+    "chip": "A receipt for medicine"
+   },
+   {
+    "w": "T",
+    "t": "A receipt is what you get after paying! A doctor gives you a prescription.",
+    "chip_ok": "A prescription"
+   },
+   {
+    "w": "T",
+    "t": "Where did you go next?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "To the [[magazine]] to buy tissues.",
+    "chip": "Go to the magazine"
+   },
+   {
+    "w": "T",
+    "t": "A magazine is something you read! You mean the store.",
+    "chip_ok": "Go to the store"
+   },
+   {
+    "w": "L",
+    "t": "Oh... that's why the newsstand guy laughed at me!"
+   },
+   {
+    "w": "T",
+    "t": "And the doctor, was he nice?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "So [[sympathetic]]! He told me jokes!",
+    "chip": "He was sympathetic"
+   },
+   {
+    "w": "T",
+    "t": "Sympathetic means he felt sorry for you. You mean friendly!",
+    "chip_ok": "He was friendly"
+   },
+   {
+    "w": "T",
+    "t": "Does your dad know?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Yes, and he is so [[sensible]], he cried!",
+    "chip": "He is so sensible"
+   },
+   {
+    "w": "T",
+    "t": "Sensible means practical! Someone who cries easily is sensitive.",
+    "chip_ok": "He is so sensitive"
+   },
+   {
+    "w": "T",
+    "t": "Will you go back to the doctor?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "[[Eventually]]! Maybe tomorrow, maybe not.",
+    "chip": "Eventually, maybe tomorrow"
+   },
+   {
+    "w": "T",
+    "t": "Eventually means in the end, after a long time! You mean: maybe.",
+    "chip_ok": "Maybe tomorrow"
+   },
+   {
+    "w": "L",
+    "t": "Okay... now I'm really embarrassed."
+   },
+   {
+    "w": "T",
+    "t": "Now that's perfect English!"
+   }
+  ]
  }
 ]

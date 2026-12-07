@@ -1,0 +1,402 @@
+{
+ "id": "trip",
+ "title": "English False Friends That Ruined My Trip: Airport, Café, Job Interview, First Date",
+ "thumb": {
+  "top": "\"WHEN DO I BECOME MY SUITCASE?\"",
+  "sub": "FALSE FRIENDS"
+ },
+ "chapters": [
+  {
+   "name": "AT THE AIRPORT",
+   "scene": "airport",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Excuse me, when do I [[become]] my suitcase?",
+     "chip": "When do I become my suitcase?"
+    },
+    {
+     "w": "T",
+     "t": "Become your suitcase?! You want to turn into a suitcase? You mean: when do I get my suitcase.",
+     "chip_ok": "When do I get my suitcase?"
+    },
+    {
+     "w": "T",
+     "t": "Today: the English false friends that ruin trips. Airport, café, job interview, and a first date. Let's go!"
+    },
+    {
+     "w": "T",
+     "t": "Become means to start being something. I want to become a pilot. When you receive something, you get it. When do I get my coffee? When do I get my visa?"
+    },
+    {
+     "w": "L",
+     "t": "Oh! So, when do I get my suitcase? Thanks! Now I need to call my mom."
+    },
+    {
+     "w": "L",
+     "t": "Okay! Can I call you? My [[handy]] is almost dead.",
+     "chip": "My handy is dead"
+    },
+    {
+     "w": "T",
+     "t": "Your handy? In English, handy means useful. Your phone is dead!",
+     "chip_ok": "My phone is dead"
+    },
+    {
+     "w": "L",
+     "t": "Oh no. Wait, is this the [[actual]] gate?",
+     "chip": "Is this the actual gate?"
+    },
+    {
+     "w": "T",
+     "t": "The actual gate? As opposed to a fake one? Actual means real. You mean the current gate, or the right gate.",
+     "chip_ok": "Is this the right gate?"
+    },
+    {
+     "w": "T",
+     "t": "Passport control. How long will you stay in the US?"
+    },
+    {
+     "w": "L",
+     "t": "Just one [[decade]]!",
+     "chip": "One decade"
+    },
+    {
+     "w": "T",
+     "t": "Ten years?! A decade is ten years! You mean ten days. Welcome to a very long vacation.",
+     "chip_ok": "Ten days"
+    },
+    {
+     "w": "L",
+     "t": "Security [[controlled]] my bag for an hour!",
+     "chip": "They controlled my bag"
+    },
+    {
+     "w": "T",
+     "t": "Controlled? Was your bag misbehaving? They checked your bag. Control means to have power over something.",
+     "chip_ok": "They checked my bag"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, I was too slow. I [[lost]] the plane!",
+     "chip": "I lost the plane"
+    },
+    {
+     "w": "T",
+     "t": "You lost a whole plane? That's impressive! When you're too late for a plane, a train or a bus, you missed it.",
+     "chip_ok": "I missed the plane"
+    },
+    {
+     "w": "T",
+     "t": "Lose is for things you can't find. I lost my keys. Miss is for something you didn't catch in time."
+    },
+    {
+     "ask": "And you, how would you say it? Is this the actual gate?",
+     "answer": "Is this the right gate?"
+    }
+   ]
+  },
+  {
+   "name": "AT THE CAFÉ",
+   "intro": "At the café, it gets worse. Much worse. Watch the waiter's face.",
+   "scene": "cafe",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Hello! I [[demand]] a coffee!",
+     "chip": "I demand a coffee"
+    },
+    {
+     "w": "T",
+     "t": "Whoa, calm down! Demand sounds angry, like you're the boss. Say: Could I get a coffee, please?",
+     "chip_ok": "Could I get a coffee, please?"
+    },
+    {
+     "w": "L",
+     "t": "And a [[baton]] of bread for later.",
+     "chip": "A baton of bread"
+    },
+    {
+     "w": "T",
+     "t": "A baton is a stick, for police or a relay race. Bread comes in a loaf.",
+     "chip_ok": "A loaf of bread"
+    },
+    {
+     "w": "L",
+     "t": "I love [[lecture]] in cafés. It's so relaxing.",
+     "chip": "I love lecture"
+    },
+    {
+     "w": "T",
+     "t": "A lecture is a long talk at university. Relaxing? Not really. You love reading!",
+     "chip_ok": "I love reading"
+    },
+    {
+     "w": "L",
+     "t": "Hmm. This cheesecake is a total [[deception]].",
+     "chip": "The cake is a deception"
+    },
+    {
+     "w": "T",
+     "t": "Deception means lying to trick someone. Did the cake lie to you? It's a disappointment.",
+     "chip_ok": "It's a disappointment"
+    },
+    {
+     "w": "L",
+     "t": "Okay, I'm done. Can I have the [[note]], please?",
+     "chip": "Can I have the note?"
+    },
+    {
+     "w": "T",
+     "t": "A note? Do you want to write a love letter to the waiter? In a café or a restaurant, you ask for the check. In British English, the bill.",
+     "chip_ok": "Can I have the check?"
+    },
+    {
+     "ask": "And you, how would you say it? I demand a coffee!",
+     "answer": "Could I get a coffee, please?"
+    }
+   ]
+  },
+  {
+   "name": "THE JOB INTERVIEW",
+   "intro": "Next: a job interview. One wrong word, and you can say goodbye to the job.",
+   "scene": "office",
+   "lines": [
+    {
+     "w": "T",
+     "t": "Good morning. Please, have a seat. So, tell me about yourself."
+    },
+    {
+     "w": "L",
+     "t": "Well, I [[have twenty-five years]].",
+     "chip": "I have 25 years"
+    },
+    {
+     "w": "T",
+     "t": "You have twenty-five years? Of what? In English, we are our age. I'm twenty-five.",
+     "chip_ok": "I'm 25"
+    },
+    {
+     "w": "L",
+     "t": "I studied at a very good [[gymnasium]].",
+     "chip": "I studied at a gymnasium"
+    },
+    {
+     "w": "T",
+     "t": "A gymnasium? So you studied push-ups? In English, a gym is for sports. You studied at a high school.",
+     "chip_ok": "I studied at a high school"
+    },
+    {
+     "w": "L",
+     "t": "Before, I worked in a [[fabric]].",
+     "chip": "I worked in a fabric"
+    },
+    {
+     "w": "T",
+     "t": "Inside a fabric? Fabric is cloth, like cotton. A place that makes things is a factory.",
+     "chip_ok": "I worked in a factory"
+    },
+    {
+     "w": "L",
+     "t": "My last [[chef]] loved me!",
+     "chip": "My last chef"
+    },
+    {
+     "w": "T",
+     "t": "Was it a restaurant? A chef cooks food. The person in charge is your boss.",
+     "chip_ok": "My last boss"
+    },
+    {
+     "w": "L",
+     "t": "And I [[pretend]] to be the best candidate.",
+     "chip": "I pretend to be the best"
+    },
+    {
+     "w": "T",
+     "t": "You pretend? So you're not really the best? Pretend means to fake it. Say: I believe I'm the best candidate.",
+     "chip_ok": "I believe I'm the best"
+    },
+    {
+     "w": "L",
+     "t": "Last year I [[realized]] a huge project.",
+     "chip": "I realized a project"
+    },
+    {
+     "w": "T",
+     "t": "Realize means to suddenly understand something. I realized I forgot my keys. A project you finish is a project you completed.",
+     "chip_ok": "I completed a project"
+    },
+    {
+     "w": "L",
+     "t": "My CV is in my [[carpet]].",
+     "chip": "My CV is in my carpet"
+    },
+    {
+     "w": "T",
+     "t": "Under the carpet? A carpet is on the floor! Papers go in a folder.",
+     "chip_ok": "My CV is in my folder"
+    },
+    {
+     "w": "T",
+     "t": "Well... thank you for coming. We'll call you. Maybe."
+    },
+    {
+     "ask": "And you, how would you say it? I worked in a fabric.",
+     "answer": "I worked in a factory."
+    }
+   ]
+  },
+  {
+   "name": "THE FIRST DATE",
+   "intro": "And finally, the first date. Get ready to cringe, because this one is painful.",
+   "scene": "restaurant",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Wow, you look great in this [[costume]]!",
+     "chip": "Nice costume!"
+    },
+    {
+     "w": "T",
+     "t": "Costume? It's not Halloween! A costume is for a party or a play. This is a suit.",
+     "chip_ok": "Nice suit!"
+    },
+    {
+     "w": "L",
+     "t": "Yesterday I [[assisted]] a concert.",
+     "chip": "I assisted a concert"
+    },
+    {
+     "w": "T",
+     "t": "Assisted? Did you play the drums? Assist means to help. You attended a concert.",
+     "chip_ok": "I attended a concert"
+    },
+    {
+     "w": "L",
+     "t": "And my apartment is always very [[accurate]].",
+     "chip": "My apartment is accurate"
+    },
+    {
+     "w": "T",
+     "t": "Accurate means correct, like an accurate answer. A clean, organized apartment is tidy.",
+     "chip_ok": "My apartment is tidy"
+    },
+    {
+     "w": "L",
+     "t": "Your speech about your dog was so [[pathetic]]!",
+     "chip": "Your speech was pathetic"
+    },
+    {
+     "w": "T",
+     "t": "Pathetic?! That's an insult! It means weak and sad. You mean it was moving, or touching.",
+     "chip_ok": "Your speech was so moving"
+    },
+    {
+     "w": "L",
+     "t": "Tomorrow, let's see a [[spectacle]] on Broadway!",
+     "chip": "Let's see a spectacle"
+    },
+    {
+     "w": "T",
+     "t": "A spectacle is something shocking or amazing to look at. On Broadway, you see a show, or a play.",
+     "chip_ok": "Let's see a show"
+    },
+    {
+     "w": "L",
+     "t": "One day, I want a ring with a big [[brilliant]].",
+     "chip": "A ring with a brilliant"
+    },
+    {
+     "w": "T",
+     "t": "Brilliant means very smart or excellent. That idea is brilliant! The stone in a ring is a diamond.",
+     "chip_ok": "A ring with a diamond"
+    },
+    {
+     "w": "L",
+     "t": "After dinner, let's go to the [[library]] and buy a book!",
+     "chip": "Buy a book at the library"
+    },
+    {
+     "w": "T",
+     "t": "You can't buy books at a library! You borrow them there for free. You buy books at a bookstore.",
+     "chip_ok": "Buy a book at the bookstore"
+    },
+    {
+     "w": "L",
+     "t": "Then this weekend, let's [[make a party]]!",
+     "chip": "Let's make a party"
+    },
+    {
+     "w": "T",
+     "t": "Make a party? Like a cake? In English, you throw a party, or you have a party.",
+     "chip_ok": "Let's throw a party"
+    },
+    {
+     "w": "T",
+     "t": "Wow. Okay. This date is going great."
+    },
+    {
+     "ask": "And you, how would you say it? You look great in this costume!",
+     "answer": "You look great in this suit!"
+    }
+   ]
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! I'll show you a sentence with a mistake. Fix it before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "When do I become my coffee?",
+     "When do I get my coffee?"
+    ],
+    [
+     "My handy is dead.",
+     "My phone is dead."
+    ],
+    [
+     "They controlled my passport.",
+     "They checked my passport."
+    ],
+    [
+     "That movie was a deception.",
+     "That movie was a disappointment."
+    ],
+    [
+     "I have thirty years.",
+     "I'm thirty."
+    ],
+    [
+     "My chef gave me a day off.",
+     "My boss gave me a day off."
+    ],
+    [
+     "I assisted the meeting.",
+     "I attended the meeting."
+    ],
+    [
+     "My desk is very accurate.",
+     "My desk is very tidy."
+    ],
+    [
+     "Let's go to the library to buy a book.",
+     "Let's go to the bookstore to buy a book."
+    ],
+    [
+     "I lost the bus this morning.",
+     "I missed the bus this morning."
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get? Tell me in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Eight out of eight! I'm so pathetic... I mean, I'm so proud!"
+    }
+   ]
+  }
+ ]
+}

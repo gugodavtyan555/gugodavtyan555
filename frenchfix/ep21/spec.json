@@ -1,0 +1,90 @@
+{
+ "theme": {
+  "g1": "#f59e0b",
+  "g2": "#1e3a8a",
+  "dk": "#0a1024",
+  "awn": "#1d4ed8",
+  "awd": "#1e3a8a",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🏦",
+   "⚖️",
+   "💶"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "💸",
+  "🙈",
+  "😅",
+  "⚖️"
+ ],
+ "cover": {
+  "pill": "🏦 À LA BANQUE",
+  "b": "MA BALANCE ?!"
+ },
+ "hookTxt": "Se peser… à la banque ?! 😳",
+ "teaser": {
+  "item": 1,
+  "react": "Votre balance ?! Vous voulez vous peser ici ?!"
+ },
+ "items": [
+  {
+   "a": "Bonjour ! Je peux vous aider ?",
+   "wrong": "Je voudrais connaître ma balance.",
+   "c": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : mon solde.",
+   "dispb": "Je voudrais connaître [[ma balance.]]",
+   "dispc": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : {{mon solde.}}",
+   "cw": "Ma balance",
+   "cr": "Mon solde"
+  },
+  {
+   "a": "Votre solde est de cent euros.",
+   "wrong": "Bien. Je veux faire une déposition.",
+   "c": "Une déposition ? Vous avez vu un crime ?! On dit : un dépôt.",
+   "dispb": "Bien. Je veux faire [[une déposition.]]",
+   "dispc": "Une déposition ? Vous avez vu un crime ?! On dit : {{un dépôt.}}",
+   "cw": "Une déposition",
+   "cr": "Un dépôt"
+  },
+  {
+   "a": "Très bien. Et ensuite ?",
+   "wrong": "Je veux retirer de la monnaie.",
+   "c": "La monnaie, ce sont les pièces ! On dit : retirer de l'argent.",
+   "dispb": "Je veux retirer [[de la monnaie.]]",
+   "dispc": "La monnaie, ce sont les pièces ! On dit : {{retirer de l'argent.}}",
+   "cw": "Retirer de la monnaie",
+   "cr": "Retirer de l'argent"
+  },
+  {
+   "a": "Il faut remplir ce document.",
+   "wrong": "D'accord, je remplis la forme.",
+   "c": "La forme ? Un carré, un cercle ? On dit : le formulaire.",
+   "dispb": "D'accord, je remplis [[la forme.]]",
+   "dispc": "La forme ? Un carré, un cercle ? On dit : {{le formulaire.}}",
+   "cw": "La forme",
+   "cr": "Le formulaire"
+  },
+  {
+   "a": "Autre chose ?",
+   "wrong": "Oui, j'ai perdu ma carte. Je veux la canceller.",
+   "c": "Canceller, ce n'est pas français ! On dit : faire opposition.",
+   "dispb": "Oui, j'ai perdu ma carte. Je veux [[la canceller.]]",
+   "dispc": "Canceller, ce n'est pas français ! On dit : {{faire opposition.}}",
+   "cw": "Canceller ma carte",
+   "cr": "Faire opposition"
+  },
+  {
+   "a": "C'est fait. Je peux vous aider encore ?",
+   "wrong": "Oui, pouvez-vous m'emprunter mille euros ?",
+   "c": "M'emprunter ? C'est moi qui prête ! On dit : pouvez-vous me prêter mille euros ? Et la réponse est non !",
+   "dispb": "Oui, pouvez-vous [[m'emprunter mille euros ?]]",
+   "dispc": "M'emprunter ? C'est moi qui prête ! On dit : {{pouvez-vous me prêter mille euros ?}} Et la réponse est non !",
+   "cw": "M'emprunter 1000 €",
+   "cr": "Me prêter 1000 €"
+  }
+ ]
+}

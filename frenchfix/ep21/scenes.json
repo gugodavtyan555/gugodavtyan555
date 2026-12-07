@@ -1,0 +1,88 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Se peser… à la banque ?! 😳",
+ "teaser": {
+  "wrong": "Ma balance",
+  "n": 1
+ },
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#f59e0b",
+  "g2": "#1e3a8a",
+  "dk": "#0a1024",
+  "awn": "#1d4ed8",
+  "awd": "#1e3a8a",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🏦",
+   "⚖️",
+   "💶"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "💸",
+  "🙈",
+  "😅",
+  "⚖️"
+ ],
+ "cover": {
+  "pill": "🏦 À LA BANQUE",
+  "b": "MA BALANCE ?!",
+  "a": "Léa a dit :",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Je voudrais connaître [[ma balance.]]",
+  "1b": "Je voudrais connaître [[ma balance.]]",
+  "1c": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : {{mon solde.}}",
+  "2b": "Bien. Je veux faire [[une déposition.]]",
+  "2c": "Une déposition ? Vous avez vu un crime ?! On dit : {{un dépôt.}}",
+  "3b": "Je veux retirer [[de la monnaie.]]",
+  "3c": "La monnaie, ce sont les pièces ! On dit : {{retirer de l'argent.}}",
+  "4b": "D'accord, je remplis [[la forme.]]",
+  "4c": "La forme ? Un carré, un cercle ? On dit : {{le formulaire.}}",
+  "5b": "Oui, j'ai perdu ma carte. Je veux [[la canceller.]]",
+  "5c": "Canceller, ce n'est pas français ! On dit : {{faire opposition.}}",
+  "6b": "Oui, pouvez-vous [[m'emprunter mille euros ?]]",
+  "6c": "M'emprunter ? C'est moi qui prête ! On dit : {{pouvez-vous me prêter mille euros ?}} Et la réponse est non !"
+ },
+ "dlg": [
+  {
+   "wrong": "Ma balance",
+   "right": "Mon solde"
+  },
+  {
+   "wrong": "Une déposition",
+   "right": "Un dépôt"
+  },
+  {
+   "wrong": "Retirer de la monnaie",
+   "right": "Retirer de l'argent"
+  },
+  {
+   "wrong": "La forme",
+   "right": "Le formulaire"
+  },
+  {
+   "wrong": "Canceller ma carte",
+   "right": "Faire opposition"
+  },
+  {
+   "wrong": "M'emprunter 1000 €",
+   "right": "Me prêter 1000 €"
+  }
+ ]
+}

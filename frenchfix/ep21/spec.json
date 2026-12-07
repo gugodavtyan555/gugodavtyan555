@@ -28,8 +28,7 @@
  },
  "hookTxt": "Se peser… à la banque ?! 😳",
  "teaser": {
-  "item": 1,
-  "react": "Votre balance ?! Vous voulez vous peser ici ?!"
+  "item": 1
  },
  "items": [
   {
@@ -76,6 +75,15 @@
    "dispc": "Canceller, ce n'est pas français ! On dit : {{faire opposition.}}",
    "cw": "Canceller ma carte",
    "cr": "Faire opposition"
+  },
+  {
+   "a": "Votre carte est bloquée. Autre chose ?",
+   "wrong": "Et je veux ouvrir un compte de sauvegarde.",
+   "c": "Sauvegarde, c'est pour l'ordinateur ! Pour mettre de l'argent de côté, on dit : un compte d'épargne.",
+   "dispb": "Et je veux ouvrir [[un compte de sauvegarde.]]",
+   "dispc": "Sauvegarde, c'est pour l'ordinateur ! Pour mettre de l'argent de côté, on dit : {{un compte d'épargne.}}",
+   "cw": "Un compte de sauvegarde",
+   "cr": "Un compte d'épargne"
   },
   {
    "a": "C'est fait. Je peux vous aider encore ?",

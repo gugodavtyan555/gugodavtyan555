@@ -11,97 +11,97 @@
   {
    "id": "tz2",
    "lang": "fr",
-   "text": "Votre balance ?! Vous voulez vous peser ici ?!",
-   "pause": 0.35
+   "text": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : mon solde.",
+   "pause": 0.3
   },
   {
    "id": "1a",
-   "lang": "fr",
-   "text": "Bonjour ! Je peux vous aider ?",
-   "pause": 0.1
-  },
-  {
-   "id": "1b",
-   "lang": "frf",
-   "text": "Je voudrais connaître ma balance.",
-   "pause": 0.2
-  },
-  {
-   "id": "1c",
-   "lang": "fr",
-   "text": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : mon solde.",
-   "pause": 0.35
-  },
-  {
-   "id": "2a",
    "lang": "fr",
    "text": "Votre solde est de cent euros.",
    "pause": 0.1
   },
   {
-   "id": "2b",
+   "id": "1b",
    "lang": "frf",
    "text": "Bien. Je veux faire une déposition.",
    "pause": 0.2
   },
   {
-   "id": "2c",
+   "id": "1c",
    "lang": "fr",
    "text": "Une déposition ? Vous avez vu un crime ?! On dit : un dépôt.",
    "pause": 0.35
   },
   {
-   "id": "3a",
+   "id": "2a",
    "lang": "fr",
    "text": "Très bien. Et ensuite ?",
    "pause": 0.1
   },
   {
-   "id": "3b",
+   "id": "2b",
    "lang": "frf",
    "text": "Je veux retirer de la monnaie.",
    "pause": 0.2
   },
   {
-   "id": "3c",
+   "id": "2c",
    "lang": "fr",
    "text": "La monnaie, ce sont les pièces ! On dit : retirer de l'argent.",
    "pause": 0.35
   },
   {
-   "id": "4a",
+   "id": "3a",
    "lang": "fr",
    "text": "Il faut remplir ce document.",
    "pause": 0.1
   },
   {
-   "id": "4b",
+   "id": "3b",
    "lang": "frf",
    "text": "D'accord, je remplis la forme.",
    "pause": 0.2
   },
   {
-   "id": "4c",
+   "id": "3c",
    "lang": "fr",
    "text": "La forme ? Un carré, un cercle ? On dit : le formulaire.",
    "pause": 0.35
   },
   {
-   "id": "5a",
+   "id": "4a",
    "lang": "fr",
    "text": "Autre chose ?",
    "pause": 0.1
   },
   {
-   "id": "5b",
+   "id": "4b",
    "lang": "frf",
    "text": "Oui, j'ai perdu ma carte. Je veux la canceller.",
    "pause": 0.2
   },
   {
-   "id": "5c",
+   "id": "4c",
    "lang": "fr",
    "text": "Canceller, ce n'est pas français ! On dit : faire opposition.",
+   "pause": 0.35
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Votre carte est bloquée. Autre chose ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Et je veux ouvrir un compte de sauvegarde.",
+   "pause": 0.2
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Sauvegarde, c'est pour l'ordinateur ! Pour mettre de l'argent de côté, on dit : un compte d'épargne.",
    "pause": 0.35
   },
   {

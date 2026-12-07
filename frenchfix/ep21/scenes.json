@@ -4,8 +4,10 @@
  "hookTxt": "Se peser… à la banque ?! 😳",
  "teaser": {
   "wrong": "Ma balance",
+  "right": "Mon solde",
   "n": 1
  },
+ "nOffset": 1,
  "hook": [
   "",
   ""
@@ -46,24 +48,21 @@
  },
  "disp": {
   "tz": "Je voudrais connaître [[ma balance.]]",
-  "1b": "Je voudrais connaître [[ma balance.]]",
-  "1c": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : {{mon solde.}}",
-  "2b": "Bien. Je veux faire [[une déposition.]]",
-  "2c": "Une déposition ? Vous avez vu un crime ?! On dit : {{un dépôt.}}",
-  "3b": "Je veux retirer [[de la monnaie.]]",
-  "3c": "La monnaie, ce sont les pièces ! On dit : {{retirer de l'argent.}}",
-  "4b": "D'accord, je remplis [[la forme.]]",
-  "4c": "La forme ? Un carré, un cercle ? On dit : {{le formulaire.}}",
-  "5b": "Oui, j'ai perdu ma carte. Je veux [[la canceller.]]",
-  "5c": "Canceller, ce n'est pas français ! On dit : {{faire opposition.}}",
+  "tz2": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : {{mon solde.}}",
+  "1b": "Bien. Je veux faire [[une déposition.]]",
+  "1c": "Une déposition ? Vous avez vu un crime ?! On dit : {{un dépôt.}}",
+  "2b": "Je veux retirer [[de la monnaie.]]",
+  "2c": "La monnaie, ce sont les pièces ! On dit : {{retirer de l'argent.}}",
+  "3b": "D'accord, je remplis [[la forme.]]",
+  "3c": "La forme ? Un carré, un cercle ? On dit : {{le formulaire.}}",
+  "4b": "Oui, j'ai perdu ma carte. Je veux [[la canceller.]]",
+  "4c": "Canceller, ce n'est pas français ! On dit : {{faire opposition.}}",
+  "5b": "Et je veux ouvrir [[un compte de sauvegarde.]]",
+  "5c": "Sauvegarde, c'est pour l'ordinateur ! Pour mettre de l'argent de côté, on dit : {{un compte d'épargne.}}",
   "6b": "Oui, pouvez-vous [[m'emprunter mille euros ?]]",
   "6c": "M'emprunter ? C'est moi qui prête ! On dit : {{pouvez-vous me prêter mille euros ?}} Et la réponse est non !"
  },
  "dlg": [
-  {
-   "wrong": "Ma balance",
-   "right": "Mon solde"
-  },
   {
    "wrong": "Une déposition",
    "right": "Un dépôt"
@@ -79,6 +78,10 @@
   {
    "wrong": "Canceller ma carte",
    "right": "Faire opposition"
+  },
+  {
+   "wrong": "Un compte de sauvegarde",
+   "right": "Un compte d'épargne"
   },
   {
    "wrong": "M'emprunter 1000 €",

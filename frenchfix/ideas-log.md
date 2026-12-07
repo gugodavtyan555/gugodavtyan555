@@ -30,4 +30,4 @@ Format: date · status · title · hook · formula/theme
 2026-12-06 · PRODUCED (ep18, SHORT 55 s) · «Léa en taxi» · le tronc→le coffre, tournez à la droite→à droite, allez directement→tout droit, le trip→la course, gardez le change→gardez la monnaie
 2026-12-06 · PRODUCED (ep19, SHORT 65 s) · «Léa chez le médecin» · appointement→rendez-vous, une température→de la fièvre, constipée→le nez bouché, une injure→une blessure, une médecine→un médicament, une prescription→une ordonnance
 2026-12-07 · PRODUCED (ep20, SHORT 64 s) · «Léa au supermarché» · pâte à dents→dentifrice, canne de thon→boîte de thon, eau avec gaz→eau gazeuse, gommes→chewing-gum, cashier→caisse, closé→fermé
-2026-12-07 · PRODUCED (ep21, SHORT 62 s) · «Léa à la banque» · balance→solde, déposition→dépôt, monnaie→argent, forme→formulaire, canceller→faire opposition, emprunter→prêter
+2026-12-07 · PRODUCED (ep21, SHORT 66 s, 7 mistakes, hook not repeated) · «Léa à la banque» · balance→solde, déposition→dépôt, monnaie→argent, forme→formulaire, canceller→faire opposition, emprunter→prêter, compte de sauvegarde→compte d'épargne

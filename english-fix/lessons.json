@@ -166,10 +166,13 @@
   "id": "doctor7",
   "title": "ENGLISH FIX",
   "cover": {
-   "top": "7 FALSE FRIENDS",
-   "sub": "SHE TOLD THE DOCTOR WHAT?!",
+   "hook": "DOCTOR MISTAKE!",
    "bad": "I'm embarrassed",
-   "good": "I'm pregnant"
+   "good": "I'm pregnant",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
   },
   "lines": [
    {
@@ -230,7 +233,7 @@
    {
     "w": "T",
     "t": "A magazine is something you read! You mean the store.",
-    "chip_ok": "Go to the store"
+    "chip_ok": "The store"
    },
    {
     "w": "L",
@@ -249,7 +252,7 @@
    {
     "w": "T",
     "t": "Sympathetic means he felt sorry for you. You mean friendly!",
-    "chip_ok": "He was friendly"
+    "chip_ok": "Friendly"
    },
    {
     "w": "T",
@@ -264,7 +267,7 @@
    {
     "w": "T",
     "t": "Sensible means practical! Someone who cries easily is sensitive.",
-    "chip_ok": "He is so sensitive"
+    "chip_ok": "Sensitive"
    },
    {
     "w": "T",
@@ -279,7 +282,7 @@
    {
     "w": "T",
     "t": "Eventually means in the end, after a long time! You mean: maybe.",
-    "chip_ok": "Maybe tomorrow"
+    "chip_ok": "Maybe"
    },
    {
     "w": "L",

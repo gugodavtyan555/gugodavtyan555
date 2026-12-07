@@ -27,12 +27,20 @@ def _head(who, st):
         d.chord(P(cx - 142, cy - 133, cx + 142, cy + 133), 192, 352, fill=NAVY)
         d.polygon(P(cx - 138, cy - 30, cx - 120, cy - 70, cx + 20, cy - 92, cx - 70, cy - 50, cx - 128, cy + 40), fill=NAVY)
     # cheeks
-    for sx in (-88, 88): d.ellipse(P(cx + sx - 24, cy + 30, cx + sx + 24, cy + 62), fill=PINK)
+    bl = st.get("blush", 0)
+    for sx in (-88, 88):
+        r_ = 24 + 14 * bl; d.ellipse(P(cx + sx - r_, cy + 46 - r_ * .66, cx + sx + r_, cy + 46 + r_ * .66), fill=(244, int(150 - 60 * bl), int(150 - 60 * bl)))
+        if bl > .5:
+            for k in (-12, 0, 12): d.line(P(cx + sx + k - 5, cy + 36, cx + sx + k + 3, cy + 52), fill=(210, 60, 70), width=3 * SS)
     # eyes
     ey = cy - 5
     for sx in (-50, 50):
         x = cx + sx + lk
-        if st.get("blink"): d.arc(P(x - 16, ey - 8, x + 16, ey + 14), 200, 340, fill=NAVY, width=7 * SS)
+        eyes = st.get("eyes", "normal")
+        if eyes == "shy" and not st.get("blink"): d.arc(P(x - 18, ey - 6, x + 18, ey + 22), 200, 340, fill=NAVY, width=7 * SS)
+        elif eyes == "wide" and not st.get("blink"):
+            d.ellipse(P(x - 20, ey - 24, x + 20, ey + 20), fill=WHITE, outline=NAVY, width=5 * SS); d.ellipse(P(x - 8, ey - 10, x + 8, ey + 6), fill=NAVY)
+        elif st.get("blink"): d.arc(P(x - 16, ey - 8, x + 16, ey + 14), 200, 340, fill=NAVY, width=7 * SS)
         else: d.ellipse(P(x - 11, ey - 16, x + 11, ey + 14), fill=NAVY); d.ellipse(P(x - 5, ey - 12, x + 1, ey - 5), fill=WHITE)
     # brows
     b = st.get("brow", 0) * 14
@@ -40,7 +48,13 @@ def _head(who, st):
         for sx in (-50, 50): d.arc(P(cx + sx - 22, ey - 52 - b, cx + sx + 22, ey - 22 - b), 200, 340, fill=NAVY, width=6 * SS)
     # mouth
     m = max(0.0, min(1.0, st.get("mouth", 0))); my = cy + 50; mw = 42 - 8 * m * st.get("round", 0)
-    if m < 0.08:
+    ms = st.get("mouth_shape")
+    if ms == "o":
+        d.ellipse(P(cx - 24, my - 6, cx + 24, my + 50), fill=MOUTH, outline=NAVY, width=7 * SS)
+    elif ms == "wavy":
+        pts = [(cx - 36 + i * 9, my + 10 + (6 if i % 2 else -6)) for i in range(9)]
+        d.line([c * SS for q in pts for c in q], fill=NAVY, width=6 * SS, joint="curve")
+    elif m < 0.08:
         d.arc(P(cx - 32, my - 26, cx + 32, my + 12), 20, 160, fill=NAVY, width=7 * SS)
     else:
         h = 12 + 48 * m

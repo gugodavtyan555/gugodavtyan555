@@ -11,6 +11,12 @@ All on-screen/voice/hashtag content in English.
 - No subscribe/goodbye; end on the last funny moment. Cover flashes 0.12 s. Music synthesized, very low (MUSIC_VOL 0.07).
 - After each video: TikTok one-line caption, YouTube title (≤100), YouTube description → `posts/<id>.md`; send video, cover, text.
 
+### Layout/timing rules (owner, 2026-12-07)
+- Frame 00:00 = cover, exactly 1 frame, full-bleed 1080x1920 (no blurred bars). `cover.hook` = 2-3 words (not the title), placed below the background sign. Red/green boxes end ≥300 px above the bottom. `cover.emo` per character must match the situation (embarrassed, shocked, happy, confused, proud).
+- Micro push-in (1.0→1.06/1.08) on the speaker at every new line; UI (bubble, boxes, banners) is not zoomed.
+- Red/green boxes say exactly what is spoken (e.g. "Maybe", not "Maybe tomorrow"); boxes clear when a new numbered mistake starts.
+- End: 2.0 s yellow question card (`outro`, default "Which word surprised you most? Comment below!").
+
 ## Long videos (1920x1080, 8–10 min) — not built yet
 - 0:00 funny mistake, lesson by 0:10; 3–4 chapters (different places) + final viewer test; chapter banners + intrigue line.
 - No dead air: one repeat, 1–1.5 s pause with countdown/moving text; change every ~40 s; "And you, how would you say it?" 3-2-1.

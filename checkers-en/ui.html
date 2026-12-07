@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hy"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Անգլիական շաշկի — խաղա բոտի դեմ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#1f3a2b;color:#eef7f1;font-family:-apple-system,system-ui,sans-serif;padding:12px max(12px,env(safe-area-inset-right)) 24px max(12px,env(safe-area-inset-left));display:flex;flex-direction:column;align-items:center;gap:10px}
+h1{font-size:18px;margin:4px 0 0}#wrap{width:min(100%,460px)}
+#board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));aspect-ratio:1;border:6px solid #5b3a1e;border-radius:10px;overflow:hidden;touch-action:manipulation}
+.sq{position:relative;min-width:0;min-height:0;overflow:hidden;aspect-ratio:1;display:flex;align-items:center;justify-content:center}
+.l{background:#ecd3a8}.d{background:#a8743f}
+.sq.sel{box-shadow:inset 0 0 0 4px #4ade80}.sq.opt::after{content:"";width:28%;height:28%;border-radius:50%;background:rgba(74,222,128,.85);position:absolute}
+.sq.path{box-shadow:inset 0 0 0 4px #4ade80}.sq.last{background:#8aa04a}.sq.hint{box-shadow:inset 0 0 0 4px #facc15}
+.sq.cap::before{content:"✕";position:absolute;color:#ef4444;font-size:5vmin;font-weight:900;z-index:3;text-shadow:0 0 3px #000}
+.p{width:80%;aspect-ratio:1;line-height:1;overflow:hidden;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:4.6vmin;box-shadow:0 2px 3px rgba(0,0,0,.6)}
+.w{background:radial-gradient(circle at 35% 30%,#fff,#d9d9d9 70%);color:#a07a00;border:3px solid #bbb}
+.b{background:radial-gradient(circle at 35% 30%,#555,#111 70%);color:#facc15;border:3px solid #000}
+.row{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center}
+button,select{font:inherit;font-size:15px;padding:9px 12px;border-radius:10px;border:0;background:#3f7d5a;color:#fff}
+button.main{background:#16a34a;font-weight:700}
+#msg{min-height:30px;text-align:center;font-size:19px;font-weight:700;color:#fde68a}#info{font-size:13px;opacity:.8;text-align:center;min-height:18px}
+</style></head><body>
+<h1>Անգլիական շաշկի · բոտի դեմ</h1>
+<div id="msg"></div>
+<div id="wrap"><div id="board"></div></div>
+<div id="info"></div>
+<div class="row"><button class="main" id="new">Նոր խաղ</button><button id="undo">↶ Հետ</button><button id="hintb">💡 Հուշում</button></div>
+<div class="row"><select id="lvl"><option value="0">Հեշտ</option><option value="1">Միջին</option><option value="2" selected>Ուժեղ</option><option value="3">Առավելագույն</option></select><button id="col"></button></div>
+<script>
+/*ENGINE*/
+const LV=[{ms:200,d:2,rand:.35},{ms:600,d:5,rand:.08},{ms:2000,d:40,rand:0},{ms:6000,d:40,rand:0}];
+let B,side,me=1,flip=false,hist=[],busy=false,legal=[],part=[],last=null,over=false,quiet=0,hint=null;
+const $=id=>document.getElementById(id),el=$('board');
+function newGame(){B=startBoard();side=-1;hist=[];part=[];last=null;over=false;quiet=0;hint=null;flip=me<0;render();next();}
+function render(){
+  el.innerHTML='';legal=genMoves(B,side);
+  const cand=part.length?legal.filter(m=>part.every((x,k)=>m.path[k]===x)):[];
+  const opts=part.length?cand.map(m=>m.path[part.length]).filter(x=>x!==undefined):[];
+  const movable=part.length?[]:legal.map(m=>m.path[0]);
+  for(let k=0;k<64;k++){const rr=Math.floor(k/8),cc=k%8;const r=flip?rr:7-rr,c=flip?7-cc:cc,i=r*8+c;
+    let cl='sq '+((r+c)%2?'l':'d');
+    if(last&&(i===last.path[0]||i===last.path[last.path.length-1]))cl+=' last';
+    if(last&&last.caps.includes(i))cl+=' cap';
+    if(part.includes(i))cl+=' path';if(opts.includes(i))cl+=' opt';
+    if(hint&&(i===hint.path[0]||i===hint.path[hint.path.length-1]))cl+=' hint';
+    const d=document.createElement('div');d.className=cl;const v=B[i];
+    if(v){const p=document.createElement('div');p.className='p '+(v>0?'w':'b');p.textContent=Math.abs(v)===2?'♛':'';d.appendChild(p);}
+    d.onclick=()=>tap(i);el.appendChild(d);}
+  $('col').textContent='Ես՝ '+(me>0?'⚪ (երկրորդը)':'⚫ (առաջինը)');
+}
+function status(){
+  if(over)return;
+  if(!legal.length){over=true;$('msg').textContent=(side===me?'Պարտվեցիր 😕':'Հաղթեցիր! 🎉');return;}
+  if(quiet>=80){over=true;$('msg').textContent='Ոչ-ոքի 🤝';return;}
+  $('msg').textContent=side===me?'Քո հերթն է':'Բոտը մտածում է…';
+}
+function next(){status();if(over)return;if(side!==me)setTimeout(botMove,40);}
+function apply(m){hist.push({B:B.slice(),side,last,quiet});
+  const mover=Math.abs(B[m.path[0]])===1;make(B,m);quiet=(m.caps.length||mover)?0:quiet+1;
+  side=-side;last=m;part=[];hint=null;render();next();}
+function botMove(){
+  busy=true;const L=LV[+$('lvl').value];
+  setTimeout(()=>{legal=genMoves(B,side);let r=bestMove(B,side,L.ms,L.d),m=r.move;
+    if(L.rand&&legal.length>1&&Math.random()<L.rand)m=legal[Math.random()*legal.length|0];
+    busy=false;apply(m);
+    if(r.depth)$('info').textContent='Բոտի խորությունը՝ '+r.depth+' քայլ';},30);}
+function tap(i){
+  if(busy||over||side!==me)return;
+  hint=null;
+  if(part.length){const cand=legal.filter(m=>part.every((x,k)=>m.path[k]===x));
+    const nx=cand.filter(m=>m.path[part.length]===i);
+    if(nx.length){part.push(i);const done=nx.find(m=>m.path.length===part.length);if(done){apply(done);return;}render();return;}
+    if(part.length>1){render();return;}}
+  part=legal.some(m=>m.path[0]===i)?[i]:[];render();
+}
+$('new').onclick=newGame;
+$('undo').onclick=()=>{if(busy||!hist.length)return;let h;do{h=hist.pop();}while(hist.length&&h.side!==me);
+  B=h.B;side=h.side;last=h.last;quiet=h.quiet;over=false;part=[];hint=null;render();status();};
+$('hintb').onclick=()=>{if(busy||over||side!==me)return;$('msg').textContent='Մտածում եմ…';
+  setTimeout(()=>{const r=bestMove(B,me,1500,40);hint=r.move;render();$('msg').textContent='Քո հերթն է';},30);};
+$('col').onclick=()=>{me=-me;newGame();};
+newGame();
+</script></body></html>

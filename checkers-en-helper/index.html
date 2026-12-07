@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="hy"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Շաշկի բոտ — անգլիական շաշկի</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#3b2a4a;color:#f3ecf8;font-family:-apple-system,system-ui,sans-serif;padding:12px max(12px,env(safe-area-inset-right)) 24px max(12px,env(safe-area-inset-left));display:flex;flex-direction:column;align-items:center;gap:10px}
+h1{font-size:18px;margin:4px 0 0}
+#wrap{width:min(100%,460px)}
+#board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));aspect-ratio:1;border:6px solid #7a5230;border-radius:10px;overflow:hidden;touch-action:manipulation}
+.sq{position:relative;min-width:0;min-height:0;overflow:hidden;aspect-ratio:1;display:flex;align-items:center;justify-content:center}
+.l{background:#ecd3a8}.d{background:#a8743f}
+.sq.sel{box-shadow:inset 0 0 0 4px #4ade80}.sq.opt::after{content:"";width:28%;height:28%;border-radius:50%;background:rgba(74,222,128,.8);position:absolute}
+.sq.from{box-shadow:inset 0 0 0 4px #22c55e;background:#6b8f3a}.sq.to{box-shadow:inset 0 0 0 4px #facc15;background:#b08a2a}
+.sq.via::after{content:"";width:22%;height:22%;border-radius:50%;background:#facc15;position:absolute}
+.sq.cap::before{content:"✕";position:absolute;color:#ef4444;font-size:5vmin;font-weight:900;z-index:3;text-shadow:0 0 3px #000}
+.p{width:80%;aspect-ratio:1;line-height:1;overflow:hidden;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:4.6vmin;box-shadow:0 2px 3px rgba(0,0,0,.6)}
+.w{background:radial-gradient(circle at 35% 30%,#fff,#d9d9d9 70%);color:#a07a00;border:3px solid #bbb}
+.b{background:radial-gradient(circle at 35% 30%,#555,#111 70%);color:#facc15;border:3px solid #000}
+.row{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center}
+button,select{font:inherit;font-size:15px;padding:9px 12px;border-radius:10px;border:0;background:#6d4a86;color:#fff}
+button.main{background:#16a34a;font-weight:700;font-size:17px;padding:12px 18px}button.on{background:#f59e0b;color:#000}
+#msg{min-height:44px;text-align:center;font-size:20px;font-weight:700;color:#fde68a}#info{font-size:13px;opacity:.8;text-align:center}
+</style></head><body>
+<h1>Շաշկի բոտ · անգլիական շաշկի</h1>
+<div id="msg">Սեղմիր «Լավագույն քայլ»</div>
+<div id="wrap"><div id="board"></div></div>
+<div class="row"><button id="go">🧠 Նորից</button><button id="apply" class="main">✔ Արեցի</button><button id="undo">↶ Հետ</button></div>
+<div class="row"><button id="mMove" class="on">Խաղ</button><button id="mEdit">Դասավորել</button><button id="side"></button><button id="meb"></button><button id="flip">⇅ Շրջել</button></div>
+<div class="row" id="pal" style="display:none"><button data-p="1">⚪</button><button data-p="2">⚪♛</button><button data-p="-1">⚫</button><button data-p="-2">⚫♛</button><button data-p="0">🧽</button><button id="start">Սկզբնական</button><button id="clear">Մաքրել</button></div>
+<div class="row">Ժամանակ՝ <select id="tm"><option value="1000">1 վրկ</option><option value="3000">3 վրկ</option><option value="8000" selected>8 վրկ</option><option value="20000">20 վրկ</option></select></div>
+<div id="info"></div>
+<script>
+// Անգլիական շաշկի (8x8). b[64], r*8+c, r=0 ներքևում; 1/2 սպիտակ, -1/-2 սև
+const DIRS=[[1,1],[1,-1],[-1,1],[-1,-1]];
+const inb=(r,c)=>r>=0&&r<8&&c>=0&&c<8;
+function startBoard(){const b=new Array(64).fill(0);for(let r=0;r<8;r++)for(let c=0;c<8;c++){if((r+c)%2)continue;if(r<3)b[r*8+c]=1;else if(r>4)b[r*8+c]=-1;}return b;}
+function capsFrom(b,from,side,out){
+  const v=b[from];b[from]=0;const capd=[],path=[from];
+  (function dfs(pos,king){let any=false;
+    for(const[dr,dc]of DIRS){if(!king&&dr!==side)continue;
+      const r=(pos>>3)+dr,c=(pos&7)+dc;if(!inb(r,c))continue;const q=r*8+c;
+      if(b[q]*side<0&&!capd.includes(q)){const r2=r+dr,c2=c+dc;
+        if(inb(r2,c2)&&b[r2*8+c2]===0){any=true;const t=r2*8+c2;capd.push(q);path.push(t);
+          const promo=!king&&(side===1?r2===7:r2===0);
+          if(promo)out.push({path:path.slice(),caps:capd.slice()});else dfs(t,king);
+          capd.pop();path.pop();}}}
+    if(!any&&capd.length)out.push({path:path.slice(),caps:capd.slice()});
+  })(from,Math.abs(v)===2);
+  b[from]=v;}
+function genMoves(b,side){
+  const caps=[];for(let i=0;i<64;i++)if(b[i]*side>0)capsFrom(b,i,side,caps);
+  if(caps.length)return caps;
+  const q=[];
+  for(let i=0;i<64;i++){const v=b[i];if(v*side<=0)continue;
+    for(const[dr,dc]of DIRS){if(Math.abs(v)===1&&dr!==side)continue;
+      const r=(i>>3)+dr,c=(i&7)+dc;if(inb(r,c)&&b[r*8+c]===0)q.push({path:[i,r*8+c],caps:[]});}}
+  return q;}
+function make(b,m){const f=m.path[0],t=m.path[m.path.length-1],v=b[f];const capv=m.caps.map(x=>b[x]);
+  b[f]=0;for(const x of m.caps)b[x]=0;let nv=v;
+  if(Math.abs(v)===1&&((v===1&&(t>>3)===7)||(v===-1&&(t>>3)===0)))nv=v*2;
+  b[t]=nv;return{v,capv};}
+function unmake(b,m,u){const f=m.path[0],t=m.path[m.path.length-1];b[t]=0;b[f]=u.v;m.caps.forEach((x,i)=>b[x]=u.capv[i]);}
+function evalB(b,side){let s=0;
+  for(let i=0;i<64;i++){const v=b[i];if(!v)continue;const r=i>>3,c=i&7,a=Math.abs(v);let val;
+    if(a===1){const adv=v>0?r:7-r;val=100+adv*4;if(adv===0)val+=10;if(c>=2&&c<=5&&adv>=2&&adv<=5)val+=3;if(c===0||c===7)val-=2;}
+    else{val=170;val+=4-Math.abs(c-3.5)-Math.abs(r-3.5);}
+    s+=v>0?val:-val;}
+  return s*side;}
+let seed=987654321;const rnd=()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return seed|0;};
+const Z1=new Int32Array(320),Z2=new Int32Array(320);for(let i=0;i<320;i++){Z1[i]=rnd();Z2[i]=rnd();}
+function hashOf(b,side){let h1=side>0?0x5bd1e995:0,h2=side>0?0x1b873593:0;
+  for(let i=0;i<64;i++){const v=b[i];if(v){const k=i*5+v+2;h1^=Z1[k];h2^=Z2[k];}}
+  return(h1>>>11)*4294967296+(h2>>>0);}
+const sig=m=>m.path[0]*4096+m.path[m.path.length-1]*64+m.caps.length;
+let TT=new Map(),nodes=0,abort=false,deadline=0;
+function search(b,side,depth,alpha,beta,ply){
+  if((++nodes&4095)===0&&Date.now()>deadline)abort=true;
+  if(abort)return 0;
+  const moves=genMoves(b,side);
+  if(!moves.length)return-10000+ply;
+  const forced=moves[0].caps.length>0;
+  if(depth<=0&&(!forced||depth<-8))return evalB(b,side);
+  const key=hashOf(b,side),e=TT.get(key);let bs0=-1;
+  if(e){bs0=e.best;if(e.depth>=depth&&depth>0){if(e.flag===0)return e.val;if(e.flag===1&&e.val>=beta)return e.val;if(e.flag===2&&e.val<=alpha)return e.val;}}
+  moves.sort((x,y)=>(sig(y)===bs0)-(sig(x)===bs0)||y.caps.length-x.caps.length);
+  let best=-Infinity,bs=-1;const a0=alpha;
+  for(const m of moves){const u=make(b,m);const sc=-search(b,-side,depth-1,-beta,-alpha,ply+1);unmake(b,m,u);
+    if(abort)return 0;if(sc>best){best=sc;bs=sig(m);}if(sc>alpha)alpha=sc;if(alpha>=beta)break;}
+  TT.set(key,{depth,val:best,flag:best<=a0?2:best>=beta?1:0,best:bs});
+  return best;}
+function bestMove(b0,side,ms,maxD){
+  const b=b0.slice();if(TT.size>2e6)TT=new Map();nodes=0;abort=false;deadline=Date.now()+ms;
+  const moves=genMoves(b,side);if(!moves.length)return null;
+  if(moves.length===1)return{move:moves[0],score:0,depth:0,forced:true,nodes:0};
+  let best=moves[0],bestScore=0,done=0;
+  for(let d=1;d<=(maxD||40);d++){let alpha=-Infinity,cb=null,cs=-Infinity;
+    for(const m of moves){const u=make(b,m);const sc=-search(b,-side,d-1,-Infinity,-alpha,1);unmake(b,m,u);
+      if(abort)break;if(sc>cs){cs=sc;cb=m;}if(sc>alpha)alpha=sc;}
+    if(abort)break;best=cb;bestScore=cs;done=d;
+    moves.splice(moves.indexOf(cb),1);moves.unshift(cb);
+    if(Math.abs(bestScore)>9000)break;}
+  return{move:best,score:bestScore,depth:done,nodes};}
+
+let B=startBoard(),side=-1,flip=false,mode='move',pal=1,sel=-1,hint=null,hist=[],busy=false,legal=[],me=1;
+const $=id=>document.getElementById(id),el=$('board');
+const nm=i=>'abcdefgh'[i&7]+((i>>3)+1);
+const mvStr=m=>m.path.map(nm).join(m.caps.length?':':'–');
+function render(){
+  el.innerHTML='';legal=genMoves(B,side);
+  const opts=sel>=0?legal.filter(m=>m.path[0]===sel).map(m=>m.path[m.path.length-1]):[];
+  for(let k=0;k<64;k++){const rr=Math.floor(k/8),cc=k%8;const r=flip?rr:7-rr,c=flip?7-cc:cc,i=r*8+c;
+    const d=document.createElement('div');let cl='sq '+((r+c)%2?'l':'d');
+    if(i===sel)cl+=' sel';if(opts.includes(i))cl+=' opt';
+    if(hint){const p=hint.path;if(i===p[0])cl+=' from';else if(i===p[p.length-1])cl+=' to';else if(p.includes(i))cl+=' via';if(hint.caps.includes(i))cl+=' cap';}
+    d.className=cl;const v=B[i];
+    if(v){const p=document.createElement('div');p.className='p '+(v>0?'w':'b');p.textContent=Math.abs(v)===2?'♛':'';d.appendChild(p);}
+    d.onclick=()=>tap(i);el.appendChild(d);}
+  $('meb').textContent='Ես՝ '+(me>0?'⚪':'⚫');$('side').textContent='Քայլը՝ '+(side>0?'⚪ Սպիտակ':'⚫ Սև');
+  if(!legal.length&&mode==='move')$('msg').textContent='Խաղն ավարտվեց — '+(side>0?'Սևը':'Սպիտակը')+' հաղթեց';
+}
+function push(){hist.push({B:B.slice(),side});}
+function doMove(m){push();make(B,m);side=-side;hint=null;sel=-1;render();next();}
+function next(){if(!legal.length)return;if(side===me)think();else $('msg').textContent='Հակառակորդի քայլը՝ թակիր նրա քարը, հետո նպատակակետը';}
+function tap(i){
+  if(busy)return;
+  if(mode==='edit'){B[i]=pal;hint=null;render();return;}
+  if(sel>=0){const ms=legal.filter(m=>m.path[0]===sel&&m.path[m.path.length-1]===i);
+    if(ms.length){doMove(ms[0]);return;}}
+  sel=B[i]*side>0&&legal.some(m=>m.path[0]===i)?i:-1;render();
+}
+$('go').onclick=think;
+function think(){
+  if(busy)return;if(!legal.length){render();return;}
+  busy=true;$('msg').textContent='Մտածում եմ…';hint=null;sel=-1;
+  setTimeout(()=>{const r=bestMove(B,side,+$('tm').value,40);busy=false;
+    if(!r){render();return;}hint=r.move;render();
+    const sc=r.score;let ev=Math.abs(sc)>9000?(sc>0?'հաղթանակ է':'պարտություն է'):('գնահատական '+(sc>0?'+':'')+(sc/100).toFixed(1));
+    $('msg').textContent='Քո քայլը՝ '+mvStr(r.move);
+    $('info').textContent=r.forced?'Միակ հնարավոր քայլը':('խորություն '+r.depth+' · '+ev+' · '+(r.nodes/1000|0)+'k դիրք');},30);
+}
+$('apply').onclick=()=>{if(hint)doMove(hint);};
+$('undo').onclick=()=>{const h=hist.pop();if(h){B=h.B;side=h.side;hint=null;sel=-1;render();}};
+$('flip').onclick=()=>{flip=!flip;render();};
+$('side').onclick=()=>{side=-side;hint=null;sel=-1;render();next();};
+$('meb').onclick=()=>{me=-me;flip=me<0;hint=null;sel=-1;render();next();};
+$('mMove').onclick=()=>setMode('move');$('mEdit').onclick=()=>setMode('edit');
+function setMode(m){mode=m;sel=-1;if(m==='move')setTimeout(next,0);$('mMove').className=m==='move'?'on':'';$('mEdit').className=m==='edit'?'on':'';$('pal').style.display=m==='edit'?'flex':'none';render();}
+document.querySelectorAll('#pal [data-p]').forEach(b=>b.onclick=()=>{pal=+b.dataset.p;document.querySelectorAll('#pal [data-p]').forEach(x=>x.className=x===b?'on':'');});
+$('start').onclick=()=>{push();B=startBoard();side=-1;hint=null;render();next();};
+$('clear').onclick=()=>{push();B.fill(0);hint=null;render();};
+$('info').textContent='Ստորև՝ քո քայլերը (բոտը ինքն է ասում), վերևում՝ հակառակորդինը (դու ես մուտքագրում)։ Տախտակի վրա նույն դիրքը դիր, ինչ խաղում է. թակիր քո քարը ու նպատակակետը, ապա հակառակորդի քայլը։';
+render();next();
+</script></body></html>

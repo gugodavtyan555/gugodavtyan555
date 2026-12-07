@@ -23,4 +23,5 @@ All on-screen/voice/hashtag content in English.
 - Concrete titles; chapters from 0:00, tags, 1280x720 thumbnail. Budget ≈ 5 500–6 000 voice chars.
 
 ## Workflow
+- BEFORE any TTS: estimate chars + duration vs ElevenLabs balance. If the balance can't cover the full required length (shorts 65–75 s, long 8–10 min), STOP and tell the owner how many chars are needed so they can switch account — never shorten the video to fit. (make_long.py enforces this; FORCE=1 overrides.)
 - Pick topics myself; log them in `ideas-log.md` (no repeats). Check ElevenLabs characters before each video. Don't re-render finished videos unless asked. Commit + push everything.

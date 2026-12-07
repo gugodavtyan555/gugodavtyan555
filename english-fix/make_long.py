@@ -180,7 +180,16 @@ def ts(sec): return f"{int(sec // 60)}:{int(sec % 60):02d}"
 
 def main(lid):
     spec = json.load(open(f"long/{lid}.json")); segs = build(spec)
-    if os.environ.get("EST"): print(chars(segs), "chars"); return
+    c = chars(segs); n = sum(1 for s in segs if s["kind"] == "say"); cnt = sum(1 for s in segs if s["kind"] == "count")
+    est = c / (15.6 * make.SPEED) + n * 0.45 + cnt * COUNT
+    left = None
+    try:
+        import requests; d = requests.get("https://api.elevenlabs.io/v1/user/subscription", timeout=15).json(); left = d["character_limit"] - d["character_count"]
+    except Exception: pass
+    print(f"{c} chars, est {ts(est)}, ElevenLabs left: {left}")
+    if os.environ.get("EST"): return
+    if est < 8 * 60 and not os.environ.get("FORCE"): sys.exit("Estimated < 8:00 — extend the script first (tell the owner how many chars are needed).")
+    if left is not None and left < c * 1.05 and not os.environ.get("FORCE"): sys.exit(f"Not enough ElevenLabs characters: need ~{int(c * 1.05)}, left {left}. Tell the owner BEFORE rendering.")
     os.makedirs("work", exist_ok=True); os.makedirs("out", exist_ok=True); os.makedirs("posts", exist_ok=True)
     total_f = prepare(lid, segs); total = total_f / FPS; print(f"duration ≈ {ts(total)} ({total:.0f}s), {chars(segs)} chars")
     # split into 4 balanced parts

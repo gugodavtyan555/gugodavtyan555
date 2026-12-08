@@ -22,7 +22,7 @@ MUTED = HexColor("#7A858C")
 LINE = HexColor("#D3DAD6")
 
 
-def build(path, size, title, subtitle, blocks, accent="#2F7D5B", soft="#E8F3EE", footer=None):
+def build(path, size, title, subtitle, blocks, accent="#2F7D5B", soft="#E8F3EE", footer=None, art=None, kicker="WORKBOOK"):
     A, S = HexColor(accent), HexColor(soft)
     W, H = size
     st = {
@@ -50,12 +50,21 @@ def build(path, size, title, subtitle, blocks, accent="#2F7D5B", soft="#E8F3EE",
 
     def on_cover(c, doc):
         c.saveState()
-        c.setFillColor(S)
-        c.rect(0, 0, W, H, stroke=0, fill=1)
         c.setFillColor(A)
-        c.rect(0, H * 0.62, W, H * 0.38, stroke=0, fill=1)
+        c.rect(0, 0, W, H, stroke=0, fill=1)
+        c.setFillColor(HexColor("#FFFFFF"))
+        c.setFillAlpha(0.07)
+        c.circle(W * 0.92, H * 0.9, W * 0.38, stroke=0, fill=1)
+        c.circle(W * 0.05, H * 0.08, W * 0.3, stroke=0, fill=1)
+        c.setFillAlpha(1)
+        # kicker badge
+        c.setFillColor(S)
+        c.roundRect(60, H - 110, 150, 28, 14, stroke=0, fill=1)
+        c.setFillColor(A)
+        c.setFont("Bold", 11)
+        c.drawCentredString(135, H - 100, kicker)
         c.setFillColor(white)
-        size_ = 40
+        size_ = 44
         words = title.split()
         lines, cur = [], ""
         for w in words:
@@ -65,23 +74,25 @@ def build(path, size, title, subtitle, blocks, accent="#2F7D5B", soft="#E8F3EE",
             else:
                 cur = (cur + " " + w).strip()
         lines.append(cur)
-        y = H * 0.62 + 40 + (len(lines) - 1) * 48
+        y = H - 170
         for ln in lines:
             c.setFont("SerifBold", size_)
             c.drawString(60, y, ln)
-            y -= 48
-        c.setFillColor(INK)
-        c.setFont("Body", 15)
-        yy = H * 0.62 - 50
+            y -= 52
+        c.setFillColor(S)
+        c.setFont("Body", 14)
+        y -= 6
         for ln in subtitle.split("\n"):
-            c.drawString(60, yy, ln)
-            yy -= 22
-        c.setFont("Bold", 12)
-        c.setFillColor(A)
-        c.drawString(60, 60, "Penny & Plan")
+            c.drawString(60, y, ln)
+            y -= 20
+        if art:
+            art(c, W, H, A, S)
+        c.setFillColor(white)
+        c.setFont("Bold", 13)
+        c.drawString(60, 54, "Penny & Plan")
         c.setFont("Body", 9)
-        c.setFillColor(MUTED)
-        c.drawString(60, 44, "penny-and-plan.pages.dev")
+        c.setFillColor(S)
+        c.drawString(60, 40, "penny-and-plan.pages.dev")
         c.restoreState()
 
     doc = BaseDocTemplate(str(path), pagesize=size, title=title, author="Penny & Plan",

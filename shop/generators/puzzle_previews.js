@@ -72,9 +72,9 @@ const items = {
   'preschool-kindergarten-worksheets': page('Preschool & Kindergarten Worksheets', 'Trace letters A–Z and numbers 1–20, count and learn shapes.', ['Ages 3–6', 'Alphabet', 'Numbers', '59 pages'],
     [['kw-33.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['kw-03.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['kw-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
   'budget-reset-ebook': page('The 30-Day Budget Reset', 'Ebook and workbook: one small money task a day for a month.', ['Ebook', '30 days', 'Worksheets', '43 pages'],
-    [['eb-39.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['eb-05.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['eb-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
+    [['eb-39.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['eb-05.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['eb-01.png', 'right:380px;top:150px;width:470px;transform:perspective(1600px) rotateY(-22deg) rotate(-3deg);border-radius:3px 10px 10px 3px;box-shadow:-14px 0 0 -6px rgba(0,0,0,.25) inset, 40px 40px 70px rgba(31,42,55,.35)']]),
   'debt-free-ebook': page('Debt-Free in 12 Months', 'Ebook and workbook: a step-by-step plan to pay off debt faster.', ['Ebook', 'Snowball / avalanche', 'Check-ins', '27 pages'],
-    [['ed-14.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['ed-05.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['ed-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
+    [['ed-14.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['ed-05.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['ed-01.png', 'right:380px;top:150px;width:470px;transform:perspective(1600px) rotateY(-22deg) rotate(-3deg);border-radius:3px 10px 10px 3px;box-shadow:-14px 0 0 -6px rgba(0,0,0,.25) inset, 40px 40px 70px rgba(31,42,55,.35)']]),
 };
 
 (async () => {

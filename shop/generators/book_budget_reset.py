@@ -198,10 +198,31 @@ def blocks():
     return out
 
 
+def art(c, W, H, A, S):
+    from reportlab.lib.colors import HexColor, white
+    x0, y0, cw = W * 0.2, H * 0.12, W * 0.6
+    cell = cw / 6
+    c.setFillColor(white)
+    c.roundRect(x0 - 18, y0 - 18, cw + 36, cell * 5 + 70, 18, stroke=0, fill=1)
+    c.setFillColor(A)
+    c.setFont("Bold", 13)
+    c.drawString(x0, y0 + cell * 5 + 22, "30 DAYS")
+    accents = [HexColor(x) for x in ("#F4A261", "#E9C46A", "#2A9D8F", "#E76F51")]
+    for k in range(30):
+        r, col = divmod(k, 6)
+        x, y = x0 + col * cell, y0 + (4 - r) * cell
+        done = k < 18
+        c.setFillColor(S if not done else accents[k % 4])
+        c.roundRect(x + 4, y + 4, cell - 8, cell - 8, 8, stroke=0, fill=1)
+        c.setFillColor(white if done else A)
+        c.setFont("Bold", 12)
+        c.drawCentredString(x + cell / 2, y + cell / 2 - 4, "✓" if done else str(k + 1))
+
+
 def main():
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "dist")
     for size, suffix in ((letter, "US-Letter"), (A4, "A4")):
-        n = R.build(out / f"30-Day-Budget-Reset-{suffix}.pdf", size, TITLE, SUB, blocks(), "#2F7D5B", "#E8F3EE")
+        n = R.build(out / f"30-Day-Budget-Reset-{suffix}.pdf", size, TITLE, SUB, blocks(), "#2F7D5B", "#E8F3EE", art=art, kicker="EBOOK + WORKBOOK")
         print(suffix, n, "pages")
 
 

@@ -157,10 +157,34 @@ def blocks():
     return b
 
 
+def art(c, W, H, A, S):
+    from reportlab.lib.colors import HexColor, white
+    x0, y0, cw, ch = W * 0.16, H * 0.12, W * 0.68, H * 0.3
+    c.setFillColor(white)
+    c.roundRect(x0 - 20, y0 - 30, cw + 40, ch + 70, 18, stroke=0, fill=1)
+    n = 12
+    bw = cw / n
+    for k in range(n):
+        h = ch * 0.92 * (1 - k / n) ** 1.3 + 4
+        c.setFillColor(HexColor("#F4A261") if k < n - 1 else HexColor("#2A9D8F"))
+        c.roundRect(x0 + k * bw + 4, y0, bw - 8, h, 4, stroke=0, fill=1)
+        c.setFillColor(A)
+        c.setFont("Body", 7.5)
+        c.drawCentredString(x0 + k * bw + bw / 2, y0 - 14, f"M{k + 1}")
+    c.setFillColor(HexColor("#2A9D8F"))
+    c.roundRect(x0 + cw - 92, y0 + ch * 0.6, 92, 40, 12, stroke=0, fill=1)
+    c.setFillColor(white)
+    c.setFont("Bold", 18)
+    c.drawCentredString(x0 + cw - 46, y0 + ch * 0.6 + 13, "$0 debt")
+    c.setFillColor(A)
+    c.setFont("Bold", 12)
+    c.drawString(x0, y0 + ch + 18, "YOUR DEBT, MONTH BY MONTH")
+
+
 def main():
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "dist")
     for size, suffix in ((letter, "US-Letter"), (A4, "A4")):
-        n = R.build(out / f"Debt-Free-in-12-Months-{suffix}.pdf", size, TITLE, SUB, blocks(), "#1F4E79", "#E6EEF6")
+        n = R.build(out / f"Debt-Free-in-12-Months-{suffix}.pdf", size, TITLE, SUB, blocks(), "#1F4E79", "#E6EEF6", art=art, kicker="EBOOK + WORKBOOK")
         print(suffix, n, "pages")
 
 

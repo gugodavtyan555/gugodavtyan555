@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="hy"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Բլեքջեք՝ բազային ռազմավարություն</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:520px;margin:20px auto;padding:0 12px;background:#111;color:#eee}
+select,button{padding:10px;margin:4px;border-radius:8px;border:1px solid #444;background:#222;color:#eee;font-size:16px}
+button{background:#2d6cdf;border:0;cursor:pointer}
+#res{font-size:32px;font-weight:700;margin:14px 0;padding:14px;background:#1b1b1b;border-radius:10px;text-align:center}
+.box{background:#1b1b1b;padding:12px;border-radius:8px;margin:10px 0;font-size:14px}
+</style></head><body>
+<h2>Բլեքջեք՝ ճիշտ քայլը</h2>
+<div>Քո քարտերը:
+<select id="a"></select><select id="b"></select>
+<select id="c"><option value="">+ երրորդ</option></select></div>
+<div>Դիլերի քարտը: <select id="d"></select></div>
+<button onclick="go()">Ի՞նչ անեմ</button>
+<div id="res">—</div>
+<div class="box">Կանոններ՝ 4–8 տախտակ, դիլերը կանգնում է soft 17-ի վրա, double after split թույլատրված է, surrender չկա։ Ճիշտ խաղի դեպքում տան առավելությունը ~0.5% է, բայց այն մնում է դրական տանը։ Ռազմավարությունը ոչ մի խաղում շահույթ չի երաշխավորում։</div>
+<script>
+const R=['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
+['a','b','c','d'].forEach(id=>{const s=document.getElementById(id);R.forEach(r=>s.add(new Option(r,r)));if(id!='c'){}});
+const val=r=>r==='A'?11:(['J','Q','K'].includes(r)?10:+r);
+function action(cards,up){
+ let t=cards.reduce((s,c)=>s+val(c),0),aces=cards.filter(c=>c==='A').length;
+ while(t>21&&aces){t-=10;aces--}
+ const soft=aces>0,u=val(up),two=cards.length===2;
+ const dbl=(ok)=>two?(ok?'Double':null):null;
+ if(two&&val(cards[0])===val(cards[1])){
+  const p=val(cards[0]);let sp=false;
+  if(p===11||p===8)sp=true;
+  else if(p===9)sp=![7,10,11].includes(u);
+  else if(p===7)sp=u>=2&&u<=7;
+  else if(p===6)sp=u>=2&&u<=6;
+  else if(p===4)sp=u===5||u===6;
+  else if(p===3||p===2)sp=u>=2&&u<=7;
+  if(sp)return 'Split (բաժանել)';
+ }
+ if(soft&&t<=21){
+  if(t>=19)return 'Stand (կանգ առ)';
+  if(t===18){if(u>=3&&u<=6)return dbl(1)||'Stand (կանգ առ)';return u<=8?'Stand (կանգ առ)':'Hit (քարտ)'}
+  if(t===17)return (u>=3&&u<=6&&dbl(1))||'Hit (քարտ)';
+  if(t>=15)return (u>=4&&u<=6&&dbl(1))||'Hit (քարտ)';
+  return (u>=5&&u<=6&&dbl(1))||'Hit (քարտ)';
+ }
+ if(t>=17)return 'Stand (կանգ առ)';
+ if(t>=13)return u<=6?'Stand (կանգ առ)':'Hit (քարտ)';
+ if(t===12)return u>=4&&u<=6?'Stand (կանգ առ)':'Hit (քարտ)';
+ if(t===11)return dbl(1)||'Hit (քարտ)';
+ if(t===10)return (u<=9&&dbl(1))||'Hit (քարտ)';
+ if(t===9)return (u>=3&&u<=6&&dbl(1))||'Hit (քարտ)';
+ return 'Hit (քարտ)';
+}
+function go(){
+ const cs=[a.value,b.value];if(c.value)cs.push(c.value);
+ document.getElementById('res').textContent=action(cs,d.value);
+}
+</script></body></html>

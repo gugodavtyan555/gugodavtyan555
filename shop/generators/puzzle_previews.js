@@ -7,16 +7,47 @@ const path = require('path');
 const [dir = '../dist/pz', outDir = '../site/img'] = process.argv.slice(2);
 const img = (f) => (fs.existsSync(path.join(dir, f)) ? 'data:image/png;base64,' + fs.readFileSync(path.join(dir, f)).toString('base64') : '');  // pages of other books may be absent
 
-const css = `*{box-sizing:border-box;margin:0}body{width:1600px;height:1200px;background:#F4F1EA;font-family:Inter,system-ui,sans-serif;color:#1F2A37;overflow:hidden;position:relative}
-.label{position:absolute;left:90px;top:90px;width:620px}.brand{font-size:26px;font-weight:600;color:#2F7D5B;letter-spacing:.04em;text-transform:uppercase}
-h1{font-size:74px;line-height:1.05;margin-top:22px;font-weight:800;letter-spacing:-.02em}.sub{font-size:30px;color:#4B5563;margin-top:26px;line-height:1.35}
-.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}.chip{background:#fff;border:2px solid #E2D9C6;border-radius:999px;padding:10px 20px;font-size:22px;font-weight:600;color:#2F7D5B}
-.pg{position:absolute;width:540px;background:#fff;box-shadow:0 30px 60px rgba(31,42,55,.22);border-radius:6px}`;
+const PRODUCTS = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'products.json'), 'utf8')).products;
+// Background, accent per product family (keyed by id prefix match).
+const THEME = [
+  [/christmas|holiday-party|xmas/, '#FBEDEA', '#F6D9D3', '#B3262E'], [/thanksgiving/, '#FCEFE3', '#F7DCC2', '#B5541C'],
+  [/murder/, '#ECE9F2', '#D9D3E6', '#3B2F5C'], [/new-years/, '#E9EDF7', '#D3DBEF', '#1D2B53'],
+  [/valentine/, '#FCEBEF', '#F7D3DC', '#B5345A'], [/football/, '#E8F1E8', '#D2E5D3', '#2E6B34'],
+  [/wedding|bridal/, '#F8EDEE', '#EFD9DC', '#9C5B6B'], [/baby/, '#EAF1F5', '#D6E5EE', '#4F7A93'],
+  [/birthday/, '#FFF1E2', '#FFDDBA', '#E4572E'], [/escape/, '#EDEAE4', '#DCD5C8', '#6B4F2A'],
+  [/word-search|sudoku|maze|puzzle/, '#E8F3EE', '#D3E8DD', '#2F7D5B'], [/armenian/, '#FFF4E0', '#FBE2B5', '#C2571A'],
+  [/resume/, '#ECEFF4', '#D8DEE8', '#1F3A5F'], [/mandala|coloring/, '#F3EDF7', '#E3D7EC', '#7A4E8C'],
+  [/chore|kindergarten|preschool/, '#FFF7E0', '#FFE9AD', '#D9480F'], [/meal/, '#FBEDE7', '#F5D6CA', '#C4552F'],
+  [/habit/, '#E7EFF7', '#D0DFEE', '#3E6A96'], [/ebook/, '#EEF2EE', '#DCE6DD', '#1F4E79'], [/./, '#EEF4F0', '#D9E8DF', '#2F7D5B'],
+];
+const theme = (id) => THEME.find(([re]) => re.test(id)).slice(1);
 
-const page = (title, sub, chips, pages) => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>
+const css = (bg1, bg2, acc) => `*{box-sizing:border-box;margin:0}
+body{width:1600px;height:1200px;background:linear-gradient(135deg,${bg1} 0%,${bg2} 100%);font-family:Inter,system-ui,sans-serif;color:#1F2A37;overflow:hidden;position:relative}
+.blob{position:absolute;border-radius:50%;background:${acc};opacity:.08}
+.label{position:absolute;left:84px;top:84px;width:640px}
+.brand{display:inline-block;font-size:21px;font-weight:700;color:#fff;background:${acc};letter-spacing:.06em;text-transform:uppercase;padding:9px 18px;border-radius:999px}
+h1{font-size:80px;line-height:1.02;margin-top:26px;font-weight:850;letter-spacing:-.025em;color:#17212B}
+.sub{font-size:30px;color:#3F4A55;margin-top:24px;line-height:1.35}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.chip{background:#fff;border-radius:999px;padding:11px 22px;font-size:22px;font-weight:700;color:${acc};box-shadow:0 6px 16px rgba(0,0,0,.06)}
+.price{position:absolute;left:84px;bottom:84px;display:flex;align-items:center;gap:18px}
+.price b{background:${acc};color:#fff;font-size:40px;font-weight:850;padding:14px 28px;border-radius:18px;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.price span{font-size:24px;font-weight:700;color:#3F4A55}
+.pg{position:absolute;width:540px;background:#fff;box-shadow:0 34px 70px rgba(23,33,43,.28);border-radius:8px}
+.front{transform:perspective(1600px) rotateY(-20deg) rotate(-3deg)!important;border-radius:4px 12px 12px 4px;box-shadow:-12px 0 0 -5px rgba(0,0,0,.22) inset,40px 46px 80px rgba(23,33,43,.35)}`;
+
+const page = (title, sub, chips, pages) => (id) => {
+  const [bg1, bg2, acc] = theme(id);
+  const pr = PRODUCTS.find((x) => x.id === id);
+  const price = pr ? (pr.price ? `<b>$${pr.price}</b><span>Instant download</span>` : '<b>FREE</b><span>Instant download</span>') : '';
+  return `<!doctype html><html><head><meta charset="utf-8"><style>${css(bg1, bg2, acc)}</style></head><body>
+<div class="blob" style="width:900px;height:900px;right:-260px;top:-300px"></div><div class="blob" style="width:520px;height:520px;left:-200px;bottom:-240px"></div>
 <div class="label"><div class="brand">Penny &amp; Plan · Printable</div><h1>${title}</h1><div class="sub">${sub}</div>
 <div class="chips">${chips.map((c) => `<span class="chip">${c}</span>`).join('')}</div></div>
-${pages.map(([f, style]) => `<img class="pg" src="${img(f)}" style="${style}">`).join('')}</body></html>`;
+<div class="price">${price}</div>
+${pages.map(([f, style], i) => `<img class="pg${i === pages.length - 1 ? ' front' : ''}" src="${img(f)}" style="${style}">`).join('')}</body></html>`;
+};
 
 const items = {
   'word-search-large-print': page('Large Print Word Search', '50 themed puzzles with big, easy-to-read letters.', ['50 puzzles', 'Answers', 'Letter + A4'],
@@ -83,7 +114,7 @@ const items = {
   const only = (process.argv[4] || '').split(',').filter(Boolean);
   for (const [id, html] of Object.entries(items)) {
     if (only.length && !only.includes(id)) continue;
-    await p.setContent(html, { waitUntil: 'load' });
+    await p.setContent(html(id), { waitUntil: 'load' });
     await p.screenshot({ path: path.join(outDir, `${id}.png`) });
     console.log('wrote', id);
   }

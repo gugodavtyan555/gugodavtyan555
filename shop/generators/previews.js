@@ -134,7 +134,23 @@ const bundle = page({ title: 'The Complete Money Bundle', sub: 'All five product
   const browser = await chromium.launch();
   const pg = await browser.newPage({ viewport: { width: 1600, height: 1200 }, deviceScaleFactor: 1 });
   const items = { 'budget-planner': budget, 'debt-payoff-planner': debt, 'small-business-tracker': biz, 'savings-goals-tracker': sav, '2027-planner': planner, 'money-bundle': bundle, 'holiday-budget-planner': holiday, 'free-budget-template': free };
-  for (const [id, html] of Object.entries(items)) {
+  const PRODUCTS = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'products.json'), 'utf8')).products;
+  const only = (process.argv[4] || '').split(',').filter(Boolean);
+  // Brighter look: green gradient, decorative circles, brand pill and a price badge.
+  const extra = `body{background:linear-gradient(135deg,#E8F4EE 0%,#CFE6DA 100%)!important}
+.blob{position:absolute;border-radius:50%;background:#2F7D5B;opacity:.08}
+.brand{display:inline-block;color:#fff!important;background:#2F7D5B;padding:9px 18px;border-radius:999px;font-size:21px!important;font-weight:700}
+h1{font-weight:850!important;color:#17212B}
+.chip{border:none!important;box-shadow:0 6px 16px rgba(0,0,0,.06);font-weight:700!important}
+.pp{position:absolute;left:90px;bottom:84px;display:flex;align-items:center;gap:18px;z-index:5}
+.pp b{background:#2F7D5B;color:#fff;font-size:40px;font-weight:850;padding:14px 28px;border-radius:18px;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.pp span{font-size:24px;font-weight:700;color:#3F4A55}
+.screen{box-shadow:0 50px 100px rgba(23,33,43,.28)!important}`;
+  for (const [id, raw] of Object.entries(items)) {
+    if (only.length && !only.includes(id)) continue;
+    const pr = PRODUCTS.find((x) => x.id === id);
+    const badge = pr ? (pr.price ? `<b>$${pr.price}</b><span>Instant download</span>` : '<b>FREE</b><span>Instant download</span>') : '';
+    const html = raw.replace('</style>', extra + '</style>').replace('<body>', `<body><div class="blob" style="width:900px;height:900px;right:-300px;top:-320px"></div><div class="blob" style="width:520px;height:520px;left:-200px;bottom:-240px"></div><div class="pp">${badge}</div>`);
     await pg.setContent(html, { waitUntil: 'load' });
     await pg.screenshot({ path: path.join(outDir, `${id}.png`) });
     console.log('wrote', id);

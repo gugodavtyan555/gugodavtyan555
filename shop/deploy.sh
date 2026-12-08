@@ -9,6 +9,7 @@ ACCOUNT="${CLOUDFLARE_ACCOUNT_ID:-50c7dd7a8d23c2bc2e53d86f0ce6f0cc}"
 PROJECT="penny-and-plan"
 AUTH=()
 [ -n "${CLOUDFLARE_API_TOKEN:-}" ] && AUTH=(-H "Authorization: Bearer $CLOUDFLARE_API_TOKEN")
+python3 generators/optimize_images.py
 python3 generators/build_site.py
 python3 generators/build_worker.py
 curl -sS -m 120 -X POST "https://api.cloudflare.com/client/v4/accounts/$ACCOUNT/pages/projects/$PROJECT/deployments" "${AUTH[@]}" \

@@ -1,0 +1,587 @@
+{
+ "id": "city",
+ "title": "Don't Say \"Conditioner\" at a Hotel! English False Friends at the Hotel, Store, Bank & Dinner",
+ "thumb": {
+  "words": "WRONG WORD!",
+  "good": "AIR CON",
+  "bad": "CONDITIONER",
+  "good_icon": "❄",
+  "bad_icon": "🧴",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT THE HOTEL",
+   "scene": "airport",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Excuse me! The [[conditioner]] in my room is broken. I'm so hot!",
+     "chip": "The conditioner is broken"
+    },
+    {
+     "w": "T",
+     "t": "The conditioner? That's the stuff you put on your hair after shampoo! The cold air machine is the air conditioning.",
+     "chip_ok": "The air conditioning is broken",
+     "icon": "🧴",
+     "lit": "conditioner = for hair"
+    },
+    {
+     "w": "T",
+     "t": "Today: hotel, clothing store, bank and a dinner party. Every place has a word that will make people laugh at you. Let's fix them."
+    },
+    {
+     "w": "L",
+     "t": "Also, I booked a room with a [[matrimonial bed]].",
+     "chip": "A matrimonial bed"
+    },
+    {
+     "w": "T",
+     "t": "Matrimonial? Is the bed getting married? In English, a bed for two people is a double bed.",
+     "chip_ok": "A double bed",
+     "icon": "💍",
+     "lit": "matrimonial = about marriage"
+    },
+    {
+     "w": "L",
+     "t": "And I want a room that [[gives to]] the sea.",
+     "chip": "A room that gives to the sea"
+    },
+    {
+     "w": "T",
+     "t": "Gives to the sea? Is the room a present for the fish? A room with a sea view faces the sea, or overlooks it.",
+     "chip_ok": "A room that faces the sea",
+     "icon": "🐟",
+     "lit": "give = a present"
+    },
+    {
+     "w": "L",
+     "t": "It's cold at night. Can I have a [[plaid]]?",
+     "chip": "Can I have a plaid?"
+    },
+    {
+     "w": "T",
+     "t": "Plaid is a pattern, like a lumberjack shirt. To stay warm in bed, you need a blanket.",
+     "chip_ok": "Can I have a blanket?",
+     "icon": "👔",
+     "lit": "plaid = a pattern"
+    },
+    {
+     "w": "L",
+     "t": "Okay. Now I want to [[make a shower]].",
+     "chip": "I want to make a shower"
+    },
+    {
+     "w": "T",
+     "t": "Make a shower? With a hammer? You don't build it. In English, you take a shower.",
+     "chip_ok": "I want to take a shower",
+     "icon": "🔨",
+     "lit": "make = build it"
+    },
+    {
+     "w": "L",
+     "t": "And I need a [[cart]] of the city.",
+     "chip": "A cart of the city"
+    },
+    {
+     "w": "T",
+     "t": "A cart is what you push in a supermarket! A drawing of the city with streets is a map.",
+     "chip_ok": "A map of the city",
+     "icon": "🛒",
+     "lit": "cart = supermarket trolley"
+    },
+    {
+     "w": "L",
+     "t": "At what [[hour]] is breakfast?",
+     "chip": "At what hour is breakfast?"
+    },
+    {
+     "w": "T",
+     "t": "At what hour? Very poetic, like an old novel. Normal people ask: What time is breakfast?",
+     "chip_ok": "What time is breakfast?",
+     "icon": "📜",
+     "lit": "hour = sounds old-fashioned"
+    },
+    {
+     "w": "L",
+     "t": "I'm so happy. I'm [[in vacation]]!",
+     "chip": "I'm in vacation"
+    },
+    {
+     "w": "T",
+     "t": "In vacation? Is vacation a box? We say: I'm on vacation. On vacation, on a trip, on holiday.",
+     "chip_ok": "I'm on vacation",
+     "icon": "📦",
+     "lit": "in = inside a box"
+    },
+    {
+     "w": "L",
+     "t": "Last question. Does the hotel have an [[animator]] for kids?",
+     "chip": "An animator for kids"
+    },
+    {
+     "w": "T",
+     "t": "An animator makes cartoons! The person who plays games with kids at a hotel is an entertainer.",
+     "chip_ok": "An entertainer for kids",
+     "icon": "🎬",
+     "lit": "animator = makes cartoons"
+    },
+    {
+     "ask": "Quick test! How would you say it? The conditioner is broken.",
+     "answer": "The air conditioning is broken."
+    }
+   ]
+  },
+  {
+   "name": "THE CLOTHING STORE",
+   "intro": "Next, the clothing store. And she really wants to try something on.",
+   "scene": "cafe",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Hi! Can I [[prove]] these jeans?",
+     "chip": "Can I prove these jeans?"
+    },
+    {
+     "w": "T",
+     "t": "Prove them? Do the jeans need a lawyer? Prove means to show that something is true. You try them on.",
+     "chip_ok": "Can I try them on?",
+     "icon": "⚖",
+     "lit": "prove = show it's true"
+    },
+    {
+     "w": "L",
+     "t": "Great. Where is the [[cabin]]?",
+     "chip": "Where is the cabin?"
+    },
+    {
+     "w": "T",
+     "t": "A cabin is a small wooden house in the forest! The little room in a store is the fitting room.",
+     "chip_ok": "Where is the fitting room?",
+     "icon": "🏕",
+     "lit": "cabin = house in the woods"
+    },
+    {
+     "w": "L",
+     "t": "Hmm, these jeans are too [[large]]. They touch the floor.",
+     "chip": "They're too large"
+    },
+    {
+     "w": "T",
+     "t": "Large means big or wide. If they touch the floor, they're too long.",
+     "chip_ok": "They're too long",
+     "icon": "🐘",
+     "lit": "large = big"
+    },
+    {
+     "w": "T",
+     "t": "Okay, two mistakes already, and she hasn't even paid yet."
+    },
+    {
+     "w": "L",
+     "t": "Do you have them in a smaller [[number]]?",
+     "chip": "A smaller number"
+    },
+    {
+     "w": "T",
+     "t": "Clothes and shoes don't have numbers in English. You ask for a smaller size.",
+     "chip_ok": "A smaller size",
+     "icon": "🔢",
+     "lit": "number = 1, 2, 3"
+    },
+    {
+     "w": "L",
+     "t": "Ouch! This sweater [[bites]]!",
+     "chip": "This sweater bites"
+    },
+    {
+     "w": "T",
+     "t": "Bites? Does the sweater have teeth? When wool makes your skin uncomfortable, it's itchy.",
+     "chip_ok": "This sweater is itchy",
+     "icon": "🦈",
+     "lit": "bite = use your teeth"
+    },
+    {
+     "w": "L",
+     "t": "Oh, this dress [[sits]] me perfectly!",
+     "chip": "It sits me perfectly"
+    },
+    {
+     "w": "T",
+     "t": "Sits? Is the dress sitting on a chair? When the size is right, it fits you perfectly.",
+     "chip_ok": "It fits me perfectly",
+     "icon": "🪑",
+     "lit": "sit = on a chair"
+    },
+    {
+     "w": "L",
+     "t": "Wait, is this dress on [[promotion]]?",
+     "chip": "Is it on promotion?"
+    },
+    {
+     "w": "T",
+     "t": "A promotion is when you get a better job, or an ad campaign. When the price is lower, it's on sale.",
+     "chip_ok": "Is it on sale?",
+     "icon": "📣",
+     "lit": "promotion = a better job"
+    },
+    {
+     "w": "L",
+     "t": "Perfect. Where do I pay? At the [[cash]]?",
+     "chip": "Pay at the cash"
+    },
+    {
+     "w": "T",
+     "t": "The cash is the money in your wallet! The place where you pay is the register, or the checkout.",
+     "chip_ok": "Pay at the checkout",
+     "icon": "💵",
+     "lit": "cash = paper money"
+    },
+    {
+     "w": "L",
+     "t": "It's a gift. Can you [[pack]] it, please?",
+     "chip": "Can you pack it?"
+    },
+    {
+     "w": "T",
+     "t": "You pack a suitcase before a trip. When you cover a gift with pretty paper, you wrap it.",
+     "chip_ok": "Can you gift wrap it?",
+     "icon": "🧳",
+     "lit": "pack = fill a suitcase"
+    },
+    {
+     "w": "L",
+     "t": "And it's very [[economic]].",
+     "chip": "It's very economic"
+    },
+    {
+     "w": "T",
+     "t": "Economic is about the economy, like an economic crisis. If something costs little money, it's cheap.",
+     "chip_ok": "It's very cheap",
+     "icon": "📈",
+     "lit": "economic = the economy"
+    },
+    {
+     "ask": "Quick test! How would you say it? Where is the cabin?",
+     "answer": "Where is the fitting room?"
+    }
+   ]
+  },
+  {
+   "name": "AT THE BANK",
+   "intro": "Then she went to the bank. The bank manager is still confused.",
+   "scene": "office",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Good morning. I want to open a [[count]].",
+     "chip": "Open a count"
+    },
+    {
+     "w": "T",
+     "t": "A count? Like a vampire, Count Dracula? At a bank, you open an account.",
+     "chip_ok": "Open an account",
+     "icon": "🧛",
+     "lit": "count = Count Dracula"
+    },
+    {
+     "w": "L",
+     "t": "And I want to [[retire]] some money.",
+     "chip": "Retire some money"
+    },
+    {
+     "w": "T",
+     "t": "Retire? Is your money sixty-five and moving to Florida? Retire means to stop working. You withdraw money.",
+     "chip_ok": "Withdraw some money",
+     "icon": "👴",
+     "lit": "retire = stop working"
+    },
+    {
+     "w": "L",
+     "t": "Do you have [[small money]] for the bus?",
+     "chip": "Small money"
+    },
+    {
+     "w": "T",
+     "t": "Small money? Tiny dollars? Coins and small bills are called change.",
+     "chip_ok": "Do you have change?",
+     "icon": "🔍",
+     "lit": "small = tiny"
+    },
+    {
+     "w": "T",
+     "t": "The manager is taking notes. This is not a good sign."
+    },
+    {
+     "w": "L",
+     "t": "I also need a [[credit]] for a car.",
+     "chip": "I need a credit"
+    },
+    {
+     "w": "T",
+     "t": "Money that you borrow from a bank and pay back later is a loan. Credit is more like your history of paying.",
+     "chip_ok": "I need a loan",
+     "icon": "💳",
+     "lit": "credit = paying history"
+    },
+    {
+     "w": "L",
+     "t": "And what is the [[percent]] on the loan?",
+     "chip": "What is the percent?"
+    },
+    {
+     "w": "T",
+     "t": "Percent is just the symbol, like fifty percent off. The extra money you pay the bank is the interest rate.",
+     "chip_ok": "What is the interest rate?",
+     "icon": "💯",
+     "lit": "percent = the % sign"
+    },
+    {
+     "w": "L",
+     "t": "Thank you! Can I have a [[check]] for this?",
+     "chip": "Can I have a check?"
+    },
+    {
+     "w": "T",
+     "t": "A check is a paper you write to pay someone, or a bill in a restaurant. The paper that proves you paid is a receipt.",
+     "chip_ok": "Can I have a receipt?",
+     "icon": "✍",
+     "lit": "check = paper to pay with"
+    },
+    {
+     "w": "L",
+     "t": "My boss gave me a big [[premium]] this year!",
+     "chip": "A big premium"
+    },
+    {
+     "w": "T",
+     "t": "A premium is extra money you pay, like for insurance or premium gas. Extra money from your boss is a bonus.",
+     "chip_ok": "A big bonus",
+     "icon": "⛽",
+     "lit": "premium = you pay extra"
+    },
+    {
+     "w": "L",
+     "t": "Oh, and I need to [[make a transference]] to my mom.",
+     "chip": "Make a transference"
+    },
+    {
+     "w": "T",
+     "t": "Transference is a word from psychology. To send money from your account to another one, you make a transfer.",
+     "chip_ok": "Make a transfer",
+     "icon": "🛋",
+     "lit": "transference = psychology"
+    },
+    {
+     "w": "L",
+     "t": "And my grandma lives on her [[rent]].",
+     "chip": "She lives on her rent"
+    },
+    {
+     "w": "T",
+     "t": "Rent is what you pay for your apartment every month. Money for retired people is a pension.",
+     "chip_ok": "She lives on her pension",
+     "icon": "🏠",
+     "lit": "rent = pay for a home"
+    },
+    {
+     "ask": "Quick test! How would you say it? I want to retire some money.",
+     "answer": "I want to withdraw some money."
+    }
+   ]
+  },
+  {
+   "name": "THE DINNER PARTY",
+   "intro": "And finally, dinner at a friend's house. Her friend's family will never forget this night.",
+   "scene": "restaurant",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Wow, all your [[parents]] are here! There are forty people!",
+     "chip": "All your parents"
+    },
+    {
+     "w": "T",
+     "t": "Forty parents? That's a very big family! You have only two parents. All the family members are relatives.",
+     "chip_ok": "All your relatives",
+     "icon": "👪",
+     "lit": "parents = mom and dad"
+    },
+    {
+     "w": "L",
+     "t": "Your mom is an amazing [[cooker]]!",
+     "chip": "An amazing cooker"
+    },
+    {
+     "w": "T",
+     "t": "A cooker is a stove, a machine in the kitchen! A person who cooks is a cook.",
+     "chip_ok": "An amazing cook",
+     "icon": "🔥",
+     "lit": "cooker = a stove"
+    },
+    {
+     "w": "L",
+     "t": "I love Italian [[kitchen]].",
+     "chip": "I love Italian kitchen"
+    },
+    {
+     "w": "T",
+     "t": "You love the room? The sink? The fridge? Say: I love Italian food, or Italian cuisine.",
+     "chip_ok": "I love Italian food",
+     "icon": "🚰",
+     "lit": "kitchen = the room"
+    },
+    {
+     "w": "L",
+     "t": "And your dog is so [[educated]]!",
+     "chip": "Your dog is educated"
+    },
+    {
+     "w": "T",
+     "t": "Educated? Did the dog go to university? A dog that behaves nicely is well-behaved.",
+     "chip_ok": "Your dog is well-behaved",
+     "icon": "🎓",
+     "lit": "educated = studied a lot"
+    },
+    {
+     "w": "L",
+     "t": "Mmm, this soup is so [[tasteful]]!",
+     "chip": "The soup is so tasteful"
+    },
+    {
+     "w": "T",
+     "t": "Tasteful means elegant, like a tasteful dress or tasteful furniture. Food with a good flavor is tasty, or delicious.",
+     "chip_ok": "The soup is so tasty",
+     "icon": "👗",
+     "lit": "tasteful = elegant"
+    },
+    {
+     "w": "L",
+     "t": "My phone is dead. Can you [[borrow]] me your charger?",
+     "chip": "Borrow me your charger"
+    },
+    {
+     "w": "T",
+     "t": "You borrow from someone. They lend to you. Say: Can you lend me your charger?",
+     "chip_ok": "Lend me your charger",
+     "icon": "🔄",
+     "lit": "borrow = take from"
+    },
+    {
+     "w": "L",
+     "t": "Can you [[present]] me to your sister?",
+     "chip": "Present me to your sister"
+    },
+    {
+     "w": "T",
+     "t": "Present you? Like a birthday present with a bow? When you help two people meet, you introduce them.",
+     "chip_ok": "Introduce me to your sister",
+     "icon": "🎁",
+     "lit": "present = a gift"
+    },
+    {
+     "w": "L",
+     "t": "Thank you for tonight, it was a really nice [[ambient]].",
+     "chip": "A really nice ambient"
+    },
+    {
+     "w": "T",
+     "t": "Ambient is a type of quiet, slow music. The feeling of a place or a party is the atmosphere.",
+     "chip_ok": "A really nice atmosphere",
+     "icon": "🎧",
+     "lit": "ambient = calm music"
+    },
+    {
+     "w": "L",
+     "t": "Come on, everybody! Let's [[make a photo]]!",
+     "chip": "Let's make a photo"
+    },
+    {
+     "w": "T",
+     "t": "Make a photo? With paint? In English, you take a photo, or take a picture.",
+     "chip_ok": "Let's take a photo",
+     "icon": "🎨",
+     "lit": "make = paint it"
+    },
+    {
+     "w": "L",
+     "t": "Thank you for [[attending]] me so well tonight!",
+     "chip": "Thanks for attending me"
+    },
+    {
+     "w": "T",
+     "t": "Attend means to go to an event, like a wedding. You attend a party, not a person. Say: Thank you for having me!",
+     "chip_ok": "Thank you for having me!",
+     "icon": "💒",
+     "lit": "attend = go to an event"
+    },
+    {
+     "w": "T",
+     "t": "Wow. Six mistakes and one dinner. That's a new record."
+    },
+    {
+     "ask": "Quick test! How would you say it? Your mom is an amazing cooker!",
+     "answer": "Your mom is an amazing cook!"
+    }
+   ]
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "The conditioner in my room is broken.",
+     "The air conditioning in my room is broken."
+    ],
+    [
+     "I need a cart of the city.",
+     "I need a map of the city."
+    ],
+    [
+     "Can I prove this shirt?",
+     "Can I try this shirt on?"
+    ],
+    [
+     "These pants are too large.",
+     "These pants are too long."
+    ],
+    [
+     "I want to open a count.",
+     "I want to open an account."
+    ],
+    [
+     "I want to retire fifty dollars.",
+     "I want to withdraw fifty dollars."
+    ],
+    [
+     "I got a big premium at work.",
+     "I got a big bonus at work."
+    ],
+    [
+     "My grandpa is a great cooker.",
+     "My grandpa is a great cook."
+    ],
+    [
+     "Can you borrow me a pen?",
+     "Can you lend me a pen?"
+    ],
+    [
+     "Let's make a photo!",
+     "Let's take a photo!"
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Now I want to make a shower... I mean, take a shower!"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Un steak… espèce protégée ?! 😳",
+ "teaser": {
+  "wrong": "Rare",
+  "right": "Saignant",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#ef4444",
+  "g2": "#7f1d1d",
+  "dk": "#1c0606",
+  "awn": "#dc2626",
+  "awd": "#7f1d1d",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🥩"
+  ]
+ },
+ "react": [
+  "😂",
+  "🥩",
+  "😳",
+  "🌶️",
+  "🙈",
+  "😅"
+ ],
+ "cover": {
+  "a": "Un steak",
+  "pill": "🍽️ AU RESTAURANT",
+  "b": "PROTÉGÉ ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "[[Rare,]] s'il vous plaît !",
+  "tz2": "Rare ?! Comme une espèce protégée ? Pour la viande peu cuite, on dit : {{saignant.}}",
+  "1b": "Oui ! Je peux voir [[le menu ?]]",
+  "1c": "Le menu, c'est la formule à prix fixe ! Pour voir tous les plats, on dit : {{la carte.}}",
+  "2b": "Oui. [[Comme entrée,]] un steak frites.",
+  "2c": "Un steak en entrée ? L'entrée, c'est le début du repas ! Le steak, c'est {{le plat principal.}}",
+  "3b": "Oh là là ! [[C'est très chaud !]]",
+  "3c": "Chaud ? Il sort de la cuisine, c'est normal ! Pour le piment, on dit : {{ça pique !}}",
+  "4b": "Non merci, je suis [[allergique à les noix.]]",
+  "4c": "À les ? Ça se contracte ! On dit : {{allergique aux noix.}}",
+  "5b": "[[Un chocolat mousse,]] s'il vous plaît.",
+  "5c": "En français, c'est l'inverse ! On dit : {{une mousse au chocolat.}}",
+  "6b": "Merci ! Je laisse [[un tip]] sur la table.",
+  "6c": "Un tip ? En France, on laisse {{un pourboire.}} Merci beaucoup !"
+ },
+ "dlg": [
+  {
+   "wrong": "Le menu",
+   "right": "La carte"
+  },
+  {
+   "wrong": "En entrée : un steak",
+   "right": "En plat principal"
+  },
+  {
+   "wrong": "C'est chaud",
+   "right": "Ça pique"
+  },
+  {
+   "wrong": "Allergique à les noix",
+   "right": "Allergique aux noix"
+  },
+  {
+   "wrong": "Un chocolat mousse",
+   "right": "Une mousse au chocolat"
+  },
+  {
+   "wrong": "Un tip",
+   "right": "Un pourboire"
+  }
+ ]
+}

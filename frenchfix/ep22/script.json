@@ -1,0 +1,126 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Rare, s'il vous plaît !",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Rare ?! Comme une espèce protégée ? Pour la viande peu cuite, on dit : saignant.",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonsoir ! Une table pour une personne ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui ! Je peux voir le menu ?",
+   "pause": 0.2
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Le menu, c'est la formule à prix fixe ! Pour voir tous les plats, on dit : la carte.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Vous avez choisi ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui. Comme entrée, un steak frites.",
+   "pause": 0.2
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Un steak en entrée ? L'entrée, c'est le début du repas ! Le steak, c'est le plat principal.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Voilà, avec la sauce au piment.",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oh là là ! C'est très chaud !",
+   "pause": 0.2
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Chaud ? Il sort de la cuisine, c'est normal ! Pour le piment, on dit : ça pique !",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Un dessert ? Notre gâteau aux noix ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Non merci, je suis allergique à les noix.",
+   "pause": 0.2
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "À les ? Ça se contracte ! On dit : allergique aux noix.",
+   "pause": 0.35
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Alors, que voulez-vous ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Un chocolat mousse, s'il vous plaît.",
+   "pause": 0.2
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "En français, c'est l'inverse ! On dit : une mousse au chocolat.",
+   "pause": 0.35
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Voici l'addition.",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Merci ! Je laisse un tip sur la table.",
+   "pause": 0.2
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Un tip ? En France, on laisse un pourboire. Merci beaucoup !",
+   "pause": 0.2
+  }
+ ]
+}

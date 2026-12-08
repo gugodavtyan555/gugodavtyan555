@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#ef4444",
+  "g2": "#7f1d1d",
+  "dk": "#1c0606",
+  "awn": "#dc2626",
+  "awd": "#7f1d1d",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🥩"
+  ]
+ },
+ "react": [
+  "😂",
+  "🥩",
+  "😳",
+  "🌶️",
+  "🙈",
+  "😅"
+ ],
+ "cover": {
+  "pill": "🍽️ AU RESTAURANT",
+  "a": "Un steak",
+  "b": "PROTÉGÉ ?!"
+ },
+ "hookTxt": "Un steak… espèce protégée ?! 😳",
+ "teaser": {
+  "item": 3
+ },
+ "items": [
+  {
+   "a": "Bonsoir ! Une table pour une personne ?",
+   "wrong": "Oui ! Je peux voir le menu ?",
+   "c": "Le menu, c'est la formule à prix fixe ! Pour voir tous les plats, on dit : la carte.",
+   "dispb": "Oui ! Je peux voir [[le menu ?]]",
+   "dispc": "Le menu, c'est la formule à prix fixe ! Pour voir tous les plats, on dit : {{la carte.}}",
+   "cw": "Le menu",
+   "cr": "La carte"
+  },
+  {
+   "a": "Vous avez choisi ?",
+   "wrong": "Oui. Comme entrée, un steak frites.",
+   "c": "Un steak en entrée ? L'entrée, c'est le début du repas ! Le steak, c'est le plat principal.",
+   "dispb": "Oui. [[Comme entrée,]] un steak frites.",
+   "dispc": "Un steak en entrée ? L'entrée, c'est le début du repas ! Le steak, c'est {{le plat principal.}}",
+   "cw": "En entrée : un steak",
+   "cr": "En plat principal"
+  },
+  {
+   "a": "Et la cuisson ?",
+   "wrong": "Rare, s'il vous plaît !",
+   "c": "Rare ?! Comme une espèce protégée ? Pour la viande peu cuite, on dit : saignant.",
+   "dispb": "[[Rare,]] s'il vous plaît !",
+   "dispc": "Rare ?! Comme une espèce protégée ? Pour la viande peu cuite, on dit : {{saignant.}}",
+   "cw": "Rare",
+   "cr": "Saignant"
+  },
+  {
+   "a": "Voilà, avec la sauce au piment.",
+   "wrong": "Oh là là ! C'est très chaud !",
+   "c": "Chaud ? Il sort de la cuisine, c'est normal ! Pour le piment, on dit : ça pique !",
+   "dispb": "Oh là là ! [[C'est très chaud !]]",
+   "dispc": "Chaud ? Il sort de la cuisine, c'est normal ! Pour le piment, on dit : {{ça pique !}}",
+   "cw": "C'est chaud",
+   "cr": "Ça pique"
+  },
+  {
+   "a": "Un dessert ? Notre gâteau aux noix ?",
+   "wrong": "Non merci, je suis allergique à les noix.",
+   "c": "À les ? Ça se contracte ! On dit : allergique aux noix.",
+   "dispb": "Non merci, je suis [[allergique à les noix.]]",
+   "dispc": "À les ? Ça se contracte ! On dit : {{allergique aux noix.}}",
+   "cw": "Allergique à les noix",
+   "cr": "Allergique aux noix"
+  },
+  {
+   "a": "Alors, que voulez-vous ?",
+   "wrong": "Un chocolat mousse, s'il vous plaît.",
+   "c": "En français, c'est l'inverse ! On dit : une mousse au chocolat.",
+   "dispb": "[[Un chocolat mousse,]] s'il vous plaît.",
+   "dispc": "En français, c'est l'inverse ! On dit : {{une mousse au chocolat.}}",
+   "cw": "Un chocolat mousse",
+   "cr": "Une mousse au chocolat"
+  },
+  {
+   "a": "Voici l'addition.",
+   "wrong": "Merci ! Je laisse un tip sur la table.",
+   "c": "Un tip ? En France, on laisse un pourboire. Merci beaucoup !",
+   "dispb": "Merci ! Je laisse [[un tip]] sur la table.",
+   "dispc": "Un tip ? En France, on laisse {{un pourboire.}} Merci beaucoup !",
+   "cw": "Un tip",
+   "cr": "Un pourboire"
+  }
+ ]
+}

@@ -630,6 +630,72 @@
       ],
       "checkout": "https://pennyplanshop.gumroad.com/l/chore-charts",
       "gumroad_id": "rd-mtD52FoINdCdo6WAcWA=="
+    },
+    {
+      "id": "meal-planner-grocery-list",
+      "category": "more",
+      "name": "Meal Planner & Grocery List Printable",
+      "short": "Plan the week, shop once and waste less: weekly and monthly meal plans, a grocery list by aisle, recipe cards, pantry inventory and a grocery budget tracker.",
+      "price": 5,
+      "format": "Printable PDF (Letter + A4)",
+      "files": [
+        "Meal-Planner-Grocery-List.zip"
+      ],
+      "features": [
+        "Weekly meal plan with breakfast, lunch, dinner, snacks and a grocery column",
+        "Grocery list in 8 store sections with tick boxes",
+        "Monthly meal plan calendar",
+        "Recipe cards (2 per page)",
+        "Pantry, fridge and freezer inventory",
+        "Family favourites and a grocery budget tracker. US Letter and A4"
+      ],
+      "keywords": "meal planner printable, grocery list printable, weekly meal plan, meal planning template, recipe cards",
+      "checkout": "https://pennyplanshop.gumroad.com/l/meal-planner",
+      "gumroad_id": "3bAwagilg35fx1c010wepg=="
+    },
+    {
+      "id": "habit-tracker-2027",
+      "category": "more",
+      "name": "2027 Habit Tracker Printable",
+      "short": "Build better habits in 2027: 12 monthly habit trackers dated for 2027, a Year in Pixels mood tracker, a weekly tracker and 20 habit ideas.",
+      "price": 4,
+      "format": "Printable PDF (Letter + A4)",
+      "files": [
+        "Habit-Tracker-2027.zip"
+      ],
+      "features": [
+        "12 monthly habit trackers dated for 2027 (14 habits each)",
+        "Year in Pixels: colour one square a day",
+        "Weekly habit tracker",
+        "Goals and wins boxes every month",
+        "20 habit ideas for health, mind, money and home",
+        "US Letter and A4"
+      ],
+      "keywords": "habit tracker 2027, habit tracker printable, year in pixels, monthly habit tracker, new year goals",
+      "checkout": "https://pennyplanshop.gumroad.com/l/habit-tracker-2027",
+      "gumroad_id": "bcmhzRvUYpOLBgRnLSyKtQ=="
+    },
+    {
+      "id": "nursery-wall-art",
+      "category": "more",
+      "name": "Nursery Wall Art Set of 6: Pastel Kids Room Prints",
+      "short": "Six soft pastel prints for a baby or kids' room: moon and stars, hot air balloon, rainbow, little bear, whale and mountains. Download, print and frame.",
+      "price": 9,
+      "format": "Printable JPG, 5 ratios up to 24x36",
+      "files": [
+        "Nursery-Wall-Art-Set.zip"
+      ],
+      "features": [
+        "6 printable designs with sweet quotes",
+        "5 file ratios each (2x3, 3x4, 4x5, 11x14, ISO A-sizes)",
+        "300 dpi, prints up to 24x36 in",
+        "Gender-neutral pastel palette",
+        "Printing size guide included",
+        "Print at home or at any print shop"
+      ],
+      "keywords": "nursery wall art, nursery prints, kids room decor, baby room wall art, printable nursery art",
+      "checkout": "https://pennyplanshop.gumroad.com/l/nursery-wall-art",
+      "gumroad_id": "DNohO8yH0pUigZ82xj0Yvg=="
     }
   ],
   "promo": {

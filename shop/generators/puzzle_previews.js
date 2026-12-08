@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const [dir = '../dist/pz', outDir = '../site/img'] = process.argv.slice(2);
-const img = (f) => 'data:image/png;base64,' + fs.readFileSync(path.join(dir, f)).toString('base64');
+const img = (f) => (fs.existsSync(path.join(dir, f)) ? 'data:image/png;base64,' + fs.readFileSync(path.join(dir, f)).toString('base64') : '');  // pages of other books may be absent
 
 const css = `*{box-sizing:border-box;margin:0}body{width:1600px;height:1200px;background:#F4F1EA;font-family:Inter,system-ui,sans-serif;color:#1F2A37;overflow:hidden;position:relative}
 .label{position:absolute;left:90px;top:90px;width:620px}.brand{font-size:26px;font-weight:600;color:#2F7D5B;letter-spacing:.04em;text-transform:uppercase}
@@ -59,6 +59,10 @@ const items = {
     [['mdc-03.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['mdl-14.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['mdc-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
   'kids-chore-reward-charts': page('Kids Chore & Reward Charts', 'Chore charts, routines, sticker charts and reward coupons for ages 3–12.', ['Ages 3–12', 'Routines', 'Sticker charts', '15 pages'],
     [['kc-12.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['kc-08.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['kc-04.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
+  'meal-planner-grocery-list': page('Meal Planner & Grocery List', 'Plan the week, shop once and waste less.', ['Weekly', 'Monthly', 'Grocery list', 'Recipes'],
+    [['ml-03.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['ml-02.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['ml-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
+  'habit-tracker-2027': page('2027 Habit Tracker', '12 monthly trackers, Year in Pixels and a weekly tracker.', ['Dated 2027', 'Year in Pixels', 'Letter + A4'],
+    [['ht-02.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['ht-03.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['ht-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
 };
 
 (async () => {

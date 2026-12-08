@@ -2,8 +2,11 @@
  "id": "trip",
  "title": "English False Friends That Ruined My Trip: Airport, Café, Job Interview, First Date",
  "thumb": {
-  "top": "\"WHEN DO I BECOME MY SUITCASE?\"",
-  "sub": "FALSE FRIENDS"
+  "words": "DON'T SAY THIS!",
+  "good": "GET",
+  "bad": "BECOME",
+  "good_icon": "🧳",
+  "bad_icon": "🧳"
  },
  "chapters": [
   {
@@ -18,7 +21,9 @@
     {
      "w": "T",
      "t": "Become your suitcase?! You want to turn into a suitcase? You mean: when do I get my suitcase.",
-     "chip_ok": "When do I get my suitcase?"
+     "chip_ok": "When do I get my suitcase?",
+     "icon": "🧳",
+     "lit": "turn INTO a suitcase"
     },
     {
      "w": "T",
@@ -40,7 +45,9 @@
     {
      "w": "T",
      "t": "Your handy? In English, handy means useful. Your phone is dead!",
-     "chip_ok": "My phone is dead"
+     "chip_ok": "My phone is dead",
+     "icon": "🧰",
+     "lit": "handy = useful"
     },
     {
      "w": "L",
@@ -50,7 +57,9 @@
     {
      "w": "T",
      "t": "The actual gate? As opposed to a fake one? Actual means real. You mean the current gate, or the right gate.",
-     "chip_ok": "Is this the right gate?"
+     "chip_ok": "Is this the right gate?",
+     "icon": "🔍",
+     "lit": "actual = real"
     },
     {
      "w": "T",
@@ -64,7 +73,9 @@
     {
      "w": "T",
      "t": "Two kinds of what? Kind means type, or nice. A kind person. Your children are your kids.",
-     "chip_ok": "My two kids"
+     "chip_ok": "My two kids",
+     "icon": "🤗",
+     "lit": "kind = nice / type"
     },
     {
      "w": "T",
@@ -78,7 +89,9 @@
     {
      "w": "T",
      "t": "Ten years?! A decade is ten years! You mean ten days. Welcome to a very long vacation.",
-     "chip_ok": "Ten days"
+     "chip_ok": "Ten days",
+     "icon": "📅",
+     "lit": "10 YEARS!"
     },
     {
      "w": "L",
@@ -88,7 +101,9 @@
     {
      "w": "T",
      "t": "Controlled? Was your bag misbehaving? They checked your bag. Control means to have power over something.",
-     "chip_ok": "They checked my bag"
+     "chip_ok": "They checked my bag",
+     "icon": "🕹",
+     "lit": "control = have power over"
     },
     {
      "w": "L",
@@ -98,7 +113,9 @@
     {
      "w": "T",
      "t": "You lost a whole plane? That's impressive! When you're too late for a plane, a train or a bus, you missed it.",
-     "chip_ok": "I missed the plane"
+     "chip_ok": "I missed the plane",
+     "icon": "✈",
+     "lit": "lose a whole plane"
     },
     {
      "w": "T",
@@ -112,7 +129,9 @@
     {
      "w": "T",
      "t": "The location is just the place where something is. When you pay to use a car, that's a car rental.",
-     "chip_ok": "Where is the car rental?"
+     "chip_ok": "Where is the car rental?",
+     "icon": "📍",
+     "lit": "location = a place"
     },
     {
      "w": "T",
@@ -137,7 +156,9 @@
     {
      "w": "T",
      "t": "Whoa, calm down! Demand sounds angry, like you're the boss. Say: Could I get a coffee, please?",
-     "chip_ok": "Could I get a coffee, please?"
+     "chip_ok": "Could I get a coffee, please?",
+     "icon": "😠",
+     "lit": "demand = angry order"
     },
     {
      "w": "L",
@@ -147,7 +168,9 @@
     {
      "w": "T",
      "t": "A baton is a stick, for police or a relay race. Bread comes in a loaf.",
-     "chip_ok": "A loaf of bread"
+     "chip_ok": "A loaf of bread",
+     "icon": "👮",
+     "lit": "baton = police stick"
     },
     {
      "w": "L",
@@ -157,7 +180,9 @@
     {
      "w": "T",
      "t": "A lecture is a long talk at university. Relaxing? Not really. You love reading!",
-     "chip_ok": "I love reading"
+     "chip_ok": "I love reading",
+     "icon": "🎓",
+     "lit": "lecture = university talk"
     },
     {
      "w": "L",
@@ -167,7 +192,9 @@
     {
      "w": "T",
      "t": "Attended? You went to the waiter like a concert? Attend means to go to an event. You waited for the waiter.",
-     "chip_ok": "I waited for the waiter"
+     "chip_ok": "I waited for the waiter",
+     "icon": "🎤",
+     "lit": "attend = go to an event"
     },
     {
      "w": "L",
@@ -177,7 +204,9 @@
     {
      "w": "T",
      "t": "Introduce it? Hello machine, this is my card! You introduce people. You insert a card.",
-     "chip_ok": "Insert my card"
+     "chip_ok": "Insert my card",
+     "icon": "🤝",
+     "lit": "introduce = meet a person"
     },
     {
      "w": "L",
@@ -187,7 +216,9 @@
     {
      "w": "T",
      "t": "Marmalade is only made from oranges or lemons. Strawberry? Raspberry? That's jam.",
-     "chip_ok": "A donut with jam"
+     "chip_ok": "A donut with jam",
+     "icon": "🍊",
+     "lit": "marmalade = oranges only"
     },
     {
      "w": "L",
@@ -197,7 +228,9 @@
     {
      "w": "T",
      "t": "Deception means lying to trick someone. Did the cake lie to you? It's a disappointment.",
-     "chip_ok": "It's a disappointment"
+     "chip_ok": "It's a disappointment",
+     "icon": "🤥",
+     "lit": "deception = lying"
     },
     {
      "w": "L",
@@ -207,7 +240,9 @@
     {
      "w": "T",
      "t": "A note? Do you want to write a love letter to the waiter? In a café or a restaurant, you ask for the check. In British English, the bill.",
-     "chip_ok": "Can I have the check?"
+     "chip_ok": "Can I have the check?",
+     "icon": "✉",
+     "lit": "note = a little letter"
     },
     {
      "ask": "And you, how would you say it? I demand a coffee!",
@@ -232,7 +267,9 @@
     {
      "w": "T",
      "t": "You have twenty-five years? Of what? In English, we are our age. I'm twenty-five.",
-     "chip_ok": "I'm 25"
+     "chip_ok": "I'm 25",
+     "icon": "🎂",
+     "lit": "have 25 years?"
     },
     {
      "w": "L",
@@ -242,7 +279,9 @@
     {
      "w": "T",
      "t": "A gymnasium? So you studied push-ups? In English, a gym is for sports. You studied at a high school.",
-     "chip_ok": "I studied at a high school"
+     "chip_ok": "I studied at a high school",
+     "icon": "💪",
+     "lit": "gymnasium = gym"
     },
     {
      "w": "L",
@@ -252,7 +291,9 @@
     {
      "w": "T",
      "t": "Inside a fabric? Fabric is cloth, like cotton. A place that makes things is a factory.",
-     "chip_ok": "I worked in a factory"
+     "chip_ok": "I worked in a factory",
+     "icon": "🧵",
+     "lit": "fabric = cloth"
     },
     {
      "w": "L",
@@ -262,7 +303,9 @@
     {
      "w": "T",
      "t": "Experiences are things that happened to you, like a trip. Skills from work are experience, with no s.",
-     "chip_ok": "A lot of experience"
+     "chip_ok": "A lot of experience",
+     "icon": "🌍",
+     "lit": "experiences = trips, events"
     },
     {
      "w": "L",
@@ -272,7 +315,9 @@
     {
      "w": "T",
      "t": "Was it a restaurant? A chef cooks food. The person in charge is your boss.",
-     "chip_ok": "My last boss"
+     "chip_ok": "My last boss",
+     "icon": "🍳",
+     "lit": "chef = cook"
     },
     {
      "w": "L",
@@ -282,7 +327,9 @@
     {
      "w": "T",
      "t": "You pretend? So you're not really the best? Pretend means to fake it. Say: I believe I'm the best candidate.",
-     "chip_ok": "I believe I'm the best"
+     "chip_ok": "I believe I'm the best",
+     "icon": "🎭",
+     "lit": "pretend = fake it"
     },
     {
      "w": "L",
@@ -292,7 +339,9 @@
     {
      "w": "T",
      "t": "Realize means to suddenly understand something. I realized I forgot my keys. A project you finish is a project you completed.",
-     "chip_ok": "I completed a project"
+     "chip_ok": "I completed a project",
+     "icon": "💡",
+     "lit": "realize = suddenly understand"
     },
     {
      "w": "L",
@@ -302,7 +351,9 @@
     {
      "w": "T",
      "t": "An exit is the door out of a building. Not a great word in an interview! You mean a huge success.",
-     "chip_ok": "A huge success"
+     "chip_ok": "A huge success",
+     "icon": "🚪",
+     "lit": "exit = the door out"
     },
     {
      "w": "T",
@@ -316,7 +367,9 @@
     {
      "w": "T",
      "t": "A cabinet is furniture with doors, for cups or files. She is not in a cupboard! Where is her office?",
-     "chip_ok": "Where is her office?"
+     "chip_ok": "Where is her office?",
+     "icon": "🗄",
+     "lit": "cabinet = cupboard"
     },
     {
      "w": "L",
@@ -326,7 +379,9 @@
     {
      "w": "T",
      "t": "Under the carpet? A carpet is on the floor! Papers go in a folder.",
-     "chip_ok": "My CV is in my folder"
+     "chip_ok": "My CV is in my folder",
+     "icon": "🧹",
+     "lit": "carpet = on the floor"
     },
     {
      "w": "T",
@@ -351,7 +406,9 @@
     {
      "w": "T",
      "t": "Smoking is what you do with cigarettes! A formal black suit for men is a tuxedo.",
-     "chip_ok": "A tuxedo"
+     "chip_ok": "A tuxedo",
+     "icon": "🚬",
+     "lit": "smoking = cigarettes"
     },
     {
      "w": "L",
@@ -361,7 +418,9 @@
     {
      "w": "T",
      "t": "Costume? It's not Halloween! A costume is for a party or a play. This is a suit.",
-     "chip_ok": "Nice suit!"
+     "chip_ok": "Nice suit!",
+     "icon": "🎃",
+     "lit": "costume = Halloween"
     },
     {
      "w": "L",
@@ -371,7 +430,9 @@
     {
      "w": "T",
      "t": "Assisted? Did you play the drums? Assist means to help. You attended a concert.",
-     "chip_ok": "I attended a concert"
+     "chip_ok": "I attended a concert",
+     "icon": "🥁",
+     "lit": "assist = help"
     },
     {
      "w": "L",
@@ -381,7 +442,9 @@
     {
      "w": "T",
      "t": "Accurate means correct, like an accurate answer. A clean, organized apartment is tidy.",
-     "chip_ok": "My apartment is tidy"
+     "chip_ok": "My apartment is tidy",
+     "icon": "🎯",
+     "lit": "accurate = correct"
     },
     {
      "w": "L",
@@ -391,7 +454,9 @@
     {
      "w": "T",
      "t": "Pathetic?! That's an insult! It means weak and sad. You mean it was moving, or touching.",
-     "chip_ok": "Your speech was so moving"
+     "chip_ok": "Your speech was so moving",
+     "icon": "😢",
+     "lit": "pathetic = weak and sad"
     },
     {
      "w": "L",
@@ -401,7 +466,9 @@
     {
      "w": "T",
      "t": "A spectacle is something shocking or amazing to look at. On Broadway, you see a show, or a play.",
-     "chip_ok": "Let's see a show"
+     "chip_ok": "Let's see a show",
+     "icon": "🎆",
+     "lit": "spectacle = amazing sight"
     },
     {
      "w": "L",
@@ -411,7 +478,9 @@
     {
      "w": "T",
      "t": "Brilliant means very smart or excellent. That idea is brilliant! The stone in a ring is a diamond.",
-     "chip_ok": "A ring with a diamond"
+     "chip_ok": "A ring with a diamond",
+     "icon": "🧠",
+     "lit": "brilliant = very smart"
     },
     {
      "w": "L",
@@ -421,7 +490,9 @@
     {
      "w": "T",
      "t": "In the parking? Parking is the action. The place where you leave your car is the parking lot.",
-     "chip_ok": "In the parking lot"
+     "chip_ok": "In the parking lot",
+     "icon": "🚗",
+     "lit": "parking = the action"
     },
     {
      "w": "L",
@@ -431,7 +502,9 @@
     {
      "w": "T",
      "t": "You can't buy books at a library! You borrow them there for free. You buy books at a bookstore.",
-     "chip_ok": "Buy a book at the bookstore"
+     "chip_ok": "Buy a book at the bookstore",
+     "icon": "📚",
+     "lit": "library = borrow for free"
     },
     {
      "w": "L",
@@ -441,7 +514,9 @@
     {
      "w": "T",
      "t": "Make a party? Like a cake? In English, you throw a party, or you have a party.",
-     "chip_ok": "Let's throw a party"
+     "chip_ok": "Let's throw a party",
+     "icon": "🎂",
+     "lit": "make = cook it?"
     },
     {
      "w": "T",
@@ -455,7 +530,9 @@
     {
      "w": "T",
      "t": "Number of telephone? Very romantic. In English, it's short and simple: your phone number.",
-     "chip_ok": "Your phone number"
+     "chip_ok": "Your phone number",
+     "icon": "📞",
+     "lit": "number of telephone?"
     },
     {
      "ask": "And you, how would you say it? You look great in this costume!",

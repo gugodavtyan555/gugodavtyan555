@@ -22,6 +22,14 @@ All on-screen/voice/hashtag content in English.
 - No dead air: one repeat, 1–1.5 s pause with countdown/moving text; change every ~40 s; "And you, how would you say it?" 3-2-1.
 - Concrete titles; chapters from 0:00, tags, 1280x720 thumbnail. Budget ≈ 5 500–6 000 voice chars.
 
+### Long video + thumbnail standards (owner, 2026-12-08) — implemented in make_long.py
+- 0:00–0:15 straight into the funniest literal mistake; 3–4 real-life chapters; each chapter ends with a 3 s mini-test (`ask`), final 10-question test covering all chapters.
+- Never >4 identical mistake/correction cycles in a row: after 4 an automatic 1 s reaction beat (sticker + sound + zoom punch). Middle of the video (≈3:20–4:40): tighter pauses + sound accents.
+- Wrong word = red wavy underline; bottom panels show red (struck) + green side by side.
+- Every correction line has `icon` (emoji) + `lit` (literal meaning) → "LITERALLY:" card next to the heroes.
+- Camera push-in 105% (normal) / 112% (mistakes, jokes); listener reacts: shocked / embarrassed / confused.
+- Thumbnail 1280x720 split 50/50: left green = correct + calm hero + right object; right red = absurd literal meaning (head on the object) + shocked face. Max 2–3 big words (`thumb.words`), never the title; huge `good`/`bad` labels.
+
 ## Workflow
 - BEFORE any TTS: estimate chars + duration vs ElevenLabs balance. If the balance can't cover the full required length (shorts 65–75 s, long 8–10 min), STOP and tell the owner how many chars are needed so they can switch account — never shorten the video to fit. (make_long.py enforces this; FORCE=1 overrides.)
 - Pick topics myself; log them in `ideas-log.md` (no repeats). Check ElevenLabs characters before each video. Don't re-render finished videos unless asked. Commit + push everything.

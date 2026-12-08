@@ -16,19 +16,26 @@ NUM = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "
 
 def plain(t): return t.replace("[[", "").replace("]]", "")
 
+BEATS = [("WAIT FOR IT...", "😳"), ("IT GETS WORSE!", "🙈"), ("PLOT TWIST!", "😂"), ("OH NO...", "🤦")]
+
 def build(spec):
-    """Flatten spec -> list of segments: dict(kind, ch, who, text, toks, chip, chip_ok, ...)."""
-    segs = []
+    """Flatten spec -> list of segments. After 4 mistake/correction pairs in a row a 1 s
+    'beat' (reaction sticker + sound + zoom punch) breaks the rhythm."""
+    segs = []; nb = 0
     for ci, ch in enumerate(spec["chapters"]):
+        run = 0
         def say(w, t, **kw): segs.append(dict(kind="say", ch=ci, who=w, text=t, **kw))
         if ch.get("intro"): say("T", ch["intro"], banner=True)
         for l in ch.get("lines", []):
             if "ask" in l:
                 say("T", l["ask"], card=l["ask"].split("? ", 1)[-1] if "? " in l["ask"] else l["ask"], card_q=True)
                 segs.append(dict(kind="count", ch=ci, card=l["ask"].split("? ", 1)[-1]))
-                say("T", l["answer"], chip_ok=l["answer"])
+                say("T", l["answer"], chip_ok=l["answer"]); run = 0
             else:
-                say(l["w"], l["t"], chip=l.get("chip"), chip_ok=l.get("chip_ok"))
+                if l.get("chip") and run >= 4:
+                    segs.append(dict(kind="beat", ch=ci, beat=BEATS[nb % len(BEATS)])); nb += 1; run = 0
+                say(l["w"], l["t"], chip=l.get("chip"), chip_ok=l.get("chip_ok"), icon=l.get("icon"), lit=l.get("lit"))
+                if l.get("chip_ok"): run += 1
         for qi, (bad, good) in enumerate(ch.get("quiz", [])):
             say("T", f"Number {NUM[qi]}: {bad}", card=bad, card_q=True, qnum=qi + 1)
             segs.append(dict(kind="count", ch=ci, card=bad, qnum=qi + 1))
@@ -38,32 +45,35 @@ def build(spec):
 
 def chars(segs): return sum(len(plain(s["text"])) for s in segs if s["kind"] == "say")
 
+MID = (200, 280)   # tighter pauses + pops in the middle of the video (≈3:20-4:40)
+BEAT = 1.0
+
 def prepare(lid, segs):
     for s in segs:
         if s["kind"] == "say":
             mp3, al = make.tts(lid, 0, s["who"], plain(s["text"]))
-            d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3])) + GAP
-            s.update(mp3=mp3, wt=make.word_times(plain(s["text"]), al), nf=int(d * FPS))
+            s.update(mp3=mp3, wt=make.word_times(plain(s["text"]), al),
+                     adur=float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3])))
             toks, bad = [], False
             for w in s["text"].split():
                 if w.startswith("[["): bad = True
                 toks.append({"w": plain(w), "bad": bad, "on": False})
                 if w.endswith("]]"): bad = False
             s["toks"] = toks
-        else:
-            s["nf"] = int(COUNT * FPS)
-    # carry chip/prev state + global start frame
-    f0, chip, prev, ch = 0, None, None, -1
+    # frames (pauses tighter in the middle), carried state, global start frame
+    f0, prev, ch, bad, good = 0, None, -1, None, None
     for s in segs:
-        if s["ch"] != ch: chip, ch = None, s["ch"]
-        if s.get("chip"): chip = (s["chip"], False)
-        if s.get("chip_ok"): chip = (s["chip_ok"], True)
-        if s.get("card_q"): chip = None
-        s.update(f0=f0, chipst=chip, prev=prev); f0 += s["nf"]
+        if s["ch"] != ch: bad = good = None; ch = s["ch"]
+        if s.get("chip"): bad, good = s["chip"], None
+        if s.get("chip_ok"): good = s["chip_ok"]
+        if s.get("card_q") or s["kind"] == "beat": bad = good = None
+        s["mid"] = MID[0] <= f0 / FPS <= MID[1]
+        if s["kind"] == "say": s["nf"] = int((s["adur"] + (0.03 if s["mid"] else GAP)) * FPS)
+        else: s["nf"] = int((COUNT if s["kind"] == "count" else BEAT) * FPS)
+        s.update(f0=f0, chipst=(bad, good) if (bad or good) else None, prev=prev); f0 += s["nf"]
         if s["kind"] == "say": prev = s["who"]
     return f0
 
-# ---------- drawing ----------
 _pc = {}
 def puppet(who, st, sc):
     key = (who, round(sc, 2)) + tuple((k, round(v * 5) / 5 if isinstance(v, float) else v) for k, v in sorted(st.items()))
@@ -92,10 +102,52 @@ def bubble(d, toks, tail_x):
             x += d.textlength(t["w"] + " ", font=f)
         y += 70
 
-def chip(d, text, ok):
-    f = F(46); w = d.textlength(text, font=f) + 140; x0 = (W - w) / 2; y0 = 960
-    d.rounded_rectangle((x0, y0, x0 + w, y0 + 92), 24, fill="white", outline=GRN if ok else RED, width=6)
-    d.text((x0 + 28, y0 + 14), "✓" if ok else "✗", font=F(54), fill=GRN if ok else RED); d.text((x0 + 95, y0 + 18), text, font=f, fill=(30, 30, 50))
+def chip(d, pair, ok=None):
+    """Bottom summary panels: red (wrong, struck) and green (right), high contrast."""
+    bad, good = pair; items = [(x, o) for x, o in ((bad, False), (good, True)) if x]
+    f = F(46)
+    while sum(d.textlength(x, font=f) + 150 for x, _ in items) + 40 > W - 120: f = F(f.size - 2)
+    widths = [d.textlength(x, font=f) + 150 for x, _ in items]; x0 = (W - sum(widths) - 40 * (len(items) - 1)) / 2; y0 = 955
+    for (txt, o), w in zip(items, widths):
+        col = GRN if o else RED
+        d.rounded_rectangle((x0, y0, x0 + w, y0 + 96), 24, fill=col)
+        d.rounded_rectangle((x0 + 6, y0 + 6, x0 + w - 6, y0 + 90), 20, fill="white")
+        d.text((x0 + 26, y0 + 14), "✓" if o else "✗", font=F(56), fill=col); d.text((x0 + 100, y0 + 48 - f.size / 2 - 4), txt, font=f, fill=(25, 25, 40))
+        if not o: d.line((x0 + 96, y0 + 50, x0 + w - 24, y0 + 50), fill=RED, width=6)
+        x0 += w + 40
+
+_EF = None
+def emoji(ch, size):
+    global _EF
+    if _EF is None: _EF = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)
+    im = Image.new("RGBA", (160, 160), (0, 0, 0, 0)); ImageDraw.Draw(im).text((10, 10), ch, font=_EF, embedded_color=True)
+    im = im.crop(im.getbbox()); k = size / max(im.size); return im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
+
+def icon_card(im, icon, lit, t):
+    """Literal meaning of the false friend, illustrated next to the heroes (pop-in)."""
+    k = min(1, t / 0.25); s = 0.6 + 0.4 * (1 - (1 - k) ** 3)
+    c = Image.new("RGBA", (420, 380), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+    d.rounded_rectangle((10, 10, 410, 370), 40, fill="white", outline=RED, width=8)
+    d.text((40, 24), "LITERALLY:", font=F(30), fill=RED); e = emoji(icon, 170); c.paste(e, (210 - e.width // 2, 70), e)
+    f = F(40)
+    while d.textlength(lit, font=f) > 370: f = F(f.size - 2)
+    d.text((210 - d.textlength(lit, font=f) / 2, 300), lit, font=f, fill=(25, 25, 40))
+    c = c.resize((int(420 * s), int(380 * s)), Image.LANCZOS).rotate(-4, resample=Image.BICUBIC, expand=True)
+    im.paste(c, (960 - c.width // 2, 640 - c.height // 2), c)
+
+def beat_sticker(im, beat, t):
+    txt, em = beat; k = min(1, t / 0.15); s = 0.5 + 0.6 * k - 0.1 * min(1, max(0, t - 0.15) / 0.2)
+    c = Image.new("RGBA", (1000, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+    d.rounded_rectangle((10, 40, 990, 230), 40, fill=YEL, outline=(20, 20, 30), width=10)
+    f = F(96); w = d.textlength(txt, font=f); e = emoji(em, 150)
+    d.text(((1000 - w - 170) / 2, 80), txt, font=f, fill=(20, 20, 30)); c.paste(e, (int((1000 - w - 170) / 2 + w + 20), 60), e)
+    c = c.resize((int(1000 * s), int(260 * s)), Image.LANCZOS).rotate(5, resample=Image.BICUBIC, expand=True)
+    im.paste(c, (960 - c.width // 2, 560 - c.height // 2), c)
+
+def zoom(im, z, cx, cy):
+    if z <= 1.001: return im
+    w, h = W / z, H / z; x0 = min(max(cx - w / 2, 0), W - w); y0 = min(max(cy - h / 2, 0), H - h)
+    return im.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
 
 def card(d, text, qnum=None):
     f = F(64)
@@ -124,10 +176,7 @@ def banner(im, spec, ci, t):
     im.paste(r, (x, 560), r)
 
 def frame(spec, BGS, s, k):
-    t = k / FPS; T0 = (s["f0"] + k) / FPS; im = BGS[s["ch"]].copy(); d = ImageDraw.Draw(im)
-    d.rounded_rectangle((30, 24, 30 + d.textlength(spec["chapters"][s["ch"]]["name"], font=F(30)) + 40, 74), 25, fill=(20, 20, 30))
-    d.text((50, 32), spec["chapters"][s["ch"]]["name"], font=F(30), fill=YEL)
-    d.text((W - 290, 32), "ENGLISH FIX", font=F(38), fill="white", stroke_width=4, stroke_fill=NAVY)
+    t = k / FPS; T0 = (s["f0"] + k) / FPS; im = BGS[s["ch"]].copy()
     talk = s["kind"] == "say"; a = s["env"][k] if talk else 0
     for who, cx in (("T", 470), ("L", 1450)):
         act = talk and s["who"] == who; was = s["prev"] == who
@@ -139,16 +188,31 @@ def frame(spec, BGS, s, k):
             st.update(mouth=float(a), head_rot=round(math.sin(T0 * 6) * 4 * a + math.sin(T0 * 1.3) * 2), head_dy=round(-8 * a),
                       brow=float(a * 0.8), arm=round(-35 * a - 25 * max(0, math.sin(T0 * 3.1)) * a), arm2=round(10 * math.sin(T0 * 2.3) * a),
                       round=round(0.5 + 0.5 * math.sin(T0 * 11)))
+            if who == "L" and s.get("chip") and t > 0.3: st["blush"] = 0.6            # says the mistake, a bit unsure
         else:
             st.update(head_rot=round(math.sin(T0 * 1.1 + 1) * 2 + (3 * math.sin(T0 * 5) if 0.5 < (T0 % 4) < 1.1 else 0)))
+            emo = None   # listener reacts to the situation
+            if talk and who == "T" and s.get("chip"): emo = "shocked"
+            if talk and who == "L" and s.get("chip_ok") and not s.get("qnum"): emo = "embarrassed"
+            if s["kind"] == "count" and who == "L": emo = "confused"
+            if s["kind"] == "beat": emo = "happy" if who == "T" else "embarrassed"
+            if emo: st.update({kk: vv for kk, vv in make.EMO[emo].items() if kk not in ("arm", "arm2")})
         p = puppet(who, st, sc); im.paste(p, (int(cx - p.width / 2), 1020 - p.height), p)
-    d = ImageDraw.Draw(im)
+    # camera: push-in on the speaker, stronger on funny/mistake moments
+    zt = 1.12 if (s.get("chip") or s.get("chip_ok")) else 1.10 if s["kind"] == "beat" else 1.05 if talk else 1.0
+    pz = min(1, t / 0.5); z = 1 + (zt - 1) * (1 - (1 - pz) ** 3)
+    im = zoom(im, z, 470 if (talk and s["who"] == "T") else 1450 if talk else 960, 640); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((30, 24, 30 + d.textlength(spec["chapters"][s["ch"]]["name"], font=F(30)) + 40, 74), 25, fill=(20, 20, 30))
+    d.text((50, 32), spec["chapters"][s["ch"]]["name"], font=F(30), fill=YEL)
+    d.text((W - 290, 32), "ENGLISH FIX", font=F(38), fill="white", stroke_width=4, stroke_fill=NAVY)
     if talk:
         for tk, (wa, _) in zip(s["toks"], s["wt"]): tk["on"] = wa <= t
         if not s.get("card_q"): bubble(d, s["toks"], 470 if s["who"] == "T" else 1450)
     if s.get("card"): card(d, s["card"], s.get("qnum"))
-    if s["chipst"] and not s.get("card_q") and s["kind"] == "say": chip(d, *s["chipst"])
+    if s["chipst"] and not s.get("card_q") and talk: chip(d, s["chipst"])
+    if talk and s.get("icon"): icon_card(im, s["icon"], s.get("lit", ""), t)
     if s["kind"] == "count": countdown(im, t)
+    if s["kind"] == "beat": beat_sticker(im, s["beat"], t)
     if s.get("banner"): banner(im, spec, s["ch"], t)
     return im
 
@@ -165,15 +229,30 @@ def render_part(args):
     ff.stdin.close(); ff.wait(); return out
 
 def thumb(spec):
-    im = scenes_l.SCENES[spec["chapters"][0]["scene"]]().resize((1280, 720), Image.LANCZOS); d = ImageDraw.Draw(im)
-    sh = Image.new("RGBA", (1280, 720), (20, 10, 40, 0)); ImageDraw.Draw(sh).rectangle((0, 0, 1280, 300), fill=(20, 10, 40, 150)); im.paste(sh, (0, 0), sh)
-    d = ImageDraw.Draw(im); tp, sb = spec["thumb"]["top"], spec["thumb"]["sub"]
-    f = F(84)
-    while d.textlength(tp, font=f) > 1220: f = F(f.size - 4)
-    d.text(((1280 - d.textlength(tp, font=f)) / 2, 40), tp, font=f, fill=YEL, stroke_width=8, stroke_fill=(20, 20, 30))
-    fs = F(64); sw = d.textlength(sb, font=fs); d.rounded_rectangle(((1280 - sw) / 2 - 26, 160, (1280 + sw) / 2 + 26, 250), 20, fill=RED); d.text(((1280 - sw) / 2, 170), sb, font=fs, fill="white")
-    for who, cx, st in (("T", 320, dict(mouth=1, brow=1, arm=-80, head_rot=-6)), ("L", 960, dict(mouth=.9, brow=1, round=1, arm=-30, arm2=40, head_rot=8))):
-        p = puppets.draw(who, st); p = p.resize((int(p.width * .8), int(p.height * .8)), Image.LANCZOS); im.paste(p, (cx - p.width // 2, 720 - p.height + 150), p)
+    """1280x720 split contrast: left = right/expected (green, calm), right = wrong/literal (red, shocked).
+    Max 2-3 big words, never the title."""
+    th = spec["thumb"]; Wt, Ht = 1280, 720
+    bg = scenes_l.SCENES[spec["chapters"][0]["scene"]]().resize((Wt, Ht), Image.LANCZOS)
+    im = Image.new("RGB", (Wt, Ht))
+    for x0, col in ((0, (40, 170, 90)), (640, (215, 35, 55))):
+        half = bg.crop((x0, 0, x0 + 640, Ht)); im.paste(Image.blend(half, Image.new("RGB", half.size, col), 0.55), (x0, 0))
+    def put(p, cx, base, sc):
+        p = p.resize((int(p.width * sc), int(p.height * sc)), Image.LANCZOS); im.paste(p, (int(cx - p.width / 2), int(base - p.height)), p)
+    # left: calm/confident + the right object
+    put(puppets.draw(th.get("good_who", "T"), dict(make.EMO["proud"])), 230, 830, 0.95)
+    e = emoji(th["good_icon"], 190); im.paste(e, (400, 330), e)
+    # right: the absurd literal meaning (head on the object = "became a suitcase")
+    big = emoji(th["bad_icon"], 330); im.paste(big, (960 - big.width // 2, 360), big)
+    head = puppets.draw(th.get("bad_who", "L"), dict(make.EMO["shocked"])).crop((40, 0, 460, 500)).resize((300, 357), Image.LANCZOS)
+    im.paste(head, (960 - 150, 110), head)
+    d = ImageDraw.Draw(im); d.rectangle((632, 0, 648, Ht), fill="white")
+    for x0, txt, col, mark in ((0, th["good"], (40, 170, 90), "✓"), (640, th["bad"], (215, 35, 55), "✗")):
+        f = F(84)
+        while d.textlength(mark + " " + txt, font=f) > 560: f = F(f.size - 4)
+        w = d.textlength(mark + " " + txt, font=f); d.rounded_rectangle((x0 + 320 - w / 2 - 24, 590, x0 + 320 + w / 2 + 24, 600 + f.size + 30), 24, fill="white")
+        d.text((x0 + 320 - w / 2, 600), mark + " " + txt, font=f, fill=col)
+    f = F(104); w = d.textlength(th["words"], font=f)
+    d.text(((Wt - w) / 2, 12), th["words"], font=f, fill=YEL, stroke_width=10, stroke_fill=(20, 20, 30))
     return im
 
 def ts(sec): return f"{int(sec // 60)}:{int(sec % 60):02d}"
@@ -215,8 +294,10 @@ def main(lid):
             put(voice, pcm[:int(s["nf"] / FPS * sr)], at, 1.0)
             if s.get("banner"): put(fx, whoosh, at, 0.25)
             if s.get("chip_ok") and s.get("qnum"): put(fx, ding, at, 0.2)
-        else:
+        elif s["kind"] == "count":
             for c in range(3): put(fx, tick, at + c, 0.35)
+        if s["kind"] == "beat": put(fx, whoosh, at, 0.3); put(fx, ding, at + 0.1, 0.25)
+        if s.get("mid") and s.get("chip"): put(fx, tick, at, 0.25)   # mid-video pace accents
     mus = music.music(f"work/{lid}_lmusic.wav", total)
     import wave
     with wave.open(f"work/{lid}_lvoice.wav", "wb") as w:

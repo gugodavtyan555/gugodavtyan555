@@ -784,6 +784,48 @@
       "keywords": "kindergarten worksheets, preschool worksheets, alphabet tracing, number tracing, handwriting practice",
       "checkout": "https://pennyplanshop.gumroad.com/l/kindergarten-worksheets",
       "gumroad_id": "OMXKRLXQqQnwm1BMoaqM8g=="
+    },
+    {
+      "id": "budget-reset-ebook",
+      "name": "The 30-Day Budget Reset: Ebook & Workbook",
+      "short": "One small task a day for 30 days: see your real numbers, build a budget that works, start an emergency fund and make a weekly money routine.",
+      "price": 7,
+      "format": "Ebook + workbook (PDF, Letter + A4)",
+      "files": [
+        "30-Day-Budget-Reset.zip"
+      ],
+      "features": [
+        "30 daily steps, 10–20 minutes each, one page per day with notes",
+        "Week-by-week plan: see, plan, find money, make it last",
+        "Worksheets: accounts, fixed bills, spending audit, 50/30/20 check, sinking funds, debt list, monthly plan",
+        "No-spend challenge calendar",
+        "43 pages, US Letter and A4",
+        "Read on screen or print as a workbook"
+      ],
+      "keywords": "budget ebook, budgeting workbook, 30 day money challenge, how to budget, budget reset",
+      "checkout": "https://pennyplanshop.gumroad.com/l/budget-reset",
+      "gumroad_id": "JxG0sY4Sv5QAtb8dyQqQAQ=="
+    },
+    {
+      "id": "debt-free-ebook",
+      "name": "Debt-Free in 12 Months: Ebook & Workbook",
+      "short": "A step-by-step plan to pay off credit cards and loans faster: list your debts, find your extra payment, choose snowball or avalanche, and check in every month.",
+      "price": 7,
+      "format": "Ebook + workbook (PDF, Letter + A4)",
+      "files": [
+        "Debt-Free-in-12-Months.zip"
+      ],
+      "features": [
+        "8 short chapters: know your numbers, find extra money, choose a method, safety net, lower interest, automate, motivation, setbacks",
+        "Worked snowball vs. avalanche example with real numbers",
+        "12 monthly check-in pages",
+        "Debt list, payoff order and 10%-step progress trackers",
+        "27 pages, US Letter and A4",
+        "Read on screen or print as a workbook"
+      ],
+      "keywords": "debt payoff workbook, debt free ebook, debt snowball, pay off credit card debt, debt free journey",
+      "checkout": "https://pennyplanshop.gumroad.com/l/debt-free-workbook",
+      "gumroad_id": "W0c-DwDXTqyAYWdsmtshgA=="
     }
   ],
   "promo": {

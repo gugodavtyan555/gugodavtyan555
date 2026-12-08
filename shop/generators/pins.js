@@ -61,6 +61,8 @@ const BOARDS = {
   'baby-shower-games': 'Baby Shower Ideas',
   'kids-birthday-party-games': 'Kids Birthday Party',
   'preschool-kindergarten-worksheets': 'Preschool Activities',
+  'budget-reset-ebook': 'Budget Templates',
+  'debt-free-ebook': 'Debt Payoff Plan',
 };
 
 // [product or article id, headline, small line above, description, keywords]
@@ -329,6 +331,16 @@ const PINS17 = [
   ['preschool-kindergarten-worksheets', 'Kindergarten Readiness Worksheets', '59 pages', 'Letters, numbers, counting and shapes, with a certificate at the end. Print at home.', 'kindergarten readiness, homeschool preschool, learning activities, preschool printables'],
 ];
 
+// Batch 18 (Dec 8, 2026): two ebooks / workbooks.
+const PINS18 = [
+  ['budget-reset-ebook', 'The 30-Day Budget Reset Workbook', 'Ebook · 43 pages', 'One small money task a day: find your real numbers, build a budget and start an emergency fund.', 'budget workbook, 30 day money challenge, budgeting for beginners, money ebook'],
+  ['debt-free-ebook', 'Debt-Free in 12 Months: Workbook', 'Step-by-step plan', 'List your debts, find your extra payment, choose snowball or avalanche and check in monthly.', 'debt free journey, debt payoff plan, pay off debt fast, debt workbook'],
+  ['budget-reset-ebook', 'New Year Budget Challenge: 30 Days', 'Start January right', 'A daily checklist and worksheets to reset your money in a month, 10–20 minutes a day.', 'new year budget challenge, january money challenge, budget reset, financial goals 2027'],
+  ['debt-free-ebook', 'How to Pay Off Debt in 12 Months', 'Workbook + trackers', 'A clear plan with monthly check-ins and progress trackers you colour in as the balance drops.', 'pay off debt in a year, debt tracker, credit card payoff, money motivation'],
+  ['budget-reset-ebook', 'Budgeting Workbook for Beginners', 'Printable or on screen', 'Spending audit, 50/30/20 check, sinking funds and a monthly plan in one simple workbook.', 'budgeting workbook, budget printable, beginner budget, personal finance tips'],
+  ['debt-free-ebook', 'Debt Snowball vs Avalanche Workbook', 'With worked example', 'See which method fits you, then plan your payoff order and track every month.', 'debt snowball, debt avalanche, debt payoff worksheet, get out of debt'],
+];
+
 const THEMES = [
   { bg: '#EEF4F0', ink: '#1F2A37', accent: '#2F7D5B', band: '#2F7D5B', bandInk: '#FFFFFF' },
   { bg: '#FBF3E8', ink: '#2B2118', accent: '#B5622E', band: '#2B2118', bandInk: '#FBF3E8' },
@@ -361,7 +373,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1000, height: 1500 }, deviceScaleFactor: 1 });
   const rows = [];
-  const ALL = [...PINS, ...PINS2, ...PINS3, ...PINS4, ...PINS5, ...PINS6, ...PINS7, ...PINS8, ...PINS9, ...PINS10, ...PINS11, ...PINS12, ...PINS13, ...PINS14, ...PINS15, ...PINS16, ...PINS17];
+  const ALL = [...PINS, ...PINS2, ...PINS3, ...PINS4, ...PINS5, ...PINS6, ...PINS7, ...PINS8, ...PINS9, ...PINS10, ...PINS11, ...PINS12, ...PINS13, ...PINS14, ...PINS15, ...PINS16, ...PINS17, ...PINS18];
   for (let i = 0; i < ALL.length; i++) {
     const [ref, headline, , description, keywords] = ALL[i];
     const file = `pin-${String(i + 1).padStart(2, '0')}-${ref.replace('blog:', '')}.jpg`;
@@ -428,7 +440,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   // Batch 11 + seasonal push (Nov 11): 11 pins were already sent. Add the free downloads, then move
   // Thanksgiving and Christmas/New Year pins to the front of the unsent queue while people search for them.
   const START11 = 11;
-  const at11 = rows.length - PINS11.length - PINS12.length - PINS13.length - PINS14.length - PINS15.length - PINS16.length - PINS17.length;
+  const at11 = rows.length - PINS18.length - PINS11.length - PINS12.length - PINS13.length - PINS14.length - PINS15.length - PINS16.length - PINS17.length;
   order.push(...rows.slice(at11, at11 + PINS11.length + PINS12.length));
   const unsent = order.splice(START11);
   const kind = (r) => /thanksgiving/i.test(r.link + r.title) ? 'T'
@@ -447,26 +459,30 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   // Batch 13: Valentine's / game day pins go to the end of the queue.
   // Batch 14 (New Year money) is mixed in: 1 Valentine/game-day pin, then 2 New Year money pins.
   const v13 = rows.slice(at11 + PINS11.length + PINS12.length, at11 + PINS11.length + PINS12.length + PINS13.length);
-  const n14 = rows.slice(rows.length - PINS14.length - PINS15.length - PINS16.length - PINS17.length, rows.length - PINS15.length - PINS16.length - PINS17.length);
+  const n14 = rows.slice(rows.length - PINS18.length - PINS14.length - PINS15.length - PINS16.length - PINS17.length, rows.length - PINS18.length - PINS15.length - PINS16.length - PINS17.length);
   while (v13.length || n14.length) { if (v13.length) order.push(v13.shift()); for (let k = 0; k < 2 && n14.length; k++) order.push(n14.shift()); }
   // Batch 15: one coloring / chore pin every 3 pins from queue position 80 (79 were sent when this was set).
   const START15 = 80;
-  const f15 = rows.slice(rows.length - PINS15.length - PINS16.length - PINS17.length, rows.length - PINS16.length - PINS17.length);
+  const f15 = rows.slice(rows.length - PINS18.length - PINS15.length - PINS16.length - PINS17.length, rows.length - PINS18.length - PINS16.length - PINS17.length);
   const r15 = order.splice(START15);
   while (f15.length || r15.length) { if (f15.length) order.push(f15.shift()); for (let k = 0; k < 2 && r15.length; k++) order.push(r15.shift()); }
   // Batch 16: one meal / habit / nursery pin every 3 pins from position 120 (119 were sent when this was set).
   const START16 = 120;
-  const f16 = rows.slice(rows.length - PINS16.length - PINS17.length, rows.length - PINS17.length);
+  const f16 = rows.slice(rows.length - PINS18.length - PINS16.length - PINS17.length, rows.length - PINS18.length - PINS17.length);
   const r16 = order.splice(START16);
   while (f16.length || r16.length) { if (f16.length) order.push(f16.shift()); for (let k = 0; k < 2 && r16.length; k++) order.push(r16.shift()); }
   // Batch 17: Christmas coloring pins every 3rd pin from 120; the rest (new boards) every 3rd pin from 132.
-  const f17 = rows.slice(rows.length - PINS17.length);
+  const f17 = rows.slice(rows.length - PINS17.length - PINS18.length, rows.length - PINS18.length);
   const xmas17 = f17.filter((r) => /christmas-coloring/.test(r.link));
   const later17 = f17.filter((r) => !/christmas-coloring/.test(r.link));
   for (const [start, fresh] of [[132, later17], [120, xmas17]]) {
     const rest = order.splice(start);
     while (fresh.length || rest.length) { if (fresh.length) order.push(fresh.shift()); for (let k = 0; k < 2 && rest.length; k++) order.push(rest.shift()); }
   }
+  // Batch 18: one ebook pin every 3 pins from position 124.
+  const f18 = rows.slice(rows.length - PINS18.length);
+  const r18 = order.splice(124);
+  while (f18.length || r18.length) { if (f18.length) order.push(f18.shift()); for (let k = 0; k < 2 && r18.length; k++) order.push(r18.shift()); }
   fs.writeFileSync(path.join(OUT, 'pins.json'), JSON.stringify(order.map((r) => ({
     title: r.title, description: r.description, link: r.link, image_url: r.media, board: r.board,
     alt_text: r.title + ' - ' + r.description.split('. ')[0] + '.', keywords: r.keywords,

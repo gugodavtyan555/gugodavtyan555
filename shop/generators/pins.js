@@ -57,6 +57,10 @@ const BOARDS = {
   'meal-planner-grocery-list': 'Saving Money Tips',
   'habit-tracker-2027': '2027 Planner',
   'nursery-wall-art': 'Wall Art Prints',
+  'christmas-coloring-pages': 'Coloring Pages',
+  'baby-shower-games': 'Baby Shower Ideas',
+  'kids-birthday-party-games': 'Kids Birthday Party',
+  'preschool-kindergarten-worksheets': 'Preschool Activities',
 };
 
 // [product or article id, headline, small line above, description, keywords]
@@ -309,6 +313,22 @@ const PINS16 = [
   ['meal-planner-grocery-list', 'Printable Recipe Cards + Meal Plan', 'Family favourites', 'Keep your best recipes and quick dinners in one place, with a monthly meal calendar.', 'recipe cards printable, family meal plan, dinner ideas, meal planning template'],
 ];
 
+// Batch 17 (Dec 8, 2026): Christmas coloring, baby shower games, kids birthday games, kindergarten worksheets.
+const PINS17 = [
+  ['christmas-coloring-pages', 'Christmas Coloring Pages for Kids', '30 printable pages', 'Tree, snowman, stocking, reindeer and more, with big thick lines. Plus 15 festive mandalas.', 'christmas coloring pages, christmas activities for kids, printable coloring, christmas break ideas'],
+  ['christmas-coloring-pages', 'Christmas Mandala Coloring Pages', 'For adults too', 'Trees, stars, ornaments and holly in 15 relaxing mandalas. Print at home.', 'christmas mandala, adult coloring christmas, mindful coloring, holiday printables'],
+  ['christmas-coloring-pages', 'Quiet Christmas Eve Activity for Kids', 'Print and color', 'Keep little ones busy while dinner cooks: 30 Christmas pictures to color.', 'christmas eve activities, kids christmas crafts, coloring for kids, christmas printables'],
+  ['baby-shower-games', 'Baby Shower Games: 9 Printables', 'Gender neutral', 'Guess the Price, baby trivia, 30 gift bingo cards, charades and Wishes for Baby cards.', 'baby shower games, printable baby shower games, gender neutral baby shower, baby shower ideas'],
+  ['kids-birthday-party-games', 'Kids Birthday Party Games', 'Ages 5–12', 'Treasure hunt with rhyming clues, trivia, 30 bingo cards, charades and a birthday interview.', 'kids birthday party games, birthday party ideas, party games for kids, birthday printables'],
+  ['preschool-kindergarten-worksheets', 'Alphabet Tracing Worksheets A–Z', 'Preschool + kindergarten', 'Big dashed letters, upper and lower case and a word for every letter. Plus numbers 1–20.', 'alphabet tracing, preschool worksheets, kindergarten worksheets, handwriting practice'],
+  ['baby-shower-games', 'Guess the Price Baby Shower Game', 'With answer sheet', 'Guests guess the price of 12 baby items. Closest wins! Part of a 9-game bundle.', 'guess the price game, baby shower game ideas, fun baby shower games, baby shower activities'],
+  ['kids-birthday-party-games', 'Birthday Treasure Hunt with Rhyming Clues', '12 clues + chart', 'Hide the clues around the house and let the kids find the prize. Easy to set up.', 'birthday scavenger hunt, treasure hunt for kids, indoor party games, birthday ideas'],
+  ['preschool-kindergarten-worksheets', 'Number Tracing 1–20 + Counting', 'Ages 3–6', 'Trace numbers and number words, count the pictures and write the answer.', 'number tracing, counting worksheets, preschool math, kindergarten math'],
+  ['baby-shower-games', 'Wishes for Baby Cards', 'Keepsake', '40 advice and wish cards for guests to fill in: a sweet keepsake for the parents.', 'wishes for baby, baby shower advice cards, baby shower keepsake, baby shower ideas'],
+  ['kids-birthday-party-games', 'Birthday Interview Questions for Kids', 'Time capsule idea', '40 fun question cards for the birthday kid. Keep the answers every year!', 'birthday interview, birthday traditions, kids birthday ideas, birthday questions'],
+  ['preschool-kindergarten-worksheets', 'Kindergarten Readiness Worksheets', '59 pages', 'Letters, numbers, counting and shapes, with a certificate at the end. Print at home.', 'kindergarten readiness, homeschool preschool, learning activities, preschool printables'],
+];
+
 const THEMES = [
   { bg: '#EEF4F0', ink: '#1F2A37', accent: '#2F7D5B', band: '#2F7D5B', bandInk: '#FFFFFF' },
   { bg: '#FBF3E8', ink: '#2B2118', accent: '#B5622E', band: '#2B2118', bandInk: '#FBF3E8' },
@@ -341,7 +361,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1000, height: 1500 }, deviceScaleFactor: 1 });
   const rows = [];
-  const ALL = [...PINS, ...PINS2, ...PINS3, ...PINS4, ...PINS5, ...PINS6, ...PINS7, ...PINS8, ...PINS9, ...PINS10, ...PINS11, ...PINS12, ...PINS13, ...PINS14, ...PINS15, ...PINS16];
+  const ALL = [...PINS, ...PINS2, ...PINS3, ...PINS4, ...PINS5, ...PINS6, ...PINS7, ...PINS8, ...PINS9, ...PINS10, ...PINS11, ...PINS12, ...PINS13, ...PINS14, ...PINS15, ...PINS16, ...PINS17];
   for (let i = 0; i < ALL.length; i++) {
     const [ref, headline, , description, keywords] = ALL[i];
     const file = `pin-${String(i + 1).padStart(2, '0')}-${ref.replace('blog:', '')}.jpg`;
@@ -408,7 +428,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   // Batch 11 + seasonal push (Nov 11): 11 pins were already sent. Add the free downloads, then move
   // Thanksgiving and Christmas/New Year pins to the front of the unsent queue while people search for them.
   const START11 = 11;
-  const at11 = rows.length - PINS11.length - PINS12.length - PINS13.length - PINS14.length - PINS15.length - PINS16.length;
+  const at11 = rows.length - PINS11.length - PINS12.length - PINS13.length - PINS14.length - PINS15.length - PINS16.length - PINS17.length;
   order.push(...rows.slice(at11, at11 + PINS11.length + PINS12.length));
   const unsent = order.splice(START11);
   const kind = (r) => /thanksgiving/i.test(r.link + r.title) ? 'T'
@@ -427,18 +447,26 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   // Batch 13: Valentine's / game day pins go to the end of the queue.
   // Batch 14 (New Year money) is mixed in: 1 Valentine/game-day pin, then 2 New Year money pins.
   const v13 = rows.slice(at11 + PINS11.length + PINS12.length, at11 + PINS11.length + PINS12.length + PINS13.length);
-  const n14 = rows.slice(rows.length - PINS14.length - PINS15.length - PINS16.length, rows.length - PINS15.length - PINS16.length);
+  const n14 = rows.slice(rows.length - PINS14.length - PINS15.length - PINS16.length - PINS17.length, rows.length - PINS15.length - PINS16.length - PINS17.length);
   while (v13.length || n14.length) { if (v13.length) order.push(v13.shift()); for (let k = 0; k < 2 && n14.length; k++) order.push(n14.shift()); }
   // Batch 15: one coloring / chore pin every 3 pins from queue position 80 (79 were sent when this was set).
   const START15 = 80;
-  const f15 = rows.slice(rows.length - PINS15.length - PINS16.length, rows.length - PINS16.length);
+  const f15 = rows.slice(rows.length - PINS15.length - PINS16.length - PINS17.length, rows.length - PINS16.length - PINS17.length);
   const r15 = order.splice(START15);
   while (f15.length || r15.length) { if (f15.length) order.push(f15.shift()); for (let k = 0; k < 2 && r15.length; k++) order.push(r15.shift()); }
   // Batch 16: one meal / habit / nursery pin every 3 pins from position 120 (119 were sent when this was set).
   const START16 = 120;
-  const f16 = rows.slice(rows.length - PINS16.length);
+  const f16 = rows.slice(rows.length - PINS16.length - PINS17.length, rows.length - PINS17.length);
   const r16 = order.splice(START16);
   while (f16.length || r16.length) { if (f16.length) order.push(f16.shift()); for (let k = 0; k < 2 && r16.length; k++) order.push(r16.shift()); }
+  // Batch 17: Christmas coloring pins every 3rd pin from 120; the rest (new boards) every 3rd pin from 132.
+  const f17 = rows.slice(rows.length - PINS17.length);
+  const xmas17 = f17.filter((r) => /christmas-coloring/.test(r.link));
+  const later17 = f17.filter((r) => !/christmas-coloring/.test(r.link));
+  for (const [start, fresh] of [[132, later17], [120, xmas17]]) {
+    const rest = order.splice(start);
+    while (fresh.length || rest.length) { if (fresh.length) order.push(fresh.shift()); for (let k = 0; k < 2 && rest.length; k++) order.push(rest.shift()); }
+  }
   fs.writeFileSync(path.join(OUT, 'pins.json'), JSON.stringify(order.map((r) => ({
     title: r.title, description: r.description, link: r.link, image_url: r.media, board: r.board,
     alt_text: r.title + ' - ' + r.description.split('. ')[0] + '.', keywords: r.keywords,

@@ -63,6 +63,14 @@ const items = {
     [['ml-03.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['ml-02.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['ml-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
   'habit-tracker-2027': page('2027 Habit Tracker', '12 monthly trackers, Year in Pixels and a weekly tracker.', ['Dated 2027', 'Year in Pixels', 'Letter + A4'],
     [['ht-02.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['ht-03.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['ht-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
+  'christmas-coloring-pages': page('Christmas Coloring Pages', '15 festive mandalas and 15 big pictures for kids.', ['30 pages', 'Kids + adults', 'Letter + A4'],
+    [['cc-17.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['cc-02.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['cc-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
+  'baby-shower-games': page('Baby Shower Games', '9 gender-neutral printable games for a sweet celebration.', ['Guess the Price', 'Bingo', 'Trivia', '67 pages'],
+    [['bs-04.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['bs-12.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['bs-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
+  'kids-birthday-party-games': page('Kids Birthday Party Games', '9 printable games for kids aged 5–12.', ['Treasure hunt', 'Bingo', 'Trivia', '67 pages'],
+    [['kb-04.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['kb-12.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['kb-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
+  'preschool-kindergarten-worksheets': page('Preschool & Kindergarten Worksheets', 'Trace letters A–Z and numbers 1–20, count and learn shapes.', ['Ages 3–6', 'Alphabet', 'Numbers', '59 pages'],
+    [['kw-33.png', 'right:-20px;top:380px;transform:rotate(7deg);width:460px'], ['kw-03.png', 'right:190px;top:300px;transform:rotate(1deg);width:460px'], ['kw-01.png', 'right:400px;top:170px;transform:rotate(-6deg);width:460px']]),
 };
 
 (async () => {

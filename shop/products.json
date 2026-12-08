@@ -696,6 +696,94 @@
       "keywords": "nursery wall art, nursery prints, kids room decor, baby room wall art, printable nursery art",
       "checkout": "https://pennyplanshop.gumroad.com/l/nursery-wall-art",
       "gumroad_id": "DNohO8yH0pUigZ82xj0Yvg=="
+    },
+    {
+      "id": "christmas-coloring-pages",
+      "category": "more",
+      "name": "Christmas Coloring Pages: 30 Printable Pages for Kids and Adults",
+      "short": "15 festive Christmas mandalas plus 15 big, simple Christmas pictures for kids: tree, snowman, stocking, reindeer and more.",
+      "price": 4,
+      "format": "Printable PDF (Letter + A4)",
+      "files": [
+        "Christmas-Coloring-Pages.zip"
+      ],
+      "features": [
+        "15 Christmas mandalas with trees, stars, ornaments and holly",
+        "15 big pictures with thick lines for little hands",
+        "Tree, snowman, stocking, present, candy cane, reindeer, wreath and more",
+        "One design per page",
+        "US Letter and A4",
+        "Print as many copies as you like for your family or class"
+      ],
+      "keywords": "christmas coloring pages, christmas coloring for kids, christmas mandala, printable coloring pages, christmas activities",
+      "checkout": "https://pennyplanshop.gumroad.com/l/christmas-coloring",
+      "gumroad_id": "XuiaeSU10JOnYd6xUhbHiQ=="
+    },
+    {
+      "id": "baby-shower-games",
+      "category": "puzzles",
+      "name": "Baby Shower Games Bundle: 9 Printable Games",
+      "short": "9 gender-neutral baby shower games: Guess the Price, baby trivia, 30 gift bingo cards, Wishes for Baby cards and more.",
+      "price": 7,
+      "format": "Printable PDF (Letter + A4)",
+      "files": [
+        "Baby-Shower-Games.zip"
+      ],
+      "features": [
+        "Guess the Price with an answer sheet",
+        "Baby trivia: 40 questions with answers",
+        "Gift bingo: 30 different cards plus a caller's sheet",
+        "Who Am I?, Charades and Would You Rather: 40 cards each",
+        "Word scramble, 40 Wishes for Baby keepsake cards and a Left-Right gift game",
+        "67 pages, US Letter and A4, gender-neutral design"
+      ],
+      "keywords": "baby shower games, printable baby shower games, gender neutral baby shower, baby shower bingo, baby shower ideas",
+      "checkout": "https://pennyplanshop.gumroad.com/l/baby-shower-games",
+      "gumroad_id": "mkyVAXhxJV002exZ745WKA=="
+    },
+    {
+      "id": "kids-birthday-party-games",
+      "category": "puzzles",
+      "name": "Kids Birthday Party Games Bundle: 9 Printable Games",
+      "short": "9 printable birthday party games for kids aged 5–12: treasure hunt, trivia, 30 bingo cards, charades, a birthday interview and more.",
+      "price": 6,
+      "format": "Printable PDF (Letter + A4)",
+      "files": [
+        "Kids-Birthday-Party-Games.zip"
+      ],
+      "features": [
+        "Treasure hunt with 12 rhyming clues and a hiding chart",
+        "Kid-friendly trivia: 40 questions with answers",
+        "Birthday bingo: 30 different cards plus a caller's sheet",
+        "Who Am I?, Charades and Would You Rather: 40 cards each",
+        "Word scramble, 40 Birthday Interview cards and a Left-Right prize game",
+        "67 pages, US Letter and A4"
+      ],
+      "keywords": "kids birthday party games, birthday party ideas, printable party games, scavenger hunt for kids, birthday bingo",
+      "checkout": "https://pennyplanshop.gumroad.com/l/birthday-games",
+      "gumroad_id": "TAjuO3CEjP6eXePwacWI6Q=="
+    },
+    {
+      "id": "preschool-kindergarten-worksheets",
+      "category": "more",
+      "name": "Preschool & Kindergarten Worksheets: Alphabet, Numbers, Counting & Shapes",
+      "short": "59 printable worksheets for ages 3–6: trace every letter A–Z and numbers 1–20, count and write, trace shapes, plus a certificate.",
+      "price": 6,
+      "format": "Printable PDF (Letter + A4)",
+      "files": [
+        "Preschool-Kindergarten-Worksheets.zip"
+      ],
+      "features": [
+        "26 alphabet pages: big dashed letters, upper and lower case, a word for each letter",
+        "20 number pages 1–20 with counting pictures and number words",
+        "6 count-and-write pages",
+        "4 shape tracing pages",
+        "A 'Great Job' certificate",
+        "US Letter and A4. Works with crayons, pencils or a dry-erase sleeve"
+      ],
+      "keywords": "kindergarten worksheets, preschool worksheets, alphabet tracing, number tracing, handwriting practice",
+      "checkout": "https://pennyplanshop.gumroad.com/l/kindergarten-worksheets",
+      "gumroad_id": "OMXKRLXQqQnwm1BMoaqM8g=="
     }
   ],
   "promo": {

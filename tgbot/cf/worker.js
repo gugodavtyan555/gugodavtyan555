@@ -146,6 +146,29 @@ const bestKb = p => ({ inline_keyboard: [...(p ? [[{ text: `🔄 ${pairName(p)}`
 // Fade:  M15, M5, M1 all agree AND price stretched (>= 2.5 ATR from M5 EMA20) -> trade against the move
 const fadeDir = i => i.dir === "UP" ? "DOWN" : "UP";
 const isClearTrend = i => i.full && i.r5 > 35 && i.r5 < 65 && i.feat.dist <= 2;   // TradingView agreement only ranks / labels strength
+
+// Learning layer for "Best signal" (strategy T): bucket its own decided virtual trades by 3-hour UTC window,
+// compute each bucket's real win rate, and prefer buckets with a track record once enough data exists (n>=20).
+// Below that threshold a bucket is "unproven" and ranking falls back to the live score (today's behaviour).
+const HOUR_BUCKET = h => Math.floor(h / 3) * 3;
+async function learnedHourStats(env) {
+  const { results } = await env.DB.prepare("SELECT feat, result FROM trades WHERE strat='T' AND result IN ('win','loss')").all();
+  const buckets = {};
+  for (const r of results) {
+    let hour; try { hour = JSON.parse(r.feat).hour; } catch (e) { continue; }
+    const b = HOUR_BUCKET(hour); buckets[b] = buckets[b] || { w: 0, n: 0 };
+    buckets[b].n++; if (r.result === "win") buckets[b].w++;
+  }
+  return buckets;
+}
+function rankByLearning(cands, hourStats) {
+  return [...cands].sort((a, b) => {
+    const ba = hourStats[HOUR_BUCKET(a.feat.hour)], bb = hourStats[HOUR_BUCKET(b.feat.hour)];
+    const wa = ba && ba.n >= 20 ? ba.w / ba.n : -1, wb = bb && bb.n >= 20 ? bb.w / bb.n : -1;   // -1 = "no track record yet"
+    if (wa !== wb) return wb - wa;
+    return b.score - a.score;   // tie-break (and default when neither bucket has enough data): today's ranking
+  });
+}
 const isClearFade = i => i.full && i.feat.dist >= 2.5 && tvAgree(i.tv, fadeDir(i)) >= 1;   // not fully opposed by TradingView
 const dot = d => ico[d];
 
@@ -215,15 +238,18 @@ async function bestSignal(env, now) {
   if (!marketOpen(now)) return { pair: null, text: "Շուկան հիմա փակ է (բացվում է կիրակի երեկոյան)։" };
   const fresh = await scanTV(PAIRS, now);
   if (!fresh.length) return { pair: null, text: "Տվյալներ չստացվեցին։ Փորձիր նորից։" };
-  const tr = fresh.filter(isClearTrend).sort((a, b) => tvAgree(b.tv, b.dir) - tvAgree(a.tv, a.dir) || b.score - a.score);
+  const hourStats = await learnedHourStats(env).catch(() => ({}));
+  const tr = rankByLearning(fresh.filter(isClearTrend), hourStats);
   const fd = fresh.filter(isClearFade).sort((a, b) => tvAgree(b.tv, fadeDir(b)) - tvAgree(a.tv, fadeDir(a)) || b.feat.dist - a.feat.dist);
   const order = [...tr, ...fd.filter(f => !tr.some(t => t.pair === f.pair))];
   const head = `🔍 Սկանավորվեց ${fresh.length} զույգ հենց հիմա · հստակ սիգնալներ՝ տրենդային ${tr.length}, հակառակ ${fd.length}`;
   if (!order.length) return { pair: null, text: `${head}\n\n⚪️ *Հստակ սիգնալ չկա հիմա։* Սպասիր կամ սեղմիր նորից մի քանի րոպեից։` };
   // ONE signal only: the single best of this moment (trend first; fade only if there is no clear trend signal).
   const pick = order[0], isTrend = tr.includes(pick);
+  const bs = hourStats[HOUR_BUCKET(pick.feat.hour)];
+  const learnNote = isTrend ? (bs && bs.n >= 20 ? `\n_(այս ժամային գոտու պատմական win rate՝ ${(100 * bs.w / bs.n).toFixed(0)}% ${bs.n} որոշված գործարքից)_` : `\n_(այս ժամային գոտին դեռ քիչ տվյալ ունի՝ ${bs ? bs.n : 0}/20, օգտագործվում է այսօրվա score-ը)_`) : "";
   const body = isTrend ? renderClear(pick, now) : renderFadeClear(pick, now);
-  return { pair: pick.pair, text: `${head}\n\n${body}` };
+  return { pair: pick.pair, text: `${head}${learnNote}\n\n${body}` };
 }
 
 function renderFade(i, now, note) {
@@ -272,15 +298,16 @@ async function historyText(env, now) {
   const today = dayStr(now);
   const { results } = await env.DB.prepare("SELECT * FROM trades ORDER BY open_at ASC, id ASC").all();
   const auto = (await env.DB.prepare("SELECT v FROM kv WHERE k='auto'").first())?.v === "1";
-  const td = results.filter(t => (t.strat === "R" || t.strat === "N") && dayStr(t.open_at) === today);
+  const td = results.filter(t => (t.strat === "R" || t.strat === "N" || t.strat === "T") && dayStr(t.open_at) === today);
   const stats = trs => { const w = trs.filter(t => t.result === "win").length, l = trs.filter(t => t.result === "loss").length, d = trs.filter(t => t.result === "draw").length; const n = w + l;
     return `✅ ${w} · ❌ ${l} · ➖ ${d} · Win rate ${n ? (100 * w / n).toFixed(1) + "%" : "—"} · P&L ${(w * PAYOUT - l >= 0 ? "+" : "") + (w * PAYOUT - l).toFixed(2)}`; };
-  const T = x => x.filter(t => (t.strat || "T") === "T"), F = x => x.filter(t => t.strat === "F"), R = x => x.filter(t => t.strat === "R"), N = x => x.filter(t => t.strat === "N");
-  const L = [`📜 *Պատմություն · ${today}*  (վիրտուալ գործարքներ)`, `Ավտո՝ ${auto ? "🟢 միացված" : "🔴 անջատված"}`, "🔁 RSI գերծայրահեղ → հակառակ, 60 րոպե · 🌙 Գիշերային RSI (21-24 UTC)", ""];
+  const T = x => x.filter(t => t.strat === "T"), F = x => x.filter(t => t.strat === "F"), R = x => x.filter(t => t.strat === "R"), N = x => x.filter(t => t.strat === "N");
+  const L = [`📜 *Պատմություն · ${today}*  (վիրտուալ գործարքներ)`, `Ավտո՝ ${auto ? "🟢 միացված" : "🔴 անջատված"}`, "🔍 Լավագույն սիգնալ (5 ր, ադապտացվող) · 🔁 RSI գերծայրահեղ → հակառակ, 60 րոպե · 🌙 Գիշերային RSI (21-24 UTC)", ""];
   if (!td.length) L.push("Այսօր դեռ գործարք չկա։");
   const icon = { win: "✅", loss: "❌", draw: "➖", error: "⚠️" };
-  for (const t of td.slice(-40)) L.push(`${icon[t.result] || "⏳"}${t.strat === "F" ? "↩️" : t.strat === "R" ? "🔁" : t.strat === "N" ? "🌙" : ""} ${loc(t.open_at).toISOString().slice(11, 16)} ${pairName(t.pair)} ${t.dir} ${t.entry.toFixed(5)}→${t.exit != null ? t.exit.toFixed(5) : "…"}`);
-  L.push("", "*🔁 RSI գերծայրահեղ → հակառակ (60 ր, թեստ)*", `Այսօր. ${stats(R(td))}`, `Ընդհանուր (${R(results).length}). ${stats(R(results))}`,
+  for (const t of td.slice(-40)) L.push(`${icon[t.result] || "⏳"}${t.strat === "F" ? "↩️" : t.strat === "R" ? "🔁" : t.strat === "N" ? "🌙" : t.strat === "T" ? "🔍" : ""} ${loc(t.open_at).toISOString().slice(11, 16)} ${pairName(t.pair)} ${t.dir} ${t.entry.toFixed(5)}→${t.exit != null ? t.exit.toFixed(5) : "…"}`);
+  L.push("", "*🔍 Լավագույն սիգնալ (5 ր, ադապտացվող ըստ ժամի)*", `Այսօր. ${stats(T(td))}`, `Ընդհանուր (${T(results).length}). ${stats(T(results))}`,
+    "", "*🔁 RSI գերծայրահեղ → հակառակ (60 ր, թեստ)*", `Այսօր. ${stats(R(td))}`, `Ընդհանուր (${R(results).length}). ${stats(R(results))}`,
     "", "*🌙 Գիշերային RSI (21-24 UTC, ոչ-USD-հիմնական, 60 ր, թեստ)*", `Այսօր. ${stats(N(td))}`, `Ընդհանուր (${N(results).length}). ${stats(N(results))}`,
     "", `1 միավոր/գործարք, վճար ${Math.round(PAYOUT * 100)}%։ Break-even ~${(100 / (1 + PAYOUT)).toFixed(1)}%։ Շահույթի համար win rate-ը պետք է դրանից բարձր լինի՝ բավարար թվով գործարքների վրա։`);
   return L.join("\n");
@@ -365,7 +392,17 @@ async function rankAndSettle(env, boundary, infos) {
   const nAll = NIGHT_HOURS.includes(utcHour) ? rAll.filter(i => !NIGHT_EXCLUDE.has(i.pair)) : [];
   const auto = (await env.DB.prepare("SELECT v FROM kv WHERE k='auto'").first())?.v === "1";
   if (auto) {
-    // (trend "T" and fade "F" virtual trades were switched off at the user's request; old rows stay in the DB)
+    // T = trend "best signal" (same rule as the button), re-enabled so the "learning" layer has real outcomes
+    // to bucket by hour-of-day. Fade "F" stays switched off (no learning layer built for it yet).
+    const trAll = infos.filter(isClearTrend).sort((a, b) => b.score - a.score);
+    const { results: openT } = await env.DB.prepare("SELECT pair FROM trades WHERE strat='T' AND result IS NULL").all();
+    const busyT = new Set(openT.map(r => r.pair));
+    const tPick = trAll.find(i => !busyT.has(i.pair));
+    if (tPick) {
+      await env.DB.prepare("INSERT OR IGNORE INTO trades (pair, dir, open_at, exit_at, entry, score, feat, strat) VALUES (?,?,?,?,?,?,?,?)")
+        .bind(tPick.pair, tPick.dir, boundary, boundary + 300, tPick.price, Math.round(tPick.score * 100) / 100, JSON.stringify(tPick.feat), "T").run();
+      out.opened.push("T:" + tPick.pair);
+    }
     // R = RSI-extreme reversion, 60-minute expiry (RSI14 on M5 < 30 -> UP, > 70 -> DOWN). Test candidate from the strategy search.
     const { results: openR } = await env.DB.prepare("SELECT pair FROM trades WHERE strat='R' AND result IS NULL").all();
     const busyR = new Set(openR.map(r => r.pair));

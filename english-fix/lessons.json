@@ -293,5 +293,126 @@
     "t": "Now that's perfect English!"
    }
   ]
+ },
+ {
+  "id": "gym7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "GYM MISTAKE!",
+   "bad": "I'm on a regime",
+   "good": "I'm on a diet",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, I'm on a very strict [[regime]]!",
+    "chip": "I'm on a regime",
+    "hook": "SHE'S A DICTATOR?!"
+   },
+   {
+    "w": "T",
+    "t": "A regime? Like a dictator with an army? You mean you're on a diet!",
+    "chip_ok": "I'm on a diet"
+   },
+   {
+    "w": "T",
+    "t": "So, you joined a gym?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "Yes! I bought a [[subscription]] for a year.",
+    "chip": "A subscription"
+   },
+   {
+    "w": "T",
+    "t": "A subscription is for Netflix or magazines. For a gym, you buy a membership.",
+    "chip_ok": "A membership"
+   },
+   {
+    "w": "T",
+    "t": "And where do you change?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "In the [[wardrobe]], of course!",
+    "chip": "In the wardrobe"
+   },
+   {
+    "w": "T",
+    "t": "Inside a cupboard?! With the coats and the shoes? At a gym, you change in the locker room.",
+    "chip_ok": "The locker room"
+   },
+   {
+    "w": "T",
+    "t": "Why the gym?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "I want to [[make sport]]!",
+    "chip": "I want to make sport"
+   },
+   {
+    "w": "T",
+    "t": "You can't make a sport, unless you invent one! Say: I want to work out.",
+    "chip_ok": "I want to work out"
+   },
+   {
+    "w": "T",
+    "t": "Nice. How often do you go?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "Three [[trainings]] a week.",
+    "chip": "Three trainings"
+   },
+   {
+    "w": "T",
+    "t": "In English, one session at the gym is a workout. Three workouts a week.",
+    "chip_ok": "Three workouts"
+   },
+   {
+    "w": "T",
+    "t": "And how do you feel?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Honestly, my [[form]] is terrible.",
+    "chip": "My form is terrible"
+   },
+   {
+    "w": "T",
+    "t": "A form is a paper you fill out! When your body isn't fit, you're out of shape.",
+    "chip_ok": "I'm out of shape"
+   },
+   {
+    "w": "T",
+    "t": "Do you exercise at home too?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Yes, every morning I do [[gymnastics]]!",
+    "chip": "I do gymnastics"
+   },
+   {
+    "w": "T",
+    "t": "Gymnastics? Flips and backflips, like the Olympics? You mean you do exercises.",
+    "chip_ok": "I do exercises"
+   },
+   {
+    "w": "L",
+    "t": "Okay... maybe one small backflip. Tomorrow. After my diet. Or next year."
+   }
+  ]
  }
 ]

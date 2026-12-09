@@ -3,6 +3,8 @@
 2. Hook in the first 2–3 s (0:00–0:05): the funniest mistake + shocked reaction + its short correction right away. It is mistake N°1 and is NEVER repeated later in the video; then go straight to the next new mistake.
 2b. Numbered transitions (N°2, N°3…) last at most 0.5 s, overlapping speech (no dead pause).
 3. Format: stories of Léa in real life (airport, doctor, taxi, date, shop…) misusing words: false friends / wrong translations.
+3a. Audio start: the first 0.25 s of the mix is silent (mix.py), voice starts at 0.3 s.
+3a2. Short words: in Léa's key lines a light comma is added for TTS only (not on screen) before est/es/et when the previous word ends in a vowel (un/une keep their natural liaison) (« Ce siège, est gratuit »). If a word still sounds swallowed, add a comma/… there in the spec and regenerate that one line.
 3b. Audio: every clip is checked automatically (tts.py `bad()`): a letter held > 0.33 s or a clip far longer than its text = garbled take → regenerated with context (previous/next text) and other seeds; 12 ms fade-in on every clip. Listen to short lines (2–3 words) — they garble most often.
 3c. Progress bars on top = exactly one per mistake (7 incl. the hook); each lights up at the start of its mistake (current = yellow).
 3d. Cover: ONE big main prop on the counter (not several small icons), centred, outlined + shadow. Cover text = intrigue/contrast, never the same words as the title (e.g. title « Elle a demandé sa balance… » → cover « SE PESER / À LA BANQUE ?! »). Set spec cover.a / cover.b; theme.items = [one emoji].

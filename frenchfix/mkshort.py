@@ -2,18 +2,26 @@
 """Usage: mkshort.py <ep> — builds a 45–55 s dialogue Short from <ep>/spec.json (rules: SHORTS_RULES.md).
 spec: {"theme":{..},"react":[..],"cover":{"pill","b"},"hookTxt":"..","teaser":{"item":N,"react":"Pierre's shocked line"},
        "items":[{"a":"Pierre prompt","wrong":"Léa's line","c":"Pierre's punchline + correction","dispb":"[[..]]","dispc":"{{..}}","cw":"card wrong","cr":"card right"}]}"""
-import json, sys
+import json, sys, re
+RISK = {"est", "es", "et"}   # un/une/en after a vowel are a natural liaison; a comma there sounds wrong
+def say(t):
+    """TTS-only text: a light comma before a short word that follows a vowel-ending word (e.g. « siège est »), so it is not swallowed."""
+    ws = t.split(" ")
+    for i in range(1, len(ws)):
+        prev = ws[i - 1]
+        if ws[i].lower() in RISK and re.search(r"[aeiouyéèêëàâîïôûù]$", prev.lower()) and not re.search(r"[,.!?:;…]$", prev): ws[i - 1] += ","
+    return " ".join(ws)
 ep = sys.argv[1]; S = json.load(open(f"{ep}/spec.json"))
 P = lambda i, t, p: {"id": i, "lang": "fr", "text": t, "pause": p}
 L = lambda i, t, p: {"id": i, "lang": "frf", "text": t, "pause": p}
 it = S["items"]; ti = S["teaser"]["item"] - 1; tz = it[ti]
 # hook = the funniest mistake + Pierre's reaction AND short correction; it is NOT repeated later
-segs = [L("tz", tz["wrong"], .15), P("tz2", tz["c"], .3)]
+segs = [{**L("tz", tz["wrong"], .15), "say": say(tz["wrong"])}, P("tz2", tz["c"], .3)]
 disp = {"tz": tz.get("dispb", tz["wrong"]), "tz2": tz.get("dispc", tz["c"])}
 rest = [x for i, x in enumerate(it) if i != ti]
 for k, x in enumerate(rest, 1):
     last = k == len(rest)
-    segs += [P(f"{k}a", x["a"], .1), L(f"{k}b", x["wrong"], .2), P(f"{k}c", x["c"], .2 if last else .35)]
+    segs += [P(f"{k}a", x["a"], .1), {**L(f"{k}b", x["wrong"], .2), "say": say(x["wrong"])}, P(f"{k}c", x["c"], .2 if last else .35)]
     if x.get("dispb"): disp[f"{k}b"] = x["dispb"]
     if x.get("dispc"): disp[f"{k}c"] = x["dispc"]
 json.dump({"lead": .3, "tail": 1.2, "segments": segs}, open(f"{ep}/script.json", "w"), ensure_ascii=False, indent=1)

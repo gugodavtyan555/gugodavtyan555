@@ -50,9 +50,9 @@ function bestMove(b0,side,ms,maxD,reps){
       else{sc=-search(b,-side,d-1,-alpha-1,-alpha,1);if(sc>alpha&&!abort)sc=-search(b,-side,d-1,-Infinity,-alpha,1);}
       unmake(b,m,u);first=false;
       if(abort)break;if(sc>cs){cs=sc;cb=m;}if(sc>alpha)alpha=sc;}
-    if(abort)break;best=cb;bestScore=cs;done=d;
+    if(abort){if(cb){best=cb;bestScore=cs;}break;}best=cb;bestScore=cs;done=d;
     moves.splice(moves.indexOf(cb),1);moves.unshift(cb);
-    if(Math.abs(bestScore)>9000||Date.now()-(deadline-ms)>ms*0.55)break;}
+    if(Math.abs(bestScore)>9000||Date.now()-(deadline-ms)>ms*0.85)break;}
   return{move:best,score:bestScore,depth:done,nodes};}
 // Անգլիական շաշկի
 function capsFrom(b,from,side,out){

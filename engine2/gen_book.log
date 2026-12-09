@@ -1,0 +1,8 @@
+me 1 move 0 positions 1
+me 1 move 1 positions 7
+me 1 move 2 positions 38
+me 1 move 3 positions 172
+me -1 move 0 positions 7
+me -1 move 1 positions 42
+me -1 move 2 positions 183
+done 450

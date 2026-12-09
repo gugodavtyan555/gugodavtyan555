@@ -1,0 +1,126 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui ! Ce siège est gratuit ?",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Gratuit ?! Rien n'est gratuit ici ! On dit : cette place est libre ?",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour, je vous écoute.",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Un ticket pour Lyon, s'il vous plaît.",
+   "pause": 0.2
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Un ticket, c'est pour le métro ! Pour le train, on dit : un billet.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Un aller simple ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Non, un billet de retour.",
+   "pause": 0.2
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Un retour ? Et l'aller, vous le faites à pied ? On dit : un aller-retour.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Voilà votre billet !",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Merci ! Où est la plateforme ?",
+   "pause": 0.2
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "La plateforme ? Ce n'est pas un jeu vidéo ! À la gare, on dit : le quai.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Voie trois. Mais attention…",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Quoi ? Le train est tard ?",
+   "pause": 0.2
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Tard, c'est pour l'heure ! Pour un train, on dit : il est en retard.",
+   "pause": 0.35
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Il arrive ! Quelle est votre place ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Mon chariot est le numéro cinq.",
+   "pause": 0.2
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Un chariot ? Comme au supermarché ? Dans le train, on dit : la voiture numéro cinq.",
+   "pause": 0.35
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Tout va bien dans le train ?",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Oui, le conducteur a vérifié mon billet.",
+   "pause": 0.2
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Le conducteur conduit le train ! Celui qui vérifie, c'est le contrôleur. Bon voyage !",
+   "pause": 0.2
+  }
+ ]
+}

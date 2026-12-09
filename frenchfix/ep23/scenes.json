@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Rien n'est gratuit ici ! 😳",
+ "teaser": {
+  "wrong": "Ce siège est gratuit ?",
+  "right": "Cette place est libre ?",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#22d3ee",
+  "g2": "#155e75",
+  "dk": "#06141c",
+  "awn": "#0891b2",
+  "awd": "#155e75",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💺"
+  ]
+ },
+ "react": [
+  "😂",
+  "🚆",
+  "😳",
+  "🙈",
+  "😅",
+  "💸"
+ ],
+ "cover": {
+  "a": "Un siège",
+  "pill": "🚆 À LA GARE",
+  "b": "GRATUIT ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui ! [[Ce siège est gratuit ?]]",
+  "tz2": "Gratuit ?! Rien n'est gratuit ici ! On dit : {{cette place est libre ?}}",
+  "1b": "[[Un ticket]] pour Lyon, s'il vous plaît.",
+  "1c": "Un ticket, c'est pour le métro ! Pour le train, on dit : {{un billet.}}",
+  "2b": "Non, [[un billet de retour.]]",
+  "2c": "Un retour ? Et l'aller, vous le faites à pied ? On dit : {{un aller-retour.}}",
+  "3b": "Merci ! Où est [[la plateforme ?]]",
+  "3c": "La plateforme ? Ce n'est pas un jeu vidéo ! À la gare, on dit : {{le quai.}}",
+  "4b": "Quoi ? [[Le train est tard ?]]",
+  "4c": "Tard, c'est pour l'heure ! Pour un train, on dit : {{il est en retard.}}",
+  "5b": "[[Mon chariot]] est le numéro cinq.",
+  "5c": "Un chariot ? Comme au supermarché ? Dans le train, on dit : {{la voiture numéro cinq.}}",
+  "6b": "Oui, [[le conducteur]] a vérifié mon billet.",
+  "6c": "Le conducteur conduit le train ! Celui qui vérifie, c'est {{le contrôleur.}} Bon voyage !"
+ },
+ "dlg": [
+  {
+   "wrong": "Un ticket de train",
+   "right": "Un billet de train"
+  },
+  {
+   "wrong": "Un billet de retour",
+   "right": "Un aller-retour"
+  },
+  {
+   "wrong": "La plateforme",
+   "right": "Le quai"
+  },
+  {
+   "wrong": "Le train est tard",
+   "right": "Le train est en retard"
+  },
+  {
+   "wrong": "Mon chariot n°5",
+   "right": "Ma voiture n°5"
+  },
+  {
+   "wrong": "Le conducteur",
+   "right": "Le contrôleur"
+  }
+ ]
+}

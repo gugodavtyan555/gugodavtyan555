@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#22d3ee",
+  "g2": "#155e75",
+  "dk": "#06141c",
+  "awn": "#0891b2",
+  "awd": "#155e75",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💺"
+  ]
+ },
+ "react": [
+  "😂",
+  "🚆",
+  "😳",
+  "🙈",
+  "😅",
+  "💸"
+ ],
+ "cover": {
+  "pill": "🚆 À LA GARE",
+  "a": "Un siège",
+  "b": "GRATUIT ?!"
+ },
+ "hookTxt": "Rien n'est gratuit ici ! 😳",
+ "teaser": {
+  "item": 6
+ },
+ "items": [
+  {
+   "a": "Bonjour, je vous écoute.",
+   "wrong": "Un ticket pour Lyon, s'il vous plaît.",
+   "c": "Un ticket, c'est pour le métro ! Pour le train, on dit : un billet.",
+   "dispb": "[[Un ticket]] pour Lyon, s'il vous plaît.",
+   "dispc": "Un ticket, c'est pour le métro ! Pour le train, on dit : {{un billet.}}",
+   "cw": "Un ticket de train",
+   "cr": "Un billet de train"
+  },
+  {
+   "a": "Un aller simple ?",
+   "wrong": "Non, un billet de retour.",
+   "c": "Un retour ? Et l'aller, vous le faites à pied ? On dit : un aller-retour.",
+   "dispb": "Non, [[un billet de retour.]]",
+   "dispc": "Un retour ? Et l'aller, vous le faites à pied ? On dit : {{un aller-retour.}}",
+   "cw": "Un billet de retour",
+   "cr": "Un aller-retour"
+  },
+  {
+   "a": "Voilà votre billet !",
+   "wrong": "Merci ! Où est la plateforme ?",
+   "c": "La plateforme ? Ce n'est pas un jeu vidéo ! À la gare, on dit : le quai.",
+   "dispb": "Merci ! Où est [[la plateforme ?]]",
+   "dispc": "La plateforme ? Ce n'est pas un jeu vidéo ! À la gare, on dit : {{le quai.}}",
+   "cw": "La plateforme",
+   "cr": "Le quai"
+  },
+  {
+   "a": "Voie trois. Mais attention…",
+   "wrong": "Quoi ? Le train est tard ?",
+   "c": "Tard, c'est pour l'heure ! Pour un train, on dit : il est en retard.",
+   "dispb": "Quoi ? [[Le train est tard ?]]",
+   "dispc": "Tard, c'est pour l'heure ! Pour un train, on dit : {{il est en retard.}}",
+   "cw": "Le train est tard",
+   "cr": "Le train est en retard"
+  },
+  {
+   "a": "Il arrive ! Quelle est votre place ?",
+   "wrong": "Mon chariot est le numéro cinq.",
+   "c": "Un chariot ? Comme au supermarché ? Dans le train, on dit : la voiture numéro cinq.",
+   "dispb": "[[Mon chariot]] est le numéro cinq.",
+   "dispc": "Un chariot ? Comme au supermarché ? Dans le train, on dit : {{la voiture numéro cinq.}}",
+   "cw": "Mon chariot n°5",
+   "cr": "Ma voiture n°5"
+  },
+  {
+   "a": "Vous cherchez une place ?",
+   "wrong": "Oui ! Ce siège est gratuit ?",
+   "c": "Gratuit ?! Rien n'est gratuit ici ! On dit : cette place est libre ?",
+   "dispb": "Oui ! [[Ce siège est gratuit ?]]",
+   "dispc": "Gratuit ?! Rien n'est gratuit ici ! On dit : {{cette place est libre ?}}",
+   "cw": "Ce siège est gratuit ?",
+   "cr": "Cette place est libre ?"
+  },
+  {
+   "a": "Tout va bien dans le train ?",
+   "wrong": "Oui, le conducteur a vérifié mon billet.",
+   "c": "Le conducteur conduit le train ! Celui qui vérifie, c'est le contrôleur. Bon voyage !",
+   "dispb": "Oui, [[le conducteur]] a vérifié mon billet.",
+   "dispc": "Le conducteur conduit le train ! Celui qui vérifie, c'est {{le contrôleur.}} Bon voyage !",
+   "cw": "Le conducteur",
+   "cr": "Le contrôleur"
+  }
+ ]
+}

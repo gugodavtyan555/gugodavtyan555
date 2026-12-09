@@ -395,6 +395,10 @@
     "chip_ok": "I'm out of shape"
    },
    {
+    "w": "L",
+    "t": "Oh! So the paper I signed at the front desk was the form!"
+   },
+   {
     "w": "T",
     "t": "Do you exercise at home too?",
     "num": 7

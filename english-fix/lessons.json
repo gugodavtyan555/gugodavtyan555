@@ -505,6 +505,10 @@
     "chip_ok": "A big basement"
    },
    {
+    "w": "L",
+    "t": "Bats? Oh no... that explains the noises at night!"
+   },
+   {
     "w": "T",
     "t": "And the internet?",
     "num": 6

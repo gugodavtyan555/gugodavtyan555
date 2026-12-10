@@ -186,7 +186,7 @@ def outro_card(im, text):
 def main(lid):
     if os.environ.get("EST"):
         L = next(l for l in json.load(open("lessons.json")) if l["id"] == lid); c = sum(len(x["t"].replace("[[", "").replace("]]", "")) for x in L["lines"])
-        print(f"{c} chars ≈ {c / 16.4 + 0.3 * len(L["lines"]):.0f}s"); return
+        print(f"{c} chars ≈ {c / 17.5 + 0.3 * len(L["lines"]):.0f}s (target ≥ 66)"); return
     L = next(l for l in json.load(open("lessons.json")) if l["id"] == lid)
     os.makedirs("work", exist_ok=True); os.makedirs("out", exist_ok=True)
     segs = []

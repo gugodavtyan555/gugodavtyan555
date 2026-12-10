@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="hy"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Բլոտ՝ հուշումներով</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#0b5d3b;color:#fff;display:flex;flex-direction:column;align-items:center;min-height:100vh}
+h1{font-size:18px;margin:10px}.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;margin:4px}
+button{padding:8px 14px;border:0;border-radius:8px;font-size:15px;cursor:pointer;background:#ffd24a}
+.table{display:grid;grid-template-areas:". n .""w c e"". s .";grid-template-columns:90px 220px 90px;gap:8px;align-items:center;justify-items:center;margin:10px}
+.pl{font-size:13px;text-align:center}.card{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:46px;height:68px;background:#fff;color:#111;border-radius:6px;margin:2px;font-weight:700;font-size:18px;box-shadow:0 1px 3px #0008}
+.card.r{color:#c00}.hand{display:flex;flex-wrap:wrap;justify-content:center;max-width:430px}
+.hand .card{cursor:pointer}.hand .card.no{opacity:.35;cursor:not-allowed}.hand .card.hint{outline:4px solid #ffd24a;transform:translateY(-8px)}
+.trick{display:grid;grid-template-areas:". n .""w . e"". s .";grid-template-columns:60px 60px 60px;grid-template-rows:72px 20px 72px;justify-items:center;align-items:center}
+.msg{min-height:22px;margin:4px;font-size:15px}.tr{background:#0004;padding:4px 10px;border-radius:8px}
+</style></head><body>
+<h1>Բլոտ՝ հուշումներով (դու՝ ներքևում, զուգընկեր՝ վերևում)</h1>
+<div class="bar"><span class="tr" id="trump"></span><span class="tr" id="score"></span><button id="hint">💡 Հուշում</button><button id="new">Նոր խաղ</button></div>
+<div class="msg" id="msg"></div>
+<div class="table">
+<div class="pl" style="grid-area:n">Զուգընկեր<br><span id="c2"></span></div>
+<div class="pl" style="grid-area:w">Ձախ<br><span id="c3"></span></div>
+<div class="trick" style="grid-area:c" id="trick"></div>
+<div class="pl" style="grid-area:e">Աջ<br><span id="c1"></span></div>
+</div>
+<div class="hand" id="hand"></div>
+<script>
+// Belote AI (32 cards, 4 players, teams 0&2 vs 1&3). Works in Safari (Userscripts/Tampermonkey) and Node.
+// card = suit*8 + rank ; suit 0..3 ; rank 0..7 = 7,8,9,10,J,Q,K,A
+(function (root) {
+  const TP = [0, 0, 14, 10, 20, 3, 4, 11];      // trump points
+  const NP = [0, 0, 0, 10, 2, 3, 4, 11];        // non-trump points
+  const TO = [0, 1, 6, 4, 7, 2, 3, 5];          // trump power
+  const NO = [0, 1, 2, 6, 3, 4, 5, 7];          // plain power
+  const suit = c => c >> 3, rank = c => c & 7;
+  const pts = (c, t) => (suit(c) === t ? TP : NP)[rank(c)];
+  const pow = (c, t) => (suit(c) === t ? 100 + TO[rank(c)] : NO[rank(c)]);
+
+  function trickWinner(trick, t) { // trick: [{seat,card}]
+    const L = suit(trick[0].card); let b = trick[0];
+    for (const p of trick) {
+      const s = suit(p.card), bs = suit(b.card);
+      if (s === t && bs !== t) b = p;
+      else if (s === bs && pow(p.card, t) > pow(b.card, t)) b = p;
+    }
+    return b.seat;
+  }
+  function legal(hand, trick, t, seat) {
+    if (!trick.length) return hand.slice();
+    const L = suit(trick[0].card), w = trickWinner(trick, t);
+    const best = trick.filter(p => suit(p.card) === t).reduce((m, p) => Math.max(m, pow(p.card, t)), -1);
+    const follow = hand.filter(c => suit(c) === L);
+    if (follow.length) {
+      if (L === t) { const up = follow.filter(c => pow(c, t) > best); return up.length ? up : follow; }
+      return follow;
+    }
+    if (((w + 2) & 3) === seat) return hand.slice();           // partner is winning
+    const tr = hand.filter(c => suit(c) === t);
+    if (tr.length) { const up = tr.filter(c => pow(c, t) > best); return up.length ? up : tr; }
+    return hand.slice();
+  }
+  // heuristic policy used for playouts
+  function policy(hand, trick, t, seat) {
+    const L = legal(hand, trick, t, seat);
+    if (L.length === 1) return L[0];
+    const val = c => pts(c, t), low = (a, b) => pow(a, t) - pow(b, t);
+    if (!trick.length) { // lead: top trump if holding J/9, else highest plain, else low
+      const tr = L.filter(c => suit(c) === t).sort((a, b) => pow(b, t) - pow(a, t));
+      if (tr.length && (rank(tr[0]) === 4)) return tr[0];
+      const aces = L.filter(c => suit(c) !== t && rank(c) === 7);
+      if (aces.length) return aces[0];
+      return L.slice().sort(low)[0];
+    }
+    const w = trickWinner(trick, t), partner = ((w + 2) & 3) === seat;
+    if (partner) return L.slice().sort((a, b) => val(b) - val(a) || low(a, b))[0]; // feed points
+    const wins = L.filter(c => trickWinner(trick.concat([{ seat, card: c }]), t) === seat).sort(low);
+    if (wins.length) return wins[0];
+    return L.slice().sort((a, b) => val(a) - val(b) || low(a, b))[0]; // dump cheapest
+  }
+  function playout(hands, trick, turn, t, tricksPlayed) {
+    hands = hands.map(h => h.slice()); trick = trick.slice(); const sc = [0, 0];
+    while (true) {
+      while (trick.length < 4) {
+        const c = policy(hands[turn], trick, t, turn);
+        hands[turn].splice(hands[turn].indexOf(c), 1); trick.push({ seat: turn, card: c }); turn = (turn + 1) & 3;
+      }
+      const w = trickWinner(trick, t); let s = 0; for (const p of trick) s += pts(p.card, t);
+      tricksPlayed++; if (tricksPlayed === 8) s += 10;
+      sc[w & 1] += s; trick = []; turn = w;
+      if (tricksPlayed === 8) return sc;
+    }
+  }
+  function infer(history, t) { // void[seat][suit]
+    const v = [0, 1, 2, 3].map(() => [false, false, false, false]);
+    for (const tr of history) {
+      const L = suit(tr[0].card);
+      for (let i = 1; i < tr.length; i++) {
+        const p = tr[i], w = trickWinner(tr.slice(0, i), t);
+        if (suit(p.card) !== L) { v[p.seat][L] = true;
+          if (((w + 2) & 3) !== p.seat && suit(p.card) !== t) v[p.seat][t] = true; }
+      }
+    }
+    return v;
+  }
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = (Math.random() * (i + 1)) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+  // state: {seat, hand:[cards], trump, history:[[{seat,card}x4]...], trick:[{seat,card}...]}
+  function chooseCard(st, samples) {
+    const t = st.trump, me = st.seat, L = legal(st.hand, st.trick, t, me);
+    if (L.length === 1) return L[0];
+    samples = samples || 300;
+    const seen = new Set(st.hand);
+    st.history.forEach(tr => tr.forEach(p => seen.add(p.card))); st.trick.forEach(p => seen.add(p.card));
+    const unk = []; for (let c = 0; c < 32; c++) if (!seen.has(c)) unk.push(c);
+    const played = st.history.length;
+    const need = [0, 1, 2, 3].map(s => s === me ? 0 : 8 - played - (st.trick.some(p => p.seat === s) ? 1 : 0));
+    const void_ = infer(st.history.concat(st.trick.length ? [st.trick] : []), t);
+    const tot = L.map(() => 0); let n = 0;
+    for (let k = 0; k < samples; k++) {
+      let hands = null;
+      for (let tries = 0; tries < 30 && !hands; tries++) {
+        const cards = shuffle(unk.slice()), h = [[], [], [], []], cap = need.slice(); let ok = true;
+        for (const c of cards) {
+          const el = [0, 1, 2, 3].filter(s => s !== me && cap[s] > 0 && !void_[s][suit(c)]);
+          if (!el.length) { ok = false; break; }
+          const s = el[(Math.random() * el.length) | 0]; h[s].push(c); cap[s]--;
+        }
+        if (ok) hands = h;
+      }
+      if (!hands) continue;
+      hands[me] = st.hand.slice(); n++;
+      L.forEach((c, i) => {
+        const hh = hands.map(h => h.slice()); hh[me].splice(hh[me].indexOf(c), 1);
+        const tr = st.trick.concat([{ seat: me, card: c }]); let turn = (me + 1) & 3, tp = played;
+        let r;
+        if (tr.length === 4) { // I complete the trick
+          const w = trickWinner(tr, t); let s = 0; tr.forEach(p => s += pts(p.card, t)); tp++;
+          if (tp === 8) s += 10; const sc = [0, 0]; sc[w & 1] += s;
+          if (tp < 8) { const q = playout(hh, [], w, t, tp); sc[0] += q[0]; sc[1] += q[1]; }
+          r = sc;
+        } else r = playout(hh, tr, turn, t, tp);
+        tot[i] += (r[me & 1] - r[(me + 1) & 1]);
+      });
+    }
+    if (!n) return policy(st.hand, st.trick, t, me);
+    let bi = 0; tot.forEach((v, i) => { if (v > tot[bi]) bi = i; }); return L[bi];
+  }
+  // bidding: returns trump suit to take, or -1 to pass. hand = 5-8 cards
+  function chooseBid(hand, minScore) {
+    let best = -1, bs = -1;
+    for (let t = 0; t < 4; t++) {
+      let s = 0, nt = 0; for (const c of hand) { if (suit(c) === t) { s += TP[rank(c)] * 1.3; nt++; } else s += NP[rank(c)] * 0.5; }
+      s += nt * 4; if (hand.includes(t * 8 + 4) && hand.includes(t * 8 + 2)) s += 15;
+      if (s > bs) { bs = s; best = t; }
+    }
+    return bs >= (minScore || 62) ? best : -1;
+  }
+  const api = { chooseCard, chooseBid, legal, trickWinner, policy, pts, suit, rank };
+  if (typeof module !== 'undefined') module.exports = api; else root.BeloteAI = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+const B=BeloteAI,SY=['♣','♦','♥','♠'],RK=['7','8','9','10','J','Q','K','A'],POS={0:'s',1:'e',2:'n',3:'w'};
+let G;const $=i=>document.getElementById(i);
+const cardEl=(c,cls)=>{const d=document.createElement('div');d.className='card '+((B.suit(c)&1)?'r ':'')+(cls||'');d.innerHTML=RK[B.rank(c)]+'<br>'+SY[B.suit(c)];return d};
+function newGame(){const d=[...Array(32).keys()].sort(()=>Math.random()-.5);
+ G={hands:[0,1,2,3].map(i=>d.slice(i*8,i*8+8).sort((a,b)=>a-b)),trump:(Math.random()*4)|0,hist:[],trick:[],turn:0,sc:[0,0],busy:false,hint:null};
+ $('trump').textContent='Խաղաթուղթ (козырь)՝ '+SY[G.trump];msg('Քո քայլն է');render();}
+function msg(t){$('msg').textContent=t}
+function render(){
+ $('score').textContent='Դու+զուգընկեր՝ '+G.sc[0]+' | Հակառակորդ՝ '+G.sc[1];
+ [1,2,3].forEach(s=>$('c'+s).textContent=G.hands[s].length+' թուղթ');
+ const h=$('hand');h.innerHTML='';const L=G.turn===0&&!G.busy?B.legal(G.hands[0],G.trick,G.trump,0):[];
+ G.hands[0].forEach(c=>{const ok=L.includes(c),e=cardEl(c,(ok?'':'no ')+(G.hint===c?'hint':''));e.onclick=()=>{if(ok)play(0,c)};h.appendChild(e)});
+ const t=$('trick');t.innerHTML='';G.trick.forEach(p=>{const e=cardEl(p.card);e.style.gridArea=POS[p.seat];t.appendChild(e)});}
+function play(s,c){G.hint=null;const h=G.hands[s];h.splice(h.indexOf(c),1);G.trick.push({seat:s,card:c});G.turn=(s+1)&3;
+ if(G.trick.length<4){render();next();return}
+ render();G.busy=true;const w=B.trickWinner(G.trick,G.trump);let p=0;G.trick.forEach(x=>p+=B.pts(x.card,G.trump));if(G.hist.length===7)p+=10;
+ G.sc[w&1]+=p;msg((w===0?'Դու վերցրիր':w===2?'Զուգընկերը վերցրեց':'Հակառակորդը վերցրեց')+' ('+p+' միավոր)');
+ setTimeout(()=>{G.hist.push(G.trick);G.trick=[];G.turn=w;G.busy=false;render();
+  if(G.hist.length===8){const a=G.sc[0],b=G.sc[1];msg(a>b?'🎉 Հաղթեցիք '+a+':'+b:a<b?'Պարտվեցիք '+a+':'+b:'Ոչ-ոքի');G.turn=-1;render();return}
+  next()},1400);}
+function st(s){return{seat:s,hand:G.hands[s],trump:G.trump,history:G.hist,trick:G.trick}}
+function next(){if(G.turn<=0){if(G.turn===0&&!G.busy&&G.hist.length<8)msg('Քո քայլն է');render();return}
+ const s=G.turn;G.busy=true;setTimeout(()=>{G.busy=false;play(s,B.chooseCard(st(s),150))},500);}
+$('hint').onclick=()=>{if(G.turn!==0||G.busy)return;msg('Հաշվում եմ…');setTimeout(()=>{G.hint=B.chooseCard(st(0),600);msg('Հուշում՝ '+RK[B.rank(G.hint)]+SY[B.suit(G.hint)]);render()},30)};
+$('new').onclick=newGame;newGame();
+</script></body></html>

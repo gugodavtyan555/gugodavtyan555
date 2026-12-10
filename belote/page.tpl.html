@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="hy"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Բլոտ՝ հուշումներով</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#0b5d3b;color:#fff;display:flex;flex-direction:column;align-items:center;min-height:100vh}
+h1{font-size:18px;margin:10px}.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;margin:4px}
+button{padding:8px 14px;border:0;border-radius:8px;font-size:15px;cursor:pointer;background:#ffd24a}
+.table{display:grid;grid-template-areas:". n .""w c e"". s .";grid-template-columns:90px 220px 90px;gap:8px;align-items:center;justify-items:center;margin:10px}
+.pl{font-size:13px;text-align:center}.card{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:46px;height:68px;background:#fff;color:#111;border-radius:6px;margin:2px;font-weight:700;font-size:18px;box-shadow:0 1px 3px #0008}
+.card.r{color:#c00}.hand{display:flex;flex-wrap:wrap;justify-content:center;max-width:430px}
+.hand .card{cursor:pointer}.hand .card.no{opacity:.35;cursor:not-allowed}.hand .card.hint{outline:4px solid #ffd24a;transform:translateY(-8px)}
+.trick{display:grid;grid-template-areas:". n .""w . e"". s .";grid-template-columns:60px 60px 60px;grid-template-rows:72px 20px 72px;justify-items:center;align-items:center}
+.msg{min-height:22px;margin:4px;font-size:15px}.tr{background:#0004;padding:4px 10px;border-radius:8px}
+</style></head><body>
+<h1>Բլոտ՝ հուշումներով (դու՝ ներքևում, զուգընկեր՝ վերևում)</h1>
+<div class="bar"><span class="tr" id="trump"></span><span class="tr" id="score"></span><button id="hint">💡 Հուշում</button><button id="new">Նոր խաղ</button></div>
+<div class="msg" id="msg"></div>
+<div class="table">
+<div class="pl" style="grid-area:n">Զուգընկեր<br><span id="c2"></span></div>
+<div class="pl" style="grid-area:w">Ձախ<br><span id="c3"></span></div>
+<div class="trick" style="grid-area:c" id="trick"></div>
+<div class="pl" style="grid-area:e">Աջ<br><span id="c1"></span></div>
+</div>
+<div class="hand" id="hand"></div>
+<script>
+//ENGINE
+const B=BeloteAI,SY=['♣','♦','♥','♠'],RK=['7','8','9','10','J','Q','K','A'],POS={0:'s',1:'e',2:'n',3:'w'};
+let G;const $=i=>document.getElementById(i);
+const cardEl=(c,cls)=>{const d=document.createElement('div');d.className='card '+((B.suit(c)&1)?'r ':'')+(cls||'');d.innerHTML=RK[B.rank(c)]+'<br>'+SY[B.suit(c)];return d};
+function newGame(){const d=[...Array(32).keys()].sort(()=>Math.random()-.5);
+ G={hands:[0,1,2,3].map(i=>d.slice(i*8,i*8+8).sort((a,b)=>a-b)),trump:(Math.random()*4)|0,hist:[],trick:[],turn:0,sc:[0,0],busy:false,hint:null};
+ $('trump').textContent='Խաղաթուղթ (козырь)՝ '+SY[G.trump];msg('Քո քայլն է');render();}
+function msg(t){$('msg').textContent=t}
+function render(){
+ $('score').textContent='Դու+զուգընկեր՝ '+G.sc[0]+' | Հակառակորդ՝ '+G.sc[1];
+ [1,2,3].forEach(s=>$('c'+s).textContent=G.hands[s].length+' թուղթ');
+ const h=$('hand');h.innerHTML='';const L=G.turn===0&&!G.busy?B.legal(G.hands[0],G.trick,G.trump,0):[];
+ G.hands[0].forEach(c=>{const ok=L.includes(c),e=cardEl(c,(ok?'':'no ')+(G.hint===c?'hint':''));e.onclick=()=>{if(ok)play(0,c)};h.appendChild(e)});
+ const t=$('trick');t.innerHTML='';G.trick.forEach(p=>{const e=cardEl(p.card);e.style.gridArea=POS[p.seat];t.appendChild(e)});}
+function play(s,c){G.hint=null;const h=G.hands[s];h.splice(h.indexOf(c),1);G.trick.push({seat:s,card:c});G.turn=(s+1)&3;
+ if(G.trick.length<4){render();next();return}
+ render();G.busy=true;const w=B.trickWinner(G.trick,G.trump);let p=0;G.trick.forEach(x=>p+=B.pts(x.card,G.trump));if(G.hist.length===7)p+=10;
+ G.sc[w&1]+=p;msg((w===0?'Դու վերցրիր':w===2?'Զուգընկերը վերցրեց':'Հակառակորդը վերցրեց')+' ('+p+' միավոր)');
+ setTimeout(()=>{G.hist.push(G.trick);G.trick=[];G.turn=w;G.busy=false;render();
+  if(G.hist.length===8){const a=G.sc[0],b=G.sc[1];msg(a>b?'🎉 Հաղթեցիք '+a+':'+b:a<b?'Պարտվեցիք '+a+':'+b:'Ոչ-ոքի');G.turn=-1;render();return}
+  next()},1400);}
+function st(s){return{seat:s,hand:G.hands[s],trump:G.trump,history:G.hist,trick:G.trick}}
+function next(){if(G.turn<=0){if(G.turn===0&&!G.busy&&G.hist.length<8)msg('Քո քայլն է');render();return}
+ const s=G.turn;G.busy=true;setTimeout(()=>{G.busy=false;play(s,B.chooseCard(st(s),150))},500);}
+$('hint').onclick=()=>{if(G.turn!==0||G.busy)return;msg('Հաշվում եմ…');setTimeout(()=>{G.hint=B.chooseCard(st(0),600);msg('Հուշում՝ '+RK[B.rank(G.hint)]+SY[B.suit(G.hint)]);render()},30)};
+$('new').onclick=newGame;newGame();
+</script></body></html>

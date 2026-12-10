@@ -9,7 +9,7 @@ GAP = float(os.environ.get("GAP", "0.12"))  # tight speech, no dead pauses
 SPEED = float(os.environ.get("SPEED", "1.05"))
 MIN_SEC, MAX_SEC = 65, 75
 SFX_VOL = float(os.environ.get("SFX_VOL", "0.35"))  # N° transition sound
-MUSIC_VOL = float(os.environ.get("MUSIC_VOL", "0.07"))  # background music level (0 = off)
+MUSIC_VOL = 0.0  # owner 2026-12-10: NO background music in any video (sfx stay)
 VOICES = {"T": "pNInz6obpgDQGcFmaJgB", "L": "EXAVITQu4vr4xnSDxMaL"}  # Adam / Sarah (free premade)
 B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 F = lambda s: ImageFont.truetype(B, s)

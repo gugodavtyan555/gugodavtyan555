@@ -8,7 +8,7 @@ All on-screen/voice/hashtag content in English.
 - `num` 2…7: numbered badge ≤0.5 s, over the speech.
 - Each mistake: short question → wrong sentence (`[[...]]`, `chip`) → one witty reaction + correct form (`chip_ok`).
 - Theme: real-life stories (airport, doctor, taxi, date, shop, bank, interview…) with false friends / literal translations. Linguistically correct, no invented facts.
-- No subscribe/goodbye; end on the last funny moment. Cover flashes 0.12 s. Music synthesized, very low (MUSIC_VOL 0.07).
+- No subscribe/goodbye; end on the last funny moment. Cover flashes 0.12 s. NO background music (owner 2026-12-10) — only voice + short sfx.
 - After each video: TikTok one-line caption, YouTube title (≤100), YouTube description → `posts/<id>.md`; send video, cover, text.
 
 ### Layout/timing rules (owner, 2026-12-07)
@@ -33,3 +33,5 @@ All on-screen/voice/hashtag content in English.
 ## Workflow
 - BEFORE any TTS: estimate chars + duration vs ElevenLabs balance. If the balance can't cover the full required length (shorts 65–75 s, long 8–10 min), STOP and tell the owner how many chars are needed so they can switch account — never shorten the video to fit. (make_long.py enforces this; FORCE=1 overrides.)
 - Pick topics myself; log them in `ideas-log.md` (no repeats). Check ElevenLabs characters before each video. Don't re-render finished videos unless asked. Commit + push everything.
+
+- NO background music in any short or long video (owner 2026-12-10). Sound effects (N° ding, countdown ticks, beats) stay.

@@ -10,7 +10,7 @@ import make, puppets, scenes_l, music
 W, H, FPS = 1920, 1080, 25
 make.SPEED = float(os.environ.get("SPEED", "0.97")); GAP = 0.15
 COUNT = 3.0      # 3-2-1 countdown (visual cue, ticks)
-MUSIC_VOL = 0.06
+MUSIC_VOL = 0.0  # owner 2026-12-10: NO background music in any video (sfx stay)
 F = make.F; NAVY = (30, 45, 110); RED = (215, 35, 55); GRN = (30, 160, 80); YEL = (255, 215, 40)
 NUM = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
 

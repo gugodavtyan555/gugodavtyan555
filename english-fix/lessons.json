@@ -418,5 +418,126 @@
     "t": "Okay... maybe one small backflip. Tomorrow. After my diet. Or next year."
    }
   ]
+ },
+ {
+  "id": "home7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "HOME MISTAKE!",
+   "bad": "A nice saloon",
+   "good": "A nice living room",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, my new apartment has a huge [[saloon]]!",
+    "chip": "A huge saloon",
+    "hook": "A SALOON?! WITH COWBOYS?!"
+   },
+   {
+    "w": "T",
+    "t": "A saloon? With cowboys and a piano? You mean a huge living room!",
+    "chip_ok": "A huge living room"
+   },
+   {
+    "w": "T",
+    "t": "Okay, how many bedrooms?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "Two big [[dormitories]], with a window!",
+    "chip": "Two dormitories"
+   },
+   {
+    "w": "T",
+    "t": "Dormitories are big buildings where students live! In an apartment, you have two bedrooms.",
+    "chip_ok": "Two bedrooms"
+   },
+   {
+    "w": "T",
+    "t": "What floor is it on?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "On the third [[stage]].",
+    "chip": "On the third stage"
+   },
+   {
+    "w": "T",
+    "t": "A stage is where actors perform! Do you live in a theater? It's on the third floor.",
+    "chip_ok": "On the third floor"
+   },
+   {
+    "w": "T",
+    "t": "Is everything included in the rent?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "Yes, even the [[light]]!",
+    "chip": "Even the light"
+   },
+   {
+    "w": "T",
+    "t": "Just one lamp? Wow, lucky you! In English, the power for your home is the electricity.",
+    "chip_ok": "Even the electricity"
+   },
+   {
+    "w": "T",
+    "t": "Any storage space?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "There's a big [[cave]] under the building.",
+    "chip": "A big cave"
+   },
+   {
+    "w": "T",
+    "t": "A cave? With bats and bears? The room under a building is the basement.",
+    "chip_ok": "A big basement"
+   },
+   {
+    "w": "T",
+    "t": "And the internet?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "I need to [[contract]] the internet.",
+    "chip": "Contract the internet"
+   },
+   {
+    "w": "T",
+    "t": "Contract is a noun, a document you sign. For a service, you sign up for the internet.",
+    "chip_ok": "Sign up for the internet"
+   },
+   {
+    "w": "T",
+    "t": "Any problems with the apartment?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "I must [[advertise]] you: the shower is broken.",
+    "chip": "I must advertise you"
+   },
+   {
+    "w": "T",
+    "t": "Advertise? On TV? Like a commercial with music? You mean: I must warn you.",
+    "chip_ok": "I must warn you"
+   },
+   {
+    "w": "L",
+    "t": "Okay. So, do you want to visit my saloon? I mean, my living room!"
+   }
+  ]
  }
 ]

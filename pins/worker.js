@@ -66,7 +66,7 @@ function withTag(url, tag) {
     return u.toString();
   } catch { return url; }
 }
-const isAmazon = (url) => /^https?:\/\/([a-z0-9-]+\.)*(amazon\.[a-z.]+|amzn\.to|amzn\.eu|a\.co)\//i.test(url);
+const isAmazon = (url) => /^https?:\/\/([a-z0-9-]+\.)*(amazon\.[a-z.]+|amzn\.to|amzn\.eu|a\.co|gumroad\.com)\//i.test(url);
 
 // ---------------------------------------------------------------- Telegram
 async function tg(env, s, method, body) {
@@ -175,7 +175,7 @@ async function onMessage(env, s, m, origin) {
     }
   }
   if (!url) return say(env, s, "Ուղարկիր Amazon-ի հղումը և ապրանքի անունը։ /help");
-  if (!isAmazon(url)) return say(env, s, "Սա Amazon-ի հղում չէ։ Օգտագործիր amazon.com կամ amzn.to հղում (SiteStripe-ից)։");
+  if (!isAmazon(url)) return say(env, s, "Սա Amazon/Gumroad հղում չէ։ Օգտագործիր amazon.com, amzn.to կամ gumroad.com հղում։");
 
   const photoId = photo ? await putImage(env, await tgFile(env, s, photo)) : null;
   const r = await env.DB.prepare("INSERT INTO products (url, name, photo_img, use_photo, status, created_at) VALUES (?, ?, ?, ?, 'new', ?)")

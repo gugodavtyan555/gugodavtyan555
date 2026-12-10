@@ -125,6 +125,7 @@ def num_badge(im, n, t):
     b = b.resize((s, s), Image.LANCZOS).rotate(-8, resample=Image.BICUBIC); im.paste(b, (W // 2 - s // 2, 900 - s // 2), b)
 
 COVER_SEC = 1 / 25  # exactly 1 frame at 00:00 (pickable as YouTube thumbnail)
+LEAD = 0.25  # owner: 0.25 s silent scene before the first word
 OUTRO_SEC = 2.0     # question card for comments
 
 EMO = {  # facial expression presets (must match the situation)
@@ -200,8 +201,8 @@ def main(lid):
             if w.endswith("]]"): bad = False
         wt = word_times(plain, al); segs.append((ln, toks, wt, mp3, dur))
     n = len(segs); total = sum(s[4] for s in segs)
-    print(f"duration ≈ {total + COVER_SEC + OUTRO_SEC:.1f}s")
-    if not MIN_SEC <= total + COVER_SEC + OUTRO_SEC <= MAX_SEC: sys.exit(f"Out of range {MIN_SEC}-{MAX_SEC}s — edit '{lid}' in lessons.json")
+    print(f"duration ≈ {total + COVER_SEC + LEAD + OUTRO_SEC:.1f}s")
+    if not MIN_SEC <= total + COVER_SEC + LEAD + OUTRO_SEC <= MAX_SEC: sys.exit(f"Out of range {MIN_SEC}-{MAX_SEC}s — edit '{lid}' in lessons.json")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", f"work/{lid}_v.mp4"], stdin=subprocess.PIPE)
     global BG; BG = scenes.SCENES[L.get("scene", os.environ.get("SCENE", "hollywood_deluxe"))]()
@@ -214,10 +215,10 @@ def main(lid):
         if "hook" in ln: hook_state = ln["hook"]
         if "num" in ln: hook_state = None; chip_state = None
         nf = int(dur * FPS); env = envelope(mp3, nf)
-        for k in range(nf):
-            t = k / FPS; T0 = t0 + t; a = env[k]; im = BG.copy(); d = ImageDraw.Draw(im)
-            for tk, (wa, _) in zip(toks, wt): tk["on"] = wa <= t
-            speaking = any(x <= t <= y for x, y in wt); ph = math.sin(t * 22) * .5 + .5
+        for k in range(-int(LEAD * FPS) if si == 0 else 0, nf):
+            sil = k < 0; k = max(k, 0); t = k / FPS; T0 = t0 + t; a = 0 if sil else env[k]; im = BG.copy(); d = ImageDraw.Draw(im)
+            for tk, (wa, _) in zip(toks, wt): tk["on"] = wa <= t and not sil
+            speaking = not sil and any(x <= t <= y for x, y in wt); ph = math.sin(t * 22) * .5 + .5
             for who, cx in (("T", 290), ("L", 790)):
                 act = ln["w"] == who; was = prev == who
                 g = min(1, t / 0.3); sc = (0.62 if act else 0.5) if prev is None else (0.5 + 0.12 * (g if act else 1 - g) if act != was else (0.62 if act else 0.5))
@@ -247,11 +248,11 @@ def main(lid):
     for k in range(int(OUTRO_SEC * FPS)): ff.stdin.write(last.tobytes())
     ff.stdin.close(); ff.wait()
     # mux: each segment's audio padded/trimmed to exactly its frame count, so lips stay in sync
-    flt = f"anullsrc=r=44100:cl=mono,atrim=0:{COVER_SEC}[sil];anullsrc=r=44100:cl=mono,atrim=0:{OUTRO_SEC}[sil2];" + "".join(f"[{k+1}:a]aresample=44100,apad,atrim=0:{int(s[4] * FPS) / FPS}[a{k}];" for k, s in enumerate(segs))
+    flt = f"anullsrc=r=44100:cl=mono,atrim=0:{COVER_SEC + int(LEAD * FPS) / FPS}[sil];anullsrc=r=44100:cl=mono,atrim=0:{OUTRO_SEC}[sil2];" + "".join(f"[{k+1}:a]aresample=44100,apad,atrim=0:{int(s[4] * FPS) / FPS}[a{k}];" for k, s in enumerate(segs))
     import music
-    total_v = COVER_SEC + OUTRO_SEC + sum(int(s[4] * FPS) / FPS for s in segs)
+    total_v = COVER_SEC + int(LEAD * FPS) / FPS + OUTRO_SEC + sum(int(s[4] * FPS) / FPS for s in segs)
     mus = music.music(f"work/{lid}_music.wav", total_v)
-    nt, acc = [], int(COVER_SEC * FPS) / FPS
+    nt, acc = [], int(COVER_SEC * FPS) / FPS + int(LEAD * FPS) / FPS
     for s in segs:
         if "num" in s[0]: nt.append(acc)
         acc += int(s[4] * FPS) / FPS

@@ -35,3 +35,4 @@ All on-screen/voice/hashtag content in English.
 - Pick topics myself; log them in `ideas-log.md` (no repeats). Check ElevenLabs characters before each video. Don't re-render finished videos unless asked. Commit + push everything.
 
 - NO background music in any short or long video (owner 2026-12-10). Sound effects (N° ding, countdown ticks, beats) stay.
+- Shorts: 0.25 s silent scene after the 1-frame cover, before the first word (LEAD in make.py).

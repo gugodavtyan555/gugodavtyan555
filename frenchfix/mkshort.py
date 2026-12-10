@@ -21,7 +21,8 @@ disp = {"tz": tz.get("dispb", tz["wrong"]), "tz2": tz.get("dispc", tz["c"])}
 rest = [x for i, x in enumerate(it) if i != ti]
 for k, x in enumerate(rest, 1):
     last = k == len(rest)
-    segs += [P(f"{k}a", x["a"], .1), {**L(f"{k}b", x["wrong"], .2), "say": say(x["wrong"])}, P(f"{k}c", x["c"], .2 if last else .35)]
+    mid = k + 1 in (5, 6)   # mistakes N°5 and N°6 (~0:39–0:55): tightest pauses, keep the pace up to the last joke
+    segs += [P(f"{k}a", x["a"], .1), {**L(f"{k}b", x["wrong"], .15 if mid else .2), "say": say(x["wrong"])}, P(f"{k}c", x["c"], .2 if (last or mid) else .35)]
     if x.get("dispb"): disp[f"{k}b"] = x["dispb"]
     if x.get("dispc"): disp[f"{k}c"] = x["dispc"]
 json.dump({"lead": .3, "tail": 1.2, "segments": segs}, open(f"{ep}/script.json", "w"), ensure_ascii=False, indent=1)

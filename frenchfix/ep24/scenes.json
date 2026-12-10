@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Elle va danser ?! 😳",
+ "teaser": {
+  "wrong": "Je vais bouger",
+  "right": "Je vais déménager",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#f97316",
+  "g2": "#0f766e",
+  "dk": "#071a17",
+  "awn": "#14b8a6",
+  "awd": "#0f766e",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💃"
+  ]
+ },
+ "react": [
+  "😂",
+  "🏠",
+  "😳",
+  "🙈",
+  "😅",
+  "💃"
+ ],
+ "cover": {
+  "a": "Déménager",
+  "pill": "🏠 VISITE D'APPARTEMENT",
+  "b": "OU DANSER ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui, [[je vais bouger]] le mois prochain.",
+  "tz2": "Bouger ? Vous allez danser ? Pour changer de logement, on dit : {{déménager.}}",
+  "1b": "Environ [[cinquante mètres.]]",
+  "1c": "Cinquante mètres ? C'est un couloir ! On dit : {{cinquante mètres carrés.}}",
+  "2b": "Il y a [[un élévateur ?]]",
+  "2c": "Un élévateur ? C'est pour soulever des voitures ! On dit : {{un ascenseur.}}",
+  "3b": "Super ! [[Il est fourni ?]]",
+  "3c": "Fourni avec quoi ? Des frites ? Avec des meubles, on dit : {{meublé.}}",
+  "4b": "Il y a [[un closet ?]]",
+  "4c": "Un closet ? En France, pour ranger les vêtements, on dit : {{un placard.}}",
+  "5b": "Oui ! Je veux [[une librairie]] dans le salon.",
+  "5c": "Une librairie ? Vous voulez vendre des livres ? Chez soi, on dit : {{une bibliothèque.}}",
+  "6b": "Oui. Combien est [[la rente ?]]",
+  "6c": "La rente ? Vous partez à la retraite ? On dit : {{le loyer.}} Et c'est mille euros !"
+ },
+ "dlg": [
+  {
+   "wrong": "50 mètres",
+   "right": "50 mètres carrés"
+  },
+  {
+   "wrong": "Un élévateur",
+   "right": "Un ascenseur"
+  },
+  {
+   "wrong": "Il est fourni ?",
+   "right": "Il est meublé ?"
+  },
+  {
+   "wrong": "Un closet",
+   "right": "Un placard"
+  },
+  {
+   "wrong": "Une librairie",
+   "right": "Une bibliothèque"
+  },
+  {
+   "wrong": "La rente",
+   "right": "Le loyer"
+  }
+ ]
+}

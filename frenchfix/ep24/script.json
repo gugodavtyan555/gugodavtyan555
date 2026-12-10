@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui, je vais bouger le mois prochain.",
+   "pause": 0.15,
+   "say": "Oui, je vais bouger le mois prochain."
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Bouger ? Vous allez danser ? Pour changer de logement, on dit : déménager.",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Quelle surface voulez-vous ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Environ cinquante mètres.",
+   "pause": 0.2,
+   "say": "Environ cinquante mètres."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Cinquante mètres ? C'est un couloir ! On dit : cinquante mètres carrés.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Celui-ci est au sixième étage.",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Il y a un élévateur ?",
+   "pause": 0.2,
+   "say": "Il y a un élévateur ?"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Un élévateur ? C'est pour soulever des voitures ! On dit : un ascenseur.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Oui, et voici le salon.",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Super ! Il est fourni ?",
+   "pause": 0.2,
+   "say": "Super ! Il est fourni ?"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Fourni avec quoi ? Des frites ? Avec des meubles, on dit : meublé.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Et voici la chambre.",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Il y a un closet ?",
+   "pause": 0.2,
+   "say": "Il y a un closet ?"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Un closet ? En France, pour ranger les vêtements, on dit : un placard.",
+   "pause": 0.35
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Vous aimez lire ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Oui ! Je veux une librairie dans le salon.",
+   "pause": 0.2,
+   "say": "Oui ! Je veux une librairie dans le salon."
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Une librairie ? Vous voulez vendre des livres ? Chez soi, on dit : une bibliothèque.",
+   "pause": 0.35
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Alors, des questions ?",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Oui. Combien est la rente ?",
+   "pause": 0.2,
+   "say": "Oui. Combien est la rente ?"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "La rente ? Vous partez à la retraite ? On dit : le loyer. Et c'est mille euros !",
+   "pause": 0.2
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#f97316",
+  "g2": "#0f766e",
+  "dk": "#071a17",
+  "awn": "#14b8a6",
+  "awd": "#0f766e",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💃"
+  ]
+ },
+ "react": [
+  "😂",
+  "🏠",
+  "😳",
+  "🙈",
+  "😅",
+  "💃"
+ ],
+ "cover": {
+  "pill": "🏠 VISITE D'APPARTEMENT",
+  "a": "Déménager",
+  "b": "OU DANSER ?!"
+ },
+ "hookTxt": "Elle va danser ?! 😳",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "Bonjour ! Vous cherchez un appartement ?",
+   "wrong": "Oui, je vais bouger le mois prochain.",
+   "c": "Bouger ? Vous allez danser ? Pour changer de logement, on dit : déménager.",
+   "dispb": "Oui, [[je vais bouger]] le mois prochain.",
+   "dispc": "Bouger ? Vous allez danser ? Pour changer de logement, on dit : {{déménager.}}",
+   "cw": "Je vais bouger",
+   "cr": "Je vais déménager"
+  },
+  {
+   "a": "Quelle surface voulez-vous ?",
+   "wrong": "Environ cinquante mètres.",
+   "c": "Cinquante mètres ? C'est un couloir ! On dit : cinquante mètres carrés.",
+   "dispb": "Environ [[cinquante mètres.]]",
+   "dispc": "Cinquante mètres ? C'est un couloir ! On dit : {{cinquante mètres carrés.}}",
+   "cw": "50 mètres",
+   "cr": "50 mètres carrés"
+  },
+  {
+   "a": "Celui-ci est au sixième étage.",
+   "wrong": "Il y a un élévateur ?",
+   "c": "Un élévateur ? C'est pour soulever des voitures ! On dit : un ascenseur.",
+   "dispb": "Il y a [[un élévateur ?]]",
+   "dispc": "Un élévateur ? C'est pour soulever des voitures ! On dit : {{un ascenseur.}}",
+   "cw": "Un élévateur",
+   "cr": "Un ascenseur"
+  },
+  {
+   "a": "Oui, et voici le salon.",
+   "wrong": "Super ! Il est fourni ?",
+   "c": "Fourni avec quoi ? Des frites ? Avec des meubles, on dit : meublé.",
+   "dispb": "Super ! [[Il est fourni ?]]",
+   "dispc": "Fourni avec quoi ? Des frites ? Avec des meubles, on dit : {{meublé.}}",
+   "cw": "Il est fourni ?",
+   "cr": "Il est meublé ?"
+  },
+  {
+   "a": "Et voici la chambre.",
+   "wrong": "Il y a un closet ?",
+   "c": "Un closet ? En France, pour ranger les vêtements, on dit : un placard.",
+   "dispb": "Il y a [[un closet ?]]",
+   "dispc": "Un closet ? En France, pour ranger les vêtements, on dit : {{un placard.}}",
+   "cw": "Un closet",
+   "cr": "Un placard"
+  },
+  {
+   "a": "Vous aimez lire ?",
+   "wrong": "Oui ! Je veux une librairie dans le salon.",
+   "c": "Une librairie ? Vous voulez vendre des livres ? Chez soi, on dit : une bibliothèque.",
+   "dispb": "Oui ! Je veux [[une librairie]] dans le salon.",
+   "dispc": "Une librairie ? Vous voulez vendre des livres ? Chez soi, on dit : {{une bibliothèque.}}",
+   "cw": "Une librairie",
+   "cr": "Une bibliothèque"
+  },
+  {
+   "a": "Alors, des questions ?",
+   "wrong": "Oui. Combien est la rente ?",
+   "c": "La rente ? Vous partez à la retraite ? On dit : le loyer. Et c'est mille euros !",
+   "dispb": "Oui. Combien est [[la rente ?]]",
+   "dispc": "La rente ? Vous partez à la retraite ? On dit : {{le loyer.}} Et c'est mille euros !",
+   "cw": "La rente",
+   "cr": "Le loyer"
+  }
+ ]
+}

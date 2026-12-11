@@ -124,4 +124,88 @@ def quiz():
     for i in range(40): x = r.randint(0, W); y = r.randint(200, 800); s = r.randint(2, 5); d.ellipse((x - s, y - s, x + s, y + s), fill=(255, 230, 150))
     return im
 
-SCENES = {"airport": airport, "cafe": cafe, "office": office, "restaurant": restaurant, "quiz": quiz}
+def _floor(d, c1=(150, 110, 80), c2=(130, 95, 70)):
+    d.rectangle((0, 880, W, H), fill=c1); [d.line((x, 880, x - 80, H), fill=c2, width=3) for x in range(0, W + 100, 160)]
+
+def _plant(d, px):
+    d.rectangle((px - 45, 760, px + 45, 880), fill=(235, 235, 230))
+    for a in range(-60, 70, 25): d.ellipse((px + a - 36, 620 - abs(a), px + a + 36, 780 - abs(a)), fill=(60, 140, 80))
+
+def hotel():  # hotel lobby / reception desk
+    im = Image.new("RGB", (W, H), (120, 40, 50)); d = ImageDraw.Draw(im)
+    for x in range(0, W, 90): d.rectangle((x, 0, x + 44, 880), fill=(132, 46, 56))
+    d.rounded_rectangle((640, 90, 1280, 210), 20, fill=(40, 30, 30), outline=(230, 190, 90), width=8)
+    d.text((960 - d.textlength("HOTEL ★★★★", font=F(72)) / 2, 108), "HOTEL ★★★★", font=F(72), fill=(240, 200, 100))
+    d.rounded_rectangle((700, 260, 1220, 560), 10, fill=(90, 60, 40), outline=(230, 190, 90), width=6)  # key board
+    for r in range(3):
+        for c in range(6):
+            x, y = 740 + c * 80, 290 + r * 90; d.text((x, y), f"{(r + 1) * 100 + c + 1}", font=F(24), fill=(240, 220, 170)); d.ellipse((x + 15, y + 36, x + 35, y + 56), outline=(230, 190, 90), width=4)
+    d.text((960 - d.textlength("RECEPTION", font=F(46)) / 2, 600), "RECEPTION", font=F(46), fill=(240, 200, 100))
+    d.rectangle((0, 700, W, 880), fill=(70, 45, 35)); d.rectangle((0, 690, W, 714), fill=(230, 190, 90))
+    d.ellipse((900, 650, 980, 700), fill=(230, 190, 90)); d.rectangle((935, 638, 945, 652), fill=(230, 190, 90))  # desk bell
+    for lx in (300, 1620):
+        d.line((lx, 0, lx, 140), fill=(230, 190, 90), width=4); d.polygon([(lx - 70, 230), (lx + 70, 230), (lx + 40, 140), (lx - 40, 140)], fill=(250, 230, 170))
+    _floor(d, (200, 190, 175), (180, 170, 155)); _plant(d, 60); _plant(d, 1860)
+    return im
+
+def store():  # clothing store: racks, hangers, fitting room, SALE
+    im = Image.new("RGB", (W, H), (245, 232, 220)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((760, 60, 1160, 170), 16, fill=(220, 50, 70)); d.text((960 - d.textlength("SALE 50%", font=F(70)) / 2, 75), "SALE 50%", font=F(70), fill="white")
+    cols = [(60, 120, 200), (240, 190, 60), (220, 80, 90), (80, 170, 120), (150, 90, 180), (250, 140, 60)]
+    for rx in (120, 1240):  # clothing racks
+        d.rectangle((rx, 300, rx + 560, 312), fill=(120, 120, 130)); d.rectangle((rx, 300, rx + 12, 860), fill=(120, 120, 130)); d.rectangle((rx + 548, 300, rx + 560, 860), fill=(120, 120, 130))
+        for i in range(8):
+            x = rx + 40 + i * 64; c = cols[(i + rx) % 6]; d.line((x + 22, 312, x + 22, 330), fill=(90, 90, 90), width=3)
+            d.polygon([(x, 340), (x + 44, 340), (x + 52, 360), (x + 46, 520 + (i % 3) * 40), (x - 2, 520 + (i % 3) * 40), (x - 8, 360)], fill=c)
+            d.polygon([(x + 12, 330), (x + 32, 330), (x + 44, 340), (x, 340)], fill=(90, 90, 90))
+    d.rectangle((800, 240, 1120, 860), fill=(150, 60, 80)); [d.line((x, 250, x, 860), fill=(125, 45, 65), width=5) for x in range(815, 1120, 30)]
+    d.rectangle((790, 225, 1130, 245), fill=(120, 120, 130)); d.rounded_rectangle((850, 180, 1070, 225), 10, fill=(40, 40, 50)); d.text((960 - d.textlength("FITTING ROOM", font=F(26)) / 2, 188), "FITTING ROOM", font=F(26), fill="white")
+    d.rectangle((0, 860, W, 880), fill=(200, 185, 170)); _floor(d, (225, 215, 205), (205, 195, 185))
+    return im
+
+def bank():  # bank: teller windows, BANK sign, vault, ATM
+    im = Image.new("RGB", (W, H), (222, 228, 236)); d = ImageDraw.Draw(im)
+    for x in range(100, W, 300): d.rectangle((x, 0, x + 70, 880), fill=(205, 212, 222))  # columns
+    d.rounded_rectangle((700, 60, 1220, 170), 16, fill=(25, 60, 110)); d.text((960 - d.textlength("CITY BANK $", font=F(70)) / 2, 75), "CITY BANK $", font=F(70), fill=(240, 210, 110))
+    for i, x in enumerate((560, 860, 1160)):  # teller windows
+        d.rectangle((x, 260, x + 240, 600), fill=(180, 210, 230), outline=(25, 60, 110), width=10)
+        d.text((x + 120 - d.textlength(f"TELLER {i + 1}", font=F(28)) / 2, 215), f"TELLER {i + 1}", font=F(28), fill=(25, 60, 110))
+    d.ellipse((130, 300, 430, 600), fill=(150, 155, 165), outline=(90, 95, 105), width=14); d.ellipse((240, 410, 320, 490), outline=(90, 95, 105), width=10)  # vault
+    d.rounded_rectangle((1560, 330, 1760, 700), 14, fill=(60, 70, 90)); d.rectangle((1590, 370, 1730, 470), fill=(120, 200, 240)); d.text((1612, 500), "ATM", font=F(48), fill="white")
+    d.rectangle((0, 640, W, 880), fill=(120, 90, 70)); d.rectangle((0, 630, W, 652), fill=(235, 225, 210))
+    _floor(d, (200, 200, 205), (180, 180, 188))
+    return im
+
+def home():  # friend's house: dining room, family photos, lamp, dinner table
+    im = Image.new("RGB", (W, H), (240, 220, 190)); d = ImageDraw.Draw(im)
+    for x in range(0, W, 60): d.line((x, 0, x, 880), fill=(232, 210, 178), width=20)
+    for i, (x, y) in enumerate(((180, 200), (420, 160), (1360, 180), (1600, 220))):
+        d.rectangle((x, y, x + 180, y + 140), fill=(150, 100, 60)); d.rectangle((x + 14, y + 14, x + 166, y + 126), fill=[(170, 210, 240), (250, 220, 170), (200, 230, 200), (240, 200, 210)][i])
+        d.ellipse((x + 60, y + 40, x + 120, y + 100), fill=(250, 210, 170))
+    d.rectangle((760, 140, 1160, 520), fill=(120, 170, 220), outline=(255, 255, 255), width=16); d.line((960, 140, 960, 520), fill="white", width=10)
+    d.ellipse((860, 190, 940, 270), fill=(255, 245, 200))  # moon in window
+    d.line((960, 0, 960, 90), fill=(60, 50, 40), width=4); d.chord((880, 70, 1040, 200), 180, 360, fill=(250, 200, 90))
+    d.rectangle((0, 860, W, 880), fill=(190, 150, 110))
+    d.rectangle((0, 880, W, H), fill=(160, 110, 75)); [d.line((0, y, W, y), fill=(140, 95, 65), width=3) for y in range(880, H, 50)]
+    d.rounded_rectangle((640, 690, 1280, 760), 12, fill=(250, 250, 245)); d.rectangle((680, 760, 700, 880), fill=(120, 80, 55)); d.rectangle((1220, 760, 1240, 880), fill=(120, 80, 55))
+    for px in (760, 960, 1160): d.ellipse((px - 55, 655, px + 55, 705), fill="white", outline=(200, 200, 200), width=4)
+    d.rectangle((945, 590, 975, 680), fill=(240, 240, 230)); d.polygon([(960, 560), (948, 592), (972, 592)], fill=(255, 180, 60))  # candle
+    _plant(d, 60); _plant(d, 1860)
+    return im
+
+SCENES = {"airport": airport, "cafe": cafe, "office": office, "restaurant": restaurant, "quiz": quiz,
+          "hotel": hotel, "store": store, "bank": bank, "home": home}
+
+# owner rule: background must match the chapter's place 100%. Keyword in chapter name -> allowed scenes.
+SCENE_KEYS = [(("HOTEL",), ("hotel",)), (("STORE", "SHOP", "MALL", "BOUTIQUE"), ("store",)), (("BANK",), ("bank",)),
+              (("AIRPORT", "FLIGHT", "PLANE"), ("airport",)), (("CAFÉ", "CAFE", "COFFEE"), ("cafe",)),
+              (("OFFICE", "INTERVIEW", "MEETING", "WORK"), ("office",)), (("RESTAURANT", "FIRST DATE"), ("restaurant",)),
+              (("DINNER PARTY", "HOUSE", "HOME", "APARTMENT", "FAMILY"), ("home",)), (("TEST", "QUIZ"), ("quiz",))]
+
+def check_scenes(chapters):
+    bad = []
+    for c in chapters:
+        n = c["name"].upper(); hit = [ok for keys, ok in SCENE_KEYS if any(k in n for k in keys)]
+        if not hit: bad.append(f"{c['name']}: no scene known for this place — draw one in scenes_l.py and add it to SCENE_KEYS")
+        elif c["scene"] not in hit[0]: bad.append(f"{c['name']}: scene '{c['scene']}' does not match, use {hit[0]}")
+    return bad

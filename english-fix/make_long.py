@@ -200,7 +200,9 @@ def frame(spec, BGS, s, k):
         p = puppet(who, st, sc); im.paste(p, (int(cx - p.width / 2), 1020 - p.height), p)
     # camera: push-in on the speaker, stronger on funny/mistake moments
     zt = 1.12 if (s.get("chip") or s.get("chip_ok")) else 1.10 if s["kind"] == "beat" else 1.05 if talk else 1.0
-    pz = min(1, t / 0.5); z = 1 + (zt - 1) * (1 - (1 - pz) ** 3)
+    early = T0 < 30   # owner: first 30 s never static — punch-in 105-112% on every line, faster ease
+    if early: zt = 1.12 if (s.get("chip") or s.get("chip_ok") or s["kind"] == "beat") else 1.08 if talk else 1.05
+    pz = min(1, t / (0.3 if early else 0.5)); z = 1 + (zt - 1) * (1 - (1 - pz) ** 3)
     im = zoom(im, z, 470 if (talk and s["who"] == "T") else 1450 if talk else 960, 640); d = ImageDraw.Draw(im)
     d.rounded_rectangle((30, 24, 30 + d.textlength(spec["chapters"][s["ch"]]["name"], font=F(30)) + 40, 74), 25, fill=(20, 20, 30))
     d.text((50, 32), spec["chapters"][s["ch"]]["name"], font=F(30), fill=YEL)
@@ -258,7 +260,10 @@ def thumb(spec):
 def ts(sec): return f"{int(sec // 60)}:{int(sec % 60):02d}"
 
 def main(lid):
-    spec = json.load(open(f"long/{lid}.json")); segs = build(spec)
+    spec = json.load(open(f"long/{lid}.json"))
+    bad = scenes_l.check_scenes(spec["chapters"])  # owner: background must match each chapter's place 100%
+    if bad: sys.exit("Scene mismatch:\n" + "\n".join(bad))
+    segs = build(spec)
     c = chars(segs); n = sum(1 for s in segs if s["kind"] == "say"); cnt = sum(1 for s in segs if s["kind"] == "count")
     est = 0.91 * (c / (15.6 * make.SPEED) + n * 0.45 + cnt * COUNT)  # 0.91 = calibrated on trip v1 (est 7:15 vs real 6:36)
     left = None

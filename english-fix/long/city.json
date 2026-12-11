@@ -13,7 +13,7 @@
  "chapters": [
   {
    "name": "AT THE HOTEL",
-   "scene": "airport",
+   "scene": "hotel",
    "lines": [
     {
      "w": "L",
@@ -136,7 +136,7 @@
   {
    "name": "THE CLOTHING STORE",
    "intro": "Next, the clothing store. And she really wants to try something on.",
-   "scene": "cafe",
+   "scene": "store",
    "lines": [
     {
      "w": "L",
@@ -271,7 +271,7 @@
   {
    "name": "AT THE BANK",
    "intro": "Then she went to the bank. The bank manager is still confused.",
-   "scene": "office",
+   "scene": "bank",
    "lines": [
     {
      "w": "L",
@@ -394,7 +394,7 @@
   {
    "name": "THE DINNER PARTY",
    "intro": "And finally, dinner at a friend's house. Her friend's family will never forget this night.",
-   "scene": "restaurant",
+   "scene": "home",
    "lines": [
     {
      "w": "L",

@@ -36,3 +36,8 @@ All on-screen/voice/hashtag content in English.
 
 - NO background music in any short or long video (owner 2026-12-10). Sound effects (N° ding, countdown ticks, beats) stay.
 - Shorts: 0.25 s silent scene after the 1-frame cover, before the first word (LEAD in make.py).
+
+## Long videos — extra mandatory rules (owner, 2026-12-11)
+1. Background = chapter place, 100%. HOTEL → `hotel`, STORE/SHOP → `store`, BANK → `bank`, DINNER PARTY/HOME → `home`, AIRPORT → `airport`, CAFÉ → `cafe`, OFFICE/INTERVIEW → `office`, RESTAURANT/FIRST DATE → `restaurant`, TEST → `quiz`. `scenes_l.check_scenes()` runs before TTS and stops the render on a mismatch or an unknown place (then draw a new scene in scenes_l.py and add it to SCENE_KEYS).
+2. First 30 s never static: every line gets a punch-in (1.08 on speech, 1.12 on mistakes/corrections/beats) with a faster 0.3 s ease. Put the first 2–3 funny mistakes in the first 30 s.
+3. Rhythm break: never more than 4 mistake–correction pairs in a row inside a chapter. After every 4, an automatic beat (PLOT TWIST!/WAIT FOR IT... banner + zoom + whoosh/ding + hero reaction).

@@ -16,10 +16,34 @@ def whoosh():
     k = 60; z = np.convolve(z, np.ones(k) / k, "same") * 6
     return .35 * z * np.sin(np.pi * t / .4) ** 2
 S = {s["id"]: s for s in T["segments"]}
+# SFX are placed exactly where the template shows the matching visual (video.html):
+#   whoosh = numbered/chapter banner, ding = green ✅ card, thud = reaction
+try: SC = json.load(open(f"{ep}/scenes.json"))
+except Exception: SC = {}
+land = bool(SC.get("land")); lead = .35 if land else .25
+K = len(SC.get("dlg") or []) or sum(1 for k in S if k.endswith("a") and k[:-1].isdigit())
+banners = []
+if SC.get("scenes"):
+    for si, _ in SC["scenes"]:
+        g = S.get(f"s{si}") or (S.get("rc") if SC.get("chapters") and si == len(SC["scenes"]) else None)
+        if g: banners.append(g["start"] - lead)
+else:
+    banners = [S[f"{k}a"]["start"] - lead for k in range(1, K + 1) if f"{k}a" in S]
+    if "rc" in S: banners.append(S["rc"]["start"] - lead)
+def green(sid):
+    g = S.get(sid); d = (SC.get("disp") or {}).get(sid)
+    if not g or not d: return None
+    toks = d.split()
+    if len(toks) != len(g["words"]): return None
+    i = next((i for i, t in enumerate(toks) if "{{" in t), None)
+    return None if i is None else g["words"][i][1] - .15
+greens = [x for x in [green(f"{k}c") for k in range(1, K + 1)] + [green("tz2")] if x is not None]
+greens += [S[k]["start"] - .1 for k in S if k.startswith("q") and k.endswith("r")]
+for b in banners: add(max(0, b - .05), whoosh())
+for gt in greens: add(max(0, gt), ding())
 for sid, s in S.items():
-    if sid.endswith("a") or sid == "out": add(s["start"] - .25, whoosh())
-    if sid.endswith("c"): add(s["start"] - .02, thud())
-    if sid.endswith("e"): add(s["start"] - .12, ding())
+    if (sid.endswith("c") and sid[:-1].isdigit()) or sid == "tz2": add(s["start"] - .02, thud())
+print(f"sfx: {len(banners)} whoosh on banners, {len(greens)} ding on ✅ cards")
 w = wave.open(f"{ep}/sfx.wav", "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
 w.writeframes((np.clip(x, -1, 1) * 32767 * .6).astype("<i2").tobytes()); w.close()
 tot = T["total"]

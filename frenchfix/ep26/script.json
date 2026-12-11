@@ -1,0 +1,990 @@
+{
+ "lead": 0.3,
+ "tail": 1.5,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Rare, s'il vous plaît !",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Rare ?! Comme une espèce protégée ? Pour la viande peu cuite, on dit : saignant.",
+   "pause": 0.3
+  },
+  {
+   "id": "s1",
+   "lang": "fr",
+   "text": "Chapitre un : à la banque. Léa veut connaître sa balance… et le banquier ne comprend rien.",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Je peux vous aider ?",
+   "pause": 0.2
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Je voudrais connaître ma balance.",
+   "pause": 0.2
+  },
+  {
+   "id": "1q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : mon solde.",
+   "pause": 0.25
+  },
+  {
+   "id": "1e",
+   "lang": "frf",
+   "text": "Mon solde.",
+   "pause": 1.1
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Votre solde est de cent euros.",
+   "pause": 0.2
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Bien. Je veux faire une déposition.",
+   "pause": 0.2
+  },
+  {
+   "id": "2q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Une déposition ? Vous avez vu un crime ?! On dit : un dépôt.",
+   "pause": 0.25
+  },
+  {
+   "id": "2e",
+   "lang": "frf",
+   "text": "Un dépôt.",
+   "pause": 1.1
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Très bien. Et ensuite ?",
+   "pause": 0.2
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Je veux retirer de la monnaie.",
+   "pause": 0.2
+  },
+  {
+   "id": "3q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "La monnaie, ce sont les pièces ! On dit : retirer de l'argent.",
+   "pause": 0.25
+  },
+  {
+   "id": "3e",
+   "lang": "frf",
+   "text": "Retirer de l'argent.",
+   "pause": 1.1
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Il faut remplir ce document.",
+   "pause": 0.2
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "D'accord, je remplis la forme.",
+   "pause": 0.2
+  },
+  {
+   "id": "4q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "La forme ? Un carré, un cercle ? On dit : le formulaire.",
+   "pause": 0.25
+  },
+  {
+   "id": "4e",
+   "lang": "frf",
+   "text": "Le formulaire.",
+   "pause": 1.1
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Autre chose ?",
+   "pause": 0.2
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Oui, j'ai perdu ma carte. Je veux la canceller.",
+   "pause": 0.2
+  },
+  {
+   "id": "5q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Canceller, ce n'est pas français ! On dit : faire opposition.",
+   "pause": 0.25
+  },
+  {
+   "id": "5e",
+   "lang": "frf",
+   "text": "Faire opposition.",
+   "pause": 1.1
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Votre carte est bloquée. Autre chose ?",
+   "pause": 0.2
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Et je veux ouvrir un compte de sauvegarde.",
+   "pause": 0.2
+  },
+  {
+   "id": "6q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Sauvegarde, c'est pour l'ordinateur ! Pour mettre de l'argent de côté, on dit : un compte d'épargne.",
+   "pause": 0.25
+  },
+  {
+   "id": "6e",
+   "lang": "frf",
+   "text": "Un compte d'épargne.",
+   "pause": 1.1
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "C'est fait. Je peux vous aider encore ?",
+   "pause": 0.2
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Oui, pouvez-vous m'emprunter mille euros ?",
+   "pause": 0.2
+  },
+  {
+   "id": "7q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "M'emprunter ? C'est moi qui prête ! On dit : pouvez-vous me prêter mille euros ? Et la réponse est non !",
+   "pause": 0.25
+  },
+  {
+   "id": "7e",
+   "lang": "frf",
+   "text": "Me prêter mille euros.",
+   "pause": 1.1
+  },
+  {
+   "id": "s2",
+   "lang": "fr",
+   "text": "Chapitre deux : au restaurant. Attention, la cuisson va très mal finir.",
+   "pause": 0.3
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Bonsoir ! Une table pour une personne ?",
+   "pause": 0.2
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "Oui ! Je peux voir le menu ?",
+   "pause": 0.2
+  },
+  {
+   "id": "8q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Le menu, c'est la formule à prix fixe ! Pour voir tous les plats, on dit : la carte.",
+   "pause": 0.25
+  },
+  {
+   "id": "8e",
+   "lang": "frf",
+   "text": "La carte.",
+   "pause": 1.1
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "Vous avez choisi ?",
+   "pause": 0.2
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "Oui. Comme entrée, un steak frites.",
+   "pause": 0.2
+  },
+  {
+   "id": "9q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "Un steak en entrée ? L'entrée, c'est le début du repas ! Le steak, c'est le plat principal.",
+   "pause": 0.25
+  },
+  {
+   "id": "9e",
+   "lang": "frf",
+   "text": "En plat principal.",
+   "pause": 1.1
+  },
+  {
+   "id": "10a",
+   "lang": "fr",
+   "text": "Et la cuisson ?",
+   "pause": 0.2
+  },
+  {
+   "id": "10b",
+   "lang": "frf",
+   "text": "Rare, s'il vous plaît !",
+   "pause": 0.2
+  },
+  {
+   "id": "10q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "10c",
+   "lang": "fr",
+   "text": "Rare ?! Comme une espèce protégée ? Pour la viande peu cuite, on dit : saignant.",
+   "pause": 0.25
+  },
+  {
+   "id": "10e",
+   "lang": "frf",
+   "text": "Saignant.",
+   "pause": 1.1
+  },
+  {
+   "id": "11a",
+   "lang": "fr",
+   "text": "Voilà, avec la sauce au piment.",
+   "pause": 0.2
+  },
+  {
+   "id": "11b",
+   "lang": "frf",
+   "text": "Oh là là ! C'est très chaud !",
+   "pause": 0.2
+  },
+  {
+   "id": "11q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "11c",
+   "lang": "fr",
+   "text": "Chaud ? Il sort de la cuisine, c'est normal ! Pour le piment, on dit : ça pique !",
+   "pause": 0.25
+  },
+  {
+   "id": "11e",
+   "lang": "frf",
+   "text": "Ça pique.",
+   "pause": 1.1
+  },
+  {
+   "id": "12a",
+   "lang": "fr",
+   "text": "Un dessert ? Notre gâteau aux noix ?",
+   "pause": 0.2
+  },
+  {
+   "id": "12b",
+   "lang": "frf",
+   "text": "Non merci, je suis allergique à les noix.",
+   "pause": 0.2
+  },
+  {
+   "id": "12q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "12c",
+   "lang": "fr",
+   "text": "À les ? Ça se contracte ! On dit : allergique aux noix.",
+   "pause": 0.25
+  },
+  {
+   "id": "12e",
+   "lang": "frf",
+   "text": "Allergique aux noix.",
+   "pause": 1.1
+  },
+  {
+   "id": "13a",
+   "lang": "fr",
+   "text": "Alors, que voulez-vous ?",
+   "pause": 0.2
+  },
+  {
+   "id": "13b",
+   "lang": "frf",
+   "text": "Un chocolat mousse, s'il vous plaît.",
+   "pause": 0.2
+  },
+  {
+   "id": "13q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "13c",
+   "lang": "fr",
+   "text": "En français, c'est l'inverse ! On dit : une mousse au chocolat.",
+   "pause": 0.25
+  },
+  {
+   "id": "13e",
+   "lang": "frf",
+   "text": "Une mousse au chocolat.",
+   "pause": 1.1
+  },
+  {
+   "id": "14a",
+   "lang": "fr",
+   "text": "Voici l'addition.",
+   "pause": 0.2
+  },
+  {
+   "id": "14b",
+   "lang": "frf",
+   "text": "Merci ! Je laisse un tip sur la table.",
+   "pause": 0.2
+  },
+  {
+   "id": "14q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "14c",
+   "lang": "fr",
+   "text": "Un tip ? En France, on laisse un pourboire. Merci beaucoup !",
+   "pause": 0.25
+  },
+  {
+   "id": "14e",
+   "lang": "frf",
+   "text": "Un pourboire.",
+   "pause": 1.1
+  },
+  {
+   "id": "s3",
+   "lang": "fr",
+   "text": "Chapitre trois : à la gare. Un siège gratuit ? Pas en France !",
+   "pause": 0.3
+  },
+  {
+   "id": "15a",
+   "lang": "fr",
+   "text": "Bonjour, je vous écoute.",
+   "pause": 0.2
+  },
+  {
+   "id": "15b",
+   "lang": "frf",
+   "text": "Un ticket pour Lyon, s'il vous plaît.",
+   "pause": 0.2
+  },
+  {
+   "id": "15q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "15c",
+   "lang": "fr",
+   "text": "Un ticket, c'est pour le métro ! Pour le train, on dit : un billet.",
+   "pause": 0.25
+  },
+  {
+   "id": "15e",
+   "lang": "frf",
+   "text": "Un billet de train.",
+   "pause": 1.1
+  },
+  {
+   "id": "16a",
+   "lang": "fr",
+   "text": "Un aller simple ?",
+   "pause": 0.2
+  },
+  {
+   "id": "16b",
+   "lang": "frf",
+   "text": "Non, un billet de retour.",
+   "pause": 0.2
+  },
+  {
+   "id": "16q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "16c",
+   "lang": "fr",
+   "text": "Un retour ? Et l'aller, vous le faites à pied ? On dit : un aller-retour.",
+   "pause": 0.25
+  },
+  {
+   "id": "16e",
+   "lang": "frf",
+   "text": "Un aller-retour.",
+   "pause": 1.1
+  },
+  {
+   "id": "17a",
+   "lang": "fr",
+   "text": "Voilà votre billet !",
+   "pause": 0.2
+  },
+  {
+   "id": "17b",
+   "lang": "frf",
+   "text": "Merci ! Où est la plateforme ?",
+   "pause": 0.2
+  },
+  {
+   "id": "17q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "17c",
+   "lang": "fr",
+   "text": "La plateforme ? Ce n'est pas un jeu vidéo ! À la gare, on dit : le quai.",
+   "pause": 0.25
+  },
+  {
+   "id": "17e",
+   "lang": "frf",
+   "text": "Le quai.",
+   "pause": 1.1
+  },
+  {
+   "id": "18a",
+   "lang": "fr",
+   "text": "Voie trois. Mais attention…",
+   "pause": 0.2
+  },
+  {
+   "id": "18b",
+   "lang": "frf",
+   "text": "Quoi ? Le train est tard ?",
+   "pause": 0.2
+  },
+  {
+   "id": "18q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "18c",
+   "lang": "fr",
+   "text": "Tard, c'est pour l'heure ! Pour un train, on dit : il est en retard.",
+   "pause": 0.25
+  },
+  {
+   "id": "18e",
+   "lang": "frf",
+   "text": "Le train est en retard.",
+   "pause": 1.1
+  },
+  {
+   "id": "19a",
+   "lang": "fr",
+   "text": "Il arrive ! Quelle est votre place ?",
+   "pause": 0.2
+  },
+  {
+   "id": "19b",
+   "lang": "frf",
+   "text": "Mon chariot est le numéro cinq.",
+   "pause": 0.2
+  },
+  {
+   "id": "19q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "19c",
+   "lang": "fr",
+   "text": "Un chariot ? Comme au supermarché ? Dans le train, on dit : la voiture numéro cinq.",
+   "pause": 0.25
+  },
+  {
+   "id": "19e",
+   "lang": "frf",
+   "text": "Ma voiture n°5.",
+   "pause": 1.1
+  },
+  {
+   "id": "20a",
+   "lang": "fr",
+   "text": "Vous cherchez une place ?",
+   "pause": 0.2
+  },
+  {
+   "id": "20b",
+   "lang": "frf",
+   "text": "Oui ! Ce siège est gratuit ?",
+   "pause": 0.2
+  },
+  {
+   "id": "20q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "20c",
+   "lang": "fr",
+   "text": "Gratuit ?! Rien n'est gratuit ici ! On dit : cette place est libre ?",
+   "pause": 0.25
+  },
+  {
+   "id": "20e",
+   "lang": "frf",
+   "text": "Cette place est libre ?",
+   "pause": 1.1
+  },
+  {
+   "id": "21a",
+   "lang": "fr",
+   "text": "Tout va bien dans le train ?",
+   "pause": 0.2
+  },
+  {
+   "id": "21b",
+   "lang": "frf",
+   "text": "Oui, le conducteur a vérifié mon billet.",
+   "pause": 0.2
+  },
+  {
+   "id": "21q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "21c",
+   "lang": "fr",
+   "text": "Le conducteur conduit le train ! Celui qui vérifie, c'est le contrôleur. Bon voyage !",
+   "pause": 0.25
+  },
+  {
+   "id": "21e",
+   "lang": "frf",
+   "text": "Le contrôleur.",
+   "pause": 1.1
+  },
+  {
+   "id": "s4",
+   "lang": "fr",
+   "text": "Chapitre quatre : la visite d'appartement. Léa veut… danser ?",
+   "pause": 0.3
+  },
+  {
+   "id": "22a",
+   "lang": "fr",
+   "text": "Bonjour ! Vous cherchez un appartement ?",
+   "pause": 0.2
+  },
+  {
+   "id": "22b",
+   "lang": "frf",
+   "text": "Oui, je vais bouger le mois prochain.",
+   "pause": 0.2
+  },
+  {
+   "id": "22q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "22c",
+   "lang": "fr",
+   "text": "Bouger ? Vous allez danser ? Pour changer de logement, on dit : déménager.",
+   "pause": 0.25
+  },
+  {
+   "id": "22e",
+   "lang": "frf",
+   "text": "Je vais déménager.",
+   "pause": 1.1
+  },
+  {
+   "id": "23a",
+   "lang": "fr",
+   "text": "Quelle surface voulez-vous ?",
+   "pause": 0.2
+  },
+  {
+   "id": "23b",
+   "lang": "frf",
+   "text": "Environ cinquante mètres.",
+   "pause": 0.2
+  },
+  {
+   "id": "23q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "23c",
+   "lang": "fr",
+   "text": "Cinquante mètres ? C'est un couloir ! On dit : cinquante mètres carrés.",
+   "pause": 0.25
+  },
+  {
+   "id": "23e",
+   "lang": "frf",
+   "text": "50 mètres carrés.",
+   "pause": 1.1
+  },
+  {
+   "id": "24a",
+   "lang": "fr",
+   "text": "Celui-ci est au sixième étage.",
+   "pause": 0.2
+  },
+  {
+   "id": "24b",
+   "lang": "frf",
+   "text": "Il y a un élévateur ?",
+   "pause": 0.2
+  },
+  {
+   "id": "24q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "24c",
+   "lang": "fr",
+   "text": "Un élévateur ? C'est pour soulever des voitures ! On dit : un ascenseur.",
+   "pause": 0.25
+  },
+  {
+   "id": "24e",
+   "lang": "frf",
+   "text": "Un ascenseur.",
+   "pause": 1.1
+  },
+  {
+   "id": "25a",
+   "lang": "fr",
+   "text": "Oui, et voici le salon.",
+   "pause": 0.2
+  },
+  {
+   "id": "25b",
+   "lang": "frf",
+   "text": "Super ! Il est fourni ?",
+   "pause": 0.2
+  },
+  {
+   "id": "25q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "25c",
+   "lang": "fr",
+   "text": "Fourni avec quoi ? Des frites ? Avec des meubles, on dit : meublé.",
+   "pause": 0.25
+  },
+  {
+   "id": "25e",
+   "lang": "frf",
+   "text": "Il est meublé ?",
+   "pause": 1.1
+  },
+  {
+   "id": "26a",
+   "lang": "fr",
+   "text": "Et voici la chambre.",
+   "pause": 0.2
+  },
+  {
+   "id": "26b",
+   "lang": "frf",
+   "text": "Il y a un closet ?",
+   "pause": 0.2
+  },
+  {
+   "id": "26q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "26c",
+   "lang": "fr",
+   "text": "Un closet ? En France, pour ranger les vêtements, on dit : un placard.",
+   "pause": 0.25
+  },
+  {
+   "id": "26e",
+   "lang": "frf",
+   "text": "Un placard.",
+   "pause": 1.1
+  },
+  {
+   "id": "27a",
+   "lang": "fr",
+   "text": "Vous aimez lire ?",
+   "pause": 0.2
+  },
+  {
+   "id": "27b",
+   "lang": "frf",
+   "text": "Oui ! Je veux une librairie dans le salon.",
+   "pause": 0.2
+  },
+  {
+   "id": "27q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "27c",
+   "lang": "fr",
+   "text": "Une librairie ? Vous voulez vendre des livres ? Chez soi, on dit : une bibliothèque.",
+   "pause": 0.25
+  },
+  {
+   "id": "27e",
+   "lang": "frf",
+   "text": "Une bibliothèque.",
+   "pause": 1.1
+  },
+  {
+   "id": "28a",
+   "lang": "fr",
+   "text": "Alors, des questions ?",
+   "pause": 0.2
+  },
+  {
+   "id": "28b",
+   "lang": "frf",
+   "text": "Oui. Combien est la rente ?",
+   "pause": 0.2
+  },
+  {
+   "id": "28q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "28c",
+   "lang": "fr",
+   "text": "La rente ? Vous partez à la retraite ? On dit : le loyer. Et c'est mille euros !",
+   "pause": 0.25
+  },
+  {
+   "id": "28e",
+   "lang": "frf",
+   "text": "Le loyer.",
+   "pause": 1.1
+  },
+  {
+   "id": "rc",
+   "lang": "fr",
+   "text": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+   "pause": 0.3
+  },
+  {
+   "id": "q1",
+   "lang": "fr",
+   "text": "À la banque, tu veux savoir combien d'argent tu as.",
+   "pause": 1.5
+  },
+  {
+   "id": "q1r",
+   "lang": "frf",
+   "text": "Mon solde.",
+   "pause": 0.5
+  },
+  {
+   "id": "q2",
+   "lang": "fr",
+   "text": "Tu veux mettre de l'argent de côté.",
+   "pause": 1.5
+  },
+  {
+   "id": "q2r",
+   "lang": "frf",
+   "text": "Un compte d'épargne.",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "lang": "fr",
+   "text": "Tu veux ton steak peu cuit.",
+   "pause": 1.5
+  },
+  {
+   "id": "q3r",
+   "lang": "frf",
+   "text": "Saignant.",
+   "pause": 0.5
+  },
+  {
+   "id": "q4",
+   "lang": "fr",
+   "text": "Tu laisses de l'argent au serveur.",
+   "pause": 1.5
+  },
+  {
+   "id": "q4r",
+   "lang": "frf",
+   "text": "Un pourboire.",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "lang": "fr",
+   "text": "Tu cherches une place dans le train.",
+   "pause": 1.5
+  },
+  {
+   "id": "q5r",
+   "lang": "frf",
+   "text": "Cette place est libre ?",
+   "pause": 0.5
+  },
+  {
+   "id": "q6",
+   "lang": "fr",
+   "text": "Tu veux un billet pour aller et revenir.",
+   "pause": 1.5
+  },
+  {
+   "id": "q6r",
+   "lang": "frf",
+   "text": "Un aller-retour.",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "lang": "fr",
+   "text": "Tu vas changer de logement.",
+   "pause": 1.5
+  },
+  {
+   "id": "q7r",
+   "lang": "frf",
+   "text": "Je vais déménager.",
+   "pause": 0.5
+  },
+  {
+   "id": "q8",
+   "lang": "fr",
+   "text": "Tu demandes le prix de l'appartement chaque mois.",
+   "pause": 1.5
+  },
+  {
+   "id": "q8r",
+   "lang": "frf",
+   "text": "Le loyer.",
+   "pause": 0.5
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire, et abonne-toi pour la suite !",
+   "pause": 0
+  }
+ ]
+}

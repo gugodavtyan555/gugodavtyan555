@@ -35,3 +35,4 @@ Format: date · status · title · hook · formula/theme
 2026-12-09 · PRODUCED (ep23, SHORT 71 s, 7 mistakes) · «Léa à la gare» · siège gratuit→place libre (hook), ticket→billet, billet de retour→aller-retour, plateforme→quai, train tard→en retard, chariot→voiture, conducteur→contrôleur
 2026-12-10 · PRODUCED (ep24, SHORT 70 s, 7 mistakes) · «Visite d'appartement» · bouger→déménager (hook), 50 mètres→mètres carrés, élévateur→ascenseur, fourni→meublé, closet→placard, librairie→bibliothèque, rente→loyer
 2026-12-11 · PRODUCED (ep25, SHORT, 7 mistakes, re-rendered in the main session) · «À la poste» · délivré→livré (hook), coutumes→douane, code zip→code postal, enregistrée→recommandée, ramasser→retirer, la ligne→la file d'attente, boîte mail→boîte aux lettres
+2026-12-11 · PRODUCED (ep26, LONG 8:52, 4 chapters + test) · «Un steak rare ?! 28 erreurs» · scenes reused from ep21 banque, ep22 restaurant, ep23 gare, ep24 appartement

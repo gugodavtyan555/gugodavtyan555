@@ -1,0 +1,396 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "chip0": "🏦 À LA BANQUE",
+ "rcChip": "🎯 À TOI DE JOUER",
+ "scenes": [
+  [
+   1,
+   "🏦 À LA BANQUE"
+  ],
+  [
+   2,
+   "🍽️ AU RESTAURANT"
+  ],
+  [
+   3,
+   "🚆 À LA GARE"
+  ],
+  [
+   4,
+   "🏠 L'APPARTEMENT"
+  ],
+  [
+   5,
+   "🎯 À TOI DE JOUER"
+  ]
+ ],
+ "chapters": [
+  {
+   "s": "s1",
+   "theme": {
+    "g1": "#f59e0b",
+    "g2": "#1e3a8a",
+    "dk": "#0a1024",
+    "awn": "#1d4ed8",
+    "awd": "#1e3a8a"
+   }
+  },
+  {
+   "s": "s2",
+   "theme": {
+    "g1": "#ef4444",
+    "g2": "#7f1d1d",
+    "dk": "#1c0606",
+    "awn": "#dc2626",
+    "awd": "#7f1d1d"
+   }
+  },
+  {
+   "s": "s3",
+   "theme": {
+    "g1": "#22d3ee",
+    "g2": "#155e75",
+    "dk": "#06141c",
+    "awn": "#0891b2",
+    "awd": "#155e75"
+   }
+  },
+  {
+   "s": "s4",
+   "theme": {
+    "g1": "#f97316",
+    "g2": "#0f766e",
+    "dk": "#071a17",
+    "awn": "#14b8a6",
+    "awd": "#0f766e"
+   }
+  },
+  {
+   "s": "rc",
+   "theme": {
+    "g1": "#22c55e",
+    "g2": "#14532d",
+    "dk": "#04140a",
+    "awn": "#22c55e",
+    "awd": "#166534"
+   }
+  }
+ ],
+ "cdq": true,
+ "teaser": {
+  "wrong": "Rare",
+  "n": null
+ },
+ "recapMap": [
+  {
+   "wrong": "",
+   "right": "Mon solde"
+  },
+  {
+   "wrong": "",
+   "right": "Un compte d'épargne"
+  },
+  {
+   "wrong": "",
+   "right": "Saignant"
+  },
+  {
+   "wrong": "",
+   "right": "Un pourboire"
+  },
+  {
+   "wrong": "",
+   "right": "Cette place est libre ?"
+  },
+  {
+   "wrong": "",
+   "right": "Un aller-retour"
+  },
+  {
+   "wrong": "",
+   "right": "Je vais déménager"
+  },
+  {
+   "wrong": "",
+   "right": "Le loyer"
+  }
+ ],
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "🏦 À LA BANQUE",
+  "🏦 À LA BANQUE",
+  "🏦 À LA BANQUE",
+  "🏦 À LA BANQUE",
+  "🏦 À LA BANQUE",
+  "🏦 À LA BANQUE",
+  "🏦 À LA BANQUE",
+  "🍽️ AU RESTAURANT",
+  "🍽️ AU RESTAURANT",
+  "🍽️ AU RESTAURANT",
+  "🍽️ AU RESTAURANT",
+  "🍽️ AU RESTAURANT",
+  "🍽️ AU RESTAURANT",
+  "🍽️ AU RESTAURANT",
+  "🚆 À LA GARE",
+  "🚆 À LA GARE",
+  "🚆 À LA GARE",
+  "🚆 À LA GARE",
+  "🚆 À LA GARE",
+  "🚆 À LA GARE",
+  "🚆 À LA GARE",
+  "🏠 L'APPARTEMENT",
+  "🏠 L'APPARTEMENT",
+  "🏠 L'APPARTEMENT",
+  "🏠 L'APPARTEMENT",
+  "🏠 L'APPARTEMENT",
+  "🏠 L'APPARTEMENT",
+  "🏠 L'APPARTEMENT"
+ ],
+ "disp": {
+  "tz": "[[Rare, s'il vous plaît !]]",
+  "1b": "[[Je voudrais connaître ma balance.]]",
+  "1c": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : {{mon solde.}}",
+  "1e": "{{Mon solde.}}",
+  "2b": "[[Bien. Je veux faire une déposition.]]",
+  "2c": "Une déposition ? Vous avez vu un crime ?! On dit : {{un dépôt.}}",
+  "2e": "{{Un dépôt.}}",
+  "3b": "[[Je veux retirer de la monnaie.]]",
+  "3c": "La monnaie, ce sont les pièces ! On dit : {{retirer de l'argent.}}",
+  "3e": "{{Retirer de l'argent.}}",
+  "4b": "[[D'accord, je remplis la forme.]]",
+  "4c": "La forme ? Un carré, un cercle ? On dit : {{le formulaire.}}",
+  "4e": "{{Le formulaire.}}",
+  "5b": "[[Oui, j'ai perdu ma carte. Je veux la canceller.]]",
+  "5c": "Canceller, ce n'est pas français ! On dit : {{faire opposition.}}",
+  "5e": "{{Faire opposition.}}",
+  "6b": "[[Et je veux ouvrir un compte de sauvegarde.]]",
+  "6c": "Sauvegarde, c'est pour l'ordinateur ! Pour mettre de l'argent de côté, on dit : {{un compte d'épargne.}}",
+  "6e": "{{Un compte d'épargne.}}",
+  "7b": "[[Oui, pouvez-vous m'emprunter mille euros ?]]",
+  "7c": "M'emprunter ? C'est moi qui prête ! On dit : {{pouvez-vous me prêter mille euros ?}} Et la réponse est non !",
+  "7e": "{{Me prêter 1000 €.}}",
+  "8b": "[[Oui ! Je peux voir le menu ?]]",
+  "8c": "Le menu, c'est la formule à prix fixe ! Pour voir tous les plats, on dit : {{la carte.}}",
+  "8e": "{{La carte.}}",
+  "9b": "[[Oui. Comme entrée, un steak frites.]]",
+  "9c": "Un steak en entrée ? L'entrée, c'est le début du repas ! Le steak, c'est {{le plat principal.}}",
+  "9e": "{{En plat principal.}}",
+  "10b": "[[Rare, s'il vous plaît !]]",
+  "10c": "Rare ?! Comme une espèce protégée ? Pour la viande peu cuite, on dit : {{saignant.}}",
+  "10e": "{{Saignant.}}",
+  "11b": "[[Oh là là ! C'est très chaud !]]",
+  "11c": "Chaud ? Il sort de la cuisine, c'est normal ! Pour le piment, on dit : {{ça pique !}}",
+  "11e": "{{Ça pique.}}",
+  "12b": "[[Non merci, je suis allergique à les noix.]]",
+  "12c": "À les ? Ça se contracte ! On dit : {{allergique aux noix.}}",
+  "12e": "{{Allergique aux noix.}}",
+  "13b": "[[Un chocolat mousse, s'il vous plaît.]]",
+  "13c": "En français, c'est l'inverse ! On dit : {{une mousse au chocolat.}}",
+  "13e": "{{Une mousse au chocolat.}}",
+  "14b": "[[Merci ! Je laisse un tip sur la table.]]",
+  "14c": "Un tip ? En France, on laisse {{un pourboire.}} Merci beaucoup !",
+  "14e": "{{Un pourboire.}}",
+  "15b": "[[Un ticket pour Lyon, s'il vous plaît.]]",
+  "15c": "Un ticket, c'est pour le métro ! Pour le train, on dit : {{un billet.}}",
+  "15e": "{{Un billet de train.}}",
+  "16b": "[[Non, un billet de retour.]]",
+  "16c": "Un retour ? Et l'aller, vous le faites à pied ? On dit : {{un aller-retour.}}",
+  "16e": "{{Un aller-retour.}}",
+  "17b": "[[Merci ! Où est la plateforme ?]]",
+  "17c": "La plateforme ? Ce n'est pas un jeu vidéo ! À la gare, on dit : {{le quai.}}",
+  "17e": "{{Le quai.}}",
+  "18b": "[[Quoi ? Le train est tard ?]]",
+  "18c": "Tard, c'est pour l'heure ! Pour un train, on dit : {{il est en retard.}}",
+  "18e": "{{Le train est en retard.}}",
+  "19b": "[[Mon chariot est le numéro cinq.]]",
+  "19c": "Un chariot ? Comme au supermarché ? Dans le train, on dit : {{la voiture numéro cinq.}}",
+  "19e": "{{Ma voiture n°5.}}",
+  "20b": "[[Oui ! Ce siège est gratuit ?]]",
+  "20c": "Gratuit ?! Rien n'est gratuit ici ! On dit : {{cette place est libre ?}}",
+  "20e": "{{Cette place est libre ?}}",
+  "21b": "[[Oui, le conducteur a vérifié mon billet.]]",
+  "21c": "Le conducteur conduit le train ! Celui qui vérifie, c'est {{le contrôleur.}} Bon voyage !",
+  "21e": "{{Le contrôleur.}}",
+  "22b": "[[Oui, je vais bouger le mois prochain.]]",
+  "22c": "Bouger ? Vous allez danser ? Pour changer de logement, on dit : {{déménager.}}",
+  "22e": "{{Je vais déménager.}}",
+  "23b": "[[Environ cinquante mètres.]]",
+  "23c": "Cinquante mètres ? C'est un couloir ! On dit : {{cinquante mètres carrés.}}",
+  "23e": "{{50 mètres carrés.}}",
+  "24b": "[[Il y a un élévateur ?]]",
+  "24c": "Un élévateur ? C'est pour soulever des voitures ! On dit : {{un ascenseur.}}",
+  "24e": "{{Un ascenseur.}}",
+  "25b": "[[Super ! Il est fourni ?]]",
+  "25c": "Fourni avec quoi ? Des frites ? Avec des meubles, on dit : {{meublé.}}",
+  "25e": "{{Il est meublé ?}}",
+  "26b": "[[Il y a un closet ?]]",
+  "26c": "Un closet ? En France, pour ranger les vêtements, on dit : {{un placard.}}",
+  "26e": "{{Un placard.}}",
+  "27b": "[[Oui ! Je veux une librairie dans le salon.]]",
+  "27c": "Une librairie ? Vous voulez vendre des livres ? Chez soi, on dit : {{une bibliothèque.}}",
+  "27e": "{{Une bibliothèque.}}",
+  "28b": "[[Oui. Combien est la rente ?]]",
+  "28c": "La rente ? Vous partez à la retraite ? On dit : {{le loyer.}} Et c'est mille euros !",
+  "28e": "{{Le loyer.}}",
+  "q1r": "{{Mon solde.}}",
+  "q2r": "{{Un compte d'épargne.}}",
+  "q3r": "{{Saignant.}}",
+  "q4r": "{{Un pourboire.}}",
+  "q5r": "{{Cette place est libre ?}}",
+  "q6r": "{{Un aller-retour.}}",
+  "q7r": "{{Je vais déménager.}}",
+  "q8r": "{{Le loyer.}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Ma balance",
+   "right": "Mon solde"
+  },
+  {
+   "wrong": "Une déposition",
+   "right": "Un dépôt"
+  },
+  {
+   "wrong": "Retirer de la monnaie",
+   "right": "Retirer de l'argent"
+  },
+  {
+   "wrong": "La forme",
+   "right": "Le formulaire"
+  },
+  {
+   "wrong": "Canceller ma carte",
+   "right": "Faire opposition"
+  },
+  {
+   "wrong": "Un compte de sauvegarde",
+   "right": "Un compte d'épargne"
+  },
+  {
+   "wrong": "M'emprunter 1000 €",
+   "right": "Me prêter 1000 €"
+  },
+  {
+   "wrong": "Le menu",
+   "right": "La carte"
+  },
+  {
+   "wrong": "En entrée : un steak",
+   "right": "En plat principal"
+  },
+  {
+   "wrong": "Rare",
+   "right": "Saignant"
+  },
+  {
+   "wrong": "C'est chaud",
+   "right": "Ça pique"
+  },
+  {
+   "wrong": "Allergique à les noix",
+   "right": "Allergique aux noix"
+  },
+  {
+   "wrong": "Un chocolat mousse",
+   "right": "Une mousse au chocolat"
+  },
+  {
+   "wrong": "Un tip",
+   "right": "Un pourboire"
+  },
+  {
+   "wrong": "Un ticket de train",
+   "right": "Un billet de train"
+  },
+  {
+   "wrong": "Un billet de retour",
+   "right": "Un aller-retour"
+  },
+  {
+   "wrong": "La plateforme",
+   "right": "Le quai"
+  },
+  {
+   "wrong": "Le train est tard",
+   "right": "Le train est en retard"
+  },
+  {
+   "wrong": "Mon chariot n°5",
+   "right": "Ma voiture n°5"
+  },
+  {
+   "wrong": "Ce siège est gratuit ?",
+   "right": "Cette place est libre ?"
+  },
+  {
+   "wrong": "Le conducteur",
+   "right": "Le contrôleur"
+  },
+  {
+   "wrong": "Je vais bouger",
+   "right": "Je vais déménager"
+  },
+  {
+   "wrong": "50 mètres",
+   "right": "50 mètres carrés"
+  },
+  {
+   "wrong": "Un élévateur",
+   "right": "Un ascenseur"
+  },
+  {
+   "wrong": "Il est fourni ?",
+   "right": "Il est meublé ?"
+  },
+  {
+   "wrong": "Un closet",
+   "right": "Un placard"
+  },
+  {
+   "wrong": "Une librairie",
+   "right": "Une bibliothèque"
+  },
+  {
+   "wrong": "La rente",
+   "right": "Le loyer"
+  }
+ ]
+}

@@ -1,0 +1,379 @@
+{
+ "teaser": {
+  "chapter": 2,
+  "item": 3,
+  "react": "Rare ?! Comme une espèce protégée ? Pour la viande peu cuite, on dit : saignant."
+ },
+ "ask": "Et toi, comment tu dirais ça ?",
+ "chapters": [
+  {
+   "title": "🏦 À LA BANQUE",
+   "hook": "Chapitre un : à la banque. Léa veut connaître sa balance… et le banquier ne comprend rien.",
+   "theme": {
+    "g1": "#f59e0b",
+    "g2": "#1e3a8a",
+    "dk": "#0a1024",
+    "awn": "#1d4ed8",
+    "awd": "#1e3a8a"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Je peux vous aider ?",
+     "wrong": "Je voudrais connaître ma balance.",
+     "c": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : {{mon solde.}}",
+     "right": "Mon solde.",
+     "cw": "Ma balance",
+     "cr": "Mon solde"
+    },
+    {
+     "a": "Votre solde est de cent euros.",
+     "wrong": "Bien. Je veux faire une déposition.",
+     "c": "Une déposition ? Vous avez vu un crime ?! On dit : {{un dépôt.}}",
+     "right": "Un dépôt.",
+     "cw": "Une déposition",
+     "cr": "Un dépôt"
+    },
+    {
+     "a": "Très bien. Et ensuite ?",
+     "wrong": "Je veux retirer de la monnaie.",
+     "c": "La monnaie, ce sont les pièces ! On dit : {{retirer de l'argent.}}",
+     "right": "Retirer de l'argent.",
+     "cw": "Retirer de la monnaie",
+     "cr": "Retirer de l'argent"
+    },
+    {
+     "a": "Il faut remplir ce document.",
+     "wrong": "D'accord, je remplis la forme.",
+     "c": "La forme ? Un carré, un cercle ? On dit : {{le formulaire.}}",
+     "right": "Le formulaire.",
+     "cw": "La forme",
+     "cr": "Le formulaire"
+    },
+    {
+     "a": "Autre chose ?",
+     "wrong": "Oui, j'ai perdu ma carte. Je veux la canceller.",
+     "c": "Canceller, ce n'est pas français ! On dit : {{faire opposition.}}",
+     "right": "Faire opposition.",
+     "cw": "Canceller ma carte",
+     "cr": "Faire opposition"
+    },
+    {
+     "a": "Votre carte est bloquée. Autre chose ?",
+     "wrong": "Et je veux ouvrir un compte de sauvegarde.",
+     "c": "Sauvegarde, c'est pour l'ordinateur ! Pour mettre de l'argent de côté, on dit : {{un compte d'épargne.}}",
+     "right": "Un compte d'épargne.",
+     "cw": "Un compte de sauvegarde",
+     "cr": "Un compte d'épargne"
+    },
+    {
+     "a": "C'est fait. Je peux vous aider encore ?",
+     "wrong": "Oui, pouvez-vous m'emprunter mille euros ?",
+     "c": "M'emprunter ? C'est moi qui prête ! On dit : {{pouvez-vous me prêter mille euros ?}} Et la réponse est non !",
+     "right": "Me prêter 1000 €.",
+     "cw": "M'emprunter 1000 €",
+     "cr": "Me prêter 1000 €"
+    }
+   ]
+  },
+  {
+   "title": "🍽️ AU RESTAURANT",
+   "hook": "Chapitre deux : au restaurant. Attention, la cuisson va très mal finir.",
+   "theme": {
+    "g1": "#ef4444",
+    "g2": "#7f1d1d",
+    "dk": "#1c0606",
+    "awn": "#dc2626",
+    "awd": "#7f1d1d"
+   },
+   "items": [
+    {
+     "a": "Bonsoir ! Une table pour une personne ?",
+     "wrong": "Oui ! Je peux voir le menu ?",
+     "c": "Le menu, c'est la formule à prix fixe ! Pour voir tous les plats, on dit : {{la carte.}}",
+     "right": "La carte.",
+     "cw": "Le menu",
+     "cr": "La carte"
+    },
+    {
+     "a": "Vous avez choisi ?",
+     "wrong": "Oui. Comme entrée, un steak frites.",
+     "c": "Un steak en entrée ? L'entrée, c'est le début du repas ! Le steak, c'est {{le plat principal.}}",
+     "right": "En plat principal.",
+     "cw": "En entrée : un steak",
+     "cr": "En plat principal"
+    },
+    {
+     "a": "Et la cuisson ?",
+     "wrong": "Rare, s'il vous plaît !",
+     "c": "Rare ?! Comme une espèce protégée ? Pour la viande peu cuite, on dit : {{saignant.}}",
+     "right": "Saignant.",
+     "cw": "Rare",
+     "cr": "Saignant"
+    },
+    {
+     "a": "Voilà, avec la sauce au piment.",
+     "wrong": "Oh là là ! C'est très chaud !",
+     "c": "Chaud ? Il sort de la cuisine, c'est normal ! Pour le piment, on dit : {{ça pique !}}",
+     "right": "Ça pique.",
+     "cw": "C'est chaud",
+     "cr": "Ça pique"
+    },
+    {
+     "a": "Un dessert ? Notre gâteau aux noix ?",
+     "wrong": "Non merci, je suis allergique à les noix.",
+     "c": "À les ? Ça se contracte ! On dit : {{allergique aux noix.}}",
+     "right": "Allergique aux noix.",
+     "cw": "Allergique à les noix",
+     "cr": "Allergique aux noix"
+    },
+    {
+     "a": "Alors, que voulez-vous ?",
+     "wrong": "Un chocolat mousse, s'il vous plaît.",
+     "c": "En français, c'est l'inverse ! On dit : {{une mousse au chocolat.}}",
+     "right": "Une mousse au chocolat.",
+     "cw": "Un chocolat mousse",
+     "cr": "Une mousse au chocolat"
+    },
+    {
+     "a": "Voici l'addition.",
+     "wrong": "Merci ! Je laisse un tip sur la table.",
+     "c": "Un tip ? En France, on laisse {{un pourboire.}} Merci beaucoup !",
+     "right": "Un pourboire.",
+     "cw": "Un tip",
+     "cr": "Un pourboire"
+    }
+   ]
+  },
+  {
+   "title": "🚆 À LA GARE",
+   "hook": "Chapitre trois : à la gare. Un siège gratuit ? Pas en France !",
+   "theme": {
+    "g1": "#22d3ee",
+    "g2": "#155e75",
+    "dk": "#06141c",
+    "awn": "#0891b2",
+    "awd": "#155e75"
+   },
+   "items": [
+    {
+     "a": "Bonjour, je vous écoute.",
+     "wrong": "Un ticket pour Lyon, s'il vous plaît.",
+     "c": "Un ticket, c'est pour le métro ! Pour le train, on dit : {{un billet.}}",
+     "right": "Un billet de train.",
+     "cw": "Un ticket de train",
+     "cr": "Un billet de train"
+    },
+    {
+     "a": "Un aller simple ?",
+     "wrong": "Non, un billet de retour.",
+     "c": "Un retour ? Et l'aller, vous le faites à pied ? On dit : {{un aller-retour.}}",
+     "right": "Un aller-retour.",
+     "cw": "Un billet de retour",
+     "cr": "Un aller-retour"
+    },
+    {
+     "a": "Voilà votre billet !",
+     "wrong": "Merci ! Où est la plateforme ?",
+     "c": "La plateforme ? Ce n'est pas un jeu vidéo ! À la gare, on dit : {{le quai.}}",
+     "right": "Le quai.",
+     "cw": "La plateforme",
+     "cr": "Le quai"
+    },
+    {
+     "a": "Voie trois. Mais attention…",
+     "wrong": "Quoi ? Le train est tard ?",
+     "c": "Tard, c'est pour l'heure ! Pour un train, on dit : {{il est en retard.}}",
+     "right": "Le train est en retard.",
+     "cw": "Le train est tard",
+     "cr": "Le train est en retard"
+    },
+    {
+     "a": "Il arrive ! Quelle est votre place ?",
+     "wrong": "Mon chariot est le numéro cinq.",
+     "c": "Un chariot ? Comme au supermarché ? Dans le train, on dit : {{la voiture numéro cinq.}}",
+     "right": "Ma voiture n°5.",
+     "cw": "Mon chariot n°5",
+     "cr": "Ma voiture n°5"
+    },
+    {
+     "a": "Vous cherchez une place ?",
+     "wrong": "Oui ! Ce siège est gratuit ?",
+     "c": "Gratuit ?! Rien n'est gratuit ici ! On dit : {{cette place est libre ?}}",
+     "right": "Cette place est libre ?",
+     "cw": "Ce siège est gratuit ?",
+     "cr": "Cette place est libre ?"
+    },
+    {
+     "a": "Tout va bien dans le train ?",
+     "wrong": "Oui, le conducteur a vérifié mon billet.",
+     "c": "Le conducteur conduit le train ! Celui qui vérifie, c'est {{le contrôleur.}} Bon voyage !",
+     "right": "Le contrôleur.",
+     "cw": "Le conducteur",
+     "cr": "Le contrôleur"
+    }
+   ]
+  },
+  {
+   "title": "🏠 L'APPARTEMENT",
+   "hook": "Chapitre quatre : la visite d'appartement. Léa veut… danser ?",
+   "theme": {
+    "g1": "#f97316",
+    "g2": "#0f766e",
+    "dk": "#071a17",
+    "awn": "#14b8a6",
+    "awd": "#0f766e"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Vous cherchez un appartement ?",
+     "wrong": "Oui, je vais bouger le mois prochain.",
+     "c": "Bouger ? Vous allez danser ? Pour changer de logement, on dit : {{déménager.}}",
+     "right": "Je vais déménager.",
+     "cw": "Je vais bouger",
+     "cr": "Je vais déménager"
+    },
+    {
+     "a": "Quelle surface voulez-vous ?",
+     "wrong": "Environ cinquante mètres.",
+     "c": "Cinquante mètres ? C'est un couloir ! On dit : {{cinquante mètres carrés.}}",
+     "right": "50 mètres carrés.",
+     "cw": "50 mètres",
+     "cr": "50 mètres carrés"
+    },
+    {
+     "a": "Celui-ci est au sixième étage.",
+     "wrong": "Il y a un élévateur ?",
+     "c": "Un élévateur ? C'est pour soulever des voitures ! On dit : {{un ascenseur.}}",
+     "right": "Un ascenseur.",
+     "cw": "Un élévateur",
+     "cr": "Un ascenseur"
+    },
+    {
+     "a": "Oui, et voici le salon.",
+     "wrong": "Super ! Il est fourni ?",
+     "c": "Fourni avec quoi ? Des frites ? Avec des meubles, on dit : {{meublé.}}",
+     "right": "Il est meublé ?",
+     "cw": "Il est fourni ?",
+     "cr": "Il est meublé ?"
+    },
+    {
+     "a": "Et voici la chambre.",
+     "wrong": "Il y a un closet ?",
+     "c": "Un closet ? En France, pour ranger les vêtements, on dit : {{un placard.}}",
+     "right": "Un placard.",
+     "cw": "Un closet",
+     "cr": "Un placard"
+    },
+    {
+     "a": "Vous aimez lire ?",
+     "wrong": "Oui ! Je veux une librairie dans le salon.",
+     "c": "Une librairie ? Vous voulez vendre des livres ? Chez soi, on dit : {{une bibliothèque.}}",
+     "right": "Une bibliothèque.",
+     "cw": "Une librairie",
+     "cr": "Une bibliothèque"
+    },
+    {
+     "a": "Alors, des questions ?",
+     "wrong": "Oui. Combien est la rente ?",
+     "c": "La rente ? Vous partez à la retraite ? On dit : {{le loyer.}} Et c'est mille euros !",
+     "right": "Le loyer.",
+     "cw": "La rente",
+     "cr": "Le loyer"
+    }
+   ]
+  }
+ ],
+ "test": {
+  "title": "🎯 À TOI DE JOUER",
+  "hook": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+  "theme": {
+   "g1": "#22c55e",
+   "g2": "#14532d",
+   "dk": "#04140a",
+   "awn": "#22c55e",
+   "awd": "#166534"
+  },
+  "items": [
+   {
+    "prompt": "À la banque, tu veux savoir combien d'argent tu as.",
+    "ref": [
+     1,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu veux mettre de l'argent de côté.",
+    "ref": [
+     1,
+     6
+    ]
+   },
+   {
+    "prompt": "Tu veux ton steak peu cuit.",
+    "ref": [
+     2,
+     3
+    ]
+   },
+   {
+    "prompt": "Tu laisses de l'argent au serveur.",
+    "ref": [
+     2,
+     7
+    ]
+   },
+   {
+    "prompt": "Tu cherches une place dans le train.",
+    "ref": [
+     3,
+     6
+    ]
+   },
+   {
+    "prompt": "Tu veux un billet pour aller et revenir.",
+    "ref": [
+     3,
+     2
+    ]
+   },
+   {
+    "prompt": "Tu vas changer de logement.",
+    "ref": [
+     4,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu demandes le prix de l'appartement chaque mois.",
+    "ref": [
+     4,
+     7
+    ]
+   }
+  ]
+ },
+ "outro": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire, et abonne-toi pour la suite !",
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ]
+}

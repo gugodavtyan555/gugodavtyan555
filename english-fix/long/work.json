@@ -1,0 +1,611 @@
+{
+ "id": "work",
+ "title": "Don't Say \"Formation\" at Work! English False Friends at the Office, Meeting, Lunch & Coffee Break",
+ "thumb": {
+  "words": "OOPS AT WORK!",
+  "good": "TRAINING",
+  "bad": "FORMATION",
+  "good_icon": "📚",
+  "bad_icon": "🦅",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "FIRST DAY AT WORK",
+   "scene": "office",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, big news! Today I have a [[formation]] at my new job!",
+     "chip": "I have a formation"
+    },
+    {
+     "w": "T",
+     "t": "A formation? Like birds flying in a V? Or soldiers marching? At work, you have a training session.",
+     "chip_ok": "I have a training session",
+     "icon": "🦅",
+     "lit": "formation = a shape, like birds in a V"
+    },
+    {
+     "w": "T",
+     "t": "This week: your first day at work, the big meeting, lunch with the team, and the coffee break. Every place has a word that makes your colleagues laugh. Let's fix them."
+    },
+    {
+     "w": "L",
+     "t": "Oh no. I forgot my [[agenda]] at home!",
+     "chip": "I forgot my agenda"
+    },
+    {
+     "w": "L",
+     "t": "Where can I [[let]] my coat?",
+     "chip": "Where can I let my coat?"
+    },
+    {
+     "w": "T",
+     "t": "Let it? Let it do what? Let it go, like in the song? You leave your coat somewhere.",
+     "chip_ok": "Where can I leave my coat?",
+     "icon": "🧥",
+     "lit": "let = allow"
+    },
+    {
+     "w": "T",
+     "t": "An agenda is the list of topics for a meeting! The little book with all your dates is a planner.",
+     "chip_ok": "I forgot my planner",
+     "icon": "📋",
+     "lit": "agenda = list of meeting topics"
+    },
+    {
+     "w": "L",
+     "t": "And who works in [[informatics]] here? My computer is so slow.",
+     "chip": "Who works in informatics?"
+    },
+    {
+     "w": "L",
+     "t": "Help! My [[ordinator]] doesn't turn on!",
+     "chip": "My ordinator doesn't turn on"
+    },
+    {
+     "w": "T",
+     "t": "Ordinator? Is it a robot from an action movie? It's just your computer. Try the power button.",
+     "chip_ok": "My computer doesn't turn on",
+     "icon": "🤖",
+     "lit": "ordinator = movie robot"
+    },
+    {
+     "w": "T",
+     "t": "Informatics sounds like a university subject. In an office, the computer people are in IT.",
+     "chip_ok": "Who works in IT?",
+     "icon": "🎓",
+     "lit": "informatics = a university subject"
+    },
+    {
+     "w": "L",
+     "t": "Where is the [[office material]]? I need pens and paper.",
+     "chip": "Where is the office material?"
+    },
+    {
+     "w": "T",
+     "t": "Material is fabric, like cotton or wool! Pens, paper and staples are office supplies.",
+     "chip_ok": "Where are the office supplies?",
+     "icon": "🧵",
+     "lit": "material = fabric"
+    },
+    {
+     "w": "L",
+     "t": "I love this company. Our [[mark]] is famous everywhere!",
+     "chip": "Our mark is famous"
+    },
+    {
+     "w": "T",
+     "t": "A mark is a little spot, like coffee on your shirt! The company name and logo is the brand.",
+     "chip_ok": "Our brand is famous",
+     "icon": "☕",
+     "lit": "mark = a spot on your shirt"
+    },
+    {
+     "w": "L",
+     "t": "By the way, what is the [[direction]] of the office? For my taxi.",
+     "chip": "What is the direction?"
+    },
+    {
+     "w": "T",
+     "t": "Direction? Left, right, straight ahead? The street and the number is the address.",
+     "chip_ok": "What is the address?",
+     "icon": "🧭",
+     "lit": "direction = left or right"
+    },
+    {
+     "w": "L",
+     "t": "Oops, I have to [[contest]] this email from my boss.",
+     "chip": "I have to contest this email"
+    },
+    {
+     "w": "T",
+     "t": "Contest? Is the email a competition? Do you want to win a prize? You need to answer it, or reply to it.",
+     "chip_ok": "I have to reply to this email",
+     "icon": "🏆",
+     "lit": "contest = a competition"
+    },
+    {
+     "w": "L",
+     "t": "Sorry, I can't stay late today. I have a [[compromise]] tonight.",
+     "chip": "I have a compromise tonight"
+    },
+    {
+     "w": "T",
+     "t": "A compromise is when two people both give a little to stop an argument! If you're busy tonight, you have plans.",
+     "chip_ok": "I have plans tonight",
+     "icon": "🤝",
+     "lit": "compromise = both sides give a little"
+    },
+    {
+     "ask": "Quick test! How would you say it? Today I have a formation.",
+     "answer": "Today I have a training session."
+    }
+   ]
+  },
+  {
+   "name": "THE BIG MEETING",
+   "intro": "Next, the big meeting. Her boss still talks about it.",
+   "scene": "office",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Okay, team, sorry, I'm [[in delay]]!",
+     "chip": "I'm in delay"
+    },
+    {
+     "w": "T",
+     "t": "In delay? Like a train at the station? People just say: Sorry, I'm late.",
+     "chip_ok": "Sorry, I'm late",
+     "icon": "🚆",
+     "lit": "delay = trains and flights"
+    },
+    {
+     "w": "L",
+     "t": "Look at this. Our [[benefits]] went up twenty percent!",
+     "chip": "Our benefits went up"
+    },
+    {
+     "w": "T",
+     "t": "Benefits are extras, like health insurance or a free gym! The money the company earns is profit.",
+     "chip_ok": "Our profits went up",
+     "icon": "💰",
+     "lit": "benefits = extras for workers"
+    },
+    {
+     "w": "L",
+     "t": "Because we need more [[publicity]], we can buy ads on TV!",
+     "chip": "We need more publicity"
+    },
+    {
+     "w": "T",
+     "t": "Publicity is when newspapers talk about you. The ads that you pay for are advertising.",
+     "chip_ok": "We need more advertising",
+     "icon": "📰",
+     "lit": "publicity = news about you"
+    },
+    {
+     "w": "L",
+     "t": "Our new client is very [[exigent]]. He wants everything perfect.",
+     "chip": "The client is very exigent"
+    },
+    {
+     "w": "T",
+     "t": "Exigent? That's a very rare word for urgent. A client who wants everything perfect is demanding.",
+     "chip_ok": "The client is very demanding",
+     "icon": "📖",
+     "lit": "exigent = rare word for urgent"
+    },
+    {
+     "w": "L",
+     "t": "See? I [[have reason]]! My idea is the best!",
+     "chip": "I have reason"
+    },
+    {
+     "w": "T",
+     "t": "You have a reason? For what? When your idea is correct, you say: I'm right.",
+     "chip_ok": "I'm right",
+     "icon": "🤔",
+     "lit": "a reason = why you do something"
+    },
+    {
+     "w": "L",
+     "t": "Mark always [[presumes]] about his new car.",
+     "chip": "He presumes about his car"
+    },
+    {
+     "w": "T",
+     "t": "Presume means to guess that something is true! When he talks about his car to look cool, he shows off.",
+     "chip_ok": "He shows off about his car",
+     "icon": "🔮",
+     "lit": "presume = guess"
+    },
+    {
+     "w": "L",
+     "t": "The boss asked me a question, but I [[ignore]] the answer.",
+     "chip": "I ignore the answer"
+    },
+    {
+     "w": "T",
+     "t": "Ignore means you hear it, but you don't care! Very rude in a meeting. If you have no idea, say: I don't know.",
+     "chip_ok": "I don't know the answer",
+     "icon": "🙉",
+     "lit": "ignore = hear but don't care"
+    },
+    {
+     "w": "L",
+     "t": "Honestly, I can't [[support]] Mark.",
+     "chip": "I can't support Mark"
+    },
+    {
+     "w": "T",
+     "t": "Support means to help him! If he annoys you, you can't stand him.",
+     "chip_ok": "I can't stand Mark",
+     "icon": "🙄",
+     "lit": "support = help"
+    },
+    {
+     "w": "L",
+     "t": "Okay, can you [[resume]] the meeting for me? I fell asleep.",
+     "chip": "Can you resume the meeting?"
+    },
+    {
+     "w": "T",
+     "t": "Resume means to start again after a pause. Oh no, not again! To give the short version, you summarize it.",
+     "chip_ok": "Can you summarize the meeting?",
+     "icon": "⏯",
+     "lit": "resume = start again"
+    },
+    {
+     "w": "L",
+     "t": "Perfect. Now let's [[make a pause]].",
+     "chip": "Let's make a pause"
+    },
+    {
+     "w": "T",
+     "t": "Pause is a button for music and videos! People take a break.",
+     "chip_ok": "Let's take a break",
+     "icon": "⏸",
+     "lit": "pause = a button"
+    },
+    {
+     "ask": "Quick test! How would you say it? Our benefits went up twenty percent.",
+     "answer": "Our profits went up twenty percent."
+    }
+   ]
+  },
+  {
+   "name": "LUNCH AT THE RESTAURANT",
+   "intro": "Then, lunch with the team. The waiter will never forget her order.",
+   "scene": "restaurant",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Excuse me, can I see the [[letter]]?",
+     "chip": "Can I see the letter?"
+    },
+    {
+     "w": "T",
+     "t": "The letter? Are you waiting for the mail? The list of food is the menu.",
+     "chip_ok": "Can I see the menu?",
+     "icon": "✉",
+     "lit": "letter = mail"
+    },
+    {
+     "w": "L",
+     "t": "What is the [[plate]] of the day?",
+     "chip": "What is the plate of the day?"
+    },
+    {
+     "w": "T",
+     "t": "A plate is what the food sits on! Do you want to eat the plate? You mean the dish of the day, or today's special.",
+     "chip_ok": "What is today's special?",
+     "icon": "🍽",
+     "lit": "plate = the dish you eat from"
+    },
+    {
+     "w": "L",
+     "t": "For the [[entrance]], a small salad, please.",
+     "chip": "For the entrance"
+    },
+    {
+     "w": "T",
+     "t": "The entrance is the door you came in! The small dish before the main course is the appetizer.",
+     "chip_ok": "For the appetizer",
+     "icon": "🚪",
+     "lit": "entrance = the door"
+    },
+    {
+     "w": "L",
+     "t": "And a [[gaseous]] water.",
+     "chip": "A gaseous water"
+    },
+    {
+     "w": "T",
+     "t": "Gaseous? Like a science lab? Ask for sparkling water.",
+     "chip_ok": "A sparkling water",
+     "icon": "🧪",
+     "lit": "gaseous = science lab"
+    },
+    {
+     "w": "L",
+     "t": "And for my boss, a [[refresh]].",
+     "chip": "A refresh"
+    },
+    {
+     "w": "T",
+     "t": "Refresh is a button on your computer! A cola or a lemonade is a soft drink.",
+     "chip_ok": "A soft drink",
+     "icon": "🔄",
+     "lit": "refresh = a computer button"
+    },
+    {
+     "w": "L",
+     "t": "Waiter, can I have more [[pan]], please?",
+     "chip": "Can I have more pan?"
+    },
+    {
+     "w": "T",
+     "t": "A pan? For cooking eggs? Are you going to cook at the table? You want more bread.",
+     "chip_ok": "Can I have more bread?",
+     "icon": "🍳",
+     "lit": "pan = for cooking eggs"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, my steak is completely [[crude]]!",
+     "chip": "My steak is crude"
+    },
+    {
+     "w": "T",
+     "t": "Crude means rough or rude, like crude oil or a crude joke! Meat that isn't cooked is raw.",
+     "chip_ok": "My steak is raw",
+     "icon": "🛢",
+     "lit": "crude = rough, like oil"
+    },
+    {
+     "w": "L",
+     "t": "Wait! This fish has so many [[spines]]!",
+     "chip": "This fish has spines"
+    },
+    {
+     "w": "T",
+     "t": "Spines? Is it a cactus? Or a hedgehog? Fish have bones.",
+     "chip_ok": "This fish has bones",
+     "icon": "🌵",
+     "lit": "spines = cactus needles"
+    },
+    {
+     "w": "L",
+     "t": "Hmm, but this soup is very [[rich]]!",
+     "chip": "This soup is very rich"
+    },
+    {
+     "w": "T",
+     "t": "Rich soup is heavy, full of butter and cream. If you simply love the taste, say: It's delicious.",
+     "chip_ok": "This soup is delicious",
+     "icon": "🧈",
+     "lit": "rich = heavy, full of cream"
+    },
+    {
+     "w": "L",
+     "t": "Don't worry about the money. I [[invite]]!",
+     "chip": "I invite"
+    },
+    {
+     "w": "T",
+     "t": "You invite? But we're already here! When you pay for everyone, say: It's on me.",
+     "chip_ok": "It's on me",
+     "icon": "💌",
+     "lit": "invite = ask someone to come"
+    },
+    {
+     "w": "L",
+     "t": "Okay, then let's [[divide]] the bill.",
+     "chip": "Let's divide the bill"
+    },
+    {
+     "w": "T",
+     "t": "Divide sounds like a math class! With friends, we split the bill.",
+     "chip_ok": "Let's split the bill",
+     "icon": "➗",
+     "lit": "divide = math class"
+    },
+    {
+     "ask": "Quick test! How would you say it? Can I see the letter?",
+     "answer": "Can I see the menu?"
+    }
+   ]
+  },
+  {
+   "name": "THE COFFEE BREAK",
+   "intro": "And finally, the coffee break. And this is where the gossip starts.",
+   "scene": "cafe",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, let's [[take]] a coffee!",
+     "chip": "Let's take a coffee"
+    },
+    {
+     "w": "T",
+     "t": "Take it where? Home? In your bag? In English, we have a coffee, or grab a coffee.",
+     "chip_ok": "Let's have a coffee",
+     "icon": "🎒",
+     "lit": "take = carry it away"
+    },
+    {
+     "w": "L",
+     "t": "Did you hear? The boss is preparing his [[jubilation]]!",
+     "chip": "His jubilation"
+    },
+    {
+     "w": "T",
+     "t": "Jubilation means huge happiness, like winning the World Cup! Leaving work forever is retirement. Well... maybe for the team, it is jubilation.",
+     "chip_ok": "His retirement",
+     "icon": "🏆",
+     "lit": "jubilation = huge happiness"
+    },
+    {
+     "w": "L",
+     "t": "And Mark is in [[reunion]] all day.",
+     "chip": "He's in reunion"
+    },
+    {
+     "w": "T",
+     "t": "A reunion is when old school friends meet after many years! At work, he's in a meeting.",
+     "chip_ok": "He's in a meeting",
+     "icon": "🎓",
+     "lit": "reunion = old friends meet again"
+    },
+    {
+     "w": "L",
+     "t": "I'm stressed. Tomorrow I [[pass]] an exam for this job.",
+     "chip": "I pass an exam tomorrow"
+    },
+    {
+     "w": "T",
+     "t": "Pass means you already got a good result! Before the result, you take the exam. And then, I hope, you pass it.",
+     "chip_ok": "I take an exam tomorrow",
+     "icon": "📝",
+     "lit": "pass = get a good result"
+    },
+    {
+     "w": "L",
+     "t": "And my son is starting [[college]] next week.",
+     "chip": "He's starting college"
+    },
+    {
+     "w": "T",
+     "t": "College? Isn't he eight years old? A little kid goes to school, or elementary school.",
+     "chip_ok": "He's starting school",
+     "icon": "🧒",
+     "lit": "college = university"
+    },
+    {
+     "w": "L",
+     "t": "Oh, and I [[remembered]] Mark to send the report.",
+     "chip": "I remembered Mark"
+    },
+    {
+     "w": "T",
+     "t": "Remember happens in your own head! When you help someone not forget, you remind him.",
+     "chip_ok": "I reminded Mark",
+     "icon": "🧠",
+     "lit": "remember = in your own head"
+    },
+    {
+     "w": "L",
+     "t": "I work so much. I really [[lack]] my family.",
+     "chip": "I lack my family"
+    },
+    {
+     "w": "T",
+     "t": "Lack means you don't have enough of something, like vitamins! When you're sad that they're far away, you miss them.",
+     "chip_ok": "I miss my family",
+     "icon": "💊",
+     "lit": "lack = not enough, like vitamins"
+    },
+    {
+     "w": "L",
+     "t": "If I'm late, I'll [[advise]] the boss.",
+     "chip": "I'll advise the boss"
+    },
+    {
+     "w": "T",
+     "t": "Advise means to give advice, like a teacher. To give the boss information, you let him know.",
+     "chip_ok": "I'll let the boss know",
+     "icon": "💡",
+     "lit": "advise = give advice"
+    },
+    {
+     "w": "L",
+     "t": "Ooh, I'm hungry. Let's [[ask]] a pizza for the team!",
+     "chip": "Let's ask a pizza"
+    },
+    {
+     "w": "T",
+     "t": "Ask a pizza? Will the pizza answer you? You order a pizza.",
+     "chip_ok": "Let's order a pizza",
+     "icon": "🍕",
+     "lit": "ask = a question"
+    },
+    {
+     "w": "L",
+     "t": "Okay, back to work. See you [[after]]!",
+     "chip": "See you after"
+    },
+    {
+     "w": "T",
+     "t": "After what? After the coffee? Just say: See you later!",
+     "chip_ok": "See you later",
+     "icon": "⏰",
+     "lit": "after = after something"
+    },
+    {
+     "ask": "Quick test! How would you say it? Mark is in reunion all day.",
+     "answer": "Mark is in a meeting all day."
+    }
+   ]
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "Today I have a formation.",
+     "Today I have a training session."
+    ],
+    [
+     "I forgot my agenda.",
+     "I forgot my planner."
+    ],
+    [
+     "I have a compromise tonight.",
+     "I have plans tonight."
+    ],
+    [
+     "Sorry, I'm in delay!",
+     "Sorry, I'm late!"
+    ],
+    [
+     "I can't support my colleague.",
+     "I can't stand my colleague."
+    ],
+    [
+     "Can you resume the meeting?",
+     "Can you summarize the meeting?"
+    ],
+    [
+     "What is the plate of the day?",
+     "What is today's special?"
+    ],
+    [
+     "My steak is crude.",
+     "My steak is raw."
+    ],
+    [
+     "The boss is preparing his jubilation.",
+     "The boss is preparing his retirement."
+    ],
+    [
+     "Let's ask a pizza.",
+     "Let's order a pizza."
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Now let's take a coffee... I mean, have a coffee!"
+    }
+   ]
+  }
+ ]
+}

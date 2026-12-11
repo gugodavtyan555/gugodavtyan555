@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#facc15",
+  "g2": "#1d4ed8",
+  "dk": "#0a1633",
+  "awn": "#eab308",
+  "awd": "#1d4ed8",
+  "c1": "#7a5a2b",
+  "c2": "#573d18",
+  "c3": "#3a260d",
+  "items": [
+   "📦"
+  ]
+ },
+ "react": [
+  "😂",
+  "📮",
+  "😳",
+  "🙈",
+  "😅",
+  "📦"
+ ],
+ "cover": {
+  "pill": "📮 À LA POSTE",
+  "a": "Le colis",
+  "b": "EST PRISONNIER ?!"
+ },
+ "hookTxt": "Son colis est prisonnier ?! 😳",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "Bonjour ! Que puis-je faire pour vous ?",
+   "wrong": "Je voudrais envoyer ce colis. Quand sera-t-il délivré ?",
+   "c": "Délivré ? Il est prisonnier ? Pour un colis, on dit : livré.",
+   "dispb": "Quand sera-t-il [[délivré ?]]",
+   "dispc": "Délivré ? Il est prisonnier ? Pour un colis, on dit : {{livré.}}",
+   "cw": "Il sera délivré",
+   "cr": "Il sera livré"
+  },
+  {
+   "a": "Il part au Canada ? Alors il y a un contrôle.",
+   "wrong": "Oui. Je dois payer les coutumes ?",
+   "c": "Les coutumes ? Ce sont des traditions ! À la frontière, on dit : la douane.",
+   "dispb": "Je dois payer [[les coutumes ?]]",
+   "dispc": "Les coutumes ? Ce sont des traditions ! À la frontière, on dit : {{la douane.}}",
+   "cw": "Les coutumes",
+   "cr": "La douane"
+  },
+  {
+   "a": "Très bien. Écrivez l'adresse ici, madame.",
+   "wrong": "Et le code zip ?",
+   "c": "Un zip ? Comme sur un pantalon ! Pour une adresse, on dit : le code postal.",
+   "dispb": "Et [[le code zip ?]]",
+   "dispc": "Un zip ? Comme sur un pantalon ! Pour une adresse, on dit : {{le code postal.}}",
+   "cw": "Le code zip",
+   "cr": "Le code postal"
+  },
+  {
+   "a": "Et cette lettre, elle est importante ?",
+   "wrong": "Oui, très importante. Une lettre enregistrée !",
+   "c": "Enregistrée ? Comme un disque ! Avec suivi, on dit : recommandée.",
+   "dispb": "Oui, très importante. Une lettre [[enregistrée !]]",
+   "dispc": "Enregistrée ? Comme un disque ! Avec suivi, on dit : {{recommandée.}}",
+   "cw": "Lettre enregistrée",
+   "cr": "Lettre recommandée"
+  },
+  {
+   "a": "Parfait. Vous avez aussi un avis de passage ?",
+   "wrong": "Oui, je viens ramasser mon colis.",
+   "c": "Ramasser ? Il est par terre ? On dit : retirer.",
+   "dispb": "Je viens [[ramasser]] mon colis.",
+   "dispc": "Ramasser ? Il est par terre ? On dit : {{retirer.}}",
+   "cw": "Ramasser",
+   "cr": "Retirer"
+  },
+  {
+   "a": "Il y a beaucoup de monde aujourd'hui.",
+   "wrong": "Oui ! C'est ici, la ligne ?",
+   "c": "La ligne ? Comme au téléphone ! On dit : la file d'attente.",
+   "dispb": "C'est ici, [[la ligne ?]]",
+   "dispc": "La ligne ? Comme au téléphone ! On dit : {{la file d'attente.}}",
+   "cw": "La ligne",
+   "cr": "La file d'attente"
+  },
+  {
+   "a": "C'est tout pour vous, madame ?",
+   "wrong": "Oui. Où est la boîte mail ?",
+   "c": "La boîte mail ? C'est pour les e-mails ! Dans la rue : la boîte aux lettres.",
+   "dispb": "Où est [[la boîte mail ?]]",
+   "dispc": "La boîte mail ? C'est pour les e-mails ! Dans la rue : {{la boîte aux lettres.}}",
+   "cw": "La boîte mail",
+   "cr": "La boîte aux lettres"
+  }
+ ]
+}

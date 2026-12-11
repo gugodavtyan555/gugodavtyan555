@@ -885,6 +885,42 @@
    "pause": 0.5
   },
   {
+   "id": "q9",
+   "lang": "fr",
+   "text": "Tu veux des billets au distributeur.",
+   "pause": 1.5
+  },
+  {
+   "id": "q9r",
+   "lang": "frf",
+   "text": "Retirer de l'argent.",
+   "pause": 0.5
+  },
+  {
+   "id": "q10",
+   "lang": "fr",
+   "text": "Ton train n'arrive pas à l'heure.",
+   "pause": 1.5
+  },
+  {
+   "id": "q10r",
+   "lang": "frf",
+   "text": "Le train est en retard.",
+   "pause": 0.5
+  },
+  {
+   "id": "q11",
+   "lang": "fr",
+   "text": "Tu demandes s'il y a un ascenseur.",
+   "pause": 1.5
+  },
+  {
+   "id": "q11r",
+   "lang": "frf",
+   "text": "Un ascenseur.",
+   "pause": 0.5
+  },
+  {
    "id": "out",
    "lang": "fr",
    "text": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire, et abonne-toi pour la suite !",

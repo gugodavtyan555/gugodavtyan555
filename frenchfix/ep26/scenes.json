@@ -146,6 +146,18 @@
   {
    "wrong": "",
    "right": "Le loyer"
+  },
+  {
+   "wrong": "",
+   "right": "Retirer de l'argent"
+  },
+  {
+   "wrong": "",
+   "right": "Le train est en retard"
+  },
+  {
+   "wrong": "",
+   "right": "Un ascenseur"
   }
  ],
  "cover": {
@@ -277,7 +289,10 @@
   "q5r": "{{Cette place est libre ?}}",
   "q6r": "{{Un aller-retour.}}",
   "q7r": "{{Je vais déménager.}}",
-  "q8r": "{{Le loyer.}}"
+  "q8r": "{{Le loyer.}}",
+  "q9r": "{{Retirer de l'argent.}}",
+  "q10r": "{{Le train est en retard.}}",
+  "q11r": "{{Un ascenseur.}}"
  },
  "dlg": [
   {

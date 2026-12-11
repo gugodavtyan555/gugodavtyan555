@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Je voudrais envoyer ce colis. Quand sera-t-il délivré ?",
+   "pause": 0.15,
+   "say": "Je voudrais envoyer ce colis. Quand sera-t-il délivré ?"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Délivré ? Il est prisonnier ? Pour un colis, on dit : livré.",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Il part au Canada ? Alors il y a un contrôle.",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui. Je dois payer les coutumes ?",
+   "pause": 0.2,
+   "say": "Oui. Je dois payer les coutumes ?"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Les coutumes ? Ce sont des traditions ! À la frontière, on dit : la douane.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Très bien. Écrivez l'adresse ici, madame.",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Et le code zip ?",
+   "pause": 0.2,
+   "say": "Et le code zip ?"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Un zip ? Comme sur un pantalon ! Pour une adresse, on dit : le code postal.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et cette lettre, elle est importante ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, très importante. Une lettre enregistrée !",
+   "pause": 0.2,
+   "say": "Oui, très importante. Une lettre enregistrée !"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Enregistrée ? Comme un disque ! Avec suivi, on dit : recommandée.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Parfait. Vous avez aussi un avis de passage ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Oui, je viens ramasser mon colis.",
+   "pause": 0.15,
+   "say": "Oui, je viens ramasser mon colis."
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Ramasser ? Il est par terre ? On dit : retirer.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Il y a beaucoup de monde aujourd'hui.",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Oui ! C'est ici, la ligne ?",
+   "pause": 0.15,
+   "say": "Oui ! C'est ici, la ligne ?"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "La ligne ? Comme au téléphone ! On dit : la file d'attente.",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "C'est tout pour vous, madame ?",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Oui. Où est la boîte mail ?",
+   "pause": 0.2,
+   "say": "Oui. Où, est la boîte mail ?"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "La boîte mail ? C'est pour les e-mails ! Dans la rue : la boîte aux lettres.",
+   "pause": 0.2
+  }
+ ]
+}

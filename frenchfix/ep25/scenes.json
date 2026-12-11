@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Son colis est prisonnier ?! 😳",
+ "teaser": {
+  "wrong": "Il sera délivré",
+  "right": "Il sera livré",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#facc15",
+  "g2": "#1d4ed8",
+  "dk": "#0a1633",
+  "awn": "#eab308",
+  "awd": "#1d4ed8",
+  "c1": "#7a5a2b",
+  "c2": "#573d18",
+  "c3": "#3a260d",
+  "items": [
+   "📦"
+  ]
+ },
+ "react": [
+  "😂",
+  "📮",
+  "😳",
+  "🙈",
+  "😅",
+  "📦"
+ ],
+ "cover": {
+  "a": "Le colis",
+  "pill": "📮 À LA POSTE",
+  "b": "EST PRISONNIER ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Quand sera-t-il [[délivré ?]]",
+  "tz2": "Délivré ? Il est prisonnier ? Pour un colis, on dit : {{livré.}}",
+  "1b": "Je dois payer [[les coutumes ?]]",
+  "1c": "Les coutumes ? Ce sont des traditions ! À la frontière, on dit : {{la douane.}}",
+  "2b": "Et [[le code zip ?]]",
+  "2c": "Un zip ? Comme sur un pantalon ! Pour une adresse, on dit : {{le code postal.}}",
+  "3b": "Oui, très importante. Une lettre [[enregistrée !]]",
+  "3c": "Enregistrée ? Comme un disque ! Avec suivi, on dit : {{recommandée.}}",
+  "4b": "Je viens [[ramasser]] mon colis.",
+  "4c": "Ramasser ? Il est par terre ? On dit : {{retirer.}}",
+  "5b": "C'est ici, [[la ligne ?]]",
+  "5c": "La ligne ? Comme au téléphone ! On dit : {{la file d'attente.}}",
+  "6b": "Où est [[la boîte mail ?]]",
+  "6c": "La boîte mail ? C'est pour les e-mails ! Dans la rue : {{la boîte aux lettres.}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Les coutumes",
+   "right": "La douane"
+  },
+  {
+   "wrong": "Le code zip",
+   "right": "Le code postal"
+  },
+  {
+   "wrong": "Lettre enregistrée",
+   "right": "Lettre recommandée"
+  },
+  {
+   "wrong": "Ramasser",
+   "right": "Retirer"
+  },
+  {
+   "wrong": "La ligne",
+   "right": "La file d'attente"
+  },
+  {
+   "wrong": "La boîte mail",
+   "right": "La boîte aux lettres"
+  }
+ ]
+}

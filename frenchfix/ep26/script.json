@@ -33,12 +33,6 @@
    "pause": 0.2
   },
   {
-   "id": "1q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
-  },
-  {
    "id": "1c",
    "lang": "fr",
    "text": "Votre balance ? Vous voulez vous peser ? À la banque, on dit : mon solde.",
@@ -91,12 +85,6 @@
    "lang": "frf",
    "text": "Je veux retirer de la monnaie.",
    "pause": 0.2
-  },
-  {
-   "id": "3q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
   },
   {
    "id": "3c",
@@ -153,12 +141,6 @@
    "pause": 0.2
   },
   {
-   "id": "5q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
-  },
-  {
    "id": "5c",
    "lang": "fr",
    "text": "Canceller, ce n'est pas français ! On dit : faire opposition.",
@@ -213,12 +195,6 @@
    "pause": 0.2
   },
   {
-   "id": "7q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
-  },
-  {
    "id": "7c",
    "lang": "fr",
    "text": "M'emprunter ? C'est moi qui prête ! On dit : pouvez-vous me prêter mille euros ? Et la réponse est non !",
@@ -247,12 +223,6 @@
    "lang": "frf",
    "text": "Oui ! Je peux voir le menu ?",
    "pause": 0.2
-  },
-  {
-   "id": "8q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
   },
   {
    "id": "8c",
@@ -309,12 +279,6 @@
    "pause": 0.2
   },
   {
-   "id": "10q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
-  },
-  {
    "id": "10c",
    "lang": "fr",
    "text": "Rare ?! Comme une espèce protégée ? Pour la viande peu cuite, on dit : saignant.",
@@ -367,12 +331,6 @@
    "lang": "frf",
    "text": "Non merci, je suis allergique à les noix.",
    "pause": 0.2
-  },
-  {
-   "id": "12q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
   },
   {
    "id": "12c",
@@ -429,12 +387,6 @@
    "pause": 0.2
   },
   {
-   "id": "14q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
-  },
-  {
    "id": "14c",
    "lang": "fr",
    "text": "Un tip ? En France, on laisse un pourboire. Merci beaucoup !",
@@ -463,12 +415,6 @@
    "lang": "frf",
    "text": "Un ticket pour Lyon, s'il vous plaît.",
    "pause": 0.2
-  },
-  {
-   "id": "15q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
   },
   {
    "id": "15c",
@@ -525,12 +471,6 @@
    "pause": 0.2
   },
   {
-   "id": "17q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
-  },
-  {
    "id": "17c",
    "lang": "fr",
    "text": "La plateforme ? Ce n'est pas un jeu vidéo ! À la gare, on dit : le quai.",
@@ -583,12 +523,6 @@
    "lang": "frf",
    "text": "Mon chariot est le numéro cinq.",
    "pause": 0.2
-  },
-  {
-   "id": "19q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
   },
   {
    "id": "19c",
@@ -645,12 +579,6 @@
    "pause": 0.2
   },
   {
-   "id": "21q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
-  },
-  {
    "id": "21c",
    "lang": "fr",
    "text": "Le conducteur conduit le train ! Celui qui vérifie, c'est le contrôleur. Bon voyage !",
@@ -679,12 +607,6 @@
    "lang": "frf",
    "text": "Oui, je vais bouger le mois prochain.",
    "pause": 0.2
-  },
-  {
-   "id": "22q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
   },
   {
    "id": "22c",
@@ -741,12 +663,6 @@
    "pause": 0.2
   },
   {
-   "id": "24q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
-  },
-  {
    "id": "24c",
    "lang": "fr",
    "text": "Un élévateur ? C'est pour soulever des voitures ! On dit : un ascenseur.",
@@ -801,12 +717,6 @@
    "pause": 0.2
   },
   {
-   "id": "26q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
-  },
-  {
    "id": "26c",
    "lang": "fr",
    "text": "Un closet ? En France, pour ranger les vêtements, on dit : un placard.",
@@ -859,12 +769,6 @@
    "lang": "frf",
    "text": "Oui. Combien est la rente ?",
    "pause": 0.2
-  },
-  {
-   "id": "28q",
-   "lang": "fr",
-   "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
   },
   {
    "id": "28c",

@@ -17,8 +17,10 @@ for ci, ch in enumerate(S["chapters"], 1):
     segs.append(P(f"s{ci}", ch["hook"], .3)); scenes.append([ci, ch["title"]]); chapters.append({"s": f"s{ci}", "theme": ch.get("theme", {})})
     for it in ch["items"]:
         k += 1; c = it["c"]; plain = c.replace("{{", "").replace("}}", "")
-        segs += [P(f"{k}a", it["a"], .2), L(f"{k}b", it["wrong"], .2), P(f"{k}q", S["ask"], 1.4),
-                 P(f"{k}c", plain, .25), L(f"{k}e", it["right"], 1.1)]
+        quiz = (ch["items"].index(it) % 2 == 1)   # viewer question + countdown on ~half the mistakes only (2nd, 4th, 6th of each scene)
+        segs += [P(f"{k}a", it["a"], .2), L(f"{k}b", it["wrong"], .2)]
+        if quiz: segs.append(P(f"{k}q", S["ask"], 1.4))
+        segs += [P(f"{k}c", plain, .25), L(f"{k}e", it["right"], 1.1)]
         disp[f"{k}b"] = "[[" + it["wrong"] + "]]"; disp[f"{k}c"] = c; disp[f"{k}e"] = "{{" + it["right"] + "}}"
         dlg.append({"wrong": it["cw"], "right": it["cr"]}); chips.append(ch["title"])
 T = S["test"]; n = len(S["chapters"]) + 1

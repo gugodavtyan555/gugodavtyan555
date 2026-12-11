@@ -225,7 +225,7 @@ if(SC.mode==='dialogue'){
   emEls.forEach((el,i)=>{if(dr>1.9){el.style.display='none';return}const x=hx+(i-2.5)*55+22*Math.sin(dr*4+i),y=hy-(260+40*i)*dr;el.style.cssText=`position:absolute;display:block;left:${x}px;top:${y}px;font-size:${LAND?64:84}px;opacity:${(1-dr/1.9).toFixed(2)};transform:scale(${back(dr/.35)})`;el.textContent=REM[(ki+i)%REM.length]});
   const TRD=LAND?[1.05,.25,.8,.35]:[.5,.12,.38,.25];const tt=trans.filter(x=>x[0]-TRD[3]<=t).pop();const dtt=tt?t-(tt[0]-TRD[3]):9;
   if(dtt<TRD[0]){tr.style.display='flex';tr.textContent=tt[1];const x=dtt<TRD[1]?-VW*(1-out(dtt/TRD[1])):dtt<TRD[2]?0:VW*out((dtt-TRD[2])/(TRD[0]-TRD[2]));tr.style.transform=`translateX(${x}px) skewY(-4deg)`}else tr.style.display='none';
-  let cdv=0,cdt=0;for(const [a,b] of CDS)if(t>=a&&t<b){cdv=Math.min(3,Math.ceil(b-t-.001));cdt=t-a}
+  let cdv=0,cdt=0;for(const [a,b] of CDS)if(t>=a&&t<b){const r=(b-t)/(b-a);cdv=Math.max(1,Math.min(3,Math.ceil(r*3-1e-6)));cdt=(1-r)*3}
   $('#brand').style.opacity=cdv?0:1;
   if(cdv){cd.style.display='flex';const fr=cdt%1;cd.style.background=`conic-gradient(#ffd43b ${(360*(1-fr)).toFixed(0)}deg, rgba(255,255,255,.18) 0)`;cd.innerHTML=`<span>${cdv}</span>`;cd.style.transform=`scale(${back(fr/.3)})`}else cd.style.display='none';
   // shock eyes on Pierre after Léa's phrase

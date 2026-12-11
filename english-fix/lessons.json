@@ -543,5 +543,130 @@
     "t": "Okay. So, do you want to visit my saloon? I mean, my living room!"
    }
   ]
+ },
+ {
+  "id": "market7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "SUPERMARKET MISTAKE!",
+   "bad": "Fresh raisins",
+   "good": "Fresh grapes",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, I want a kilo of fresh [[raisins]]!",
+    "chip": "Fresh raisins",
+    "hook": "FRESH RAISINS?! FROM THE FREEZER?!"
+   },
+   {
+    "w": "T",
+    "t": "Fresh raisins? Those are dried, like tiny wrinkled grandmas! You want fresh grapes!",
+    "chip_ok": "Fresh grapes"
+   },
+   {
+    "w": "T",
+    "t": "Okay, where do we go now?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "To the [[legumes]]! I need carrots.",
+    "chip": "The legumes"
+   },
+   {
+    "w": "T",
+    "t": "Legumes are beans and lentils! Do carrots look like beans to you? They are vegetables.",
+    "chip_ok": "The vegetables"
+   },
+   {
+    "w": "T",
+    "t": "Which apples do you want?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "The [[bio]] apples, please!",
+    "chip": "The bio apples"
+   },
+   {
+    "w": "T",
+    "t": "Bio? That's a school class, short for biology! Are you eating homework? Say organic apples.",
+    "chip_ok": "The organic apples"
+   },
+   {
+    "w": "T",
+    "t": "And for dinner?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "Three kilos of [[earth apples]]!",
+    "chip": "Earth apples"
+   },
+   {
+    "w": "T",
+    "t": "Earth apples? Do they grow in a garden of Eden? Those are potatoes!",
+    "chip_ok": "Potatoes"
+   },
+   {
+    "w": "T",
+    "t": "Now find help. Who do you ask?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "Where is the [[dependent]]?",
+    "chip": "The dependent"
+   },
+   {
+    "w": "T",
+    "t": "A dependent is someone who needs money from a parent! The person who helps you is the shop assistant.",
+    "chip_ok": "The shop assistant"
+   },
+   {
+    "w": "T",
+    "t": "What is left on your list?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Where are the [[conserves]]? I need tuna.",
+    "chip": "The conserves"
+   },
+   {
+    "w": "T",
+    "t": "Conserves are sweet fruit jam, not tuna! Nobody wants tuna jam. You need canned food.",
+    "chip_ok": "Canned food"
+   },
+   {
+    "w": "L",
+    "t": "Canned food, finally! Now I feel so much better, and the shopping is almost done."
+   },
+   {
+    "w": "T",
+    "t": "How do you feel?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Ben, I [[have hunger]]!",
+    "chip": "I have hunger"
+   },
+   {
+    "w": "T",
+    "t": "You have hunger? That sounds like a pet! In English, you are hungry.",
+    "chip_ok": "You are hungry"
+   },
+   {
+    "w": "L",
+    "t": "Then let's buy the grapes... and not the raisins, please!"
+   }
+  ]
  }
 ]

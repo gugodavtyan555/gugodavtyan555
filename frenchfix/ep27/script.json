@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Je veux muscler mon estomac !",
+   "pause": 0.15,
+   "say": "Je veux muscler mon estomac !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Votre estomac ? Pour une digestion de champion ? On dit : les abdos !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Bienvenue à la salle de sport.",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Bonjour ! Je voudrais une souscription.",
+   "pause": 0.2,
+   "say": "Bonjour ! Je voudrais une souscription."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Une souscription ? Vous achetez des actions ? Ici, on dit : un abonnement.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Voilà votre carte. Le vestiaire est là-bas.",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Merci, je dois changer avant.",
+   "pause": 0.2,
+   "say": "Merci, je dois changer avant."
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Changer ? Changer de vie ? On dit : je dois me changer.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Alors, quel est votre objectif ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Je veux travailler dehors tous les jours.",
+   "pause": 0.2,
+   "say": "Je veux travailler dehors tous les jours."
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Travailler dehors ? Vous êtes jardinière ? On dit : je veux m'entraîner.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "On commence par le cardio ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Oui ! Où est la machine à courir ?",
+   "pause": 0.15,
+   "say": "Oui ! Où, est la machine à courir ?"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "La machine à courir ? On dit : le tapis de course.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Le lendemain… Ça va ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Non, mes muscles sont blessés.",
+   "pause": 0.15,
+   "say": "Non, mes muscles sont blessés."
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Blessés ? J'appelle une ambulance ? On dit : j'ai des courbatures.",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Encore une série ?",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Non, je suis épuisée. Je vais reposer.",
+   "pause": 0.2,
+   "say": "Non, je suis épuisée. Je vais reposer."
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Reposer quoi ? Les haltères ? On dit : je vais me reposer. Bravo quand même !",
+   "pause": 0.2
+  }
+ ]
+}

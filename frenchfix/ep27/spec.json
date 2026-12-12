@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#a3e635",
+  "g2": "#1f2937",
+  "dk": "#0a0f0a",
+  "awn": "#65a30d",
+  "awd": "#3f6212",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💪"
+  ]
+ },
+ "react": [
+  "😂",
+  "💪",
+  "😳",
+  "🙈",
+  "😅",
+  "🏋️"
+ ],
+ "cover": {
+  "pill": "🏋️ À LA SALLE DE SPORT",
+  "a": "Muscler",
+  "b": "SON ESTOMAC ?!"
+ },
+ "hookTxt": "Muscler son estomac ?! 😳",
+ "teaser": {
+  "item": 5
+ },
+ "items": [
+  {
+   "a": "Bonjour ! Bienvenue à la salle de sport.",
+   "wrong": "Bonjour ! Je voudrais une souscription.",
+   "c": "Une souscription ? Vous achetez des actions ? Ici, on dit : un abonnement.",
+   "dispb": "Bonjour ! Je voudrais [[une souscription.]]",
+   "dispc": "Une souscription ? Vous achetez des actions ? Ici, on dit : {{un abonnement.}}",
+   "cw": "Une souscription",
+   "cr": "Un abonnement"
+  },
+  {
+   "a": "Voilà votre carte. Le vestiaire est là-bas.",
+   "wrong": "Merci, je dois changer avant.",
+   "c": "Changer ? Changer de vie ? On dit : je dois me changer.",
+   "dispb": "Merci, [[je dois changer]] avant.",
+   "dispc": "Changer ? Changer de vie ? On dit : {{je dois me changer.}}",
+   "cw": "Je dois changer",
+   "cr": "Je dois me changer"
+  },
+  {
+   "a": "Alors, quel est votre objectif ?",
+   "wrong": "Je veux travailler dehors tous les jours.",
+   "c": "Travailler dehors ? Vous êtes jardinière ? On dit : je veux m'entraîner.",
+   "dispb": "Je veux [[travailler dehors]] tous les jours.",
+   "dispc": "Travailler dehors ? Vous êtes jardinière ? On dit : {{je veux m'entraîner.}}",
+   "cw": "Travailler dehors",
+   "cr": "M'entraîner"
+  },
+  {
+   "a": "On commence par le cardio ?",
+   "wrong": "Oui ! Où est la machine à courir ?",
+   "c": "La machine à courir ? On dit : le tapis de course.",
+   "dispb": "Oui ! Où est [[la machine à courir ?]]",
+   "dispc": "La machine à courir ? On dit : {{le tapis de course.}}",
+   "cw": "La machine à courir",
+   "cr": "Le tapis de course"
+  },
+  {
+   "a": "Et ensuite, quel muscle ?",
+   "wrong": "Je veux muscler mon estomac !",
+   "c": "Votre estomac ? Pour une digestion de champion ? On dit : les abdos !",
+   "dispb": "Je veux muscler [[mon estomac !]]",
+   "dispc": "Votre estomac ? Pour une digestion de champion ? On dit : {{les abdos !}}",
+   "cw": "Muscler mon estomac",
+   "cr": "Muscler mes abdos"
+  },
+  {
+   "a": "Le lendemain… Ça va ?",
+   "wrong": "Non, mes muscles sont blessés.",
+   "c": "Blessés ? J'appelle une ambulance ? On dit : j'ai des courbatures.",
+   "dispb": "Non, [[mes muscles sont blessés.]]",
+   "dispc": "Blessés ? J'appelle une ambulance ? On dit : {{j'ai des courbatures.}}",
+   "cw": "Mes muscles sont blessés",
+   "cr": "J'ai des courbatures"
+  },
+  {
+   "a": "Encore une série ?",
+   "wrong": "Non, je suis épuisée. Je vais reposer.",
+   "c": "Reposer quoi ? Les haltères ? On dit : je vais me reposer. Bravo quand même !",
+   "dispb": "Non, je suis épuisée. [[Je vais reposer.]]",
+   "dispc": "Reposer quoi ? Les haltères ? On dit : {{je vais me reposer.}} Bravo quand même !",
+   "cw": "Je vais reposer",
+   "cr": "Je vais me reposer"
+  }
+ ]
+}

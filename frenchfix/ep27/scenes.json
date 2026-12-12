@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Muscler son estomac ?! 😳",
+ "teaser": {
+  "wrong": "Muscler mon estomac",
+  "right": "Muscler mes abdos",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#a3e635",
+  "g2": "#1f2937",
+  "dk": "#0a0f0a",
+  "awn": "#65a30d",
+  "awd": "#3f6212",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💪"
+  ]
+ },
+ "react": [
+  "😂",
+  "💪",
+  "😳",
+  "🙈",
+  "😅",
+  "🏋️"
+ ],
+ "cover": {
+  "a": "Muscler",
+  "pill": "🏋️ À LA SALLE DE SPORT",
+  "b": "SON ESTOMAC ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Je veux muscler [[mon estomac !]]",
+  "tz2": "Votre estomac ? Pour une digestion de champion ? On dit : {{les abdos !}}",
+  "1b": "Bonjour ! Je voudrais [[une souscription.]]",
+  "1c": "Une souscription ? Vous achetez des actions ? Ici, on dit : {{un abonnement.}}",
+  "2b": "Merci, [[je dois changer]] avant.",
+  "2c": "Changer ? Changer de vie ? On dit : {{je dois me changer.}}",
+  "3b": "Je veux [[travailler dehors]] tous les jours.",
+  "3c": "Travailler dehors ? Vous êtes jardinière ? On dit : {{je veux m'entraîner.}}",
+  "4b": "Oui ! Où est [[la machine à courir ?]]",
+  "4c": "La machine à courir ? On dit : {{le tapis de course.}}",
+  "5b": "Non, [[mes muscles sont blessés.]]",
+  "5c": "Blessés ? J'appelle une ambulance ? On dit : {{j'ai des courbatures.}}",
+  "6b": "Non, je suis épuisée. [[Je vais reposer.]]",
+  "6c": "Reposer quoi ? Les haltères ? On dit : {{je vais me reposer.}} Bravo quand même !"
+ },
+ "dlg": [
+  {
+   "wrong": "Une souscription",
+   "right": "Un abonnement"
+  },
+  {
+   "wrong": "Je dois changer",
+   "right": "Je dois me changer"
+  },
+  {
+   "wrong": "Travailler dehors",
+   "right": "M'entraîner"
+  },
+  {
+   "wrong": "La machine à courir",
+   "right": "Le tapis de course"
+  },
+  {
+   "wrong": "Mes muscles sont blessés",
+   "right": "J'ai des courbatures"
+  },
+  {
+   "wrong": "Je vais reposer",
+   "right": "Je vais me reposer"
+  }
+ ]
+}

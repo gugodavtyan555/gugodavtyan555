@@ -1,6 +1,7 @@
 # French Fix — Shorts rules (from the owner, 2026-12-06)
 1. Length 65–75 s with 7 mistakes (always over 1 minute — owner's update 2026-12-07). Fast, tight speech, no extra pauses.
 2. Hook in the first 2–3 s (0:00–0:05): the funniest mistake + shocked reaction + its short correction right away. It is mistake N°1 and is NEVER repeated later in the video; then go straight to the next new mistake.
+2a. During the hook a small «N°1» badge (top-right, not covering the scene) marks it as mistake N°1, so numbering always runs N°1…N°7 like the 7 progress bars.
 2b. Numbered transitions (N°2, N°3…) last at most 0.5 s, overlapping speech (no dead pause).
 2c. Mid-video pace (mistakes N°5 and N°6, ~0:39–0:55): no slowing down. Pauses between lines and between the mistake and its correction ≤ 0.2–0.3 s (mkshort.py uses 0.15 / 0.2 s there), and keep Pierre's punchline + correction short (≈ 80 characters max) in these two.
 3. Format: stories of Léa in real life (airport, doctor, taxi, date, shop…) misusing words: false friends / wrong translations.

@@ -668,5 +668,126 @@
     "t": "Then let's buy the grapes... and not the raisins, please!"
    }
   ]
+ },
+ {
+  "id": "school7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "SCHOOL MISTAKE!",
+   "bad": "I suspended my exam",
+   "good": "I failed my exam",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, I [[suspended]] my math exam!",
+    "chip": "I suspended my exam",
+    "hook": "SUSPENDED?! FROM THE CEILING?!"
+   },
+   {
+    "w": "T",
+    "t": "Suspended? Like hanging from the ceiling by your feet? Poor you! You mean you failed it!",
+    "chip_ok": "I failed my exam"
+   },
+   {
+    "w": "T",
+    "t": "What are you studying?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "I'm studying a [[career]] in law.",
+    "chip": "A career in law"
+   },
+   {
+    "w": "T",
+    "t": "A career is your whole working life, not a class! At university, you do a law degree. Future lawyer, right?",
+    "chip_ok": "A law degree"
+   },
+   {
+    "w": "T",
+    "t": "Which year are you in?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "Hmm, I'm in the first [[course]] now.",
+    "chip": "The first course"
+   },
+   {
+    "w": "T",
+    "t": "A course is one class, like a cooking course. Are you studying pasta? You're in your first year!",
+    "chip_ok": "My first year"
+   },
+   {
+    "w": "T",
+    "t": "And your favorite class?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "My favorite [[matter]] is history.",
+    "chip": "My favorite matter"
+   },
+   {
+    "w": "T",
+    "t": "Your matter? Like a mystery substance from space? Ha! It's your favorite subject!",
+    "chip_ok": "My favorite subject"
+   },
+   {
+    "w": "T",
+    "t": "How are your results?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "I got really good [[notes]]!",
+    "chip": "Really good notes"
+   },
+   {
+    "w": "T",
+    "t": "Notes are what you write in class. Your results are your grades. Congratulations, by the way!",
+    "chip_ok": "Really good grades"
+   },
+   {
+    "w": "T",
+    "t": "Do you like your school?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Yes, but the [[director]] is very strict.",
+    "chip": "The director"
+   },
+   {
+    "w": "T",
+    "t": "A director makes movies! Is your school in Hollywood? The boss of a school is the principal.",
+    "chip_ok": "The principal"
+   },
+   {
+    "w": "T",
+    "t": "Any hobbies?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "I want to [[inscribe]] in the chess club.",
+    "chip": "Inscribe in the chess club"
+   },
+   {
+    "w": "T",
+    "t": "Inscribe? Like carving your name in stone? You want to join the chess club!",
+    "chip_ok": "Join the chess club"
+   },
+   {
+    "w": "L",
+    "t": "Great! Then I'll finally pass the exam... I mean, not suspend it!"
+   }
+  ]
  }
 ]

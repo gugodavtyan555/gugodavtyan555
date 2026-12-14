@@ -8,7 +8,7 @@ S = json.load(open(f"{ep}/script.json"))
 import numpy as np, wave, re
 PIPER = os.environ.get("PIPER_DIR", "/opt/piper")
 VOICES = os.environ.get("VOICES_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "voices"))
-VO = {"fr": ("cb", "pierre_ref_dn.wav"), "frf": ("cb", "fr_f1.flac")}
+VO = {"fr": ("cb", "pierre_ref_928.wav"), "frf": ("cb", "fr_f1.flac")}
 _M = {}
 def synth(text, lang):
     eng, v = VO[lang]
@@ -56,7 +56,7 @@ def tts(text, lang, prev="", nxt=""):
         a, sr = synth(text, lang); tmp = f"{ep}/audio/{h}.wav"
         with wave.open(tmp, "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(a, -1, 1) * 32767).astype("<i2").tobytes())
-        subprocess.check_call(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", "highpass=f=70,afftdn=nr=18:nf=-40" if lang == "fr" else "highpass=f=70,afftdn=nr=10:nf=-45", "-ar", "44100", "-b:a", "128k", mp3]); os.remove(tmp)
+        subprocess.check_call(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", "highpass=f=70,afftdn=nr=10:nf=-45", "-ar", "44100", "-b:a", "128k", mp3]); os.remove(tmp)
         json.dump(align(text, a, sr), open(js, "w"))
     return mp3, json.load(open(js))
 def words(al):

@@ -1,6 +1,6 @@
 # Local voices (since ep28) — no ElevenLabs, no API key, no quota
 Engine: Chatterbox Multilingual (Resemble AI, MIT), voice-cloned from short reference clips in `voices/`:
-- Pierre (`fr`): `voices/pierre_ref.wav` — deep male reader from Multilingual LibriSpeech French (CC-BY 4.0, speaker 1624)
+- Pierre (`fr`): `voices/pierre_ref_928.wav` — owner-chosen option 5 (2026-12-14): CML-TTS French speaker 928, enhanced clip from kyutai/tts-voices (CC-BY 4.0)
 - Léa (`frf`): `voices/fr_f1.flac` — French female prompt from the Chatterbox demo
 - exaggeration 0.6, cfg_weight 0.5; takes with odd speaking rate are retried (3 seeds).
 - Run TTS: `VOICES_DIR=voices /opt/cbvenv/bin/python tts.py <ep>` (CPU: ~6–8 min per Short; cached per line).

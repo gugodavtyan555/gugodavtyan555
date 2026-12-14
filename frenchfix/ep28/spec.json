@@ -87,9 +87,9 @@
   {
    "a": "Et voilà, c'est fini !",
    "wrong": "Super ! Je peux laver ma bouche ?",
-   "c": "Laver ? Avec du savon et une éponge ? On dit : me rincer la bouche. À dans six mois !",
+   "c": "Laver ? Avec du savon ? On dit : me rincer la bouche. À dans six mois !",
    "dispb": "Super ! Je peux [[laver ma bouche ?]]",
-   "dispc": "Laver ? Avec du savon et une éponge ? On dit : {{me rincer la bouche.}} À dans six mois !",
+   "dispc": "Laver ? Avec du savon ? On dit : {{me rincer la bouche.}} À dans six mois !",
    "cw": "Laver ma bouche",
    "cr": "Me rincer la bouche"
   }

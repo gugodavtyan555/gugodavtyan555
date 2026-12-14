@@ -13,4 +13,4 @@
 4. No long outro, no "abonne-toi" text/voice. End on the last funny moment or a quick recap.
 Budget: ~950–1 050 characters for 7 exchanges (Pierre = one punchline + the correction). ~880 chars ≈ 62 s.
 Before rendering also run `python3 textcheck.py <ep>` (glued words, spaces, spelling) and `node checktr.js <ep>` (every N°2…N°7 visible).
-Voices are local (see LOCAL_TTS.md). Pipeline: write <ep>/spec.json → `python3 mkshort.py <ep>` (prints estimated seconds; target 65–75) → `/opt/ttsvenv/bin/python tts.py <ep>` → mix.py → checkd.js → render.js.
+Voices are local (see LOCAL_TTS.md). Pipeline: write <ep>/spec.json → `python3 mkshort.py <ep>` (prints estimated seconds; target 65–75) → `/opt/cbvenv/bin/python tts.py <ep>` → mix.py → checkd.js → render.js.

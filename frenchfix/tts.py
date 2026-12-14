@@ -3,14 +3,29 @@
 import sys, json, os, base64, subprocess, urllib.request, hashlib
 ep = sys.argv[1]
 S = json.load(open(f"{ep}/script.json"))
-# Free local voices: Léa = Kokoro ff_siwis, Pierre = Piper fr_FR-tom-medium. Run with /opt/ttsvenv/bin/python (see LOCAL_TTS.md).
+# Free local voices: Chatterbox Multilingual (MIT), cloned from free reference clips (see LOCAL_TTS.md).
+# Run with /opt/cbvenv/bin/python. Old engines (kokoro/piper) kept as fallbacks.
 import numpy as np, wave, re
 PIPER = os.environ.get("PIPER_DIR", "/opt/piper")
-VO = {"fr": ("piper", "fr_FR-tom-medium"), "frf": ("kokoro", "ff_siwis")}
+VOICES = os.environ.get("VOICES_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "voices"))
+VO = {"fr": ("cb", "pierre_ref.wav"), "frf": ("cb", "fr_f1.flac")}
 _M = {}
 def synth(text, lang):
     eng, v = VO[lang]
-    if eng == "kokoro":
+    if eng == "cb":
+        if "cb" not in _M:
+            import torch; from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+            _M["cb"] = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+        import torch; sr = _M["cb"].sr; best = None
+        for att in range(3):   # reject cut-off / rambling takes by speaking rate
+            torch.manual_seed(7 + att * 31)
+            a = _M["cb"].generate(text, language_id="fr", audio_prompt_path=f"{VOICES}/{v}", exaggeration=.6, cfg_weight=.5).squeeze().numpy()
+            rate = len(text) / (len(a) / sr); err = 0 if 9 < rate < 21 else abs(rate - 14)
+            if best is None or err < best[0]: best = (err, a)
+            if not err: break
+            print("  retry rate", round(rate, 1), "|", text[:50])
+        a = best[1]
+    elif eng == "kokoro":
         if "k" not in _M:
             from kokoro import KPipeline; _M["k"] = KPipeline(lang_code="f")
         a = np.concatenate([r.audio.numpy() for r in _M["k"](text, voice=v, speed=0.82)]); sr = 24000

@@ -3,61 +3,46 @@
 import sys, json, os, base64, subprocess, urllib.request, hashlib
 ep = sys.argv[1]
 S = json.load(open(f"{ep}/script.json"))
-VO = {"en": ("JBFqnCBsd6RMkjVDRZzb", "eleven_multilingual_v2", None),
-      "fr": ("nPczCjzI2devNBz1zQrb", "eleven_multilingual_v2", None),
-      "frf": ("cgSgspJ2msm6clMCkdW9", "eleven_multilingual_v2", None)}
-FUNC = {"est", "es", "et", "un", "une", "en", "le", "la", "les", "de", "des", "du", "au", "a", "à", "y"}
-def wtimes(al):
-    out, cur, st = [], "", None
-    for c, s, e in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
-        if c.isspace():
-            if cur: out.append((cur, st, pe)); cur = ""
-        else:
-            if not cur: st = s
-            cur += c; pe = e
-    if cur: out.append((cur, st, pe))
-    return out
-def issues(al, text):
-    """Problems in a take: garbled/stretched letters, clip far too long, or swallowed short words (est, un, une…)."""
-    st, en = al["character_start_times_seconds"], al["character_end_times_seconds"]
-    if not st: return ["empty"]
-    out = []
-    if any(e - s > .33 and c.isalpha() for c, s, e in zip(al["characters"], st, en)): out.append("stretched")
-    if en[-1] > len(text) * .085 + .9: out.append("too long")
-    for i, (w, s, e) in enumerate(wtimes(al)):   # only extreme cases: normal French has short words at 0.02-0.1 s
-        core = w.strip(".,!?;:«»…'\"").lower()
-        if core in FUNC and len(core) >= 2 and e - s < .015: out.append(f"swallowed:{i}")
-    return out
-def bad(al, text): return bool(issues(al, text))
-def pause_before(text, idxs):
-    """Light punctuation pause before swallowed words (comma sticks to the previous word, so word count is unchanged)."""
-    ws = text.split(" ")
-    for i in sorted(idxs):
-        if 0 < i < len(ws) and not ws[i - 1].endswith((",", ".", "!", "?", ":", "…")): ws[i - 1] += ","
-    return " ".join(ws)
+# Free local voices: Léa = Kokoro ff_siwis, Pierre = Piper fr_FR-tom-medium. Run with /opt/ttsvenv/bin/python (see LOCAL_TTS.md).
+import numpy as np, wave, re
+PIPER = os.environ.get("PIPER_DIR", "/opt/piper")
+VO = {"fr": ("piper", "fr_FR-tom-medium"), "frf": ("kokoro", "ff_siwis")}
+_M = {}
+def synth(text, lang):
+    eng, v = VO[lang]
+    if eng == "kokoro":
+        if "k" not in _M:
+            from kokoro import KPipeline; _M["k"] = KPipeline(lang_code="f")
+        a = np.concatenate([r.audio.numpy() for r in _M["k"](text, voice=v, speed=0.82)]); sr = 24000
+    else:
+        if "p" not in _M:
+            from piper import PiperVoice; _M["p"] = PiperVoice.load(f"{PIPER}/{v}.onnx")
+        from piper import SynthesisConfig; ch = list(_M["p"].synthesize(text, syn_config=SynthesisConfig(length_scale=1.1))); sr = ch[0].sample_rate
+        a = np.concatenate([c.audio_float_array for c in ch])
+    thr = .02 * np.max(np.abs(a)); nz = np.where(np.abs(a) > thr)[0]   # trim silent edges, keep 30 ms margin
+    m = int(.03 * sr); a = a[max(0, nz[0] - m):nz[-1] + m]
+    return a.astype(np.float32), sr
+def align(text, a, sr):
+    """Estimate per-character timings: words spread over the voiced span by length, punctuation adds a small gap."""
+    dur = len(a) / sr; ws = text.split(); wt = [len(w) + (3 if w[-1] in ",.!?:;…" else 0) for w in ws]
+    tot = sum(wt) or 1; chars, st, en = [], [], []; t = .03; span = dur - .06
+    for i, (w, k) in enumerate(zip(ws, wt)):
+        d = span * k / tot; sp = d * len(w) / k
+        for j, c in enumerate(w): chars.append(c); st.append(t + sp * j / len(w)); en.append(t + sp * (j + 1) / len(w))
+        t += d
+        if i + 1 < len(ws): chars.append(" "); st.append(t); en.append(t)
+    return {"characters": chars, "character_start_times_seconds": st, "character_end_times_seconds": en}
 def tts(text, lang, prev="", nxt=""):
-    vid, model, lc = VO[lang]
-    h = hashlib.md5(f"{vid}{model}{text}".encode()).hexdigest()[:10]
+    eng, v = VO[lang]
+    h = hashlib.md5(f"{eng}{v}{text}".encode()).hexdigest()[:10]
     mp3, js = f"{ep}/audio/{h}.mp3", f"{ep}/audio/{h}.json"
-    if os.path.exists(js) and bad(json.load(open(js)), text) and os.environ.get("RECHECK"): os.remove(js)
     if not os.path.exists(js):
-        best, bestn, say = None, 99, text
-        for attempt in range(3):
-            body = {"text": say, "model_id": model, "seed": 11 + attempt * 97,
-                    "voice_settings": {"stability": .35 + .15 * attempt, "similarity_boost": 0.85, "style": 0.55 - .15 * attempt, "use_speaker_boost": True}}
-            if prev: body["previous_text"] = prev
-            if nxt: body["next_text"] = nxt
-            if lc: body["language_code"] = lc
-            r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_128",
-                data=json.dumps(body).encode(), headers={"xi-api-key": "dummy", "Content-Type": "application/json"})
-            d = json.load(urllib.request.urlopen(r)); iss = issues(d["alignment"], say)
-            if len(iss) < bestn: best, bestn = d, len(iss)
-            if not iss: break
-            print("  retry:", iss, "|", say[:50])
-            sw = [int(x.split(":")[1]) for x in iss if x.startswith("swallowed")]
-            if sw and attempt == 1: say = pause_before(text, sw)   # last try: add a light pause before the swallowed word
-        open(mp3, "wb").write(base64.b64decode(best["audio_base64"]))
-        json.dump(best["alignment"], open(js, "w"))
+        os.makedirs(f"{ep}/audio", exist_ok=True)
+        a, sr = synth(text, lang); tmp = f"{ep}/audio/{h}.wav"
+        with wave.open(tmp, "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(a, -1, 1) * 32767).astype("<i2").tobytes())
+        subprocess.check_call(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-ar", "44100", "-b:a", "128k", mp3]); os.remove(tmp)
+        json.dump(align(text, a, sr), open(js, "w"))
     return mp3, json.load(open(js))
 def words(al):
     out, cur, st = [], "", None

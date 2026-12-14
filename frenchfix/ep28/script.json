@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Non, au contraire, je suis très excitée !",
+   "pause": 0.15,
+   "say": "Non, au contraire, je suis très excitée !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Excitée ?! Chez le dentiste ?! Vraiment ? On dit : j'ai hâte !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Je peux vous aider ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui, j'ai un appointement à dix heures.",
+   "pause": 0.2,
+   "say": "Oui, j'ai un appointement à dix heures."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Un appointement ? C'est un salaire, ça ! Vous voulez être payée ? On dit : un rendez-vous.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Alors, qu'est-ce qui ne va pas ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Je crois que j'ai une cavité.",
+   "pause": 0.2,
+   "say": "Je crois que j'ai une cavité."
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Une cavité ? Comme une grotte ? Avec des chauves-souris ? On dit : une carie.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Autre chose ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, mes gommes saignent un peu.",
+   "pause": 0.2,
+   "say": "Oui, mes gommes saignent un peu."
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Vos gommes ? Pour effacer vos fautes ? Ce serait pratique ! On dit : mes gencives.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Et le soir, votre routine ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Je brosse mes dents trois minutes.",
+   "pause": 0.15,
+   "say": "Je brosse mes dents trois minutes."
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Vos dents sont dans un verre ? On dit : je me brosse les dents.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Bon, il faut soigner cette dent.",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "D'accord, je veux un remplissage.",
+   "pause": 0.15,
+   "say": "D'accord, je veux un remplissage."
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Un remplissage ? On n'est pas à la station-service ! On dit : un plombage.",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Et voilà, c'est fini !",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Super ! Je peux laver ma bouche ?",
+   "pause": 0.2,
+   "say": "Super ! Je peux laver ma bouche ?"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Laver ? Avec du savon et une éponge ? On dit : me rincer la bouche. À dans six mois !",
+   "pause": 0.2
+  }
+ ]
+}

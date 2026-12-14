@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Excitée chez le dentiste ?! 😳",
+ "teaser": {
+  "wrong": "Je suis excitée",
+  "right": "J'ai hâte",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#22d3ee",
+  "g2": "#0f2a33",
+  "dk": "#061317",
+  "awn": "#0891b2",
+  "awd": "#155e75",
+  "c1": "#e5e7eb",
+  "c2": "#9ca3af",
+  "c3": "#4b5563",
+  "items": [
+   "🦷"
+  ]
+ },
+ "react": [
+  "😂",
+  "🦷",
+  "😳",
+  "🙈",
+  "😅",
+  "🪥"
+ ],
+ "cover": {
+  "a": "Excitée",
+  "pill": "🦷 CHEZ LE DENTISTE",
+  "b": "SUR LE FAUTEUIL ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Non, au contraire, [[je suis très excitée !]]",
+  "tz2": "Excitée ?! Chez le dentiste ?! Vraiment ? On dit : {{j'ai hâte !}}",
+  "1b": "Oui, j'ai [[un appointement]] à dix heures.",
+  "1c": "Un appointement ? C'est un salaire, ça ! Vous voulez être payée ? On dit : {{un rendez-vous.}}",
+  "2b": "Je crois que j'ai [[une cavité.]]",
+  "2c": "Une cavité ? Comme une grotte ? Avec des chauves-souris ? On dit : {{une carie.}}",
+  "3b": "Oui, [[mes gommes]] saignent un peu.",
+  "3c": "Vos gommes ? Pour effacer vos fautes ? Ce serait pratique ! On dit : {{mes gencives.}}",
+  "4b": "[[Je brosse mes dents]] trois minutes.",
+  "4c": "Vos dents sont dans un verre ? On dit : {{je me brosse les dents.}}",
+  "5b": "D'accord, je veux [[un remplissage.]]",
+  "5c": "Un remplissage ? On n'est pas à la station-service ! On dit : {{un plombage.}}",
+  "6b": "Super ! Je peux [[laver ma bouche ?]]",
+  "6c": "Laver ? Avec du savon et une éponge ? On dit : {{me rincer la bouche.}} À dans six mois !"
+ },
+ "dlg": [
+  {
+   "wrong": "Un appointement",
+   "right": "Un rendez-vous"
+  },
+  {
+   "wrong": "Une cavité",
+   "right": "Une carie"
+  },
+  {
+   "wrong": "Mes gommes",
+   "right": "Mes gencives"
+  },
+  {
+   "wrong": "Je brosse mes dents",
+   "right": "Je me brosse les dents"
+  },
+  {
+   "wrong": "Un remplissage",
+   "right": "Un plombage"
+  },
+  {
+   "wrong": "Laver ma bouche",
+   "right": "Me rincer la bouche"
+  }
+ ]
+}

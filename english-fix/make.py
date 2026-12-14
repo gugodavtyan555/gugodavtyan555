@@ -2,7 +2,7 @@
 """English Fix video maker (French Fix style: 2 cartoon characters, speech bubble, red-X chip).
 Usage: python3 make.py <lesson_id> -> out/<id>.mp4 (1080x1920). Line markup: [[wrong words]] get red underline."""
 import puppets, random, numpy as np
-import json, sys, os, re, base64, math, subprocess, requests
+import json, sys, os, re, base64, math, subprocess
 from PIL import Image, ImageDraw, ImageFont
 W, H, FPS = 1080, 1920, 25
 GAP = float(os.environ.get("GAP", "0.12"))  # tight speech, no dead pauses
@@ -10,20 +10,32 @@ SPEED = float(os.environ.get("SPEED", "1.05"))
 MIN_SEC, MAX_SEC = 65, 75
 SFX_VOL = float(os.environ.get("SFX_VOL", "0.35"))  # N° transition sound
 MUSIC_VOL = 0.0  # owner 2026-12-10: NO background music in any video (sfx stay)
-VOICES = {"T": "pNInz6obpgDQGcFmaJgB", "L": "EXAVITQu4vr4xnSDxMaL"}  # Adam / Sarah (free premade)
+VOICES = {"T": "am_michael", "L": "af_heart"}  # Kokoro (free, local) — owner 2026-12-14: no more ElevenLabs
+KPY = os.environ.get("KOKORO_PY", "/root/kvenv/bin/python")
 B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 F = lambda s: ImageFont.truetype(B, s)
 RED, NAVY, SKIN = (214, 40, 57), (30, 40, 110), (240, 200, 160)
 
-def tts(lid, i, who, text):
+def _key(who, text):
     import hashlib
-    p = "work/" + hashlib.md5(f"{VOICES[who]}|{SPEED}|{text}".encode()).hexdigest()[:12]
-    if not os.path.exists(p + ".json"):
-        r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICES[who]}/with-timestamps",
-            json={"text": text, "model_id": "eleven_multilingual_v2", "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "speed": SPEED}}, timeout=120)
-        r.raise_for_status(); d = r.json()
-        open(p + ".mp3", "wb").write(base64.b64decode(d["audio_base64"])); json.dump(d["alignment"], open(p + ".json", "w"))
-    return p + ".mp3", json.load(open(p + ".json"))
+    return "work/k_" + hashlib.md5(f"{VOICES[who]}|{SPEED}|{text}".encode()).hexdigest()[:12]
+
+def prefetch(items):
+    """Synthesize all uncached (who, text) lines in ONE Kokoro run (model loads once)."""
+    jobs, seen = [], set()
+    for who, text in items:
+        k = _key(who, text)
+        if k not in seen and not os.path.exists(k + ".json"):
+            seen.add(k); jobs.append({"voice": VOICES[who], "speed": SPEED, "text": text, "out": k})
+    if jobs:
+        os.makedirs("work", exist_ok=True)
+        env = dict(os.environ, VIRTUAL_ENV=os.path.dirname(os.path.dirname(KPY)), PATH=os.path.dirname(KPY) + ":" + os.environ["PATH"])
+        subprocess.run([KPY, os.path.join(os.path.dirname(os.path.abspath(__file__)), "kokoro_tts.py")], input=json.dumps(jobs).encode(), env=env, check=True, stderr=subprocess.DEVNULL)
+
+def tts(lid, i, who, text):
+    k = _key(who, text)
+    if not os.path.exists(k + ".json"): prefetch([(who, text)])
+    return k + ".wav", json.load(open(k + ".json"))
 
 def word_times(plain, al):
     out, cur, st, pe = [], "", 0, 0
@@ -187,10 +199,11 @@ def outro_card(im, text):
 def main(lid):
     if os.environ.get("EST"):
         L = next(l for l in json.load(open("lessons.json")) if l["id"] == lid); c = sum(len(x["t"].replace("[[", "").replace("]]", "")) for x in L["lines"])
-        print(f"{c} chars ≈ {c / 17.5 + 0.3 * len(L["lines"]):.0f}s (target ≥ 66)"); return
+        print(f"{c} chars ≈ {c / 15.2 + 0.12 * len(L["lines"]) + 2.3:.0f}s (Kokoro; target 66-74)"); return
     L = next(l for l in json.load(open("lessons.json")) if l["id"] == lid)
     os.makedirs("work", exist_ok=True); os.makedirs("out", exist_ok=True)
     segs = []
+    prefetch([(ln["w"], ln["t"].replace("[[", "").replace("]]", "")) for ln in L["lines"]])
     for i, ln in enumerate(L["lines"]):
         plain = ln["t"].replace("[[", "").replace("]]", ""); mp3, al = tts(lid, i, ln["w"], plain)
         dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3])) + GAP

@@ -41,3 +41,9 @@ All on-screen/voice/hashtag content in English.
 1. Background = chapter place, 100%. HOTEL → `hotel`, STORE/SHOP → `store`, BANK → `bank`, DINNER PARTY/HOME → `home`, AIRPORT → `airport`, CAFÉ → `cafe`, OFFICE/INTERVIEW → `office`, RESTAURANT/FIRST DATE → `restaurant`, TEST → `quiz`. `scenes_l.check_scenes()` runs before TTS and stops the render on a mismatch or an unknown place (then draw a new scene in scenes_l.py and add it to SCENE_KEYS).
 2. First 30 s never static: every line gets a punch-in (1.08 on speech, 1.12 on mistakes/corrections/beats) with a faster 0.3 s ease. Put the first 2–3 funny mistakes in the first 30 s.
 3. Rhythm break: never more than 4 mistake–correction pairs in a row inside a chapter. After every 4, an automatic beat (PLOT TWIST!/WAIT FOR IT... banner + zoom + whoosh/ding + hero reaction).
+
+## Voices: Kokoro (owner, 2026-12-14) — ElevenLabs is no longer used
+- TTS = Kokoro (free, open-source, runs locally): Ben/T = `am_michael`, girl/L = `af_heart` — same pair every video. No API key, no character budget checks.
+- Setup once per container: `bash setup_kokoro.sh` (venv /root/kvenv). Model downloads from huggingface.co (+ us.aws.cdn.hf.co) — allowed in the environment.
+- `kokoro_tts.py` (batch, called by make.py/make_long.py) trims lead/tail silence, peak-normalizes, writes ElevenLabs-style char alignment for lip-sync/word highlighting. Cache: work/k_<md5>.
+- Shorts estimate: `c/15.2 + 0.12·lines + 2.3` s → ~950–1000 chars of dialogue for 66–74 s.

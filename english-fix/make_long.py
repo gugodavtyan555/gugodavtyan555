@@ -49,6 +49,7 @@ MID = (200, 280)   # tighter pauses + pops in the middle of the video (≈3:20-4
 BEAT = 1.0
 
 def prepare(lid, segs):
+    make.prefetch([(s["who"], plain(s["text"])) for s in segs if s["kind"] == "say"])
     for s in segs:
         if s["kind"] == "say":
             mp3, al = make.tts(lid, 0, s["who"], plain(s["text"]))
@@ -265,15 +266,10 @@ def main(lid):
     if bad: sys.exit("Scene mismatch:\n" + "\n".join(bad))
     segs = build(spec)
     c = chars(segs); n = sum(1 for s in segs if s["kind"] == "say"); cnt = sum(1 for s in segs if s["kind"] == "count")
-    est = 0.91 * (c / (15.6 * make.SPEED) + n * 0.45 + cnt * COUNT)  # 0.91 = calibrated on trip v1 (est 7:15 vs real 6:36)
-    left = None
-    try:
-        import requests; d = requests.get("https://api.elevenlabs.io/v1/user/subscription", timeout=15).json(); left = d["character_limit"] - d["character_count"]
-    except Exception: pass
-    print(f"{c} chars, est {ts(est)}, ElevenLabs left: {left}")
+    est = c / (14.5 * make.SPEED) + n * 0.45 + cnt * COUNT  # Kokoro rate (~15.2 chars/s at speed 1.05, measured on school7); recalibrate after first Kokoro long
+    print(f"{c} chars, est {ts(est)} (voices: Kokoro, local)")
     if os.environ.get("EST"): return
     if est < 8 * 60 and not os.environ.get("FORCE"): sys.exit("Estimated < 8:00 — extend the script first (tell the owner how many chars are needed).")
-    if left is not None and left < c * 1.05 and not os.environ.get("FORCE"): sys.exit(f"Not enough ElevenLabs characters: need ~{int(c * 1.05)}, left {left}. Tell the owner BEFORE rendering.")
     os.makedirs("work", exist_ok=True); os.makedirs("out", exist_ok=True); os.makedirs("posts", exist_ok=True)
     total_f = prepare(lid, segs); total = total_f / FPS; print(f"duration ≈ {ts(total)} ({total:.0f}s), {chars(segs)} chars")
     # split into 4 balanced parts

@@ -28,3 +28,4 @@ frenchfix/ep26/chunks/
 frenchfix/ep26/render.log
 frenchfix/ep26/*.wav
 frenchfix/**/*.wav
+frenchfix/*/chunks/

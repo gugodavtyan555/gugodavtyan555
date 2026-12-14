@@ -789,5 +789,126 @@
     "t": "Great! Then I'll finally pass the exam... I mean, not suspend it!"
    }
   ]
+ },
+ {
+  "id": "hair7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "HAIR DISASTER!",
+   "bad": "A date with my hairdresser",
+   "good": "An appointment",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben! Tomorrow I have a [[date]] with my hairdresser!",
+    "chip": "A date with my hairdresser",
+    "hook": "A DATE?! WITH THE HAIRDRESSER?!"
+   },
+   {
+    "w": "T",
+    "t": "A date? Candles, roses and a romantic dinner? With scissors on the table? You mean an appointment!",
+    "chip_ok": "An appointment"
+   },
+   {
+    "w": "T",
+    "t": "So, what do you ask for?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "I want a [[cut of hair]].",
+    "chip": "A cut of hair"
+   },
+   {
+    "w": "T",
+    "t": "A cut of hair sounds like a crime scene! Call the police! Just say a haircut.",
+    "chip_ok": "A haircut"
+   },
+   {
+    "w": "T",
+    "t": "Short or long?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "Not short. Just cut the [[points]].",
+    "chip": "Cut the points"
+   },
+   {
+    "w": "T",
+    "t": "Points? Is your hair a pencil? Do you need a sharpener? You mean the ends. Just a trim!",
+    "chip_ok": "Just a trim"
+   },
+   {
+    "w": "T",
+    "t": "And the color?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "I want to [[paint]] my hair red.",
+    "chip": "Paint my hair"
+   },
+   {
+    "w": "T",
+    "t": "Paint it? With a big brush, like a wall in your kitchen? You dye your hair.",
+    "chip_ok": "Dye my hair"
+   },
+   {
+    "w": "T",
+    "t": "Anything else?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "Some blond [[wicks]], please.",
+    "chip": "Blond wicks"
+   },
+   {
+    "w": "T",
+    "t": "Wicks? Like on candles? Should we light your head on fire? No, thank you! You want highlights.",
+    "chip_ok": "Blond highlights"
+   },
+   {
+    "w": "T",
+    "t": "Do you want curls?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Yes, I want a [[permanent]].",
+    "chip": "A permanent"
+   },
+   {
+    "w": "T",
+    "t": "Permanent? Forever and ever, until you're a grandma? Relax, it's called a perm.",
+    "chip_ok": "A perm"
+   },
+   {
+    "w": "T",
+    "t": "And first?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "First, can you [[wash me the hair]]?",
+    "chip": "Wash me the hair"
+   },
+   {
+    "w": "T",
+    "t": "Wash you? Are you a car at the car wash? Say: Can you wash my hair?",
+    "chip_ok": "Wash my hair"
+   },
+   {
+    "w": "L",
+    "t": "Perfect! Now I'm ready for my date... I mean, my appointment!"
+   }
+  ]
  }
 ]

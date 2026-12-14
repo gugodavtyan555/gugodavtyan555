@@ -1,0 +1,930 @@
+{
+ "lead": 0.3,
+ "tail": 1.5,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Non, au contraire, je suis très excitée !",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Excitée ?! Chez le dentiste ?! Vraiment ? On dit : j'ai hâte !",
+   "pause": 0.3
+  },
+  {
+   "id": "s1",
+   "lang": "fr",
+   "text": "Chapitre un : à l'aéroport. Léa veut s'asseoir… à côté de la fenêtre.",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Votre destination ?",
+   "pause": 0.2
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Paris, avec une connexion à Rome.",
+   "pause": 0.2
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Une connexion ? Vous cherchez le wifi ? On dit : une correspondance.",
+   "pause": 0.25
+  },
+  {
+   "id": "1e",
+   "lang": "frf",
+   "text": "Une correspondance.",
+   "pause": 1.1
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Une préférence pour le siège ?",
+   "pause": 0.2
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, à côté de la fenêtre !",
+   "pause": 0.2
+  },
+  {
+   "id": "2q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Dans un avion, c'est un hublot ! On dit : côté hublot.",
+   "pause": 0.25
+  },
+  {
+   "id": "2e",
+   "lang": "frf",
+   "text": "Côté hublot.",
+   "pause": 1.1
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Vous avez des bagages ?",
+   "pause": 0.2
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, une très large valise.",
+   "pause": 0.2
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Large, c'est la largeur ! Pour la taille, on dit : une grande valise.",
+   "pause": 0.25
+  },
+  {
+   "id": "3e",
+   "lang": "frf",
+   "text": "Une grande valise.",
+   "pause": 1.1
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Oh, désolé… votre vol a un problème.",
+   "pause": 0.2
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Quoi ? Mon vol est délayé ?",
+   "pause": 0.2
+  },
+  {
+   "id": "4q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Délayé, c'est pour la peinture ! On dit : votre vol est retardé.",
+   "pause": 0.25
+  },
+  {
+   "id": "4e",
+   "lang": "frf",
+   "text": "Mon vol est retardé.",
+   "pause": 1.1
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Allez, c'est l'heure d'embarquer.",
+   "pause": 0.2
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "D'accord ! Où est la gate ?",
+   "pause": 0.2
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "La gate ? En français, c'est la porte d'embarquement. Bon voyage !",
+   "pause": 0.25
+  },
+  {
+   "id": "5e",
+   "lang": "frf",
+   "text": "La porte d'embarquement.",
+   "pause": 1.1
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Bienvenue à bord ! Tout va bien ?",
+   "pause": 0.2
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Oui ! Le vol prend combien de temps ?",
+   "pause": 0.2
+  },
+  {
+   "id": "6q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Il prend quoi ? Des photos ? On dit : le vol dure combien de temps ?",
+   "pause": 0.25
+  },
+  {
+   "id": "6e",
+   "lang": "frf",
+   "text": "Le vol dure combien de temps ?",
+   "pause": 1.1
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Bienvenue à Rome ! Vous avez votre valise ?",
+   "pause": 0.2
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Non, elle est perdue ! Je vais faire une plainte !",
+   "pause": 0.2
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Une plainte ? Contre qui ? Pour un bagage perdu, on dit : faire une réclamation.",
+   "pause": 0.25
+  },
+  {
+   "id": "7e",
+   "lang": "frf",
+   "text": "Faire une réclamation.",
+   "pause": 1.1
+  },
+  {
+   "id": "s2",
+   "lang": "fr",
+   "text": "Chapitre deux : à la poste. Son colis est… prisonnier ?",
+   "pause": 0.3
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Bonjour ! Que puis-je faire pour vous ?",
+   "pause": 0.2
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "Je voudrais envoyer ce colis. Quand sera-t-il délivré ?",
+   "pause": 0.2
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Délivré ? Il est prisonnier ? Pour un colis, on dit : livré.",
+   "pause": 0.25
+  },
+  {
+   "id": "8e",
+   "lang": "frf",
+   "text": "Il sera livré.",
+   "pause": 1.1
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "Il part au Canada ? Alors il y a un contrôle.",
+   "pause": 0.2
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "Oui. Je dois payer les coutumes ?",
+   "pause": 0.2
+  },
+  {
+   "id": "9q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "Les coutumes ? Ce sont des traditions ! À la frontière, on dit : la douane.",
+   "pause": 0.25
+  },
+  {
+   "id": "9e",
+   "lang": "frf",
+   "text": "La douane.",
+   "pause": 1.1
+  },
+  {
+   "id": "10a",
+   "lang": "fr",
+   "text": "Très bien. Écrivez l'adresse ici, madame.",
+   "pause": 0.2
+  },
+  {
+   "id": "10b",
+   "lang": "frf",
+   "text": "Et le code zip ?",
+   "pause": 0.2
+  },
+  {
+   "id": "10c",
+   "lang": "fr",
+   "text": "Un zip ? Comme sur un pantalon ! Pour une adresse, on dit : le code postal.",
+   "pause": 0.25
+  },
+  {
+   "id": "10e",
+   "lang": "frf",
+   "text": "Le code postal.",
+   "pause": 1.1
+  },
+  {
+   "id": "11a",
+   "lang": "fr",
+   "text": "Et cette lettre, elle est importante ?",
+   "pause": 0.2
+  },
+  {
+   "id": "11b",
+   "lang": "frf",
+   "text": "Oui, très importante. Une lettre enregistrée !",
+   "pause": 0.2
+  },
+  {
+   "id": "11q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "11c",
+   "lang": "fr",
+   "text": "Enregistrée ? Comme un disque ! Avec suivi, on dit : recommandée.",
+   "pause": 0.25
+  },
+  {
+   "id": "11e",
+   "lang": "frf",
+   "text": "Lettre recommandée.",
+   "pause": 1.1
+  },
+  {
+   "id": "12a",
+   "lang": "fr",
+   "text": "Parfait. Vous avez aussi un avis de passage ?",
+   "pause": 0.2
+  },
+  {
+   "id": "12b",
+   "lang": "frf",
+   "text": "Oui, je viens ramasser mon colis.",
+   "pause": 0.2
+  },
+  {
+   "id": "12c",
+   "lang": "fr",
+   "text": "Ramasser ? Il est par terre ? On dit : retirer.",
+   "pause": 0.25
+  },
+  {
+   "id": "12e",
+   "lang": "frf",
+   "text": "Retirer.",
+   "pause": 1.1
+  },
+  {
+   "id": "13a",
+   "lang": "fr",
+   "text": "Il y a beaucoup de monde aujourd'hui.",
+   "pause": 0.2
+  },
+  {
+   "id": "13b",
+   "lang": "frf",
+   "text": "Oui ! C'est ici, la ligne ?",
+   "pause": 0.2
+  },
+  {
+   "id": "13q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "13c",
+   "lang": "fr",
+   "text": "La ligne ? Comme au téléphone ! On dit : la file d'attente.",
+   "pause": 0.25
+  },
+  {
+   "id": "13e",
+   "lang": "frf",
+   "text": "La file d'attente.",
+   "pause": 1.1
+  },
+  {
+   "id": "14a",
+   "lang": "fr",
+   "text": "C'est tout pour vous, madame ?",
+   "pause": 0.2
+  },
+  {
+   "id": "14b",
+   "lang": "frf",
+   "text": "Oui. Où est la boîte mail ?",
+   "pause": 0.2
+  },
+  {
+   "id": "14c",
+   "lang": "fr",
+   "text": "La boîte mail ? C'est pour les e-mails ! Dans la rue : la boîte aux lettres.",
+   "pause": 0.25
+  },
+  {
+   "id": "14e",
+   "lang": "frf",
+   "text": "La boîte aux lettres.",
+   "pause": 1.1
+  },
+  {
+   "id": "s3",
+   "lang": "fr",
+   "text": "Chapitre trois : à la salle de sport. Attention, Léa veut muscler… son estomac !",
+   "pause": 0.3
+  },
+  {
+   "id": "15a",
+   "lang": "fr",
+   "text": "Bonjour ! Bienvenue à la salle de sport.",
+   "pause": 0.2
+  },
+  {
+   "id": "15b",
+   "lang": "frf",
+   "text": "Bonjour ! Je voudrais une souscription.",
+   "pause": 0.2
+  },
+  {
+   "id": "15c",
+   "lang": "fr",
+   "text": "Une souscription ? Vous achetez des actions ? Ici, on dit : un abonnement.",
+   "pause": 0.25
+  },
+  {
+   "id": "15e",
+   "lang": "frf",
+   "text": "Un abonnement.",
+   "pause": 1.1
+  },
+  {
+   "id": "16a",
+   "lang": "fr",
+   "text": "Voilà votre carte. Le vestiaire est là-bas.",
+   "pause": 0.2
+  },
+  {
+   "id": "16b",
+   "lang": "frf",
+   "text": "Merci, je dois changer avant.",
+   "pause": 0.2
+  },
+  {
+   "id": "16q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "16c",
+   "lang": "fr",
+   "text": "Changer ? Changer de vie ? On dit : je dois me changer.",
+   "pause": 0.25
+  },
+  {
+   "id": "16e",
+   "lang": "frf",
+   "text": "Je dois me changer.",
+   "pause": 1.1
+  },
+  {
+   "id": "17a",
+   "lang": "fr",
+   "text": "Alors, quel est votre objectif ?",
+   "pause": 0.2
+  },
+  {
+   "id": "17b",
+   "lang": "frf",
+   "text": "Je veux travailler dehors tous les jours.",
+   "pause": 0.2
+  },
+  {
+   "id": "17c",
+   "lang": "fr",
+   "text": "Travailler dehors ? Vous êtes jardinière ? On dit : je veux m'entraîner.",
+   "pause": 0.25
+  },
+  {
+   "id": "17e",
+   "lang": "frf",
+   "text": "M'entraîner.",
+   "pause": 1.1
+  },
+  {
+   "id": "18a",
+   "lang": "fr",
+   "text": "On commence par le cardio ?",
+   "pause": 0.2
+  },
+  {
+   "id": "18b",
+   "lang": "frf",
+   "text": "Oui ! Où est la machine à courir ?",
+   "pause": 0.2
+  },
+  {
+   "id": "18q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "18c",
+   "lang": "fr",
+   "text": "La machine à courir ? On dit : le tapis de course.",
+   "pause": 0.25
+  },
+  {
+   "id": "18e",
+   "lang": "frf",
+   "text": "Le tapis de course.",
+   "pause": 1.1
+  },
+  {
+   "id": "19a",
+   "lang": "fr",
+   "text": "Et ensuite, quel muscle ?",
+   "pause": 0.2
+  },
+  {
+   "id": "19b",
+   "lang": "frf",
+   "text": "Je veux muscler mon estomac !",
+   "pause": 0.2
+  },
+  {
+   "id": "19c",
+   "lang": "fr",
+   "text": "Votre estomac ? Pour une digestion de champion ? On dit : les abdos !",
+   "pause": 0.25
+  },
+  {
+   "id": "19e",
+   "lang": "frf",
+   "text": "Muscler mes abdos.",
+   "pause": 1.1
+  },
+  {
+   "id": "20a",
+   "lang": "fr",
+   "text": "Le lendemain… Ça va ?",
+   "pause": 0.2
+  },
+  {
+   "id": "20b",
+   "lang": "frf",
+   "text": "Non, mes muscles sont blessés.",
+   "pause": 0.2
+  },
+  {
+   "id": "20q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "20c",
+   "lang": "fr",
+   "text": "Blessés ? J'appelle une ambulance ? On dit : j'ai des courbatures.",
+   "pause": 0.25
+  },
+  {
+   "id": "20e",
+   "lang": "frf",
+   "text": "J'ai des courbatures.",
+   "pause": 1.1
+  },
+  {
+   "id": "21a",
+   "lang": "fr",
+   "text": "Encore une série ?",
+   "pause": 0.2
+  },
+  {
+   "id": "21b",
+   "lang": "frf",
+   "text": "Non, je suis épuisée. Je vais reposer.",
+   "pause": 0.2
+  },
+  {
+   "id": "21c",
+   "lang": "fr",
+   "text": "Reposer quoi ? Les haltères ? On dit : je vais me reposer. Bravo quand même !",
+   "pause": 0.25
+  },
+  {
+   "id": "21e",
+   "lang": "frf",
+   "text": "Je vais me reposer.",
+   "pause": 1.1
+  },
+  {
+   "id": "s4",
+   "lang": "fr",
+   "text": "Chapitre quatre : chez le dentiste. Et là, Léa est… très excitée.",
+   "pause": 0.3
+  },
+  {
+   "id": "22a",
+   "lang": "fr",
+   "text": "Bonjour ! Je peux vous aider ?",
+   "pause": 0.2
+  },
+  {
+   "id": "22b",
+   "lang": "frf",
+   "text": "Oui, j'ai un appointement à dix heures.",
+   "pause": 0.2
+  },
+  {
+   "id": "22c",
+   "lang": "fr",
+   "text": "Un appointement ? C'est un salaire, ça ! Vous voulez être payée ? On dit : un rendez-vous.",
+   "pause": 0.25
+  },
+  {
+   "id": "22e",
+   "lang": "frf",
+   "text": "Un rendez-vous.",
+   "pause": 1.1
+  },
+  {
+   "id": "23a",
+   "lang": "fr",
+   "text": "Installez-vous. Pas trop stressée ?",
+   "pause": 0.2
+  },
+  {
+   "id": "23b",
+   "lang": "frf",
+   "text": "Non, au contraire, je suis très excitée !",
+   "pause": 0.2
+  },
+  {
+   "id": "23q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "23c",
+   "lang": "fr",
+   "text": "Excitée ?! Chez le dentiste ?! Vraiment ? On dit : j'ai hâte !",
+   "pause": 0.25
+  },
+  {
+   "id": "23e",
+   "lang": "frf",
+   "text": "J'ai hâte.",
+   "pause": 1.1
+  },
+  {
+   "id": "24a",
+   "lang": "fr",
+   "text": "Alors, qu'est-ce qui ne va pas ?",
+   "pause": 0.2
+  },
+  {
+   "id": "24b",
+   "lang": "frf",
+   "text": "Je crois que j'ai une cavité.",
+   "pause": 0.2
+  },
+  {
+   "id": "24c",
+   "lang": "fr",
+   "text": "Une cavité ? Comme une grotte ? Avec des chauves-souris ? On dit : une carie.",
+   "pause": 0.25
+  },
+  {
+   "id": "24e",
+   "lang": "frf",
+   "text": "Une carie.",
+   "pause": 1.1
+  },
+  {
+   "id": "25a",
+   "lang": "fr",
+   "text": "Autre chose ?",
+   "pause": 0.2
+  },
+  {
+   "id": "25b",
+   "lang": "frf",
+   "text": "Oui, mes gommes saignent un peu.",
+   "pause": 0.2
+  },
+  {
+   "id": "25q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "25c",
+   "lang": "fr",
+   "text": "Vos gommes ? Pour effacer vos fautes ? Ce serait pratique ! On dit : mes gencives.",
+   "pause": 0.25
+  },
+  {
+   "id": "25e",
+   "lang": "frf",
+   "text": "Mes gencives.",
+   "pause": 1.1
+  },
+  {
+   "id": "26a",
+   "lang": "fr",
+   "text": "Et le soir, votre routine ?",
+   "pause": 0.2
+  },
+  {
+   "id": "26b",
+   "lang": "frf",
+   "text": "Je brosse mes dents trois minutes.",
+   "pause": 0.2
+  },
+  {
+   "id": "26c",
+   "lang": "fr",
+   "text": "Vos dents sont dans un verre ? On dit : je me brosse les dents.",
+   "pause": 0.25
+  },
+  {
+   "id": "26e",
+   "lang": "frf",
+   "text": "Je me brosse les dents.",
+   "pause": 1.1
+  },
+  {
+   "id": "27a",
+   "lang": "fr",
+   "text": "Bon, il faut soigner cette dent.",
+   "pause": 0.2
+  },
+  {
+   "id": "27b",
+   "lang": "frf",
+   "text": "D'accord, je veux un remplissage.",
+   "pause": 0.2
+  },
+  {
+   "id": "27q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "27c",
+   "lang": "fr",
+   "text": "Un remplissage ? On n'est pas à la station-service ! On dit : un plombage.",
+   "pause": 0.25
+  },
+  {
+   "id": "27e",
+   "lang": "frf",
+   "text": "Un plombage.",
+   "pause": 1.1
+  },
+  {
+   "id": "28a",
+   "lang": "fr",
+   "text": "Et voilà, c'est fini !",
+   "pause": 0.2
+  },
+  {
+   "id": "28b",
+   "lang": "frf",
+   "text": "Super ! Je peux laver ma bouche ?",
+   "pause": 0.2
+  },
+  {
+   "id": "28c",
+   "lang": "fr",
+   "text": "Laver ? Avec du savon ? On dit : me rincer la bouche. À dans six mois !",
+   "pause": 0.25
+  },
+  {
+   "id": "28e",
+   "lang": "frf",
+   "text": "Me rincer la bouche.",
+   "pause": 1.1
+  },
+  {
+   "id": "rc",
+   "lang": "fr",
+   "text": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+   "pause": 0.3
+  },
+  {
+   "id": "q1",
+   "lang": "fr",
+   "text": "Ton avion s'arrête à Paris avant Rome.",
+   "pause": 1.5
+  },
+  {
+   "id": "q1r",
+   "lang": "frf",
+   "text": "Une correspondance.",
+   "pause": 0.5
+  },
+  {
+   "id": "q2",
+   "lang": "fr",
+   "text": "Ton avion part en retard.",
+   "pause": 1.5
+  },
+  {
+   "id": "q2r",
+   "lang": "frf",
+   "text": "Mon vol est retardé.",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "lang": "fr",
+   "text": "Tu demandes combien de temps dure le vol.",
+   "pause": 1.5
+  },
+  {
+   "id": "q3r",
+   "lang": "frf",
+   "text": "Le vol dure combien de temps ?",
+   "pause": 0.5
+  },
+  {
+   "id": "q4",
+   "lang": "fr",
+   "text": "Tu envoies un colis au Canada. Il y a un contrôle à la frontière.",
+   "pause": 1.5
+  },
+  {
+   "id": "q4r",
+   "lang": "frf",
+   "text": "La douane.",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "lang": "fr",
+   "text": "Tu écris les chiffres de la ville sur l'adresse.",
+   "pause": 1.5
+  },
+  {
+   "id": "q5r",
+   "lang": "frf",
+   "text": "Le code postal.",
+   "pause": 0.5
+  },
+  {
+   "id": "q6",
+   "lang": "fr",
+   "text": "Tu attends ton tour avec beaucoup de monde.",
+   "pause": 1.5
+  },
+  {
+   "id": "q6r",
+   "lang": "frf",
+   "text": "La file d'attente.",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "lang": "fr",
+   "text": "Tu veux t'inscrire à la salle de sport pour un an.",
+   "pause": 1.5
+  },
+  {
+   "id": "q7r",
+   "lang": "frf",
+   "text": "Un abonnement.",
+   "pause": 0.5
+  },
+  {
+   "id": "q8",
+   "lang": "fr",
+   "text": "Le lendemain du sport, tout ton corps te fait mal.",
+   "pause": 1.5
+  },
+  {
+   "id": "q8r",
+   "lang": "frf",
+   "text": "J'ai des courbatures.",
+   "pause": 0.5
+  },
+  {
+   "id": "q9",
+   "lang": "fr",
+   "text": "Tu as un petit trou noir dans une dent.",
+   "pause": 1.5
+  },
+  {
+   "id": "q9r",
+   "lang": "frf",
+   "text": "Une carie.",
+   "pause": 0.5
+  },
+  {
+   "id": "q10",
+   "lang": "fr",
+   "text": "La partie rose autour de tes dents saigne.",
+   "pause": 1.5
+  },
+  {
+   "id": "q10r",
+   "lang": "frf",
+   "text": "Mes gencives.",
+   "pause": 0.5
+  },
+  {
+   "id": "q11",
+   "lang": "fr",
+   "text": "Tu prends rendez-vous chez le dentiste.",
+   "pause": 1.5
+  },
+  {
+   "id": "q11r",
+   "lang": "frf",
+   "text": "Un rendez-vous.",
+   "pause": 0.5
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+   "pause": 0
+  }
+ ]
+}

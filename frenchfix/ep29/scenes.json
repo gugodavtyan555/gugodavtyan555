@@ -1,0 +1,411 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "chip0": "✈️ À L'AÉROPORT",
+ "rcChip": "🎯 À TOI DE JOUER",
+ "scenes": [
+  [
+   1,
+   "✈️ À L'AÉROPORT"
+  ],
+  [
+   2,
+   "📮 À LA POSTE"
+  ],
+  [
+   3,
+   "🏋️ LA SALLE DE SPORT"
+  ],
+  [
+   4,
+   "🦷 CHEZ LE DENTISTE"
+  ],
+  [
+   5,
+   "🎯 À TOI DE JOUER"
+  ]
+ ],
+ "chapters": [
+  {
+   "s": "s1",
+   "theme": {
+    "g1": "#38bdf8",
+    "g2": "#0c4a6e",
+    "dk": "#04121f",
+    "awn": "#0ea5e9",
+    "awd": "#075985"
+   }
+  },
+  {
+   "s": "s2",
+   "theme": {
+    "g1": "#facc15",
+    "g2": "#1d4ed8",
+    "dk": "#0a1633",
+    "awn": "#eab308",
+    "awd": "#1d4ed8"
+   }
+  },
+  {
+   "s": "s3",
+   "theme": {
+    "g1": "#a3e635",
+    "g2": "#1f2937",
+    "dk": "#0a0f0a",
+    "awn": "#65a30d",
+    "awd": "#3f6212"
+   }
+  },
+  {
+   "s": "s4",
+   "theme": {
+    "g1": "#22d3ee",
+    "g2": "#0f2a33",
+    "dk": "#061317",
+    "awn": "#0891b2",
+    "awd": "#155e75"
+   }
+  },
+  {
+   "s": "rc",
+   "theme": {
+    "g1": "#22c55e",
+    "g2": "#14532d",
+    "dk": "#04140a",
+    "awn": "#22c55e",
+    "awd": "#166534"
+   }
+  }
+ ],
+ "cdq": true,
+ "teaser": {
+  "wrong": "Je suis excitée",
+  "n": null
+ },
+ "recapMap": [
+  {
+   "wrong": "",
+   "right": "Une correspondance"
+  },
+  {
+   "wrong": "",
+   "right": "Mon vol est retardé"
+  },
+  {
+   "wrong": "",
+   "right": "Le vol dure…"
+  },
+  {
+   "wrong": "",
+   "right": "La douane"
+  },
+  {
+   "wrong": "",
+   "right": "Le code postal"
+  },
+  {
+   "wrong": "",
+   "right": "La file d'attente"
+  },
+  {
+   "wrong": "",
+   "right": "Un abonnement"
+  },
+  {
+   "wrong": "",
+   "right": "J'ai des courbatures"
+  },
+  {
+   "wrong": "",
+   "right": "Une carie"
+  },
+  {
+   "wrong": "",
+   "right": "Mes gencives"
+  },
+  {
+   "wrong": "",
+   "right": "Un rendez-vous"
+  }
+ ],
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "✈️ À L'AÉROPORT",
+  "✈️ À L'AÉROPORT",
+  "✈️ À L'AÉROPORT",
+  "✈️ À L'AÉROPORT",
+  "✈️ À L'AÉROPORT",
+  "✈️ À L'AÉROPORT",
+  "✈️ À L'AÉROPORT",
+  "📮 À LA POSTE",
+  "📮 À LA POSTE",
+  "📮 À LA POSTE",
+  "📮 À LA POSTE",
+  "📮 À LA POSTE",
+  "📮 À LA POSTE",
+  "📮 À LA POSTE",
+  "🏋️ LA SALLE DE SPORT",
+  "🏋️ LA SALLE DE SPORT",
+  "🏋️ LA SALLE DE SPORT",
+  "🏋️ LA SALLE DE SPORT",
+  "🏋️ LA SALLE DE SPORT",
+  "🏋️ LA SALLE DE SPORT",
+  "🏋️ LA SALLE DE SPORT",
+  "🦷 CHEZ LE DENTISTE",
+  "🦷 CHEZ LE DENTISTE",
+  "🦷 CHEZ LE DENTISTE",
+  "🦷 CHEZ LE DENTISTE",
+  "🦷 CHEZ LE DENTISTE",
+  "🦷 CHEZ LE DENTISTE",
+  "🦷 CHEZ LE DENTISTE"
+ ],
+ "disp": {
+  "tz": "[[Non, au contraire, je suis très excitée !]]",
+  "1b": "[[Paris, avec une connexion à Rome.]]",
+  "1c": "Une connexion ? Vous cherchez le wifi ? On dit : {{une correspondance.}}",
+  "1e": "{{Une correspondance.}}",
+  "2b": "[[Oui, à côté de la fenêtre !]]",
+  "2c": "Dans un avion, c'est un hublot ! On dit : {{côté hublot.}}",
+  "2e": "{{Côté hublot.}}",
+  "3b": "[[Oui, une très large valise.]]",
+  "3c": "Large, c'est la largeur ! Pour la taille, on dit : {{une grande valise.}}",
+  "3e": "{{Une grande valise.}}",
+  "4b": "[[Quoi ? Mon vol est délayé ?]]",
+  "4c": "Délayé, c'est pour la peinture ! On dit : votre vol est {{retardé.}}",
+  "4e": "{{Mon vol est retardé.}}",
+  "5b": "[[D'accord ! Où est la gate ?]]",
+  "5c": "La gate ? En français, c'est {{la porte d'embarquement.}} Bon voyage !",
+  "5e": "{{La porte d'embarquement.}}",
+  "6b": "[[Oui ! Le vol prend combien de temps ?]]",
+  "6c": "Il prend quoi ? Des photos ? On dit : {{le vol dure combien de temps ?}}",
+  "6e": "{{Le vol dure combien de temps ?}}",
+  "7b": "[[Non, elle est perdue ! Je vais faire une plainte !]]",
+  "7c": "Une plainte ? Contre qui ? Pour un bagage perdu, on dit : {{faire une réclamation.}}",
+  "7e": "{{Faire une réclamation.}}",
+  "8b": "[[Je voudrais envoyer ce colis. Quand sera-t-il délivré ?]]",
+  "8c": "Délivré ? Il est prisonnier ? Pour un colis, on dit : {{livré.}}",
+  "8e": "{{Il sera livré.}}",
+  "9b": "[[Oui. Je dois payer les coutumes ?]]",
+  "9c": "Les coutumes ? Ce sont des traditions ! À la frontière, on dit : {{la douane.}}",
+  "9e": "{{La douane.}}",
+  "10b": "[[Et le code zip ?]]",
+  "10c": "Un zip ? Comme sur un pantalon ! Pour une adresse, on dit : {{le code postal.}}",
+  "10e": "{{Le code postal.}}",
+  "11b": "[[Oui, très importante. Une lettre enregistrée !]]",
+  "11c": "Enregistrée ? Comme un disque ! Avec suivi, on dit : {{recommandée.}}",
+  "11e": "{{Lettre recommandée.}}",
+  "12b": "[[Oui, je viens ramasser mon colis.]]",
+  "12c": "Ramasser ? Il est par terre ? On dit : {{retirer.}}",
+  "12e": "{{Retirer.}}",
+  "13b": "[[Oui ! C'est ici, la ligne ?]]",
+  "13c": "La ligne ? Comme au téléphone ! On dit : {{la file d'attente.}}",
+  "13e": "{{La file d'attente.}}",
+  "14b": "[[Oui. Où est la boîte mail ?]]",
+  "14c": "La boîte mail ? C'est pour les e-mails ! Dans la rue : {{la boîte aux lettres.}}",
+  "14e": "{{La boîte aux lettres.}}",
+  "15b": "[[Bonjour ! Je voudrais une souscription.]]",
+  "15c": "Une souscription ? Vous achetez des actions ? Ici, on dit : {{un abonnement.}}",
+  "15e": "{{Un abonnement.}}",
+  "16b": "[[Merci, je dois changer avant.]]",
+  "16c": "Changer ? Changer de vie ? On dit : {{je dois me changer.}}",
+  "16e": "{{Je dois me changer.}}",
+  "17b": "[[Je veux travailler dehors tous les jours.]]",
+  "17c": "Travailler dehors ? Vous êtes jardinière ? On dit : {{je veux m'entraîner.}}",
+  "17e": "{{M'entraîner.}}",
+  "18b": "[[Oui ! Où est la machine à courir ?]]",
+  "18c": "La machine à courir ? On dit : {{le tapis de course.}}",
+  "18e": "{{Le tapis de course.}}",
+  "19b": "[[Je veux muscler mon estomac !]]",
+  "19c": "Votre estomac ? Pour une digestion de champion ? On dit : {{les abdos !}}",
+  "19e": "{{Muscler mes abdos.}}",
+  "20b": "[[Non, mes muscles sont blessés.]]",
+  "20c": "Blessés ? J'appelle une ambulance ? On dit : {{j'ai des courbatures.}}",
+  "20e": "{{J'ai des courbatures.}}",
+  "21b": "[[Non, je suis épuisée. Je vais reposer.]]",
+  "21c": "Reposer quoi ? Les haltères ? On dit : {{je vais me reposer.}} Bravo quand même !",
+  "21e": "{{Je vais me reposer.}}",
+  "22b": "[[Oui, j'ai un appointement à dix heures.]]",
+  "22c": "Un appointement ? C'est un salaire, ça ! Vous voulez être payée ? On dit : {{un rendez-vous.}}",
+  "22e": "{{Un rendez-vous.}}",
+  "23b": "[[Non, au contraire, je suis très excitée !]]",
+  "23c": "Excitée ?! Chez le dentiste ?! Vraiment ? On dit : {{j'ai hâte !}}",
+  "23e": "{{J'ai hâte.}}",
+  "24b": "[[Je crois que j'ai une cavité.]]",
+  "24c": "Une cavité ? Comme une grotte ? Avec des chauves-souris ? On dit : {{une carie.}}",
+  "24e": "{{Une carie.}}",
+  "25b": "[[Oui, mes gommes saignent un peu.]]",
+  "25c": "Vos gommes ? Pour effacer vos fautes ? Ce serait pratique ! On dit : {{mes gencives.}}",
+  "25e": "{{Mes gencives.}}",
+  "26b": "[[Je brosse mes dents trois minutes.]]",
+  "26c": "Vos dents sont dans un verre ? On dit : {{je me brosse les dents.}}",
+  "26e": "{{Je me brosse les dents.}}",
+  "27b": "[[D'accord, je veux un remplissage.]]",
+  "27c": "Un remplissage ? On n'est pas à la station-service ! On dit : {{un plombage.}}",
+  "27e": "{{Un plombage.}}",
+  "28b": "[[Super ! Je peux laver ma bouche ?]]",
+  "28c": "Laver ? Avec du savon ? On dit : {{me rincer la bouche.}} À dans six mois !",
+  "28e": "{{Me rincer la bouche.}}",
+  "q1r": "{{Une correspondance.}}",
+  "q2r": "{{Mon vol est retardé.}}",
+  "q3r": "{{Le vol dure combien de temps ?}}",
+  "q4r": "{{La douane.}}",
+  "q5r": "{{Le code postal.}}",
+  "q6r": "{{La file d'attente.}}",
+  "q7r": "{{Un abonnement.}}",
+  "q8r": "{{J'ai des courbatures.}}",
+  "q9r": "{{Une carie.}}",
+  "q10r": "{{Mes gencives.}}",
+  "q11r": "{{Un rendez-vous.}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Une connexion",
+   "right": "Une correspondance"
+  },
+  {
+   "wrong": "La fenêtre",
+   "right": "Côté hublot"
+  },
+  {
+   "wrong": "Une large valise",
+   "right": "Une grande valise"
+  },
+  {
+   "wrong": "Mon vol est délayé",
+   "right": "Mon vol est retardé"
+  },
+  {
+   "wrong": "La gate",
+   "right": "La porte d'embarquement"
+  },
+  {
+   "wrong": "Le vol prend…",
+   "right": "Le vol dure…"
+  },
+  {
+   "wrong": "Faire une plainte",
+   "right": "Faire une réclamation"
+  },
+  {
+   "wrong": "Il sera délivré",
+   "right": "Il sera livré"
+  },
+  {
+   "wrong": "Les coutumes",
+   "right": "La douane"
+  },
+  {
+   "wrong": "Le code zip",
+   "right": "Le code postal"
+  },
+  {
+   "wrong": "Lettre enregistrée",
+   "right": "Lettre recommandée"
+  },
+  {
+   "wrong": "Ramasser",
+   "right": "Retirer"
+  },
+  {
+   "wrong": "La ligne",
+   "right": "La file d'attente"
+  },
+  {
+   "wrong": "La boîte mail",
+   "right": "La boîte aux lettres"
+  },
+  {
+   "wrong": "Une souscription",
+   "right": "Un abonnement"
+  },
+  {
+   "wrong": "Je dois changer",
+   "right": "Je dois me changer"
+  },
+  {
+   "wrong": "Travailler dehors",
+   "right": "M'entraîner"
+  },
+  {
+   "wrong": "La machine à courir",
+   "right": "Le tapis de course"
+  },
+  {
+   "wrong": "Muscler mon estomac",
+   "right": "Muscler mes abdos"
+  },
+  {
+   "wrong": "Mes muscles sont blessés",
+   "right": "J'ai des courbatures"
+  },
+  {
+   "wrong": "Je vais reposer",
+   "right": "Je vais me reposer"
+  },
+  {
+   "wrong": "Un appointement",
+   "right": "Un rendez-vous"
+  },
+  {
+   "wrong": "Je suis excitée",
+   "right": "J'ai hâte"
+  },
+  {
+   "wrong": "Une cavité",
+   "right": "Une carie"
+  },
+  {
+   "wrong": "Mes gommes",
+   "right": "Mes gencives"
+  },
+  {
+   "wrong": "Je brosse mes dents",
+   "right": "Je me brosse les dents"
+  },
+  {
+   "wrong": "Un remplissage",
+   "right": "Un plombage"
+  },
+  {
+   "wrong": "Laver ma bouche",
+   "right": "Me rincer la bouche"
+  }
+ ]
+}

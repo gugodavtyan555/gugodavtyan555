@@ -1,0 +1,400 @@
+{
+ "teaser": {
+  "chapter": 4,
+  "item": 2,
+  "react": "Excitée ?! Chez le dentiste ?! Vraiment ? On dit : j'ai hâte !"
+ },
+ "ask": "Et toi, comment tu dirais ça ?",
+ "chapters": [
+  {
+   "title": "✈️ À L'AÉROPORT",
+   "hook": "Chapitre un : à l'aéroport. Léa veut s'asseoir… à côté de la fenêtre.",
+   "theme": {
+    "g1": "#38bdf8",
+    "g2": "#0c4a6e",
+    "dk": "#04121f",
+    "awn": "#0ea5e9",
+    "awd": "#075985"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Votre destination ?",
+     "wrong": "Paris, avec une connexion à Rome.",
+     "c": "Une connexion ? Vous cherchez le wifi ? On dit : {{une correspondance.}}",
+     "right": "Une correspondance.",
+     "cw": "Une connexion",
+     "cr": "Une correspondance"
+    },
+    {
+     "a": "Une préférence pour le siège ?",
+     "wrong": "Oui, à côté de la fenêtre !",
+     "c": "Dans un avion, c'est un hublot ! On dit : {{côté hublot.}}",
+     "right": "Côté hublot.",
+     "cw": "La fenêtre",
+     "cr": "Côté hublot"
+    },
+    {
+     "a": "Vous avez des bagages ?",
+     "wrong": "Oui, une très large valise.",
+     "c": "Large, c'est la largeur ! Pour la taille, on dit : {{une grande valise.}}",
+     "right": "Une grande valise.",
+     "cw": "Une large valise",
+     "cr": "Une grande valise"
+    },
+    {
+     "a": "Oh, désolé… votre vol a un problème.",
+     "wrong": "Quoi ? Mon vol est délayé ?",
+     "c": "Délayé, c'est pour la peinture ! On dit : votre vol est {{retardé.}}",
+     "right": "Mon vol est retardé.",
+     "cw": "Mon vol est délayé",
+     "cr": "Mon vol est retardé"
+    },
+    {
+     "a": "Allez, c'est l'heure d'embarquer.",
+     "wrong": "D'accord ! Où est la gate ?",
+     "c": "La gate ? En français, c'est {{la porte d'embarquement.}} Bon voyage !",
+     "right": "La porte d'embarquement.",
+     "cw": "La gate",
+     "cr": "La porte d'embarquement"
+    },
+    {
+     "a": "Bienvenue à bord ! Tout va bien ?",
+     "wrong": "Oui ! Le vol prend combien de temps ?",
+     "c": "Il prend quoi ? Des photos ? On dit : {{le vol dure combien de temps ?}}",
+     "right": "Le vol dure combien de temps ?",
+     "cw": "Le vol prend…",
+     "cr": "Le vol dure…"
+    },
+    {
+     "a": "Bienvenue à Rome ! Vous avez votre valise ?",
+     "wrong": "Non, elle est perdue ! Je vais faire une plainte !",
+     "c": "Une plainte ? Contre qui ? Pour un bagage perdu, on dit : {{faire une réclamation.}}",
+     "right": "Faire une réclamation.",
+     "cw": "Faire une plainte",
+     "cr": "Faire une réclamation"
+    }
+   ]
+  },
+  {
+   "title": "📮 À LA POSTE",
+   "hook": "Chapitre deux : à la poste. Son colis est… prisonnier ?",
+   "theme": {
+    "g1": "#facc15",
+    "g2": "#1d4ed8",
+    "dk": "#0a1633",
+    "awn": "#eab308",
+    "awd": "#1d4ed8"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Que puis-je faire pour vous ?",
+     "wrong": "Je voudrais envoyer ce colis. Quand sera-t-il délivré ?",
+     "c": "Délivré ? Il est prisonnier ? Pour un colis, on dit : {{livré.}}",
+     "right": "Il sera livré.",
+     "cw": "Il sera délivré",
+     "cr": "Il sera livré"
+    },
+    {
+     "a": "Il part au Canada ? Alors il y a un contrôle.",
+     "wrong": "Oui. Je dois payer les coutumes ?",
+     "c": "Les coutumes ? Ce sont des traditions ! À la frontière, on dit : {{la douane.}}",
+     "right": "La douane.",
+     "cw": "Les coutumes",
+     "cr": "La douane"
+    },
+    {
+     "a": "Très bien. Écrivez l'adresse ici, madame.",
+     "wrong": "Et le code zip ?",
+     "c": "Un zip ? Comme sur un pantalon ! Pour une adresse, on dit : {{le code postal.}}",
+     "right": "Le code postal.",
+     "cw": "Le code zip",
+     "cr": "Le code postal"
+    },
+    {
+     "a": "Et cette lettre, elle est importante ?",
+     "wrong": "Oui, très importante. Une lettre enregistrée !",
+     "c": "Enregistrée ? Comme un disque ! Avec suivi, on dit : {{recommandée.}}",
+     "right": "Lettre recommandée.",
+     "cw": "Lettre enregistrée",
+     "cr": "Lettre recommandée"
+    },
+    {
+     "a": "Parfait. Vous avez aussi un avis de passage ?",
+     "wrong": "Oui, je viens ramasser mon colis.",
+     "c": "Ramasser ? Il est par terre ? On dit : {{retirer.}}",
+     "right": "Retirer.",
+     "cw": "Ramasser",
+     "cr": "Retirer"
+    },
+    {
+     "a": "Il y a beaucoup de monde aujourd'hui.",
+     "wrong": "Oui ! C'est ici, la ligne ?",
+     "c": "La ligne ? Comme au téléphone ! On dit : {{la file d'attente.}}",
+     "right": "La file d'attente.",
+     "cw": "La ligne",
+     "cr": "La file d'attente"
+    },
+    {
+     "a": "C'est tout pour vous, madame ?",
+     "wrong": "Oui. Où est la boîte mail ?",
+     "c": "La boîte mail ? C'est pour les e-mails ! Dans la rue : {{la boîte aux lettres.}}",
+     "right": "La boîte aux lettres.",
+     "cw": "La boîte mail",
+     "cr": "La boîte aux lettres"
+    }
+   ]
+  },
+  {
+   "title": "🏋️ LA SALLE DE SPORT",
+   "hook": "Chapitre trois : à la salle de sport. Attention, Léa veut muscler… son estomac !",
+   "theme": {
+    "g1": "#a3e635",
+    "g2": "#1f2937",
+    "dk": "#0a0f0a",
+    "awn": "#65a30d",
+    "awd": "#3f6212"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Bienvenue à la salle de sport.",
+     "wrong": "Bonjour ! Je voudrais une souscription.",
+     "c": "Une souscription ? Vous achetez des actions ? Ici, on dit : {{un abonnement.}}",
+     "right": "Un abonnement.",
+     "cw": "Une souscription",
+     "cr": "Un abonnement"
+    },
+    {
+     "a": "Voilà votre carte. Le vestiaire est là-bas.",
+     "wrong": "Merci, je dois changer avant.",
+     "c": "Changer ? Changer de vie ? On dit : {{je dois me changer.}}",
+     "right": "Je dois me changer.",
+     "cw": "Je dois changer",
+     "cr": "Je dois me changer"
+    },
+    {
+     "a": "Alors, quel est votre objectif ?",
+     "wrong": "Je veux travailler dehors tous les jours.",
+     "c": "Travailler dehors ? Vous êtes jardinière ? On dit : {{je veux m'entraîner.}}",
+     "right": "M'entraîner.",
+     "cw": "Travailler dehors",
+     "cr": "M'entraîner"
+    },
+    {
+     "a": "On commence par le cardio ?",
+     "wrong": "Oui ! Où est la machine à courir ?",
+     "c": "La machine à courir ? On dit : {{le tapis de course.}}",
+     "right": "Le tapis de course.",
+     "cw": "La machine à courir",
+     "cr": "Le tapis de course"
+    },
+    {
+     "a": "Et ensuite, quel muscle ?",
+     "wrong": "Je veux muscler mon estomac !",
+     "c": "Votre estomac ? Pour une digestion de champion ? On dit : {{les abdos !}}",
+     "right": "Muscler mes abdos.",
+     "cw": "Muscler mon estomac",
+     "cr": "Muscler mes abdos"
+    },
+    {
+     "a": "Le lendemain… Ça va ?",
+     "wrong": "Non, mes muscles sont blessés.",
+     "c": "Blessés ? J'appelle une ambulance ? On dit : {{j'ai des courbatures.}}",
+     "right": "J'ai des courbatures.",
+     "cw": "Mes muscles sont blessés",
+     "cr": "J'ai des courbatures"
+    },
+    {
+     "a": "Encore une série ?",
+     "wrong": "Non, je suis épuisée. Je vais reposer.",
+     "c": "Reposer quoi ? Les haltères ? On dit : {{je vais me reposer.}} Bravo quand même !",
+     "right": "Je vais me reposer.",
+     "cw": "Je vais reposer",
+     "cr": "Je vais me reposer"
+    }
+   ]
+  },
+  {
+   "title": "🦷 CHEZ LE DENTISTE",
+   "hook": "Chapitre quatre : chez le dentiste. Et là, Léa est… très excitée.",
+   "theme": {
+    "g1": "#22d3ee",
+    "g2": "#0f2a33",
+    "dk": "#061317",
+    "awn": "#0891b2",
+    "awd": "#155e75"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Je peux vous aider ?",
+     "wrong": "Oui, j'ai un appointement à dix heures.",
+     "c": "Un appointement ? C'est un salaire, ça ! Vous voulez être payée ? On dit : {{un rendez-vous.}}",
+     "right": "Un rendez-vous.",
+     "cw": "Un appointement",
+     "cr": "Un rendez-vous"
+    },
+    {
+     "a": "Installez-vous. Pas trop stressée ?",
+     "wrong": "Non, au contraire, je suis très excitée !",
+     "c": "Excitée ?! Chez le dentiste ?! Vraiment ? On dit : {{j'ai hâte !}}",
+     "right": "J'ai hâte.",
+     "cw": "Je suis excitée",
+     "cr": "J'ai hâte"
+    },
+    {
+     "a": "Alors, qu'est-ce qui ne va pas ?",
+     "wrong": "Je crois que j'ai une cavité.",
+     "c": "Une cavité ? Comme une grotte ? Avec des chauves-souris ? On dit : {{une carie.}}",
+     "right": "Une carie.",
+     "cw": "Une cavité",
+     "cr": "Une carie"
+    },
+    {
+     "a": "Autre chose ?",
+     "wrong": "Oui, mes gommes saignent un peu.",
+     "c": "Vos gommes ? Pour effacer vos fautes ? Ce serait pratique ! On dit : {{mes gencives.}}",
+     "right": "Mes gencives.",
+     "cw": "Mes gommes",
+     "cr": "Mes gencives"
+    },
+    {
+     "a": "Et le soir, votre routine ?",
+     "wrong": "Je brosse mes dents trois minutes.",
+     "c": "Vos dents sont dans un verre ? On dit : {{je me brosse les dents.}}",
+     "right": "Je me brosse les dents.",
+     "cw": "Je brosse mes dents",
+     "cr": "Je me brosse les dents"
+    },
+    {
+     "a": "Bon, il faut soigner cette dent.",
+     "wrong": "D'accord, je veux un remplissage.",
+     "c": "Un remplissage ? On n'est pas à la station-service ! On dit : {{un plombage.}}",
+     "right": "Un plombage.",
+     "cw": "Un remplissage",
+     "cr": "Un plombage"
+    },
+    {
+     "a": "Et voilà, c'est fini !",
+     "wrong": "Super ! Je peux laver ma bouche ?",
+     "c": "Laver ? Avec du savon ? On dit : {{me rincer la bouche.}} À dans six mois !",
+     "right": "Me rincer la bouche.",
+     "cw": "Laver ma bouche",
+     "cr": "Me rincer la bouche"
+    }
+   ]
+  }
+ ],
+ "test": {
+  "title": "🎯 À TOI DE JOUER",
+  "hook": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+  "theme": {
+   "g1": "#22c55e",
+   "g2": "#14532d",
+   "dk": "#04140a",
+   "awn": "#22c55e",
+   "awd": "#166534"
+  },
+  "items": [
+   {
+    "prompt": "Ton avion s'arrête à Paris avant Rome.",
+    "ref": [
+     1,
+     1
+    ]
+   },
+   {
+    "prompt": "Ton avion part en retard.",
+    "ref": [
+     1,
+     4
+    ]
+   },
+   {
+    "prompt": "Tu demandes combien de temps dure le vol.",
+    "ref": [
+     1,
+     6
+    ]
+   },
+   {
+    "prompt": "Tu envoies un colis au Canada. Il y a un contrôle à la frontière.",
+    "ref": [
+     2,
+     2
+    ]
+   },
+   {
+    "prompt": "Tu écris les chiffres de la ville sur l'adresse.",
+    "ref": [
+     2,
+     3
+    ]
+   },
+   {
+    "prompt": "Tu attends ton tour avec beaucoup de monde.",
+    "ref": [
+     2,
+     6
+    ]
+   },
+   {
+    "prompt": "Tu veux t'inscrire à la salle de sport pour un an.",
+    "ref": [
+     3,
+     1
+    ]
+   },
+   {
+    "prompt": "Le lendemain du sport, tout ton corps te fait mal.",
+    "ref": [
+     3,
+     6
+    ]
+   },
+   {
+    "prompt": "Tu as un petit trou noir dans une dent.",
+    "ref": [
+     4,
+     3
+    ]
+   },
+   {
+    "prompt": "La partie rose autour de tes dents saigne.",
+    "ref": [
+     4,
+     4
+    ]
+   },
+   {
+    "prompt": "Tu prends rendez-vous chez le dentiste.",
+    "ref": [
+     4,
+     1
+    ]
+   }
+  ]
+ },
+ "outro": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ]
+}

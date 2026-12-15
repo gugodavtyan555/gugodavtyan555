@@ -13,7 +13,11 @@ function body(f) {
   return cache.get(f.b);
 }
 
-const BOT = /bot|crawl|spider|slurp|preview|facebookexternalhit|headless|lighthouse|python|curl|wget|httpclient|monitor/i;
+const BOT = /bot|crawl|spider|slurp|preview|facebookexternalhit|headless|lighthouse|python|curl|wget|httpclient|monitor|uptime|pingdom|check/i;
+// Cloud and hosting networks (ASNs): people browse from home or mobile networks, not from data centres.
+const DATACENTER_ASN = new Set([15169, 396982, 19527, 16509, 14618, 8075, 8068, 14061, 16276, 24940, 63949, 20473, 45102,
+  132203, 37963, 31898, 209242, 212238, 9009, 60068, 51167, 62567, 39832, 40021, 46606, 36352, 55286]);
+const DATACENTER_ORG = /google|amazon|aws|microsoft|azure|digitalocean|ovh|hetzner|linode|akamai|vultr|choopa|oracle|alibaba|tencent|contabo|leaseweb|m247|datacamp|scaleway|hosting|server/i;
 
 function source(url, ref) {
   const utm = url.searchParams.get('utm_source');
@@ -32,6 +36,8 @@ function log(env, ctx, request, url, kind, path) {
   if (!env.DB) return;
   const ua = request.headers.get('user-agent') || '';
   if (BOT.test(ua)) return;
+  const cf = request.cf || {};
+  if (DATACENTER_ASN.has(Number(cf.asn)) || DATACENTER_ORG.test(cf.asOrganization || '')) return;
   // Real browsers always send Accept-Language; scanners and most scripts don't.
   if (!request.headers.get('accept-language')) return;
   const ref = request.headers.get('referer') || '';

@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Désolée, il y avait beaucoup de trafic !",
+   "pause": 0.15,
+   "say": "Désolée, il y avait beaucoup de trafic !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Du trafic ?! De drogue ?! Appelez la police ! Pour les voitures, on dit : des bouchons.",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bon. Voici votre bureau. Et là, c'est Marc.",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Enchantée ! Je peux vous introduire mon CV ?",
+   "pause": 0.2,
+   "say": "Enchantée ! Je peux vous introduire mon CV ?"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "M'introduire ? Où ça ?! Pour une personne ou un document, on dit : vous présenter.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Bien. La réunion commence dans cinq minutes.",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "D'accord. Quel est l'agenda de la réunion ?",
+   "pause": 0.2,
+   "say": "D'accord. Quel est l'agenda de la réunion ?"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "L'agenda ? C'est le carnet pour vos rendez-vous ! Pour une réunion, on dit : l'ordre du jour.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Vous pouvez imprimer ce dossier ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui ! Où est la machine à copier ?",
+   "pause": 0.2,
+   "say": "Oui ! Où, est la machine à copier ?"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "La machine à copier ? On dit : la photocopieuse.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Le rapport est terminé ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Actuellement, non.",
+   "pause": 0.15,
+   "say": "Actuellement, non."
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Actuellement ? Donc plus tard, oui ? On dit : en fait, non.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Marc, vous pouvez l'aider ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Merci, Marc ! Je te dois une faveur !",
+   "pause": 0.15,
+   "say": "Merci, Marc ! Je te dois une faveur !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Une faveur ? Comme une reine ? On dit : je te dois un service.",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Il est dix-huit heures. Bonne soirée !",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Merci ! Bon, je vais quitter.",
+   "pause": 0.2,
+   "say": "Merci ! Bon, je vais quitter."
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Quitter qui ? Votre mari ?! On dit : je vais partir. À demain !",
+   "pause": 0.2
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Un trafic au bureau ?! 😳",
+ "teaser": {
+  "wrong": "Beaucoup de trafic",
+  "right": "Des bouchons",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#facc15",
+  "g2": "#1e293b",
+  "dk": "#0b1020",
+  "awn": "#475569",
+  "awd": "#1e293b",
+  "c1": "#a16207",
+  "c2": "#713f12",
+  "c3": "#422006",
+  "items": [
+   "💼"
+  ]
+ },
+ "react": [
+  "😂",
+  "💼",
+  "😳",
+  "🙈",
+  "😅",
+  "📎"
+ ],
+ "cover": {
+  "a": "Un trafic",
+  "pill": "💼 PREMIER JOUR AU BUREAU",
+  "b": "DÈS LE MATIN ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Désolée, il y avait [[beaucoup de trafic !]]",
+  "tz2": "Du trafic ?! De drogue ?! Appelez la police ! Pour les voitures, on dit : {{des bouchons.}}",
+  "1b": "Enchantée ! Je peux [[vous introduire]] mon CV ?",
+  "1c": "M'introduire ? Où ça ?! Pour une personne ou un document, on dit : {{vous présenter.}}",
+  "2b": "D'accord. Quel est [[l'agenda]] de la réunion ?",
+  "2c": "L'agenda ? C'est le carnet pour vos rendez-vous ! Pour une réunion, on dit : {{l'ordre du jour.}}",
+  "3b": "Oui ! Où est [[la machine à copier ?]]",
+  "3c": "La machine à copier ? On dit : {{la photocopieuse.}}",
+  "4b": "[[Actuellement,]] non.",
+  "4c": "Actuellement ? Donc plus tard, oui ? On dit : {{en fait, non.}}",
+  "5b": "Merci, Marc ! Je te dois [[une faveur !]]",
+  "5c": "Une faveur ? Comme une reine ? On dit : {{je te dois un service.}}",
+  "6b": "Merci ! Bon, [[je vais quitter.]]",
+  "6c": "Quitter qui ? Votre mari ?! On dit : {{je vais partir.}} À demain !"
+ },
+ "dlg": [
+  {
+   "wrong": "Vous introduire mon CV",
+   "right": "Vous présenter mon CV"
+  },
+  {
+   "wrong": "L'agenda de la réunion",
+   "right": "L'ordre du jour"
+  },
+  {
+   "wrong": "La machine à copier",
+   "right": "La photocopieuse"
+  },
+  {
+   "wrong": "Actuellement, non",
+   "right": "En fait, non"
+  },
+  {
+   "wrong": "Je te dois une faveur",
+   "right": "Je te dois un service"
+  },
+  {
+   "wrong": "Je vais quitter",
+   "right": "Je vais partir"
+  }
+ ]
+}

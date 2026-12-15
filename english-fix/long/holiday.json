@@ -1,0 +1,588 @@
+{
+ "id": "holiday",
+ "title": "Don't Say \"Medusa\" at the Beach! English False Friends on Summer Holiday: Beach, Hotel & Doctor",
+ "thumb": {
+  "words": "BEACH PANIC!",
+  "good": "JELLYFISH",
+  "bad": "MEDUSA",
+  "good_icon": "🪼",
+  "bad_icon": "🐍",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT THE BEACH",
+   "scene": "beach",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, run! Look, a [[medusa]] in the water!",
+     "chip": "Look, a medusa!"
+    },
+    {
+     "w": "T",
+     "t": "Medusa? The monster with snakes for hair? Don't look at her eyes! In the sea, it's a jellyfish.",
+     "chip_ok": "Look, a jellyfish!",
+     "icon": "🐍",
+     "lit": "Medusa = monster with snake hair"
+    },
+    {
+     "w": "T",
+     "t": "Today: a summer holiday. The beach, the hotel, and a visit to the doctor. Every place has a word that makes people laugh at you. Let's fix them."
+    },
+    {
+     "w": "L",
+     "t": "Oh no, I forgot my [[slip]]!",
+     "chip": "I forgot my slip"
+    },
+    {
+     "w": "T",
+     "t": "A slip? That's when you fall on a banana peel! For swimming, you wear swim trunks.",
+     "chip_ok": "I forgot my swim trunks",
+     "icon": "🍌",
+     "lit": "slip = fall on a banana"
+    },
+    {
+     "w": "L",
+     "t": "Never mind. I just want to [[take the sun]].",
+     "chip": "I want to take the sun"
+    },
+    {
+     "w": "T",
+     "t": "Take the sun? Where, in your bag? It's a bit too hot for that! You sunbathe.",
+     "chip_ok": "I want to sunbathe",
+     "icon": "🎒",
+     "lit": "take = carry it away"
+    },
+    {
+     "w": "L",
+     "t": "I want to get really [[brown]].",
+     "chip": "I want to get brown"
+    },
+    {
+     "w": "T",
+     "t": "Brown? Like chocolate? Like a bear? In English, you get a tan.",
+     "chip_ok": "I want to get a tan",
+     "icon": "🐻",
+     "lit": "brown = a color, like a bear"
+    },
+    {
+     "w": "L",
+     "t": "Let's rent a [[hammock]] for the beach.",
+     "chip": "Let's rent a hammock"
+    },
+    {
+     "w": "T",
+     "t": "A hammock hangs between two trees! On the sand, you rent a sun lounger.",
+     "chip_ok": "Let's rent a sun lounger",
+     "icon": "🌴",
+     "lit": "hammock = between two trees"
+    },
+    {
+     "w": "L",
+     "t": "Ben, I want to [[bath]] in the sea!",
+     "chip": "I want to bath in the sea"
+    },
+    {
+     "w": "T",
+     "t": "Bath? With soap and a rubber duck? In the sea, you go for a swim.",
+     "chip_ok": "I want to go for a swim",
+     "icon": "🛁",
+     "lit": "bath = soap and a duck"
+    },
+    {
+     "w": "L",
+     "t": "But look, the water is so [[crystalline]]!",
+     "chip": "The water is crystalline"
+    },
+    {
+     "w": "T",
+     "t": "Crystalline? That's a chemistry word from a laboratory! At the beach, the water is crystal clear.",
+     "chip_ok": "The water is crystal clear",
+     "icon": "🔬",
+     "lit": "crystalline = chemistry word"
+    },
+    {
+     "w": "L",
+     "t": "Hmm, but the water is very [[fresh]].",
+     "chip": "The water is very fresh"
+    },
+    {
+     "w": "T",
+     "t": "Fresh? Like bread from the bakery? The water is cold. Brrr!",
+     "chip_ok": "The water is very cold",
+     "icon": "🥖",
+     "lit": "fresh = new, like bread"
+    },
+    {
+     "w": "L",
+     "t": "And the sea is very [[agitated]] today.",
+     "chip": "The sea is agitated"
+    },
+    {
+     "w": "T",
+     "t": "Agitated? Is the sea nervous? Did it drink too much coffee? The sea is rough.",
+     "chip_ok": "The sea is rough",
+     "icon": "☕",
+     "lit": "agitated = nervous"
+    },
+    {
+     "w": "L",
+     "t": "Help! Where is the [[rescuer]]?",
+     "chip": "Where is the rescuer?"
+    },
+    {
+     "w": "T",
+     "t": "Rescuer sounds like a superhero movie! On the beach, it's the lifeguard.",
+     "chip_ok": "Where is the lifeguard?",
+     "icon": "🦸",
+     "lit": "rescuer = movie superhero"
+    },
+    {
+     "w": "L",
+     "t": "Wait, can you put some [[protection]] on my back?",
+     "chip": "Put protection on my back"
+    },
+    {
+     "w": "T",
+     "t": "Protection? From what, zombies? Aliens? For the sun, it's sunscreen. Turn around!",
+     "chip_ok": "Put sunscreen on my back",
+     "icon": "🧟",
+     "lit": "protection = from danger"
+    },
+    {
+     "w": "L",
+     "t": "Okay, I'm safe. Now I want an [[ice]].",
+     "chip": "I want an ice"
+    },
+    {
+     "w": "T",
+     "t": "An ice? One cube for your drink? You want an ice cream.",
+     "chip_ok": "I want an ice cream",
+     "icon": "🧊",
+     "lit": "ice = frozen water"
+    },
+    {
+     "w": "L",
+     "t": "Look, the kids made a [[castle of sand]]!",
+     "chip": "A castle of sand"
+    },
+    {
+     "w": "T",
+     "t": "A castle of sand sounds like a fairy tale! We just say: a sandcastle.",
+     "chip_ok": "A sandcastle",
+     "icon": "🏰",
+     "lit": "castle of = a real castle"
+    },
+    {
+     "w": "L",
+     "t": "Ben, our towels are wet! The sea is [[rising]]!",
+     "chip": "The sea is rising"
+    },
+    {
+     "w": "T",
+     "t": "Rising? Like in a monster movie? Relax, it's just the tide. The tide is coming in.",
+     "chip_ok": "The tide is coming in",
+     "icon": "🦖",
+     "lit": "the sea rising = disaster movie"
+    },
+    {
+     "ask": "Quick test! How would you say it? I want to take the sun.",
+     "answer": "I want to sunbathe."
+    }
+   ]
+  },
+  {
+   "name": "AT THE HOTEL",
+   "intro": "Next, back at the hotel. The receptionist still has nightmares about this conversation. And she will need a vacation after her.",
+   "scene": "hotel",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Hello! I have a [[reserve]] for two nights.",
+     "chip": "I have a reserve"
+    },
+    {
+     "w": "T",
+     "t": "A reserve? Like a nature reserve with lions and zebras? You have a reservation.",
+     "chip_ok": "I have a reservation",
+     "icon": "🦁",
+     "lit": "reserve = a park for wild animals"
+    },
+    {
+     "w": "L",
+     "t": "We want the [[half pension]], please.",
+     "chip": "The half pension"
+    },
+    {
+     "w": "T",
+     "t": "Half a pension? Are you retiring halfway? For breakfast and dinner, it's called half board.",
+     "chip_ok": "Half board",
+     "icon": "👴",
+     "lit": "pension = money when you retire"
+    },
+    {
+     "w": "L",
+     "t": "Is the breakfast [[comprised]]?",
+     "chip": "Is breakfast comprised?"
+    },
+    {
+     "w": "T",
+     "t": "Comprised? Very formal, like a lawyer! Just ask: Is breakfast included?",
+     "chip_ok": "Is breakfast included?",
+     "icon": "⚖",
+     "lit": "comprised = formal lawyer word"
+    },
+    {
+     "w": "L",
+     "t": "Hmm, my phone has no [[cover]] in the room.",
+     "chip": "My phone has no cover"
+    },
+    {
+     "w": "T",
+     "t": "A cover? Like a phone case? Your phone has no signal.",
+     "chip_ok": "My phone has no signal",
+     "icon": "📱",
+     "lit": "cover = a case"
+    },
+    {
+     "w": "L",
+     "t": "And the towels are very [[humid]].",
+     "chip": "The towels are humid"
+    },
+    {
+     "w": "T",
+     "t": "Humid is for weather, like Miami in August! Towels are damp.",
+     "chip_ok": "The towels are damp",
+     "icon": "🌴",
+     "lit": "humid = hot sticky weather"
+    },
+    {
+     "w": "L",
+     "t": "Excuse me, where is the [[eating room]]?",
+     "chip": "Where is the eating room?"
+    },
+    {
+     "w": "T",
+     "t": "Eating room? Very logical, but no! The room where you have breakfast is the dining room.",
+     "chip_ok": "Where is the dining room?",
+     "icon": "🍽",
+     "lit": "eating room = not a real word"
+    },
+    {
+     "w": "L",
+     "t": "And can I have two more [[cushions]] for my bed?",
+     "chip": "Two more cushions"
+    },
+    {
+     "w": "T",
+     "t": "Cushions are for the sofa! For sleeping, you need pillows.",
+     "chip_ok": "Two more pillows",
+     "icon": "🛋",
+     "lit": "cushion = for the sofa"
+    },
+    {
+     "w": "L",
+     "t": "Also, the toilet is [[stuck]].",
+     "chip": "The toilet is stuck"
+    },
+    {
+     "w": "T",
+     "t": "Stuck? Is it trapped in the elevator? Call the firefighters! The toilet is clogged.",
+     "chip_ok": "The toilet is clogged",
+     "icon": "🚒",
+     "lit": "stuck = trapped"
+    },
+    {
+     "w": "L",
+     "t": "And the [[ventilator]] in my room is broken.",
+     "chip": "The ventilator is broken"
+    },
+    {
+     "w": "T",
+     "t": "A ventilator is a hospital machine that helps you breathe! The thing that blows air is a fan.",
+     "chip_ok": "The fan is broken",
+     "icon": "🏥",
+     "lit": "ventilator = hospital machine"
+    },
+    {
+     "w": "L",
+     "t": "And my key card doesn't [[function]].",
+     "chip": "It doesn't function"
+    },
+    {
+     "w": "T",
+     "t": "Function? Like in math class? Just say: it doesn't work.",
+     "chip_ok": "It doesn't work",
+     "icon": "📐",
+     "lit": "function = math"
+    },
+    {
+     "w": "L",
+     "t": "I want to make a [[reclamation]]!",
+     "chip": "I want to make a reclamation"
+    },
+    {
+     "w": "T",
+     "t": "Reclamation is when people take land from the sea! You want to make a complaint.",
+     "chip_ok": "I want to make a complaint",
+     "icon": "🏗",
+     "lit": "reclamation = land from the sea"
+    },
+    {
+     "w": "L",
+     "t": "But the beach is so nice. I want to [[prolong]] my stay.",
+     "chip": "I want to prolong my stay"
+    },
+    {
+     "w": "T",
+     "t": "Prolong sounds like a boring speech! You want to extend your stay.",
+     "chip_ok": "I want to extend my stay",
+     "icon": "🎤",
+     "lit": "prolong = a long boring speech"
+    },
+    {
+     "w": "L",
+     "t": "Tomorrow I want to [[make the check-out]] at noon.",
+     "chip": "Make the check-out"
+    },
+    {
+     "w": "T",
+     "t": "Make it? With a hammer? You don't build it. You just check out.",
+     "chip_ok": "Check out at noon",
+     "icon": "🔨",
+     "lit": "make = build it"
+    },
+    {
+     "w": "L",
+     "t": "Can I [[deposit]] my bags here?",
+     "chip": "Can I deposit my bags?"
+    },
+    {
+     "w": "T",
+     "t": "Deposit? Are your bags money? This is a hotel, not a bank! Can I leave my luggage here?",
+     "chip_ok": "Can I leave my luggage here?",
+     "icon": "🏦",
+     "lit": "deposit = money in a bank"
+    },
+    {
+     "ask": "Quick test! How would you say it? The toilet is stuck.",
+     "answer": "The toilet is clogged."
+    }
+   ]
+  },
+  {
+   "name": "AT THE DOCTOR'S",
+   "intro": "And finally, too much sun, too much ice cream, too much sea. So she goes to the doctor. And the doctor is very, very confused.",
+   "scene": "clinic",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Doctor, I stayed in the sun all day. I'm [[insolated]].",
+     "chip": "I'm insolated"
+    },
+    {
+     "w": "T",
+     "t": "Insolated? Like a house with thick warm walls? You mean you have sunstroke.",
+     "chip_ok": "I have sunstroke",
+     "icon": "🏠",
+     "lit": "insulated = warm walls"
+    },
+    {
+     "w": "L",
+     "t": "And I have [[temperature]].",
+     "chip": "I have temperature"
+    },
+    {
+     "w": "T",
+     "t": "Temperature? Everybody has a temperature! Even the fridge has one. You have a fever.",
+     "chip_ok": "I have a fever",
+     "icon": "🧊",
+     "lit": "temperature = everything has one"
+    },
+    {
+     "w": "L",
+     "t": "Also, a mosquito [[picked]] me. Look!",
+     "chip": "A mosquito picked me"
+    },
+    {
+     "w": "T",
+     "t": "Picked you? Like a flower in the garden? Are you a rose? A mosquito bit you.",
+     "chip_ok": "A mosquito bit me",
+     "icon": "🌹",
+     "lit": "pick = take a flower"
+    },
+    {
+     "w": "L",
+     "t": "I [[returned]] all night.",
+     "chip": "I returned all night"
+    },
+    {
+     "w": "T",
+     "t": "Returned? Like a library book? Oh no. You threw up.",
+     "chip_ok": "I threw up all night",
+     "icon": "📚",
+     "lit": "return = give a book back"
+    },
+    {
+     "w": "L",
+     "t": "And look at my arm. It's [[inflated]]!",
+     "chip": "My arm is inflated"
+    },
+    {
+     "w": "T",
+     "t": "Inflated? Like a balloon at a birthday party? Your arm is swollen.",
+     "chip_ok": "My arm is swollen",
+     "icon": "🎈",
+     "lit": "inflated = full of air"
+    },
+    {
+     "w": "L",
+     "t": "And I have [[light bulbs]] on my feet.",
+     "chip": "Light bulbs on my feet"
+    },
+    {
+     "w": "T",
+     "t": "Light bulbs? Are your feet a lamp? Do they glow at night? You have blisters.",
+     "chip_ok": "Blisters on my feet",
+     "icon": "💡",
+     "lit": "light bulb = a lamp"
+    },
+    {
+     "w": "L",
+     "t": "My stomach [[hurts me]] too.",
+     "chip": "My stomach hurts me"
+    },
+    {
+     "w": "T",
+     "t": "It hurts you? Who else would it hurt? Just say: My stomach hurts.",
+     "chip_ok": "My stomach hurts",
+     "icon": "🤷",
+     "lit": "hurts me = extra word"
+    },
+    {
+     "w": "L",
+     "t": "Sometimes my head [[turns]].",
+     "chip": "My head turns"
+    },
+    {
+     "w": "T",
+     "t": "Your head turns? All the way around, like an owl? You're dizzy.",
+     "chip_ok": "I'm dizzy",
+     "icon": "🦉",
+     "lit": "head turns = like an owl"
+    },
+    {
+     "w": "L",
+     "t": "Do I need an [[analysis]]?",
+     "chip": "Do I need an analysis?"
+    },
+    {
+     "w": "T",
+     "t": "Analysis? Do you want to lie on a sofa and talk about your childhood? You mean blood tests.",
+     "chip_ok": "Do I need blood tests?",
+     "icon": "🛋",
+     "lit": "analysis = talk to a psychologist"
+    },
+    {
+     "w": "L",
+     "t": "Doctor, please tell me the truth. Is it [[grave]]?",
+     "chip": "Is it grave?"
+    },
+    {
+     "w": "T",
+     "t": "Grave? Like in a cemetery? Don't say that at the doctor's! You mean: Is it serious?",
+     "chip_ok": "Is it serious?",
+     "icon": "🪦",
+     "lit": "grave = in a cemetery"
+    },
+    {
+     "w": "L",
+     "t": "The nurse said I must [[guard]] the bed for two days.",
+     "chip": "Guard the bed"
+    },
+    {
+     "w": "T",
+     "t": "Guard the bed? With a sword, like a soldier? You stay in bed. And no more sun!",
+     "chip_ok": "Stay in bed",
+     "icon": "⚔",
+     "lit": "guard = protect with a sword"
+    },
+    {
+     "w": "L",
+     "t": "And can you write me a [[justificant]] for my boss?",
+     "chip": "A justificant"
+    },
+    {
+     "w": "T",
+     "t": "A justificant? That's not even an English word! For your boss, you need a doctor's note.",
+     "chip_ok": "A doctor's note",
+     "icon": "📄",
+     "lit": "justificant = not English"
+    },
+    {
+     "ask": "Quick test! How would you say it? I have temperature.",
+     "answer": "I have a fever."
+    }
+   ]
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "Look, a medusa!",
+     "Look, a jellyfish!"
+    ],
+    [
+     "I forgot my slip.",
+     "I forgot my swim trunks."
+    ],
+    [
+     "I want an ice.",
+     "I want an ice cream."
+    ],
+    [
+     "Where is the rescuer?",
+     "Where is the lifeguard?"
+    ],
+    [
+     "I have a reserve.",
+     "I have a reservation."
+    ],
+    [
+     "My phone has no cover.",
+     "My phone has no signal."
+    ],
+    [
+     "I want to make a reclamation.",
+     "I want to make a complaint."
+    ],
+    [
+     "I returned all night.",
+     "I threw up all night."
+    ],
+    [
+     "My arm is inflated.",
+     "My arm is swollen."
+    ],
+    [
+     "Is it grave?",
+     "Is it serious?"
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Now let's go to the beach... and stay away from the medusa. I mean, the jellyfish!"
+    }
+   ]
+  }
+ ]
+}

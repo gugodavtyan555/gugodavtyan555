@@ -193,14 +193,54 @@ def home():  # friend's house: dining room, family photos, lamp, dinner table
     _plant(d, 60); _plant(d, 1860)
     return im
 
+def beach():  # sunny beach: sky, sea, sand, umbrella, lifeguard tower
+    im = Image.new("RGB", (W, H), (120, 200, 245)); d = ImageDraw.Draw(im)
+    vgrad(d, 0, 0, W, 560, (90, 180, 240), (190, 230, 250))
+    d.ellipse((1500, 70, 1700, 270), fill=(255, 225, 90))
+    for cx, cy in ((300, 150), (800, 110), (1200, 190)):
+        for dx, r in ((0, 50), (55, 65), (120, 48)): d.ellipse((cx + dx - r, cy - r * .7, cx + dx + r, cy + r * .7), fill="white")
+    vgrad(d, 0, 520, W, 760, (30, 140, 200), (60, 180, 215))
+    for y in range(560, 760, 45):
+        for x in range(-40, W, 160): d.arc((x, y, x + 120, y + 30), 200, 340, fill=(220, 245, 255), width=4)
+    d.rectangle((0, 760, W, H), fill=(240, 215, 160)); [d.ellipse((x, y, x + 6, y + 4), fill=(220, 190, 130)) for x, y in [(random.Random(i).randint(0, W), random.Random(i * 7).randint(770, H)) for i in range(160)]]
+    d.line((1650, 330, 1650, 880), fill=(110, 80, 60), width=10)  # beach umbrella
+    d.pieslice((1450, 250, 1850, 520), 180, 360, fill=(230, 70, 80))
+    for a in range(0, 5): d.pieslice((1450, 250, 1850, 520), 180 + a * 36, 198 + a * 36, fill="white")
+    d.rectangle((120, 420, 330, 470), fill=(230, 70, 60)); d.text((150, 428), "LIFEGUARD", font=F(26), fill="white")  # tower
+    for x in (130, 310): d.line((x, 470, x - 20 + (x > 200) * 40, 880), fill=(250, 250, 250), width=12)
+    d.line((140, 640, 300, 640), fill=(250, 250, 250), width=10)
+    d.ellipse((1560, 880, 1600, 905), fill=(250, 180, 80)); d.polygon([(1520, 900), (1640, 900), (1580, 830)], fill=(240, 200, 120))  # sandcastle
+    return im
+
+def clinic():  # doctor's office: eye chart, cross sign, bed, cabinet
+    im = Image.new("RGB", (W, H), (225, 240, 238)); d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, W, 120), fill=(200, 228, 225))
+    d.rounded_rectangle((760, 60, 1160, 170), 16, fill="white", outline=(40, 150, 140), width=6)
+    d.rectangle((790, 95, 850, 135), fill=(220, 50, 60)); d.rectangle((805, 80, 835, 150), fill=(220, 50, 60))
+    d.text((870, 85), "CLINIC", font=F(60), fill=(40, 150, 140))
+    d.rectangle((180, 220, 460, 640), fill="white", outline=(150, 150, 150), width=6)  # eye chart
+    for i, (t, sz) in enumerate((("E", 110), ("F P", 70), ("T O Z", 50), ("L P E D", 36), ("P E C F D", 26))):
+        f = F(sz); d.text((320 - d.textlength(t, font=f) / 2, 240 + sum((110, 70, 50, 36, 26)[:i]) * 1.15), t, font=f, fill=(20, 20, 20))
+    d.rectangle((1380, 220, 1760, 700), fill=(245, 248, 250), outline=(160, 170, 175), width=8)  # cabinet
+    d.line((1570, 220, 1570, 700), fill=(160, 170, 175), width=6)
+    for y in (330, 450, 570):
+        for x in (1420, 1610):
+            for k in range(3): d.rounded_rectangle((x + k * 45, y, x + k * 45 + 32, y + 70), 6, fill=[(240, 120, 90), (90, 160, 220), (250, 210, 90)][k])
+    d.rounded_rectangle((640, 640, 1240, 720), 20, fill=(130, 200, 195)); d.rectangle((640, 610, 760, 650), fill="white")  # exam bed
+    for x in (680, 1200): d.rectangle((x, 720, x + 20, 880), fill=(150, 160, 165))
+    d.rectangle((0, 860, W, 880), fill=(180, 200, 198))
+    d.rectangle((0, 880, W, H), fill=(205, 215, 215)); [d.line((x, 880, x, H), fill=(190, 200, 200), width=3) for x in range(0, W, 120)]
+    _plant(d, 60); _plant(d, 1860)
+    return im
+
 SCENES = {"airport": airport, "cafe": cafe, "office": office, "restaurant": restaurant, "quiz": quiz,
-          "hotel": hotel, "store": store, "bank": bank, "home": home}
+          "hotel": hotel, "store": store, "bank": bank, "home": home, "beach": beach, "clinic": clinic}
 
 # owner rule: background must match the chapter's place 100%. Keyword in chapter name -> allowed scenes.
 SCENE_KEYS = [(("HOTEL",), ("hotel",)), (("STORE", "SHOP", "MALL", "BOUTIQUE"), ("store",)), (("BANK",), ("bank",)),
               (("AIRPORT", "FLIGHT", "PLANE"), ("airport",)), (("CAFÉ", "CAFE", "COFFEE"), ("cafe",)),
               (("OFFICE", "INTERVIEW", "MEETING", "WORK"), ("office",)), (("RESTAURANT", "FIRST DATE"), ("restaurant",)),
-              (("DINNER PARTY", "HOUSE", "HOME", "APARTMENT", "FAMILY"), ("home",)), (("TEST", "QUIZ"), ("quiz",))]
+              (("DINNER PARTY", "HOUSE", "HOME", "APARTMENT", "FAMILY"), ("home",)), (("BEACH", "SEA"), ("beach",)), (("DOCTOR", "CLINIC", "HOSPITAL"), ("clinic",)), (("TEST", "QUIZ"), ("quiz",))]
 
 def check_scenes(chapters):
     bad = []

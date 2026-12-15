@@ -129,6 +129,18 @@
     },
     {
      "w": "L",
+     "t": "Tomorrow, let's [[make snorkel]] with the fish!",
+     "chip": "Let's make snorkel"
+    },
+    {
+     "w": "T",
+     "t": "Make snorkel? A snorkel is not a cake! You don't bake it. We go snorkeling.",
+     "chip_ok": "Let's go snorkeling",
+     "icon": "🎂",
+     "lit": "make = bake or build"
+    },
+    {
+     "w": "L",
      "t": "Help! Where is the [[rescuer]]?",
      "chip": "Where is the rescuer?"
     },
@@ -209,6 +221,18 @@
      "chip_ok": "I have a reservation",
      "icon": "🦁",
      "lit": "reserve = a park for wild animals"
+    },
+    {
+     "w": "L",
+     "t": "Can you [[up]] my bags to the room? They're so heavy!",
+     "chip": "Can you up my bags?"
+    },
+    {
+     "w": "T",
+     "t": "Up them? Up is not a verb here, it's a direction, like in an elevator! Can you take my bags up to my room?",
+     "chip_ok": "Can you take my bags up?",
+     "icon": "🛗",
+     "lit": "up = a direction"
     },
     {
      "w": "L",
@@ -439,6 +463,18 @@
     },
     {
      "w": "L",
+     "t": "Oh, and I [[cut me]] with a shell.",
+     "chip": "I cut me with a shell"
+    },
+    {
+     "w": "T",
+     "t": "You cut you? Who cut who? In English, you cut yourself. Ouch!",
+     "chip_ok": "I cut myself with a shell",
+     "icon": "🐚",
+     "lit": "cut me = wrong pronoun"
+    },
+    {
+     "w": "L",
      "t": "And I have [[light bulbs]] on my feet.",
      "chip": "Light bulbs on my feet"
     },
@@ -484,6 +520,18 @@
      "chip_ok": "Do I need blood tests?",
      "icon": "🛋",
      "lit": "analysis = talk to a psychologist"
+    },
+    {
+     "w": "L",
+     "t": "Can you give me something [[against the pain]]?",
+     "chip": "Something against the pain"
+    },
+    {
+     "w": "T",
+     "t": "Against the pain? Is it a war? Do you need an army? You want a painkiller.",
+     "chip_ok": "A painkiller",
+     "icon": "🪖",
+     "lit": "against = fighting a war"
     },
     {
      "w": "L",

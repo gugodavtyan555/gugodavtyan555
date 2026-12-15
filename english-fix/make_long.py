@@ -266,7 +266,7 @@ def main(lid):
     if bad: sys.exit("Scene mismatch:\n" + "\n".join(bad))
     segs = build(spec)
     c = chars(segs); n = sum(1 for s in segs if s["kind"] == "say"); cnt = sum(1 for s in segs if s["kind"] == "count")
-    est = c / (14.5 * make.SPEED) + n * 0.45 + cnt * COUNT  # Kokoro rate (~15.2 chars/s at speed 1.05, measured on school7); recalibrate after first Kokoro long
+    est = 0.935 * (c / (14.5 * make.SPEED) + n * 0.45 + cnt * COUNT)  # Kokoro, calibrated on holiday v1 (est 8:16 vs real 7:44)
     print(f"{c} chars, est {ts(est)} (voices: Kokoro, local)")
     if os.environ.get("EST"): return
     if est < 8 * 60 and not os.environ.get("FORCE"): sys.exit("Estimated < 8:00 — extend the script first (tell the owner how many chars are needed).")

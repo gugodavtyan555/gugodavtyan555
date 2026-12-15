@@ -910,5 +910,126 @@
     "t": "Perfect! Now I'm ready for my date... I mean, my appointment!"
    }
   ]
+ },
+ {
+  "id": "pharmacy7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "DRUNK GRANDPA?!",
+   "bad": "My grandpa is intoxicated",
+   "good": "He has food poisoning",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, I need help. My grandpa is [[intoxicated]]!",
+    "chip": "My grandpa is intoxicated",
+    "hook": "GRANDPA IS DRUNK?!"
+   },
+   {
+    "w": "T",
+    "t": "Intoxicated? Your grandpa is drunk? At ten in the morning? You mean he has food poisoning!",
+    "chip_ok": "He has food poisoning"
+   },
+   {
+    "w": "T",
+    "t": "Okay, and you?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "I have a terrible [[grip]].",
+    "chip": "I have a grip"
+   },
+   {
+    "w": "T",
+    "t": "A grip? On what, the door handle? Hold on tight! You have the flu.",
+    "chip_ok": "I have the flu"
+   },
+   {
+    "w": "T",
+    "t": "Anything else?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "And I have [[grains]] on my face.",
+    "chip": "Grains on my face"
+   },
+   {
+    "w": "T",
+    "t": "Grains? Like rice and wheat? Are you a farm? Those are pimples.",
+    "chip_ok": "Pimples on my face"
+   },
+   {
+    "w": "T",
+    "t": "How do you take the pills?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "The doctor said: in [[fasting]].",
+    "chip": "In fasting"
+   },
+   {
+    "w": "T",
+    "t": "In fasting? Like a religious holiday? Take them on an empty stomach.",
+    "chip_ok": "On an empty stomach"
+   },
+   {
+    "w": "T",
+    "t": "And your little brother?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "He has [[angina]], his throat hurts.",
+    "chip": "He has angina"
+   },
+   {
+    "w": "T",
+    "t": "Angina is a heart problem, usually for old people! A painful throat with a fever is tonsillitis.",
+    "chip_ok": "He has tonsillitis"
+   },
+   {
+    "w": "T",
+    "t": "What else is on the list?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Something for my feet. I have [[mushrooms]]!",
+    "chip": "I have mushrooms"
+   },
+   {
+    "w": "T",
+    "t": "Mushrooms? Are you growing pizza toppings between your toes? It's a fungus, or athlete's foot.",
+    "chip_ok": "I have athlete's foot"
+   },
+   {
+    "w": "T",
+    "t": "Last one?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "After the gym, I have [[needles]] in my legs.",
+    "chip": "I have needles"
+   },
+   {
+    "w": "T",
+    "t": "Needles? Did you sit on a cactus at the gym? Ouch! You have sore muscles.",
+    "chip_ok": "I have sore muscles"
+   },
+   {
+    "w": "L",
+    "t": "Wow. Maybe I need a new body... and a new dictionary!"
+   }
+  ]
  }
 ]

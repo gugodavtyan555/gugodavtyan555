@@ -341,6 +341,40 @@ const PINS18 = [
   ['debt-free-ebook', 'Debt Snowball vs Avalanche Workbook', 'With worked example', 'See which method fits you, then plan your payoff order and track every month.', 'debt snowball, debt avalanche, debt payoff worksheet, get out of debt'],
 ];
 
+// Batch 19 (Dec 15, 2026): evergreen + January pins to keep the queue full at 6 pins a day.
+const PINS19 = [
+  ['habit-tracker-2027', 'Printable Habit Tracker for January', 'Start 2027 strong', 'Track daily habits for every month of 2027, plus a Year in Pixels mood tracker.', 'habit tracker, january goals, new year habits, printable planner'],
+  ['budget-planner', 'Budget Spreadsheet That Does the Math', 'Excel + Google Sheets', 'Enter your income and spending; totals, what is left and savings rate update automatically.', 'budget spreadsheet, google sheets budget, monthly budget, budgeting tips'],
+  ['meal-planner-grocery-list', 'Meal Plan for the Week on One Page', 'Save time and money', 'Plan meals and write your grocery list on the same printable page.', 'meal planner, weekly meal plan printable, grocery list, budget meals'],
+  ['kids-chore-reward-charts', 'Chore Chart Ideas for Kids by Age', 'Printable pack', 'Ready-filled chore charts for ages 3–5, 6–8 and 9–12, plus reward charts and coupons.', 'chore chart ideas, kids chores, reward chart, parenting printables'],
+  ['debt-free-ebook', 'Your Debt-Free Plan for 2027', 'Workbook', 'Step-by-step: list debts, find extra money, pick snowball or avalanche, check in monthly.', 'debt free 2027, debt payoff plan, pay off debt, money goals'],
+  ['preschool-kindergarten-worksheets', 'Letter Tracing Worksheets for Preschool', 'A to Z', 'Big dashed letters with upper and lower case practice rows and a word for each letter.', 'letter tracing, preschool printables, abc worksheets, homeschool kindergarten'],
+  ['2027-planner', '2027 Planner: Year, Month and Week', 'Digital + printable', 'Hyperlinked pages for iPad plus Letter and A4 printables with goals and habit pages.', '2027 planner, digital planner, printable planner, goodnotes'],
+  ['mandala-coloring-pages', 'Relaxing Mandalas to Color This Winter', '40 designs', 'Easy to detailed mandalas for adults and kids. Print and unwind on cold evenings.', 'mandala coloring, winter activities, adult coloring pages, self care'],
+  ['savings-goals-tracker', 'Savings Tracker for 12 Goals', 'Spreadsheet', 'Set a target and date for each goal and see how much to save every month.', 'savings tracker, savings goals, money saving challenge, emergency fund'],
+  ['budget-reset-ebook', '30-Day Money Reset Challenge', 'Ebook + workbook', 'One small task a day to see your numbers, build a budget and start saving.', 'money challenge, budget reset, january challenge, financial wellness'],
+  ['small-business-tracker', 'Bookkeeping Spreadsheet for Small Business', 'Tax-time ready', 'Income and expenses by category with monthly profit and a dashboard.', 'small business bookkeeping, side hustle tracker, expense tracker, freelancer'],
+  ['resume-templates', 'New Year, New Job: Resume Templates', 'Word + Google Docs', 'Five one-page resume designs plus matching cover letters. Edit in minutes.', 'resume template, job search 2027, google docs resume, career tips'],
+  ['nursery-wall-art', 'Gender-Neutral Nursery Prints', 'Set of 6', 'Soft pastel moon, balloon, rainbow, bear, whale and mountain prints. Print and frame.', 'gender neutral nursery, nursery wall art, baby room ideas, printable art'],
+  ['baby-shower-games', 'Fun Baby Shower Games Everyone Can Play', '9 printables', 'Guess the Price, trivia, gift bingo and Wishes for Baby cards for a sweet shower.', 'baby shower games, baby shower ideas, printable games, baby sprinkle'],
+  ['kids-birthday-party-games', 'Indoor Birthday Party Games for Kids', 'Winter birthdays', 'Treasure hunt, bingo, charades and more: perfect when it is too cold to play outside.', 'indoor party games, winter birthday party, kids party ideas, birthday games'],
+  ['wedding-planner-bundle', 'Engaged? Start Planning Here', 'Wedding planner', 'Budget, guest list, vendors and a dated checklist in one spreadsheet, plus shower games.', 'engagement season, wedding planning, wedding budget, wedding checklist'],
+  ['free-wedding-checklist', 'Free Wedding Checklist for Newly Engaged', 'Free printable', '33 tasks from 12 months out to the big day. Perfect for holiday engagements.', 'newly engaged, free wedding checklist, wedding timeline, wedding planning tips'],
+  ['boho-wall-art', 'Boho Prints for a Fresh New Year Look', 'Set of 6', 'Warm earth-tone mid-century prints in 5 sizes. Refresh your walls for under $10.', 'boho wall art, home refresh, printable wall art, living room decor'],
+  ['word-search-large-print', 'Large Print Word Search for Winter Days', '50 puzzles', 'Big letters and themed lists: a cosy activity for seniors and puzzle lovers.', 'large print word search, puzzles for seniors, winter activities, brain games'],
+  ['sudoku-puzzle-book', 'Sudoku for Beginners to Experts', '120 puzzles', 'Every puzzle has one solution. Start easy and work up to expert.', 'sudoku printable, brain games, puzzle book, sudoku for beginners'],
+  ['armenian-alphabet-kids', 'Learn the Armenian Alphabet at Home', '39 letters', 'Colouring, tracing, flashcards and a poster for kids learning Armenian.', 'armenian alphabet, learn armenian, armenian for kids, bilingual kids'],
+  ['escape-room-clockwork-lab', 'Rainy Day Escape Room for Kids', 'Print and play', 'Six puzzles, hint cards and a certificate. About 45 minutes of brain-teasing fun.', 'escape room for kids, rainy day activities, kids puzzles, family game night'],
+  ['free-budget-template', 'Free 50/30/20 Budget Template', 'Free download', 'A one-page budget that compares your spending with the 50/30/20 rule.', 'free budget template, 50 30 20 rule, budget for beginners, free printable'],
+  ['money-bundle', 'Organize Your Money in 2027: 5 Tools', 'Save $15', 'Budget, debt payoff, savings, business tracker and planner in one bundle.', 'money organization, finance bundle, budget templates, new year goals'],
+  ['mazes-for-kids', 'Mazes for Kids: Quiet Time Activity', '60 mazes', 'Easy to hard mazes for ages 5–10 with solutions. Print and play anywhere.', 'mazes for kids, quiet time activities, kids printables, screen free activities'],
+  ['blog:new-year-budget-reset', '7 Steps to a New Year Budget Reset', 'Free guide', 'Total December, rebuild categories, set three goals and automate them.', 'new year budget, budget reset, money tips, january finances'],
+  ['blog:small-business-tax-prep-checklist', 'Tax Season Checklist for Freelancers', 'Free guide', 'What to gather before tax time: income, expenses, receipts, mileage and more.', 'tax season checklist, freelancer taxes, self employed, bookkeeping'],
+  ['habit-tracker-2027', 'Year in Pixels: Track Your Mood in 2027', 'Printable', 'Colour one square a day and see your year at a glance. Monthly trackers included.', 'year in pixels, mood tracker, bullet journal, journaling'],
+  ['meal-planner-grocery-list', 'Grocery Budget Tracker + Meal Planner', 'Spend less on food', 'Plan meals, keep a pantry list and track what you spend on groceries each week.', 'grocery budget, meal planning on a budget, frugal living, save money'],
+  ['kids-chore-reward-charts', 'Sticker Reward Chart Printable', '10, 20 or 30 stars', 'Colour a star for every good job, then pick a reward together.', 'sticker chart, reward chart, positive behavior, toddler printables'],
+];
+
 const THEMES = [
   { bg: '#EEF4F0', ink: '#1F2A37', accent: '#2F7D5B', band: '#2F7D5B', bandInk: '#FFFFFF' },
   { bg: '#FBF3E8', ink: '#2B2118', accent: '#B5622E', band: '#2B2118', bandInk: '#FBF3E8' },
@@ -373,7 +407,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1000, height: 1500 }, deviceScaleFactor: 1 });
   const rows = [];
-  const ALL = [...PINS, ...PINS2, ...PINS3, ...PINS4, ...PINS5, ...PINS6, ...PINS7, ...PINS8, ...PINS9, ...PINS10, ...PINS11, ...PINS12, ...PINS13, ...PINS14, ...PINS15, ...PINS16, ...PINS17, ...PINS18];
+  const ALL = [...PINS, ...PINS2, ...PINS3, ...PINS4, ...PINS5, ...PINS6, ...PINS7, ...PINS8, ...PINS9, ...PINS10, ...PINS11, ...PINS12, ...PINS13, ...PINS14, ...PINS15, ...PINS16, ...PINS17, ...PINS18, ...PINS19];
   for (let i = 0; i < ALL.length; i++) {
     const [ref, headline, , description, keywords] = ALL[i];
     const file = `pin-${String(i + 1).padStart(2, '0')}-${ref.replace('blog:', '')}.jpg`;
@@ -385,6 +419,8 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
     rows.push({ title: headline, media: IMG_BASE + file, board, description, link: `${link}?utm_source=pinterest&utm_medium=pin&utm_campaign=pin${i + 1}`, keywords });
   }
   await browser.close();
+  // Batch 19 rows are set aside so the earlier batch maths (counted from the end of rows) stays the same.
+  const r19 = rows.splice(rows.length - PINS19.length);
   // Batch 1: interleave so consecutive pins show different products.
   const old = rows.slice(0, PINS.length);
   const order1 = [];
@@ -483,6 +519,10 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   const f18 = rows.slice(rows.length - PINS18.length);
   const r18 = order.splice(124);
   while (f18.length || r18.length) { if (f18.length) order.push(f18.shift()); for (let k = 0; k < 2 && r18.length; k++) order.push(r18.shift()); }
+  // Batch 19 is appended: rows of earlier batches are matched by image file, so they keep their positions.
+  const f19 = r19;
+  const queued = new Set(order.map((r) => r.media));
+  order.splice(order.length, 0, ...f19.filter((r) => !queued.has(r.media)));
   fs.writeFileSync(path.join(OUT, 'pins.json'), JSON.stringify(order.map((r) => ({
     title: r.title, description: r.description, link: r.link, image_url: r.media, board: r.board,
     alt_text: r.title + ' - ' + r.description.split('. ')[0] + '.', keywords: r.keywords,

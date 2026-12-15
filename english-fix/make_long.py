@@ -309,7 +309,7 @@ def main(lid):
     thumb(spec).save(f"out/{lid}_thumb.png")
     chs, seen = [], set()
     for s in segs:
-        if s["ch"] not in seen: seen.add(s["ch"]); chs.append(f"{ts(0 if not chs else s['f0'] / FPS)} {spec['chapters'][s['ch']]['name'].title()}")
+        if s["ch"] not in seen: seen.add(s["ch"]); chs.append(f"{ts(0 if not chs else s['f0'] / FPS)} {spec['chapters'][s['ch']]['name'].title().replace("'S", "'s")}")
     open(f"work/{lid}_chapters.txt", "w").write("\n".join(chs) + "\n")
     print(f"out/{lid}_long.mp4", ts(total)); print("\n".join(chs))
 

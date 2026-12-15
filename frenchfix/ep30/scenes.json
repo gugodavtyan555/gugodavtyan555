@@ -52,13 +52,13 @@
   "2b": "D'accord. Quel est [[l'agenda]] de la réunion ?",
   "2c": "L'agenda ? C'est le carnet pour vos rendez-vous ! Pour une réunion, on dit : {{l'ordre du jour.}}",
   "3b": "Oui ! Où est [[la machine à copier ?]]",
-  "3c": "La machine à copier ? On dit : {{la photocopieuse.}}",
+  "3c": "La machine à copier ? Vous voulez tricher à l'examen ? On dit : {{la photocopieuse.}}",
   "4b": "[[Actuellement,]] non.",
   "4c": "Actuellement ? Donc plus tard, oui ? On dit : {{en fait, non.}}",
   "5b": "Merci, Marc ! Je te dois [[une faveur !]]",
   "5c": "Une faveur ? Comme une reine ? On dit : {{je te dois un service.}}",
   "6b": "Merci ! Bon, [[je vais quitter.]]",
-  "6c": "Quitter qui ? Votre mari ?! On dit : {{je vais partir.}} À demain !"
+  "6c": "Quitter qui ? Votre mari ?! Votre pays ?! On dit : {{je vais partir.}} À demain !"
  },
  "dlg": [
   {

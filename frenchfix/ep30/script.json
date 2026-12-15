@@ -18,7 +18,7 @@
   {
    "id": "1a",
    "lang": "fr",
-   "text": "Bon. Voici votre bureau. Et là, c'est Marc.",
+   "text": "Bon. Voici votre bureau. Et là, c'est Marc, votre collègue.",
    "pause": 0.1
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "3c",
    "lang": "fr",
-   "text": "La machine à copier ? On dit : la photocopieuse.",
+   "text": "La machine à copier ? Vous voulez tricher à l'examen ? On dit : la photocopieuse.",
    "pause": 0.35
   },
   {
@@ -126,7 +126,7 @@
   {
    "id": "6c",
    "lang": "fr",
-   "text": "Quitter qui ? Votre mari ?! On dit : je vais partir. À demain !",
+   "text": "Quitter qui ? Votre mari ?! Votre pays ?! On dit : je vais partir. À demain !",
    "pause": 0.2
   }
  ]

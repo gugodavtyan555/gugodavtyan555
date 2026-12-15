@@ -1,14 +1,97 @@
-{"theme":{"g1":"#facc15","g2":"#1e293b","dk":"#0b1020","awn":"#475569","awd":"#1e293b","c1":"#a16207","c2":"#713f12","c3":"#422006","items":["💼"]},
-"react":["😂","💼","😳","🙈","😅","📎"],
-"cover":{"pill":"💼 PREMIER JOUR AU BUREAU","a":"Un trafic","b":"DÈS LE MATIN ?!"},
-"hookTxt":"Un trafic au bureau ?! 😳",
-"teaser":{"item":1},
-"items":[
-{"a":"Vous êtes en retard ! Qu'est-ce qui s'est passé ?","wrong":"Désolée, il y avait beaucoup de trafic !","c":"Du trafic ?! De drogue ?! Appelez la police ! Pour les voitures, on dit : des bouchons.","dispb":"Désolée, il y avait [[beaucoup de trafic !]]","dispc":"Du trafic ?! De drogue ?! Appelez la police ! Pour les voitures, on dit : {{des bouchons.}}","cw":"Beaucoup de trafic","cr":"Des bouchons"},
-{"a":"Bon. Voici votre bureau. Et là, c'est Marc.","wrong":"Enchantée ! Je peux vous introduire mon CV ?","c":"M'introduire ? Où ça ?! Pour une personne ou un document, on dit : vous présenter.","dispb":"Enchantée ! Je peux [[vous introduire]] mon CV ?","dispc":"M'introduire ? Où ça ?! Pour une personne ou un document, on dit : {{vous présenter.}}","cw":"Vous introduire mon CV","cr":"Vous présenter mon CV"},
-{"a":"Bien. La réunion commence dans cinq minutes.","wrong":"D'accord. Quel est l'agenda de la réunion ?","c":"L'agenda ? C'est le carnet pour vos rendez-vous ! Pour une réunion, on dit : l'ordre du jour.","dispb":"D'accord. Quel est [[l'agenda]] de la réunion ?","dispc":"L'agenda ? C'est le carnet pour vos rendez-vous ! Pour une réunion, on dit : {{l'ordre du jour.}}","cw":"L'agenda de la réunion","cr":"L'ordre du jour"},
-{"a":"Vous pouvez imprimer ce dossier ?","wrong":"Oui ! Où est la machine à copier ?","c":"La machine à copier ? On dit : la photocopieuse.","dispb":"Oui ! Où est [[la machine à copier ?]]","dispc":"La machine à copier ? On dit : {{la photocopieuse.}}","cw":"La machine à copier","cr":"La photocopieuse"},
-{"a":"Le rapport est terminé ?","wrong":"Actuellement, non.","c":"Actuellement ? Donc plus tard, oui ? On dit : en fait, non.","dispb":"[[Actuellement,]] non.","dispc":"Actuellement ? Donc plus tard, oui ? On dit : {{en fait, non.}}","cw":"Actuellement, non","cr":"En fait, non"},
-{"a":"Marc, vous pouvez l'aider ?","wrong":"Merci, Marc ! Je te dois une faveur !","c":"Une faveur ? Comme une reine ? On dit : je te dois un service.","dispb":"Merci, Marc ! Je te dois [[une faveur !]]","dispc":"Une faveur ? Comme une reine ? On dit : {{je te dois un service.}}","cw":"Je te dois une faveur","cr":"Je te dois un service"},
-{"a":"Il est dix-huit heures. Bonne soirée !","wrong":"Merci ! Bon, je vais quitter.","c":"Quitter qui ? Votre mari ?! On dit : je vais partir. À demain !","dispb":"Merci ! Bon, [[je vais quitter.]]","dispc":"Quitter qui ? Votre mari ?! On dit : {{je vais partir.}} À demain !","cw":"Je vais quitter","cr":"Je vais partir"}
-]}
+{
+ "theme": {
+  "g1": "#facc15",
+  "g2": "#1e293b",
+  "dk": "#0b1020",
+  "awn": "#475569",
+  "awd": "#1e293b",
+  "c1": "#a16207",
+  "c2": "#713f12",
+  "c3": "#422006",
+  "items": [
+   "💼"
+  ]
+ },
+ "react": [
+  "😂",
+  "💼",
+  "😳",
+  "🙈",
+  "😅",
+  "📎"
+ ],
+ "cover": {
+  "pill": "💼 PREMIER JOUR AU BUREAU",
+  "a": "Un trafic",
+  "b": "DÈS LE MATIN ?!"
+ },
+ "hookTxt": "Un trafic au bureau ?! 😳",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "Vous êtes en retard ! Qu'est-ce qui s'est passé ?",
+   "wrong": "Désolée, il y avait beaucoup de trafic !",
+   "c": "Du trafic ?! De drogue ?! Appelez la police ! Pour les voitures, on dit : des bouchons.",
+   "dispb": "Désolée, il y avait [[beaucoup de trafic !]]",
+   "dispc": "Du trafic ?! De drogue ?! Appelez la police ! Pour les voitures, on dit : {{des bouchons.}}",
+   "cw": "Beaucoup de trafic",
+   "cr": "Des bouchons"
+  },
+  {
+   "a": "Bon. Voici votre bureau. Et là, c'est Marc, votre collègue.",
+   "wrong": "Enchantée ! Je peux vous introduire mon CV ?",
+   "c": "M'introduire ? Où ça ?! Pour une personne ou un document, on dit : vous présenter.",
+   "dispb": "Enchantée ! Je peux [[vous introduire]] mon CV ?",
+   "dispc": "M'introduire ? Où ça ?! Pour une personne ou un document, on dit : {{vous présenter.}}",
+   "cw": "Vous introduire mon CV",
+   "cr": "Vous présenter mon CV"
+  },
+  {
+   "a": "Bien. La réunion commence dans cinq minutes.",
+   "wrong": "D'accord. Quel est l'agenda de la réunion ?",
+   "c": "L'agenda ? C'est le carnet pour vos rendez-vous ! Pour une réunion, on dit : l'ordre du jour.",
+   "dispb": "D'accord. Quel est [[l'agenda]] de la réunion ?",
+   "dispc": "L'agenda ? C'est le carnet pour vos rendez-vous ! Pour une réunion, on dit : {{l'ordre du jour.}}",
+   "cw": "L'agenda de la réunion",
+   "cr": "L'ordre du jour"
+  },
+  {
+   "a": "Vous pouvez imprimer ce dossier ?",
+   "wrong": "Oui ! Où est la machine à copier ?",
+   "c": "La machine à copier ? Vous voulez tricher à l'examen ? On dit : la photocopieuse.",
+   "dispb": "Oui ! Où est [[la machine à copier ?]]",
+   "dispc": "La machine à copier ? Vous voulez tricher à l'examen ? On dit : {{la photocopieuse.}}",
+   "cw": "La machine à copier",
+   "cr": "La photocopieuse"
+  },
+  {
+   "a": "Le rapport est terminé ?",
+   "wrong": "Actuellement, non.",
+   "c": "Actuellement ? Donc plus tard, oui ? On dit : en fait, non.",
+   "dispb": "[[Actuellement,]] non.",
+   "dispc": "Actuellement ? Donc plus tard, oui ? On dit : {{en fait, non.}}",
+   "cw": "Actuellement, non",
+   "cr": "En fait, non"
+  },
+  {
+   "a": "Marc, vous pouvez l'aider ?",
+   "wrong": "Merci, Marc ! Je te dois une faveur !",
+   "c": "Une faveur ? Comme une reine ? On dit : je te dois un service.",
+   "dispb": "Merci, Marc ! Je te dois [[une faveur !]]",
+   "dispc": "Une faveur ? Comme une reine ? On dit : {{je te dois un service.}}",
+   "cw": "Je te dois une faveur",
+   "cr": "Je te dois un service"
+  },
+  {
+   "a": "Il est dix-huit heures. Bonne soirée !",
+   "wrong": "Merci ! Bon, je vais quitter.",
+   "c": "Quitter qui ? Votre mari ?! Votre pays ?! On dit : je vais partir. À demain !",
+   "dispb": "Merci ! Bon, [[je vais quitter.]]",
+   "dispc": "Quitter qui ? Votre mari ?! Votre pays ?! On dit : {{je vais partir.}} À demain !",
+   "cw": "Je vais quitter",
+   "cr": "Je vais partir"
+  }
+ ]
+}

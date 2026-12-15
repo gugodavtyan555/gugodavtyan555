@@ -20,6 +20,7 @@ def synth(text, lang):
         for att in range(5):   # reject cut-off / rambling takes by speaking rate
             torch.manual_seed(7 + att * 31 + int(os.environ.get("SEEDOFF", 0)))
             a = _M["cb"].generate(text, language_id="fr", audio_prompt_path=f"{VOICES}/{v}", exaggeration=.6, cfg_weight=.5).squeeze().numpy()
+            nz = np.where(np.abs(a) > .02 * np.max(np.abs(a)))[0]; a = a[max(0, nz[0] - 720):nz[-1] + 720]   # trim before judging the rate
             du = len(a) / sr; rate = len(text) / du; ok = (.6 < du < 1.9) if len(text) < 16 else (9 < rate < 20.5); err = 0 if ok else abs(rate - 14)
             if best is None or err < best[0]: best = (err, a)
             if not err: break

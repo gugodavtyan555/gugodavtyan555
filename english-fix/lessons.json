@@ -1031,5 +1031,126 @@
     "t": "Wow. Maybe I need a new body... and a new dictionary!"
    }
   ]
+ },
+ {
+  "id": "car7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "CRAZY DRIVER!",
+   "bad": "I want to conduct your car",
+   "good": "I want to drive your car",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, give me the keys! I want to [[conduct]] your car!",
+    "chip": "I want to conduct your car",
+    "hook": "CONDUCT?! AN ORCHESTRA?!"
+   },
+   {
+    "w": "T",
+    "t": "Conduct? Like an orchestra, with a little stick? Beethoven in the car? You want to drive it!",
+    "chip_ok": "I want to drive your car"
+   },
+   {
+    "w": "T",
+    "t": "Okay, but do you have a license?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "Of course! I have my [[driving permission]].",
+    "chip": "My driving permission"
+   },
+   {
+    "w": "T",
+    "t": "Driving permission? Did your mom say yes? It's called a driver's license.",
+    "chip_ok": "My driver's license"
+   },
+   {
+    "w": "T",
+    "t": "First, safety!",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "Yes! I'm putting on my [[security belt]].",
+    "chip": "My security belt"
+   },
+   {
+    "w": "T",
+    "t": "Security belt? Are you a bodyguard now, with black sunglasses? It's your seatbelt.",
+    "chip_ok": "My seatbelt"
+   },
+   {
+    "w": "T",
+    "t": "Now, where are the bags?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "I put them in the [[coffer]].",
+    "chip": "In the coffer"
+   },
+   {
+    "w": "T",
+    "t": "A coffer? Is it full of pirate gold and diamonds? The back of the car is the trunk.",
+    "chip_ok": "In the trunk"
+   },
+   {
+    "w": "T",
+    "t": "Turning left?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "Wait, I need the [[intermittent]].",
+    "chip": "I need the intermittent"
+   },
+   {
+    "w": "T",
+    "t": "Intermittent? Like bad wifi? The blinking light is the turn signal.",
+    "chip_ok": "I need the turn signal"
+   },
+   {
+    "w": "T",
+    "t": "Why are we so slow?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Oh no, we're in a [[traffic plug]]!",
+    "chip": "A traffic plug"
+   },
+   {
+    "w": "T",
+    "t": "A traffic plug? Like in the bathtub? Pull it and the cars go away? It's a traffic jam!",
+    "chip_ok": "A traffic jam"
+   },
+   {
+    "w": "T",
+    "t": "And now what?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Ben! The wheel is [[pricked]]!",
+    "chip": "The wheel is pricked"
+   },
+   {
+    "w": "T",
+    "t": "Pricked? With a needle, by a little cactus? You have a flat tire.",
+    "chip_ok": "I have a flat tire"
+   },
+   {
+    "w": "L",
+    "t": "Okay... maybe you conduct. I mean, you drive!"
+   }
+  ]
  }
 ]

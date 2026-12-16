@@ -18,7 +18,7 @@
   {
    "id": "1a",
    "lang": "fr",
-   "text": "Bonjour madame ! Bienvenue ! Je peux vous aider ?",
+   "text": "Bonjour ! Je peux vous aider ?",
    "pause": 0.1
   },
   {
@@ -31,7 +31,7 @@
   {
    "id": "1c",
    "lang": "fr",
-   "text": "Vous naviguez ? Vous êtes en bateau ? Ou sur internet ? Dans un magasin, on dit : je regarde.",
+   "text": "Vous naviguez ? Vous êtes en bateau ? Dans un magasin, on dit : je regarde.",
    "pause": 0.35
   },
   {
@@ -50,7 +50,7 @@
   {
    "id": "2c",
    "lang": "fr",
-   "text": "Une partie ? De cartes ? De foot ? Pour danser avec des amis, on dit : une fête.",
+   "text": "Une partie ? De cartes ? De foot ? Pour danser, on dit : une fête.",
    "pause": 0.35
   },
   {
@@ -113,7 +113,7 @@
   {
    "id": "6a",
    "lang": "fr",
-   "text": "Alors, vous prenez la robe et le maillot ?",
+   "text": "Alors, vous prenez la robe ?",
    "pause": 0.1
   },
   {

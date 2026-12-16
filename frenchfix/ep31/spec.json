@@ -31,20 +31,20 @@
  },
  "items": [
   {
-   "a": "Bonjour madame ! Bienvenue ! Je peux vous aider ?",
+   "a": "Bonjour ! Je peux vous aider ?",
    "wrong": "Non merci, je navigue un peu.",
-   "c": "Vous naviguez ? Vous êtes en bateau ? Ou sur internet ? Dans un magasin, on dit : je regarde.",
+   "c": "Vous naviguez ? Vous êtes en bateau ? Dans un magasin, on dit : je regarde.",
    "dispb": "Non merci, [[je navigue]] un peu.",
-   "dispc": "Vous naviguez ? Vous êtes en bateau ? Ou sur internet ? Dans un magasin, on dit : {{je regarde.}}",
+   "dispc": "Vous naviguez ? Vous êtes en bateau ? Dans un magasin, on dit : {{je regarde.}}",
    "cw": "Je navigue",
    "cr": "Je regarde"
   },
   {
    "a": "Vous cherchez quelque chose de spécial ?",
    "wrong": "Oui, une robe pour une partie samedi.",
-   "c": "Une partie ? De cartes ? De foot ? Pour danser avec des amis, on dit : une fête.",
+   "c": "Une partie ? De cartes ? De foot ? Pour danser, on dit : une fête.",
    "dispb": "Oui, une robe pour [[une partie]] samedi.",
-   "dispc": "Une partie ? De cartes ? De foot ? Pour danser avec des amis, on dit : {{une fête.}}",
+   "dispc": "Une partie ? De cartes ? De foot ? Pour danser, on dit : {{une fête.}}",
    "cw": "Une partie",
    "cr": "Une fête"
   },
@@ -85,7 +85,7 @@
    "cr": "Elles me font mal"
   },
   {
-   "a": "Alors, vous prenez la robe et le maillot ?",
+   "a": "Alors, vous prenez la robe ?",
    "wrong": "Oui ! Et si ça ne va pas, je peux la retourner ?",
    "c": "La retourner ? À l'envers ? Comme une crêpe ? On dit : l'échanger. Bon shopping !",
    "dispb": "Oui ! Et si ça ne va pas, [[je peux la retourner ?]]",

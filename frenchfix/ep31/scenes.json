@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Un costume… pour nager ?! 😳",
+ "teaser": {
+  "wrong": "Un costume de bain",
+  "right": "Un maillot de bain",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#f472b6",
+  "g2": "#3b0a2a",
+  "dk": "#14040f",
+  "awn": "#db2777",
+  "awd": "#831843",
+  "c1": "#e5e7eb",
+  "c2": "#9ca3af",
+  "c3": "#4b5563",
+  "items": [
+   "👙"
+  ]
+ },
+ "react": [
+  "😂",
+  "👗",
+  "😳",
+  "🙈",
+  "😅",
+  "🛍️"
+ ],
+ "cover": {
+  "a": "Un costume",
+  "pill": "👗 AU MAGASIN DE VÊTEMENTS",
+  "b": "POUR LA PISCINE ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui, [[un costume de bain]] pour l'été.",
+  "tz2": "Un costume ? Avec une cravate ? Pour nager ?! On dit : {{un maillot de bain.}}",
+  "1b": "Non merci, [[je navigue]] un peu.",
+  "1c": "Vous naviguez ? Vous êtes en bateau ? Ou sur internet ? Dans un magasin, on dit : {{je regarde.}}",
+  "2b": "Oui, une robe pour [[une partie]] samedi.",
+  "2c": "Une partie ? De cartes ? De foot ? Pour danser avec des amis, on dit : {{une fête.}}",
+  "3b": "[[Ma grandeur,]] c'est trente-huit.",
+  "3c": "Votre Grandeur ? Vous êtes une reine ? Pour les vêtements, on dit : {{je fais du trente-huit.}}",
+  "4b": "Oui ! Où est [[la chambre pour essayer ?]]",
+  "4c": "La chambre ? On dit : {{la cabine d'essayage.}}",
+  "5b": "Jolies, mais [[elles me blessent.]]",
+  "5c": "Elles sont armées ? On dit : {{elles me font mal.}}",
+  "6b": "Oui ! Et si ça ne va pas, [[je peux la retourner ?]]",
+  "6c": "La retourner ? À l'envers ? Comme une crêpe ? On dit : {{l'échanger.}} Bon shopping !"
+ },
+ "dlg": [
+  {
+   "wrong": "Je navigue",
+   "right": "Je regarde"
+  },
+  {
+   "wrong": "Une partie",
+   "right": "Une fête"
+  },
+  {
+   "wrong": "Ma grandeur, c'est 38",
+   "right": "Je fais du 38"
+  },
+  {
+   "wrong": "La chambre pour essayer",
+   "right": "La cabine d'essayage"
+  },
+  {
+   "wrong": "Elles me blessent",
+   "right": "Elles me font mal"
+  },
+  {
+   "wrong": "La retourner",
+   "right": "L'échanger"
+  }
+ ]
+}

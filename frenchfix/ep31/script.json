@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui, un costume de bain pour l'été.",
+   "pause": 0.15,
+   "say": "Oui, un costume de bain pour l'été."
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Un costume ? Avec une cravate ? Pour nager ?! On dit : un maillot de bain.",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour madame ! Bienvenue ! Je peux vous aider ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Non merci, je navigue un peu.",
+   "pause": 0.2,
+   "say": "Non merci, je navigue un peu."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Vous naviguez ? Vous êtes en bateau ? Ou sur internet ? Dans un magasin, on dit : je regarde.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Vous cherchez quelque chose de spécial ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, une robe pour une partie samedi.",
+   "pause": 0.2,
+   "say": "Oui, une robe pour une partie samedi."
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Une partie ? De cartes ? De foot ? Pour danser avec des amis, on dit : une fête.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Très bien. Petite, moyenne ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Ma grandeur, c'est trente-huit.",
+   "pause": 0.2,
+   "say": "Ma grandeur, c'est trente-huit."
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Votre Grandeur ? Vous êtes une reine ? Pour les vêtements, on dit : je fais du trente-huit.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Voilà la robe en trente-huit. Vous voulez l'essayer ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Oui ! Où est la chambre pour essayer ?",
+   "pause": 0.15,
+   "say": "Oui ! Où, est la chambre pour essayer ?"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "La chambre ? On dit : la cabine d'essayage.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Et ces chaussures ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Jolies, mais elles me blessent.",
+   "pause": 0.15,
+   "say": "Jolies, mais elles me blessent."
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Elles sont armées ? On dit : elles me font mal.",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Alors, vous prenez la robe et le maillot ?",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Oui ! Et si ça ne va pas, je peux la retourner ?",
+   "pause": 0.2,
+   "say": "Oui ! Et si ça ne va pas, je peux la retourner ?"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "La retourner ? À l'envers ? Comme une crêpe ? On dit : l'échanger. Bon shopping !",
+   "pause": 0.2
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#f472b6",
+  "g2": "#3b0a2a",
+  "dk": "#14040f",
+  "awn": "#db2777",
+  "awd": "#831843",
+  "c1": "#e5e7eb",
+  "c2": "#9ca3af",
+  "c3": "#4b5563",
+  "items": [
+   "👙"
+  ]
+ },
+ "react": [
+  "😂",
+  "👗",
+  "😳",
+  "🙈",
+  "😅",
+  "🛍️"
+ ],
+ "cover": {
+  "pill": "👗 AU MAGASIN DE VÊTEMENTS",
+  "a": "Un costume",
+  "b": "POUR LA PISCINE ?!"
+ },
+ "hookTxt": "Un costume… pour nager ?! 😳",
+ "teaser": {
+  "item": 5
+ },
+ "items": [
+  {
+   "a": "Bonjour madame ! Bienvenue ! Je peux vous aider ?",
+   "wrong": "Non merci, je navigue un peu.",
+   "c": "Vous naviguez ? Vous êtes en bateau ? Ou sur internet ? Dans un magasin, on dit : je regarde.",
+   "dispb": "Non merci, [[je navigue]] un peu.",
+   "dispc": "Vous naviguez ? Vous êtes en bateau ? Ou sur internet ? Dans un magasin, on dit : {{je regarde.}}",
+   "cw": "Je navigue",
+   "cr": "Je regarde"
+  },
+  {
+   "a": "Vous cherchez quelque chose de spécial ?",
+   "wrong": "Oui, une robe pour une partie samedi.",
+   "c": "Une partie ? De cartes ? De foot ? Pour danser avec des amis, on dit : une fête.",
+   "dispb": "Oui, une robe pour [[une partie]] samedi.",
+   "dispc": "Une partie ? De cartes ? De foot ? Pour danser avec des amis, on dit : {{une fête.}}",
+   "cw": "Une partie",
+   "cr": "Une fête"
+  },
+  {
+   "a": "Très bien. Petite, moyenne ?",
+   "wrong": "Ma grandeur, c'est trente-huit.",
+   "c": "Votre Grandeur ? Vous êtes une reine ? Pour les vêtements, on dit : je fais du trente-huit.",
+   "dispb": "[[Ma grandeur,]] c'est trente-huit.",
+   "dispc": "Votre Grandeur ? Vous êtes une reine ? Pour les vêtements, on dit : {{je fais du trente-huit.}}",
+   "cw": "Ma grandeur, c'est 38",
+   "cr": "Je fais du 38"
+  },
+  {
+   "a": "Voilà la robe en trente-huit. Vous voulez l'essayer ?",
+   "wrong": "Oui ! Où est la chambre pour essayer ?",
+   "c": "La chambre ? On dit : la cabine d'essayage.",
+   "dispb": "Oui ! Où est [[la chambre pour essayer ?]]",
+   "dispc": "La chambre ? On dit : {{la cabine d'essayage.}}",
+   "cw": "La chambre pour essayer",
+   "cr": "La cabine d'essayage"
+  },
+  {
+   "a": "Il vous faut autre chose ?",
+   "wrong": "Oui, un costume de bain pour l'été.",
+   "c": "Un costume ? Avec une cravate ? Pour nager ?! On dit : un maillot de bain.",
+   "dispb": "Oui, [[un costume de bain]] pour l'été.",
+   "dispc": "Un costume ? Avec une cravate ? Pour nager ?! On dit : {{un maillot de bain.}}",
+   "cw": "Un costume de bain",
+   "cr": "Un maillot de bain"
+  },
+  {
+   "a": "Et ces chaussures ?",
+   "wrong": "Jolies, mais elles me blessent.",
+   "c": "Elles sont armées ? On dit : elles me font mal.",
+   "dispb": "Jolies, mais [[elles me blessent.]]",
+   "dispc": "Elles sont armées ? On dit : {{elles me font mal.}}",
+   "cw": "Elles me blessent",
+   "cr": "Elles me font mal"
+  },
+  {
+   "a": "Alors, vous prenez la robe et le maillot ?",
+   "wrong": "Oui ! Et si ça ne va pas, je peux la retourner ?",
+   "c": "La retourner ? À l'envers ? Comme une crêpe ? On dit : l'échanger. Bon shopping !",
+   "dispb": "Oui ! Et si ça ne va pas, [[je peux la retourner ?]]",
+   "dispc": "La retourner ? À l'envers ? Comme une crêpe ? On dit : {{l'échanger.}} Bon shopping !",
+   "cw": "La retourner",
+   "cr": "L'échanger"
+  }
+ ]
+}

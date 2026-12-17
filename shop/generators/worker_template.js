@@ -4,6 +4,11 @@
 // one row per page view or buy click with the path, traffic source, country and device type.
 // No cookies, no IP addresses, no user IDs. Stats page: /stats?key=STATS_KEY.
 const FILES = /*FILES*/;
+const PINS = /*PINS*/; // shop/pins/pins.json: title, description, link, image_url, keywords
+// Pinterest "Auto-publish from RSS" feed: one new pin a day from RSS_START_INDEX, released on RSS_START_DATE (UTC).
+const RSS_START_INDEX = 148; // first pin not created on Pinterest (Make stopped on Dec 15, 2026)
+const RSS_START_DATE = Date.UTC(2026, 11, 17);
+const RSS_WINDOW = 30;
 const GO = /*GO*/; // product id -> checkout URL (promo code included when a promo is running)
 
 const cache = new Map();
@@ -84,10 +89,36 @@ h2{margin-top:28px;font-size:18px}table{border-collapse:collapse;width:100%;back
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
 }
 
+const xml = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));
+
+function pinsFeed(url) {
+  const day = Math.floor((Date.now() - RSS_START_DATE) / 86400000);
+  const last = Math.min(PINS.length - 1, RSS_START_INDEX + Math.max(0, day));
+  const items = [];
+  for (let i = last; i >= Math.max(RSS_START_INDEX, last - RSS_WINDOW + 1); i--) {
+    const pin = PINS[i];
+    const date = new Date(RSS_START_DATE + (i - RSS_START_INDEX) * 86400000).toUTCString();
+    const desc = pin.description + (pin.keywords ? ` Ideas for: ${pin.keywords}.` : '');
+    const guid = pin.image_url.split('/').pop().replace(/\.jpg$/, '');
+    items.push(`<item><title>${xml(pin.title)}</title><link>${xml(pin.link)}</link><description>${xml(desc)}</description>
+<guid isPermaLink="false">penny-pin-${xml(guid)}</guid><pubDate>${date}</pubDate>
+<enclosure url="${xml(pin.image_url)}" type="image/jpeg" length="0"/><media:content url="${xml(pin.image_url)}" medium="image" type="image/jpeg"/></item>`);
+  }
+  const body = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Penny &amp; Plan Printables</title><link>${url.origin}/</link><description>Printable planners, budget spreadsheets, puzzle books and party games.</description>
+<language>en-us</language><atom:link href="${url.origin}/pins.xml" rel="self" type="application/rss+xml"/>
+${items.join('\n')}
+</channel></rss>`;
+  return new Response(body, { headers: { 'content-type': 'application/rss+xml; charset=utf-8', 'cache-control': 'public, max-age=900' } });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     let p = decodeURIComponent(url.pathname);
+
+    if (p === '/pins.xml') return pinsFeed(url);
 
     if (p === '/stats') {
       if (!env.STATS_KEY || url.searchParams.get('key') !== env.STATS_KEY) return new Response('Forbidden', { status: 403 });

@@ -233,14 +233,32 @@ def clinic():  # doctor's office: eye chart, cross sign, bed, cabinet
     _plant(d, 60); _plant(d, 1860)
     return im
 
+def cinema():  # movie theater lobby: NOW SHOWING posters, marquee lights, popcorn stand
+    im = Image.new("RGB", (W, H), (40, 20, 45)); d = ImageDraw.Draw(im)
+    for x in range(0, W, 120): d.rectangle((x, 0, x + 60, 880), fill=(48, 25, 55))
+    d.rounded_rectangle((620, 40, 1300, 170), 18, fill=(150, 20, 40), outline=(250, 210, 90), width=8)
+    d.text((960 - d.textlength("CINEMA", font=F(80)) / 2, 58), "CINEMA", font=F(80), fill=(255, 235, 150))
+    for i in range(18): x = 640 + i * 37; d.ellipse((x, 172, x + 14, 186), fill=(255, 220, 120))
+    d.text((960 - d.textlength("NOW SHOWING", font=F(34)) / 2, 205), "NOW SHOWING", font=F(34), fill=(250, 210, 90))
+    posters = [((70, 40, 120), "SPACE\nWAR"), ((20, 90, 60), "JUNGLE\nKING"), ((130, 20, 20), "NIGHT\nFEAR"), ((200, 120, 30), "LOVE\nIN ROME")]
+    for i, (c, t) in enumerate(posters):
+        x = (130, 420, 1240, 1530)[i]; d.rectangle((x, 280, x + 230, 600), fill=c, outline=(250, 210, 90), width=8)
+        d.multiline_text((x + 115, 440), t, font=F(36), fill="white", anchor="mm", align="center")
+    d.rectangle((760, 300, 1160, 640), fill=(225, 70, 60)); [d.rectangle((x, 300, x + 40, 640), fill=(240, 240, 235)) for x in range(760, 1160, 80)]
+    d.rectangle((740, 280, 1180, 320), fill=(250, 210, 90)); d.text((960 - d.textlength("POPCORN", font=F(34)) / 2, 283), "POPCORN", font=F(34), fill=(150, 20, 40))
+    for k in range(14): d.ellipse((800 + (k * 53) % 320, 330 + (k * 37) % 60, 840 + (k * 53) % 320, 370 + (k * 37) % 60), fill=(255, 245, 200))
+    d.rectangle((0, 860, W, 880), fill=(120, 20, 35))
+    d.rectangle((0, 880, W, H), fill=(150, 25, 45)); [d.line((x, 880, x - 80, H), fill=(130, 20, 38), width=3) for x in range(0, W + 100, 160)]
+    return im
+
 SCENES = {"airport": airport, "cafe": cafe, "office": office, "restaurant": restaurant, "quiz": quiz,
-          "hotel": hotel, "store": store, "bank": bank, "home": home, "beach": beach, "clinic": clinic}
+          "hotel": hotel, "store": store, "bank": bank, "home": home, "beach": beach, "clinic": clinic, "cinema": cinema}
 
 # owner rule: background must match the chapter's place 100%. Keyword in chapter name -> allowed scenes.
 SCENE_KEYS = [(("HOTEL",), ("hotel",)), (("STORE", "SHOP", "MALL", "BOUTIQUE"), ("store",)), (("BANK",), ("bank",)),
               (("AIRPORT", "FLIGHT", "PLANE"), ("airport",)), (("CAFÉ", "CAFE", "COFFEE"), ("cafe",)),
               (("OFFICE", "INTERVIEW", "MEETING", "WORK"), ("office",)), (("RESTAURANT", "FIRST DATE"), ("restaurant",)),
-              (("DINNER PARTY", "HOUSE", "HOME", "APARTMENT", "FAMILY"), ("home",)), (("BEACH", "SEA"), ("beach",)), (("DOCTOR", "CLINIC", "HOSPITAL"), ("clinic",)), (("TEST", "QUIZ"), ("quiz",))]
+              (("DINNER PARTY", "HOUSE", "HOME", "APARTMENT", "FAMILY"), ("home",)), (("BEACH", "SEA"), ("beach",)), (("CINEMA", "MOVIE", "THEATER"), ("cinema",)), (("DOCTOR", "CLINIC", "HOSPITAL"), ("clinic",)), (("TEST", "QUIZ"), ("quiz",))]
 
 def check_scenes(chapters):
     bad = []

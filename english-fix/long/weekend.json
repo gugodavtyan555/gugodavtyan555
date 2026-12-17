@@ -1,0 +1,635 @@
+{
+ "id": "weekend",
+ "title": "Don't Say \"Film of Terror\"! English False Friends for a Weekend: Cinema, Café, Restaurant & a Friend's House",
+ "thumb": {
+  "words": "MOVIE NIGHT!",
+  "good": "HORROR MOVIE",
+  "bad": "TERROR FILM",
+  "good_icon": "🧟",
+  "bad_icon": "💣",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT THE CINEMA",
+   "scene": "cinema",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, two tickets for the [[film of terror]], please!",
+     "chip": "The film of terror"
+    },
+    {
+     "w": "T",
+     "t": "A film of terror? Is it about bombs and the police? A scary movie with monsters is a horror movie.",
+     "chip_ok": "The horror movie",
+     "icon": "💣",
+     "lit": "terror = bombs, danger"
+    },
+    {
+     "w": "T",
+     "t": "This weekend: the cinema, the café, a restaurant, and dinner at a friend's house. Every place has a word that makes your friends laugh. Let's fix them."
+    },
+    {
+     "w": "L",
+     "t": "Excuse me, two [[entries]], please.",
+     "chip": "Two entries, please"
+    },
+    {
+     "w": "T",
+     "t": "Entries? Like in a diary? Or a competition? For the cinema, you buy two tickets.",
+     "chip_ok": "Two tickets, please",
+     "icon": "📔",
+     "lit": "entry = a page in a diary"
+    },
+    {
+     "w": "L",
+     "t": "First, let's check the [[billboard]].",
+     "chip": "Let's check the billboard"
+    },
+    {
+     "w": "T",
+     "t": "A billboard is a giant ad on the highway! Let's check what's playing.",
+     "chip_ok": "Let's check what's playing",
+     "icon": "🛣",
+     "lit": "billboard = giant ad by the road"
+    },
+    {
+     "w": "L",
+     "t": "And a big bag of [[pop corn sweet]]!",
+     "chip": "Pop corn sweet"
+    },
+    {
+     "w": "T",
+     "t": "Pop corn sweet? Is it a poem? In English, the adjective comes first: sweet popcorn.",
+     "chip_ok": "Sweet popcorn",
+     "icon": "📜",
+     "lit": "noun + adjective = poetry"
+    },
+    {
+     "w": "L",
+     "t": "I want to sit in the first [[file]].",
+     "chip": "In the first file"
+    },
+    {
+     "w": "T",
+     "t": "A file? Like on your computer? In a cinema, you sit in the first row.",
+     "chip_ok": "In the first row",
+     "icon": "💾",
+     "lit": "file = on a computer"
+    },
+    {
+     "w": "L",
+     "t": "Shh! Put your phone in [[silence]]!",
+     "chip": "Put your phone in silence"
+    },
+    {
+     "w": "T",
+     "t": "In silence? Like a monk in a monastery? Put your phone on silent.",
+     "chip_ok": "Put your phone on silent",
+     "icon": "🧘",
+     "lit": "in silence = a quiet monk"
+    },
+    {
+     "w": "L",
+     "t": "This movie is [[based in]] a true story.",
+     "chip": "Based in a true story"
+    },
+    {
+     "w": "T",
+     "t": "Based in? Is the story an office? In English, a movie is based on a true story.",
+     "chip_ok": "Based on a true story",
+     "icon": "🏢",
+     "lit": "based in = where an office is"
+    },
+    {
+     "w": "L",
+     "t": "Wow, the [[argument]] is so good!",
+     "chip": "The argument is good"
+    },
+    {
+     "w": "T",
+     "t": "Argument? Did the movie fight with you? The story of a movie is the plot.",
+     "chip_ok": "The plot is good",
+     "icon": "🥊",
+     "lit": "argument = a fight"
+    },
+    {
+     "w": "L",
+     "t": "Look! That actor is very [[known]].",
+     "chip": "He's very known"
+    },
+    {
+     "w": "T",
+     "t": "Known? Known by who, his mom? When everybody knows him, he's very famous, or well-known.",
+     "chip_ok": "He's very famous",
+     "icon": "👩",
+     "lit": "known = somebody knows you"
+    },
+    {
+     "w": "L",
+     "t": "And the [[actuation]] of the actors is amazing!",
+     "chip": "The actuation"
+    },
+    {
+     "w": "T",
+     "t": "Actuation? That's a word for machines and robots! You mean the acting.",
+     "chip_ok": "The acting is amazing",
+     "icon": "🤖",
+     "lit": "actuation = machines"
+    },
+    {
+     "w": "L",
+     "t": "I love movies with a happy [[final]].",
+     "chip": "A happy final"
+    },
+    {
+     "w": "T",
+     "t": "A happy final? Like a football final where your team wins? It's a happy ending.",
+     "chip_ok": "A happy ending",
+     "icon": "⚽",
+     "lit": "final = the last game"
+    },
+    {
+     "ask": "Quick test! How would you say it? Two tickets for the film of terror.",
+     "answer": "Two tickets for the horror movie."
+    }
+   ]
+  },
+  {
+   "name": "AT THE CAFÉ",
+   "intro": "After the movie, a quick coffee at the café around the corner. The barista still doesn't understand her order, and he's been working there for ten years.",
+   "scene": "cafe",
+   "lines": [
+    {
+     "w": "L",
+     "t": "A coffee [[alone]], please.",
+     "chip": "A coffee alone"
+    },
+    {
+     "w": "T",
+     "t": "Alone? Is the coffee sad? Does it need a friend? Without milk, it's a black coffee.",
+     "chip_ok": "A black coffee",
+     "icon": "😢",
+     "lit": "alone = sad, no friends"
+    },
+    {
+     "w": "L",
+     "t": "And for my friend, two [[expresses]].",
+     "chip": "Two expresses"
+    },
+    {
+     "w": "T",
+     "t": "Expresses? Like fast trains? Choo choo! You want two espressos.",
+     "chip_ok": "Two espressos",
+     "icon": "🚄",
+     "lit": "express = a fast train"
+    },
+    {
+     "w": "L",
+     "t": "Ooh, and a [[half moon]].",
+     "chip": "A half moon"
+    },
+    {
+     "w": "T",
+     "t": "A half moon? Are you an astronaut? The French pastry is a croissant.",
+     "chip_ok": "A croissant",
+     "icon": "🌙",
+     "lit": "half moon = in the night sky"
+    },
+    {
+     "w": "L",
+     "t": "Hmm, my coffee is very [[charged]].",
+     "chip": "My coffee is very charged"
+    },
+    {
+     "w": "T",
+     "t": "Charged? Like a phone battery? A coffee with lots of caffeine is strong.",
+     "chip_ok": "My coffee is very strong",
+     "icon": "🔋",
+     "lit": "charged = a battery"
+    },
+    {
+     "w": "L",
+     "t": "Can we sit in the [[terrace]]?",
+     "chip": "Sit in the terrace"
+    },
+    {
+     "w": "T",
+     "t": "A terrace sounds like a fancy rooftop in Paris! At a café, you sit outside, on the patio.",
+     "chip_ok": "Sit on the patio",
+     "icon": "🗼",
+     "lit": "terrace = a fancy rooftop"
+    },
+    {
+     "w": "L",
+     "t": "For my friend, an [[infusion]].",
+     "chip": "An infusion"
+    },
+    {
+     "w": "T",
+     "t": "An infusion? Like in a hospital, with a needle? You mean a herbal tea.",
+     "chip_ok": "A herbal tea",
+     "icon": "💉",
+     "lit": "infusion = a hospital drip"
+    },
+    {
+     "w": "L",
+     "t": "Can I [[carry]] the rest?",
+     "chip": "Can I carry it?"
+    },
+    {
+     "w": "T",
+     "t": "Carry? Of course you can, it's not heavy! But you mean: Can I get it to go?",
+     "chip_ok": "Can I get it to go?",
+     "icon": "🏋",
+     "lit": "carry = hold something heavy"
+    },
+    {
+     "w": "L",
+     "t": "Ouch! The coffee [[burns]]!",
+     "chip": "The coffee burns"
+    },
+    {
+     "w": "T",
+     "t": "Burns? Is the café on fire? Call the firefighters! You mean it's too hot.",
+     "chip_ok": "It's too hot",
+     "icon": "🚒",
+     "lit": "burns = on fire"
+    },
+    {
+     "ask": "Quick test! How would you say it? A coffee alone, please.",
+     "answer": "A black coffee, please."
+    }
+   ]
+  },
+  {
+   "name": "AT THE RESTAURANT",
+   "intro": "Then dinner at a fancy restaurant. And the waiter is about to have the strangest evening of his whole career.",
+   "scene": "restaurant",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Excuse me, what is the [[menu of the day]]?",
+     "chip": "The menu of the day"
+    },
+    {
+     "w": "T",
+     "t": "Menu of the day sounds very French! In America, ask: What are today's specials?",
+     "chip_ok": "Today's specials",
+     "icon": "🥐",
+     "lit": "menu of the day = sounds French"
+    },
+    {
+     "w": "L",
+     "t": "Waiter, we have no [[covers]] on the table!",
+     "chip": "We have no covers"
+    },
+    {
+     "w": "T",
+     "t": "Covers? Like blankets for the bed? Are you sleeping here? You need silverware.",
+     "chip_ok": "We have no silverware",
+     "icon": "🛏",
+     "lit": "covers = blankets"
+    },
+    {
+     "w": "L",
+     "t": "And can I see the [[wine card]]?",
+     "chip": "The wine card"
+    },
+    {
+     "w": "T",
+     "t": "A wine card? Is it a birthday card for a bottle? Happy birthday, wine! You want the wine list.",
+     "chip_ok": "The wine list",
+     "icon": "🎂",
+     "lit": "card = a greeting card"
+    },
+    {
+     "w": "L",
+     "t": "And a [[jar]] of water, please.",
+     "chip": "A jar of water"
+    },
+    {
+     "w": "T",
+     "t": "A jar? For jam and pickles? For the table, you want a pitcher of water.",
+     "chip_ok": "A pitcher of water",
+     "icon": "🥒",
+     "lit": "jar = for jam and pickles"
+    },
+    {
+     "w": "L",
+     "t": "I want my steak [[to the point]].",
+     "chip": "To the point"
+    },
+    {
+     "w": "T",
+     "t": "To the point? Is it a business meeting? Not too raw and not too dry is medium.",
+     "chip_ok": "Medium, please",
+     "icon": "💼",
+     "lit": "to the point = short and clear"
+    },
+    {
+     "w": "L",
+     "t": "The salad has no [[sauce]].",
+     "chip": "The salad has no sauce"
+    },
+    {
+     "w": "T",
+     "t": "For pasta it's sauce, but on a salad, it's dressing.",
+     "chip_ok": "The salad has no dressing",
+     "icon": "🍝",
+     "lit": "sauce = for pasta"
+    },
+    {
+     "w": "L",
+     "t": "Hmm, this meat is very [[hard]].",
+     "chip": "This meat is hard"
+    },
+    {
+     "w": "T",
+     "t": "Hard? Like a rock? Meat that's difficult to chew is tough.",
+     "chip_ok": "This meat is tough",
+     "icon": "🪨",
+     "lit": "hard = like a rock"
+    },
+    {
+     "w": "L",
+     "t": "Careful, I don't eat [[grease]]. I'm on a diet.",
+     "chip": "I don't eat grease"
+    },
+    {
+     "w": "T",
+     "t": "Grease is for cars and machines! Nobody eats that. You don't eat fat.",
+     "chip_ok": "I don't eat fat",
+     "icon": "🔧",
+     "lit": "grease = for machines"
+    },
+    {
+     "w": "L",
+     "t": "Oh, I'm so [[filled]]!",
+     "chip": "I'm so filled"
+    },
+    {
+     "w": "T",
+     "t": "Filled? Like a turkey at Thanksgiving? You're full.",
+     "chip_ok": "I'm so full",
+     "icon": "🦃",
+     "lit": "filled = stuffed like a turkey"
+    },
+    {
+     "w": "L",
+     "t": "But wait, I want a [[poster]]!",
+     "chip": "I want a poster"
+    },
+    {
+     "w": "T",
+     "t": "A poster? For your bedroom wall? You want dessert! Chocolate, please.",
+     "chip_ok": "I want dessert",
+     "icon": "🖼",
+     "lit": "poster = a picture on the wall"
+    },
+    {
+     "w": "L",
+     "t": "Okay. Can we pay [[separated]]?",
+     "chip": "Can we pay separated?"
+    },
+    {
+     "w": "T",
+     "t": "Separated? Like a married couple who live apart? We pay separately.",
+     "chip_ok": "Can we pay separately?",
+     "icon": "💔",
+     "lit": "separated = living apart"
+    },
+    {
+     "w": "L",
+     "t": "And let's leave a big [[gratification]] for the waiter.",
+     "chip": "A big gratification"
+    },
+    {
+     "w": "T",
+     "t": "Gratification? That's a psychology word! For the waiter, leave a tip.",
+     "chip_ok": "A big tip",
+     "icon": "🧠",
+     "lit": "gratification = psychology word"
+    },
+    {
+     "ask": "Quick test! How would you say it? Can we pay separated?",
+     "answer": "Can we pay separately?"
+    }
+   ]
+  },
+  {
+   "name": "AT A FRIEND'S HOUSE",
+   "intro": "And finally, a cozy night at a friend's house. Her friend's cat is the only one who understands her.",
+   "scene": "home",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Hi! Excuse me, where is the [[service]]?",
+     "chip": "Where is the service?"
+    },
+    {
+     "w": "T",
+     "t": "The service? Like at a gas station? Do you need new oil? You want the restroom.",
+     "chip_ok": "Where is the restroom?",
+     "icon": "⛽",
+     "lit": "service = car service"
+    },
+    {
+     "w": "L",
+     "t": "And what is the [[key]] of the wifi?",
+     "chip": "The key of the wifi"
+    },
+    {
+     "w": "T",
+     "t": "The key? Is wifi a door? You want the wifi password.",
+     "chip_ok": "The wifi password",
+     "icon": "🔑",
+     "lit": "key = opens a door"
+    },
+    {
+     "w": "L",
+     "t": "Can I [[load]] my phone here?",
+     "chip": "Can I load my phone?"
+    },
+    {
+     "w": "T",
+     "t": "Load it? Like a truck with boxes? You charge your phone.",
+     "chip_ok": "Can I charge my phone?",
+     "icon": "🚚",
+     "lit": "load = put boxes in a truck"
+    },
+    {
+     "w": "L",
+     "t": "Can I [[help in something]]?",
+     "chip": "Help in something"
+    },
+    {
+     "w": "T",
+     "t": "Help in something? Inside a box? Just ask: Can I help with anything?",
+     "chip_ok": "Help with anything",
+     "icon": "📦",
+     "lit": "in something = inside it"
+    },
+    {
+     "w": "L",
+     "t": "Your sofa is so [[commodious]]!",
+     "chip": "So commodious"
+    },
+    {
+     "w": "T",
+     "t": "Commodious is an old fancy word for big! When it feels nice to sit on, it's comfortable.",
+     "chip_ok": "So comfortable",
+     "icon": "🎩",
+     "lit": "commodious = old word for big"
+    },
+    {
+     "w": "L",
+     "t": "And your cat is [[precious]]!",
+     "chip": "Your cat is precious"
+    },
+    {
+     "w": "T",
+     "t": "Precious? Like Gollum and his ring? My precious! Your cat is gorgeous.",
+     "chip_ok": "Your cat is gorgeous",
+     "icon": "💍",
+     "lit": "precious = like a ring"
+    },
+    {
+     "w": "L",
+     "t": "How old is your son? Oh, he [[is ten years]].",
+     "chip": "He is ten years"
+    },
+    {
+     "w": "T",
+     "t": "Ten years what? Ten years of school? Ten years in prison? Say: He is ten years old.",
+     "chip_ok": "He is ten years old",
+     "icon": "⛓",
+     "lit": "ten years = how long"
+    },
+    {
+     "w": "L",
+     "t": "Brr, can you turn on the [[calefaction]]?",
+     "chip": "Turn on the calefaction"
+    },
+    {
+     "w": "T",
+     "t": "Calefaction sounds like a science class! Can you turn on the heating?",
+     "chip_ok": "Turn on the heating",
+     "icon": "🔥",
+     "lit": "calefaction = science word"
+    },
+    {
+     "w": "L",
+     "t": "Let's play a [[society game]]!",
+     "chip": "A society game"
+    },
+    {
+     "w": "T",
+     "t": "A society game? Like politics? Who wins the election? It's a board game.",
+     "chip_ok": "A board game",
+     "icon": "🗳",
+     "lit": "society = politics"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, I [[forgot me]] my jacket!",
+     "chip": "I forgot me my jacket"
+    },
+    {
+     "w": "T",
+     "t": "Forgot me? Did you forget yourself too? Just say: I forgot my jacket. And don't forget your head!",
+     "chip_ok": "I forgot my jacket",
+     "icon": "🧥",
+     "lit": "forgot me = forgot yourself"
+    },
+    {
+     "w": "L",
+     "t": "It's late. Thank you, I [[spent it]] very well!",
+     "chip": "I spent it very well"
+    },
+    {
+     "w": "T",
+     "t": "Spent it? Like money at the mall? You had a great time!",
+     "chip_ok": "I had a great time",
+     "icon": "💸",
+     "lit": "spend = money"
+    },
+    {
+     "w": "L",
+     "t": "Let's [[repeat]] next week!",
+     "chip": "Let's repeat next week"
+    },
+    {
+     "w": "T",
+     "t": "Repeat? Like a parrot? Let's do it again next week!",
+     "chip_ok": "Let's do it again",
+     "icon": "🦜",
+     "lit": "repeat = say it again"
+    },
+    {
+     "ask": "Quick test! How would you say it? What is the key of the wifi?",
+     "answer": "What is the wifi password?"
+    }
+   ]
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "Two tickets for the film of terror.",
+     "Two tickets for the horror movie."
+    ],
+    [
+     "I want to sit in the first file.",
+     "I want to sit in the first row."
+    ],
+    [
+     "The argument is so good.",
+     "The plot is so good."
+    ],
+    [
+     "A coffee alone, please.",
+     "A black coffee, please."
+    ],
+    [
+     "For me, an infusion.",
+     "For me, a herbal tea."
+    ],
+    [
+     "I want my steak to the point.",
+     "I want my steak medium."
+    ],
+    [
+     "I want a poster.",
+     "I want dessert."
+    ],
+    [
+     "Leave a gratification for the waiter.",
+     "Leave a tip for the waiter."
+    ],
+    [
+     "Where is the service?",
+     "Where is the restroom?"
+    ],
+    [
+     "Can I load my phone?",
+     "Can I charge my phone?"
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Now let's go see a film of terror... I mean, a horror movie!"
+    }
+   ]
+  }
+ ]
+}

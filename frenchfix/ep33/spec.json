@@ -1,0 +1,400 @@
+{
+ "teaser": {
+  "chapter": 4,
+  "item": 3,
+  "react": "Bien faite ?! Elle fait du sport ?! Pour la cuisson, on dit : bien cuite."
+ },
+ "ask": "Et toi, comment tu dirais ça ?",
+ "chapters": [
+  {
+   "title": "💼 AU BUREAU",
+   "hook": "Chapitre un : premier jour au bureau. Léa arrive en retard… à cause d'un trafic ?!",
+   "theme": {
+    "g1": "#facc15",
+    "g2": "#1e293b",
+    "dk": "#0b1020",
+    "awn": "#475569",
+    "awd": "#1e293b"
+   },
+   "items": [
+    {
+     "a": "Vous êtes en retard ! Qu'est-ce qui s'est passé ?",
+     "wrong": "Désolée, il y avait beaucoup de trafic !",
+     "c": "Du trafic ?! De drogue ?! Appelez la police ! Pour les voitures, on dit : {{des bouchons.}}",
+     "right": "Des bouchons.",
+     "cw": "Beaucoup de trafic",
+     "cr": "Des bouchons"
+    },
+    {
+     "a": "Bon. Voici votre bureau. Et là, c'est Marc, votre collègue.",
+     "wrong": "Enchantée ! Je peux vous introduire mon CV ?",
+     "c": "M'introduire ? Où ça ?! Pour une personne ou un document, on dit : {{vous présenter.}}",
+     "right": "Vous présenter mon CV.",
+     "cw": "Vous introduire mon CV",
+     "cr": "Vous présenter mon CV"
+    },
+    {
+     "a": "Bien. La réunion commence dans cinq minutes.",
+     "wrong": "D'accord. Quel est l'agenda de la réunion ?",
+     "c": "L'agenda ? C'est le carnet pour vos rendez-vous ! Pour une réunion, on dit : {{l'ordre du jour.}}",
+     "right": "L'ordre du jour.",
+     "cw": "L'agenda de la réunion",
+     "cr": "L'ordre du jour"
+    },
+    {
+     "a": "Vous pouvez imprimer ce dossier ?",
+     "wrong": "Oui ! Où est la machine à copier ?",
+     "c": "La machine à copier ? Vous voulez tricher à l'examen ? On dit : {{la photocopieuse.}}",
+     "right": "La photocopieuse.",
+     "cw": "La machine à copier",
+     "cr": "La photocopieuse"
+    },
+    {
+     "a": "Le rapport est terminé ?",
+     "wrong": "Actuellement, non.",
+     "c": "Actuellement ? Donc plus tard, oui ? On dit : {{en fait, non.}}",
+     "right": "En fait, non.",
+     "cw": "Actuellement, non",
+     "cr": "En fait, non"
+    },
+    {
+     "a": "Marc, vous pouvez l'aider ?",
+     "wrong": "Merci, Marc ! Je te dois une faveur !",
+     "c": "Une faveur ? Comme une reine ? On dit : {{je te dois un service.}}",
+     "right": "Je te dois un service.",
+     "cw": "Je te dois une faveur",
+     "cr": "Je te dois un service"
+    },
+    {
+     "a": "Il est dix-huit heures. Bonne soirée !",
+     "wrong": "Merci ! Bon, je vais quitter.",
+     "c": "Quitter qui ? Votre mari ?! Votre pays ?! On dit : {{je vais partir.}} À demain !",
+     "right": "Je vais partir.",
+     "cw": "Je vais quitter",
+     "cr": "Je vais partir"
+    }
+   ]
+  },
+  {
+   "title": "🛒 AU SUPERMARCHÉ",
+   "hook": "Chapitre deux : au supermarché. Léa cherche… de la pâte à dents ?",
+   "theme": {
+    "g1": "#22c55e",
+    "g2": "#14532d",
+    "dk": "#04140a",
+    "awn": "#16a34a",
+    "awd": "#14532d"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Je peux vous aider ?",
+     "wrong": "Oui, je cherche de la pâte à dents.",
+     "c": "De la pâte ? Vous voulez faire un gâteau ? Pour les dents, on dit : {{du dentifrice.}}",
+     "right": "Du dentifrice.",
+     "cw": "De la pâte à dents",
+     "cr": "Du dentifrice"
+    },
+    {
+     "a": "C'est au rayon hygiène. Autre chose ?",
+     "wrong": "Oui, une canne de thon.",
+     "c": "Une canne, c'est pour marcher, comme mon grand-père ! On dit : {{une boîte de thon.}}",
+     "right": "Une boîte de thon.",
+     "cw": "Une canne de thon",
+     "cr": "Une boîte de thon"
+    },
+    {
+     "a": "Et à boire ?",
+     "wrong": "De l'eau avec gaz, s'il vous plaît.",
+     "c": "Avec gaz ? Comme une cuisinière ? On dit : {{de l'eau gazeuse.}}",
+     "right": "De l'eau gazeuse.",
+     "cw": "De l'eau avec gaz",
+     "cr": "De l'eau gazeuse"
+    },
+    {
+     "a": "Rien d'autre ?",
+     "wrong": "Si ! Où sont les gommes ? J'adore les mâcher.",
+     "c": "Une gomme, c'est pour effacer ! Pour mâcher, on dit : {{un chewing-gum.}}",
+     "right": "Un chewing-gum.",
+     "cw": "Les gommes",
+     "cr": "Un chewing-gum"
+    },
+    {
+     "a": "C'est tout ?",
+     "wrong": "Oui. Où est le cashier ?",
+     "c": "Le cashier ? On est en France, madame ! On dit : {{la caisse.}} Tout droit, à gauche.",
+     "right": "La caisse.",
+     "cw": "Le cashier",
+     "cr": "La caisse"
+    },
+    {
+     "a": "Attention, on ferme dans cinq minutes !",
+     "wrong": "Quoi ? Le magasin est closé ?",
+     "c": "Closé ? Non, le magasin est {{fermé !}} Et vous, vous êtes en retard !",
+     "right": "Le magasin est fermé.",
+     "cw": "Le magasin est closé",
+     "cr": "Le magasin est fermé"
+    },
+    {
+     "a": "Autre chose ?",
+     "wrong": "Oui, je cherche des raisins pour mon gâteau.",
+     "c": "Des raisins ? Frais ? Dans un gâteau ? On dit : {{des raisins secs.}}",
+     "right": "Des raisins secs.",
+     "cw": "Des raisins (pour un gâteau)",
+     "cr": "Des raisins secs"
+    }
+   ]
+  },
+  {
+   "title": "👗 LES VÊTEMENTS",
+   "hook": "Chapitre trois : au magasin de vêtements. Attention, Léa veut nager… en costume !",
+   "theme": {
+    "g1": "#f472b6",
+    "g2": "#3b0a2a",
+    "dk": "#14040f",
+    "awn": "#db2777",
+    "awd": "#831843"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Je peux vous aider ?",
+     "wrong": "Non merci, je navigue un peu.",
+     "c": "Vous naviguez ? Vous êtes en bateau ? Dans un magasin, on dit : {{je regarde.}}",
+     "right": "Je regarde.",
+     "cw": "Je navigue",
+     "cr": "Je regarde"
+    },
+    {
+     "a": "Vous cherchez quelque chose de spécial ?",
+     "wrong": "Oui, une robe pour une partie samedi.",
+     "c": "Une partie ? De cartes ? De foot ? Pour danser, on dit : {{une fête.}}",
+     "right": "Une fête.",
+     "cw": "Une partie",
+     "cr": "Une fête"
+    },
+    {
+     "a": "Très bien. Petite, moyenne ?",
+     "wrong": "Ma grandeur, c'est trente-huit.",
+     "c": "Votre Grandeur ? Vous êtes une reine ? Pour les vêtements, on dit : {{je fais du trente-huit.}}",
+     "right": "Je fais du 38.",
+     "cw": "Ma grandeur, c'est 38",
+     "cr": "Je fais du 38"
+    },
+    {
+     "a": "Voilà la robe en trente-huit. Vous voulez l'essayer ?",
+     "wrong": "Oui ! Où est la chambre pour essayer ?",
+     "c": "La chambre ? On dit : {{la cabine d'essayage.}}",
+     "right": "La cabine d'essayage.",
+     "cw": "La chambre pour essayer",
+     "cr": "La cabine d'essayage"
+    },
+    {
+     "a": "Il vous faut autre chose ?",
+     "wrong": "Oui, un costume de bain pour l'été.",
+     "c": "Un costume ? Avec une cravate ? Pour nager ?! On dit : {{un maillot de bain.}}",
+     "right": "Un maillot de bain.",
+     "cw": "Un costume de bain",
+     "cr": "Un maillot de bain"
+    },
+    {
+     "a": "Et ces chaussures ?",
+     "wrong": "Jolies, mais elles me blessent.",
+     "c": "Elles sont armées ? On dit : {{elles me font mal.}}",
+     "right": "Elles me font mal.",
+     "cw": "Elles me blessent",
+     "cr": "Elles me font mal"
+    },
+    {
+     "a": "Alors, vous prenez la robe ?",
+     "wrong": "Oui ! Et si ça ne va pas, je peux la retourner ?",
+     "c": "La retourner ? À l'envers ? Comme une crêpe ? On dit : {{l'échanger.}} Bon shopping !",
+     "right": "L'échanger.",
+     "cw": "La retourner",
+     "cr": "L'échanger"
+    }
+   ]
+  },
+  {
+   "title": "🍽️ LES BEAUX-PARENTS",
+   "hook": "Chapitre quatre : le dîner chez les beaux-parents. Et là, la viande est… très bien faite.",
+   "theme": {
+    "g1": "#fb923c",
+    "g2": "#2a1205",
+    "dk": "#120702",
+    "awn": "#c2410c",
+    "awd": "#7c2d12"
+   },
+   "items": [
+    {
+     "a": "Bienvenue, Léa ! Entrez, entrez !",
+     "wrong": "Merci ! Vous avez une très jolie place !",
+     "c": "Une place ? De parking ? Pour une maison, on dit : {{c'est très joli chez vous !}}",
+     "right": "C'est joli chez vous.",
+     "cw": "Une jolie place",
+     "cr": "C'est joli chez vous"
+    },
+    {
+     "a": "Alors, vous connaissez notre fils depuis longtemps ?",
+     "wrong": "Un an. Il est très attractif, j'adore !",
+     "c": "Attractif ? Comme un prix en promo ? Pour un homme, on dit : {{séduisant.}}",
+     "right": "Il est séduisant.",
+     "cw": "Il est attractif",
+     "cr": "Il est séduisant"
+    },
+    {
+     "a": "À table ! Comment trouvez-vous la viande ?",
+     "wrong": "Mmm, elle est très bien faite !",
+     "c": "Bien faite ?! Elle fait du sport ?! Pour la cuisson, on dit : {{bien cuite.}}",
+     "right": "La viande est bien cuite.",
+     "cw": "La viande est bien faite",
+     "cr": "La viande est bien cuite"
+    },
+    {
+     "a": "Vous en voulez encore ?",
+     "wrong": "Oui, je peux avoir une deuxième aide ?",
+     "c": "Une aide ? Vous êtes en danger ? J'appelle les pompiers ? On dit : {{je peux me resservir ?}}",
+     "right": "Me resservir.",
+     "cw": "Une deuxième aide",
+     "cr": "Me resservir"
+    },
+    {
+     "a": "Et voici le dessert : mon gâteau au chocolat.",
+     "wrong": "Mmm ! Il est très doux !",
+     "c": "Doux ? Comme un chaton ? On dit : {{il est très sucré.}}",
+     "right": "Le gâteau est sucré.",
+     "cw": "Le gâteau est doux",
+     "cr": "Le gâteau est sucré"
+    },
+    {
+     "a": "Bon, on débarrasse la table.",
+     "wrong": "Je peux vous donner une main ?",
+     "c": "Votre main ?! Gardez-la ! On dit : {{un coup de main.}}",
+     "right": "Donner un coup de main.",
+     "cw": "Donner une main",
+     "cr": "Donner un coup de main"
+    },
+    {
+     "a": "Vous restez pour le café, Léa ?",
+     "wrong": "Non merci, il est tard. Je dois aller !",
+     "c": "Aller où ? Finissez la phrase ! On dit : {{je dois y aller.}} Merci d'être venue !",
+     "right": "Je dois y aller.",
+     "cw": "Je dois aller",
+     "cr": "Je dois y aller"
+    }
+   ]
+  }
+ ],
+ "test": {
+  "title": "🎯 À TOI DE JOUER",
+  "hook": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+  "theme": {
+   "g1": "#22c55e",
+   "g2": "#14532d",
+   "dk": "#04140a",
+   "awn": "#22c55e",
+   "awd": "#166534"
+  },
+  "items": [
+   {
+    "prompt": "Il y a beaucoup de voitures sur la route, tu es en retard.",
+    "ref": [
+     1,
+     1
+    ]
+   },
+   {
+    "prompt": "Ton patron demande les sujets de la réunion.",
+    "ref": [
+     1,
+     3
+    ]
+   },
+   {
+    "prompt": "Ton collègue t'aide. Tu le remercies.",
+    "ref": [
+     1,
+     6
+    ]
+   },
+   {
+    "prompt": "Tu veux te brosser les dents. Tu achètes…",
+    "ref": [
+     2,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu veux de l'eau avec des bulles.",
+    "ref": [
+     2,
+     3
+    ]
+   },
+   {
+    "prompt": "Le magasin n'est plus ouvert.",
+    "ref": [
+     2,
+     6
+    ]
+   },
+   {
+    "prompt": "La vendeuse veut t'aider, mais tu veux juste regarder.",
+    "ref": [
+     3,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu vas à la piscine. Tu achètes…",
+    "ref": [
+     3,
+     5
+    ]
+   },
+   {
+    "prompt": "Tes chaussures sont trop petites.",
+    "ref": [
+     3,
+     6
+    ]
+   },
+   {
+    "prompt": "Le plat est délicieux, tu en veux encore.",
+    "ref": [
+     4,
+     4
+    ]
+   },
+   {
+    "prompt": "Il est tard, tu pars de chez tes amis.",
+    "ref": [
+     4,
+     7
+    ]
+   }
+  ]
+ },
+ "outro": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ]
+}

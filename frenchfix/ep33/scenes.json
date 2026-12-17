@@ -1,0 +1,411 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "chip0": "💼 AU BUREAU",
+ "rcChip": "🎯 À TOI DE JOUER",
+ "scenes": [
+  [
+   1,
+   "💼 AU BUREAU"
+  ],
+  [
+   2,
+   "🛒 AU SUPERMARCHÉ"
+  ],
+  [
+   3,
+   "👗 LES VÊTEMENTS"
+  ],
+  [
+   4,
+   "🍽️ LES BEAUX-PARENTS"
+  ],
+  [
+   5,
+   "🎯 À TOI DE JOUER"
+  ]
+ ],
+ "chapters": [
+  {
+   "s": "s1",
+   "theme": {
+    "g1": "#facc15",
+    "g2": "#1e293b",
+    "dk": "#0b1020",
+    "awn": "#475569",
+    "awd": "#1e293b"
+   }
+  },
+  {
+   "s": "s2",
+   "theme": {
+    "g1": "#22c55e",
+    "g2": "#14532d",
+    "dk": "#04140a",
+    "awn": "#16a34a",
+    "awd": "#14532d"
+   }
+  },
+  {
+   "s": "s3",
+   "theme": {
+    "g1": "#f472b6",
+    "g2": "#3b0a2a",
+    "dk": "#14040f",
+    "awn": "#db2777",
+    "awd": "#831843"
+   }
+  },
+  {
+   "s": "s4",
+   "theme": {
+    "g1": "#fb923c",
+    "g2": "#2a1205",
+    "dk": "#120702",
+    "awn": "#c2410c",
+    "awd": "#7c2d12"
+   }
+  },
+  {
+   "s": "rc",
+   "theme": {
+    "g1": "#22c55e",
+    "g2": "#14532d",
+    "dk": "#04140a",
+    "awn": "#22c55e",
+    "awd": "#166534"
+   }
+  }
+ ],
+ "cdq": true,
+ "teaser": {
+  "wrong": "La viande est bien faite",
+  "n": null
+ },
+ "recapMap": [
+  {
+   "wrong": "",
+   "right": "Des bouchons"
+  },
+  {
+   "wrong": "",
+   "right": "L'ordre du jour"
+  },
+  {
+   "wrong": "",
+   "right": "Je te dois un service"
+  },
+  {
+   "wrong": "",
+   "right": "Du dentifrice"
+  },
+  {
+   "wrong": "",
+   "right": "De l'eau gazeuse"
+  },
+  {
+   "wrong": "",
+   "right": "Le magasin est fermé"
+  },
+  {
+   "wrong": "",
+   "right": "Je regarde"
+  },
+  {
+   "wrong": "",
+   "right": "Un maillot de bain"
+  },
+  {
+   "wrong": "",
+   "right": "Elles me font mal"
+  },
+  {
+   "wrong": "",
+   "right": "Me resservir"
+  },
+  {
+   "wrong": "",
+   "right": "Je dois y aller"
+  }
+ ],
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "💼 AU BUREAU",
+  "💼 AU BUREAU",
+  "💼 AU BUREAU",
+  "💼 AU BUREAU",
+  "💼 AU BUREAU",
+  "💼 AU BUREAU",
+  "💼 AU BUREAU",
+  "🛒 AU SUPERMARCHÉ",
+  "🛒 AU SUPERMARCHÉ",
+  "🛒 AU SUPERMARCHÉ",
+  "🛒 AU SUPERMARCHÉ",
+  "🛒 AU SUPERMARCHÉ",
+  "🛒 AU SUPERMARCHÉ",
+  "🛒 AU SUPERMARCHÉ",
+  "👗 LES VÊTEMENTS",
+  "👗 LES VÊTEMENTS",
+  "👗 LES VÊTEMENTS",
+  "👗 LES VÊTEMENTS",
+  "👗 LES VÊTEMENTS",
+  "👗 LES VÊTEMENTS",
+  "👗 LES VÊTEMENTS",
+  "🍽️ LES BEAUX-PARENTS",
+  "🍽️ LES BEAUX-PARENTS",
+  "🍽️ LES BEAUX-PARENTS",
+  "🍽️ LES BEAUX-PARENTS",
+  "🍽️ LES BEAUX-PARENTS",
+  "🍽️ LES BEAUX-PARENTS",
+  "🍽️ LES BEAUX-PARENTS"
+ ],
+ "disp": {
+  "tz": "[[Mmm, elle est très bien faite !]]",
+  "1b": "[[Désolée, il y avait beaucoup de trafic !]]",
+  "1c": "Du trafic ?! De drogue ?! Appelez la police ! Pour les voitures, on dit : {{des bouchons.}}",
+  "1e": "{{Des bouchons.}}",
+  "2b": "[[Enchantée ! Je peux vous introduire mon CV ?]]",
+  "2c": "M'introduire ? Où ça ?! Pour une personne ou un document, on dit : {{vous présenter.}}",
+  "2e": "{{Vous présenter mon CV.}}",
+  "3b": "[[D'accord. Quel est l'agenda de la réunion ?]]",
+  "3c": "L'agenda ? C'est le carnet pour vos rendez-vous ! Pour une réunion, on dit : {{l'ordre du jour.}}",
+  "3e": "{{L'ordre du jour.}}",
+  "4b": "[[Oui ! Où est la machine à copier ?]]",
+  "4c": "La machine à copier ? Vous voulez tricher à l'examen ? On dit : {{la photocopieuse.}}",
+  "4e": "{{La photocopieuse.}}",
+  "5b": "[[Actuellement, non.]]",
+  "5c": "Actuellement ? Donc plus tard, oui ? On dit : {{en fait, non.}}",
+  "5e": "{{En fait, non.}}",
+  "6b": "[[Merci, Marc ! Je te dois une faveur !]]",
+  "6c": "Une faveur ? Comme une reine ? On dit : {{je te dois un service.}}",
+  "6e": "{{Je te dois un service.}}",
+  "7b": "[[Merci ! Bon, je vais quitter.]]",
+  "7c": "Quitter qui ? Votre mari ?! Votre pays ?! On dit : {{je vais partir.}} À demain !",
+  "7e": "{{Je vais partir.}}",
+  "8b": "[[Oui, je cherche de la pâte à dents.]]",
+  "8c": "De la pâte ? Vous voulez faire un gâteau ? Pour les dents, on dit : {{du dentifrice.}}",
+  "8e": "{{Du dentifrice.}}",
+  "9b": "[[Oui, une canne de thon.]]",
+  "9c": "Une canne, c'est pour marcher, comme mon grand-père ! On dit : {{une boîte de thon.}}",
+  "9e": "{{Une boîte de thon.}}",
+  "10b": "[[De l'eau avec gaz, s'il vous plaît.]]",
+  "10c": "Avec gaz ? Comme une cuisinière ? On dit : {{de l'eau gazeuse.}}",
+  "10e": "{{De l'eau gazeuse.}}",
+  "11b": "[[Si ! Où sont les gommes ? J'adore les mâcher.]]",
+  "11c": "Une gomme, c'est pour effacer ! Pour mâcher, on dit : {{un chewing-gum.}}",
+  "11e": "{{Un chewing-gum.}}",
+  "12b": "[[Oui. Où est le cashier ?]]",
+  "12c": "Le cashier ? On est en France, madame ! On dit : {{la caisse.}} Tout droit, à gauche.",
+  "12e": "{{La caisse.}}",
+  "13b": "[[Quoi ? Le magasin est closé ?]]",
+  "13c": "Closé ? Non, le magasin est {{fermé !}} Et vous, vous êtes en retard !",
+  "13e": "{{Le magasin est fermé.}}",
+  "14b": "[[Oui, je cherche des raisins pour mon gâteau.]]",
+  "14c": "Des raisins ? Frais ? Dans un gâteau ? On dit : {{des raisins secs.}}",
+  "14e": "{{Des raisins secs.}}",
+  "15b": "[[Non merci, je navigue un peu.]]",
+  "15c": "Vous naviguez ? Vous êtes en bateau ? Dans un magasin, on dit : {{je regarde.}}",
+  "15e": "{{Je regarde.}}",
+  "16b": "[[Oui, une robe pour une partie samedi.]]",
+  "16c": "Une partie ? De cartes ? De foot ? Pour danser, on dit : {{une fête.}}",
+  "16e": "{{Une fête.}}",
+  "17b": "[[Ma grandeur, c'est trente-huit.]]",
+  "17c": "Votre Grandeur ? Vous êtes une reine ? Pour les vêtements, on dit : {{je fais du trente-huit.}}",
+  "17e": "{{Je fais du 38.}}",
+  "18b": "[[Oui ! Où est la chambre pour essayer ?]]",
+  "18c": "La chambre ? On dit : {{la cabine d'essayage.}}",
+  "18e": "{{La cabine d'essayage.}}",
+  "19b": "[[Oui, un costume de bain pour l'été.]]",
+  "19c": "Un costume ? Avec une cravate ? Pour nager ?! On dit : {{un maillot de bain.}}",
+  "19e": "{{Un maillot de bain.}}",
+  "20b": "[[Jolies, mais elles me blessent.]]",
+  "20c": "Elles sont armées ? On dit : {{elles me font mal.}}",
+  "20e": "{{Elles me font mal.}}",
+  "21b": "[[Oui ! Et si ça ne va pas, je peux la retourner ?]]",
+  "21c": "La retourner ? À l'envers ? Comme une crêpe ? On dit : {{l'échanger.}} Bon shopping !",
+  "21e": "{{L'échanger.}}",
+  "22b": "[[Merci ! Vous avez une très jolie place !]]",
+  "22c": "Une place ? De parking ? Pour une maison, on dit : {{c'est très joli chez vous !}}",
+  "22e": "{{C'est joli chez vous.}}",
+  "23b": "[[Un an. Il est très attractif, j'adore !]]",
+  "23c": "Attractif ? Comme un prix en promo ? Pour un homme, on dit : {{séduisant.}}",
+  "23e": "{{Il est séduisant.}}",
+  "24b": "[[Mmm, elle est très bien faite !]]",
+  "24c": "Bien faite ?! Elle fait du sport ?! Pour la cuisson, on dit : {{bien cuite.}}",
+  "24e": "{{La viande est bien cuite.}}",
+  "25b": "[[Oui, je peux avoir une deuxième aide ?]]",
+  "25c": "Une aide ? Vous êtes en danger ? J'appelle les pompiers ? On dit : {{je peux me resservir ?}}",
+  "25e": "{{Me resservir.}}",
+  "26b": "[[Mmm ! Il est très doux !]]",
+  "26c": "Doux ? Comme un chaton ? On dit : {{il est très sucré.}}",
+  "26e": "{{Le gâteau est sucré.}}",
+  "27b": "[[Je peux vous donner une main ?]]",
+  "27c": "Votre main ?! Gardez-la ! On dit : {{un coup de main.}}",
+  "27e": "{{Donner un coup de main.}}",
+  "28b": "[[Non merci, il est tard. Je dois aller !]]",
+  "28c": "Aller où ? Finissez la phrase ! On dit : {{je dois y aller.}} Merci d'être venue !",
+  "28e": "{{Je dois y aller.}}",
+  "q1r": "{{Des bouchons.}}",
+  "q2r": "{{L'ordre du jour.}}",
+  "q3r": "{{Je te dois un service.}}",
+  "q4r": "{{Du dentifrice.}}",
+  "q5r": "{{De l'eau gazeuse.}}",
+  "q6r": "{{Le magasin est fermé.}}",
+  "q7r": "{{Je regarde.}}",
+  "q8r": "{{Un maillot de bain.}}",
+  "q9r": "{{Elles me font mal.}}",
+  "q10r": "{{Me resservir.}}",
+  "q11r": "{{Je dois y aller.}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Beaucoup de trafic",
+   "right": "Des bouchons"
+  },
+  {
+   "wrong": "Vous introduire mon CV",
+   "right": "Vous présenter mon CV"
+  },
+  {
+   "wrong": "L'agenda de la réunion",
+   "right": "L'ordre du jour"
+  },
+  {
+   "wrong": "La machine à copier",
+   "right": "La photocopieuse"
+  },
+  {
+   "wrong": "Actuellement, non",
+   "right": "En fait, non"
+  },
+  {
+   "wrong": "Je te dois une faveur",
+   "right": "Je te dois un service"
+  },
+  {
+   "wrong": "Je vais quitter",
+   "right": "Je vais partir"
+  },
+  {
+   "wrong": "De la pâte à dents",
+   "right": "Du dentifrice"
+  },
+  {
+   "wrong": "Une canne de thon",
+   "right": "Une boîte de thon"
+  },
+  {
+   "wrong": "De l'eau avec gaz",
+   "right": "De l'eau gazeuse"
+  },
+  {
+   "wrong": "Les gommes",
+   "right": "Un chewing-gum"
+  },
+  {
+   "wrong": "Le cashier",
+   "right": "La caisse"
+  },
+  {
+   "wrong": "Le magasin est closé",
+   "right": "Le magasin est fermé"
+  },
+  {
+   "wrong": "Des raisins (pour un gâteau)",
+   "right": "Des raisins secs"
+  },
+  {
+   "wrong": "Je navigue",
+   "right": "Je regarde"
+  },
+  {
+   "wrong": "Une partie",
+   "right": "Une fête"
+  },
+  {
+   "wrong": "Ma grandeur, c'est 38",
+   "right": "Je fais du 38"
+  },
+  {
+   "wrong": "La chambre pour essayer",
+   "right": "La cabine d'essayage"
+  },
+  {
+   "wrong": "Un costume de bain",
+   "right": "Un maillot de bain"
+  },
+  {
+   "wrong": "Elles me blessent",
+   "right": "Elles me font mal"
+  },
+  {
+   "wrong": "La retourner",
+   "right": "L'échanger"
+  },
+  {
+   "wrong": "Une jolie place",
+   "right": "C'est joli chez vous"
+  },
+  {
+   "wrong": "Il est attractif",
+   "right": "Il est séduisant"
+  },
+  {
+   "wrong": "La viande est bien faite",
+   "right": "La viande est bien cuite"
+  },
+  {
+   "wrong": "Une deuxième aide",
+   "right": "Me resservir"
+  },
+  {
+   "wrong": "Le gâteau est doux",
+   "right": "Le gâteau est sucré"
+  },
+  {
+   "wrong": "Donner une main",
+   "right": "Donner un coup de main"
+  },
+  {
+   "wrong": "Je dois aller",
+   "right": "Je dois y aller"
+  }
+ ]
+}

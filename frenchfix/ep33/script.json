@@ -1,0 +1,930 @@
+{
+ "lead": 0.3,
+ "tail": 1.5,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Mmm, elle est très bien faite !",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Bien faite ?! Elle fait du sport ?! Pour la cuisson, on dit : bien cuite.",
+   "pause": 0.3
+  },
+  {
+   "id": "s1",
+   "lang": "fr",
+   "text": "Chapitre un : premier jour au bureau. Léa arrive en retard… à cause d'un trafic ?!",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Vous êtes en retard ! Qu'est-ce qui s'est passé ?",
+   "pause": 0.2
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Désolée, il y avait beaucoup de trafic !",
+   "pause": 0.2
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Du trafic ?! De drogue ?! Appelez la police ! Pour les voitures, on dit : des bouchons.",
+   "pause": 0.25
+  },
+  {
+   "id": "1e",
+   "lang": "frf",
+   "text": "Des bouchons.",
+   "pause": 1.1
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Bon. Voici votre bureau. Et là, c'est Marc, votre collègue.",
+   "pause": 0.2
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Enchantée ! Je peux vous introduire mon CV ?",
+   "pause": 0.2
+  },
+  {
+   "id": "2q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "M'introduire ? Où ça ?! Pour une personne ou un document, on dit : vous présenter.",
+   "pause": 0.25
+  },
+  {
+   "id": "2e",
+   "lang": "frf",
+   "text": "Vous présenter mon CV.",
+   "pause": 1.1
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Bien. La réunion commence dans cinq minutes.",
+   "pause": 0.2
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "D'accord. Quel est l'agenda de la réunion ?",
+   "pause": 0.2
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "L'agenda ? C'est le carnet pour vos rendez-vous ! Pour une réunion, on dit : l'ordre du jour.",
+   "pause": 0.25
+  },
+  {
+   "id": "3e",
+   "lang": "frf",
+   "text": "L'ordre du jour.",
+   "pause": 1.1
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Vous pouvez imprimer ce dossier ?",
+   "pause": 0.2
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Oui ! Où est la machine à copier ?",
+   "pause": 0.2
+  },
+  {
+   "id": "4q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "La machine à copier ? Vous voulez tricher à l'examen ? On dit : la photocopieuse.",
+   "pause": 0.25
+  },
+  {
+   "id": "4e",
+   "lang": "frf",
+   "text": "La photocopieuse.",
+   "pause": 1.1
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Le rapport est terminé ?",
+   "pause": 0.2
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Actuellement, non.",
+   "pause": 0.2
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Actuellement ? Donc plus tard, oui ? On dit : en fait, non.",
+   "pause": 0.25
+  },
+  {
+   "id": "5e",
+   "lang": "frf",
+   "text": "En fait, non.",
+   "pause": 1.1
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Marc, vous pouvez l'aider ?",
+   "pause": 0.2
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Merci, Marc ! Je te dois une faveur !",
+   "pause": 0.2
+  },
+  {
+   "id": "6q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Une faveur ? Comme une reine ? On dit : je te dois un service.",
+   "pause": 0.25
+  },
+  {
+   "id": "6e",
+   "lang": "frf",
+   "text": "Je te dois un service.",
+   "pause": 1.1
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Il est dix-huit heures. Bonne soirée !",
+   "pause": 0.2
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Merci ! Bon, je vais quitter.",
+   "pause": 0.2
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Quitter qui ? Votre mari ?! Votre pays ?! On dit : je vais partir. À demain !",
+   "pause": 0.25
+  },
+  {
+   "id": "7e",
+   "lang": "frf",
+   "text": "Je vais partir.",
+   "pause": 1.1
+  },
+  {
+   "id": "s2",
+   "lang": "fr",
+   "text": "Chapitre deux : au supermarché. Léa cherche… de la pâte à dents ?",
+   "pause": 0.3
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Bonjour ! Je peux vous aider ?",
+   "pause": 0.2
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "Oui, je cherche de la pâte à dents.",
+   "pause": 0.2
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "De la pâte ? Vous voulez faire un gâteau ? Pour les dents, on dit : du dentifrice.",
+   "pause": 0.25
+  },
+  {
+   "id": "8e",
+   "lang": "frf",
+   "text": "Du dentifrice.",
+   "pause": 1.1
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "C'est au rayon hygiène. Autre chose ?",
+   "pause": 0.2
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "Oui, une canne de thon.",
+   "pause": 0.2
+  },
+  {
+   "id": "9q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "Une canne, c'est pour marcher, comme mon grand-père ! On dit : une boîte de thon.",
+   "pause": 0.25
+  },
+  {
+   "id": "9e",
+   "lang": "frf",
+   "text": "Une boîte de thon.",
+   "pause": 1.1
+  },
+  {
+   "id": "10a",
+   "lang": "fr",
+   "text": "Et à boire ?",
+   "pause": 0.2
+  },
+  {
+   "id": "10b",
+   "lang": "frf",
+   "text": "De l'eau avec gaz, s'il vous plaît.",
+   "pause": 0.2
+  },
+  {
+   "id": "10c",
+   "lang": "fr",
+   "text": "Avec gaz ? Comme une cuisinière ? On dit : de l'eau gazeuse.",
+   "pause": 0.25
+  },
+  {
+   "id": "10e",
+   "lang": "frf",
+   "text": "De l'eau gazeuse.",
+   "pause": 1.1
+  },
+  {
+   "id": "11a",
+   "lang": "fr",
+   "text": "Rien d'autre ?",
+   "pause": 0.2
+  },
+  {
+   "id": "11b",
+   "lang": "frf",
+   "text": "Si ! Où sont les gommes ? J'adore les mâcher.",
+   "pause": 0.2
+  },
+  {
+   "id": "11q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "11c",
+   "lang": "fr",
+   "text": "Une gomme, c'est pour effacer ! Pour mâcher, on dit : un chewing-gum.",
+   "pause": 0.25
+  },
+  {
+   "id": "11e",
+   "lang": "frf",
+   "text": "Un chewing-gum.",
+   "pause": 1.1
+  },
+  {
+   "id": "12a",
+   "lang": "fr",
+   "text": "C'est tout ?",
+   "pause": 0.2
+  },
+  {
+   "id": "12b",
+   "lang": "frf",
+   "text": "Oui. Où est le cashier ?",
+   "pause": 0.2
+  },
+  {
+   "id": "12c",
+   "lang": "fr",
+   "text": "Le cashier ? On est en France, madame ! On dit : la caisse. Tout droit, à gauche.",
+   "pause": 0.25
+  },
+  {
+   "id": "12e",
+   "lang": "frf",
+   "text": "La caisse.",
+   "pause": 1.1
+  },
+  {
+   "id": "13a",
+   "lang": "fr",
+   "text": "Attention, on ferme dans cinq minutes !",
+   "pause": 0.2
+  },
+  {
+   "id": "13b",
+   "lang": "frf",
+   "text": "Quoi ? Le magasin est closé ?",
+   "pause": 0.2
+  },
+  {
+   "id": "13q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "13c",
+   "lang": "fr",
+   "text": "Closé ? Non, le magasin est fermé ! Et vous, vous êtes en retard !",
+   "pause": 0.25
+  },
+  {
+   "id": "13e",
+   "lang": "frf",
+   "text": "Le magasin est fermé.",
+   "pause": 1.1
+  },
+  {
+   "id": "14a",
+   "lang": "fr",
+   "text": "Autre chose ?",
+   "pause": 0.2
+  },
+  {
+   "id": "14b",
+   "lang": "frf",
+   "text": "Oui, je cherche des raisins pour mon gâteau.",
+   "pause": 0.2
+  },
+  {
+   "id": "14c",
+   "lang": "fr",
+   "text": "Des raisins ? Frais ? Dans un gâteau ? On dit : des raisins secs.",
+   "pause": 0.25
+  },
+  {
+   "id": "14e",
+   "lang": "frf",
+   "text": "Des raisins secs.",
+   "pause": 1.1
+  },
+  {
+   "id": "s3",
+   "lang": "fr",
+   "text": "Chapitre trois : au magasin de vêtements. Attention, Léa veut nager… en costume !",
+   "pause": 0.3
+  },
+  {
+   "id": "15a",
+   "lang": "fr",
+   "text": "Bonjour ! Je peux vous aider ?",
+   "pause": 0.2
+  },
+  {
+   "id": "15b",
+   "lang": "frf",
+   "text": "Non merci, je navigue un peu.",
+   "pause": 0.2
+  },
+  {
+   "id": "15c",
+   "lang": "fr",
+   "text": "Vous naviguez ? Vous êtes en bateau ? Dans un magasin, on dit : je regarde.",
+   "pause": 0.25
+  },
+  {
+   "id": "15e",
+   "lang": "frf",
+   "text": "Je regarde.",
+   "pause": 1.1
+  },
+  {
+   "id": "16a",
+   "lang": "fr",
+   "text": "Vous cherchez quelque chose de spécial ?",
+   "pause": 0.2
+  },
+  {
+   "id": "16b",
+   "lang": "frf",
+   "text": "Oui, une robe pour une partie samedi.",
+   "pause": 0.2
+  },
+  {
+   "id": "16q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "16c",
+   "lang": "fr",
+   "text": "Une partie ? De cartes ? De foot ? Pour danser, on dit : une fête.",
+   "pause": 0.25
+  },
+  {
+   "id": "16e",
+   "lang": "frf",
+   "text": "Une fête.",
+   "pause": 1.1
+  },
+  {
+   "id": "17a",
+   "lang": "fr",
+   "text": "Très bien. Petite, moyenne ?",
+   "pause": 0.2
+  },
+  {
+   "id": "17b",
+   "lang": "frf",
+   "text": "Ma grandeur, c'est trente-huit.",
+   "pause": 0.2
+  },
+  {
+   "id": "17c",
+   "lang": "fr",
+   "text": "Votre Grandeur ? Vous êtes une reine ? Pour les vêtements, on dit : je fais du trente-huit.",
+   "pause": 0.25
+  },
+  {
+   "id": "17e",
+   "lang": "frf",
+   "text": "Je fais du 38.",
+   "pause": 1.1
+  },
+  {
+   "id": "18a",
+   "lang": "fr",
+   "text": "Voilà la robe en trente-huit. Vous voulez l'essayer ?",
+   "pause": 0.2
+  },
+  {
+   "id": "18b",
+   "lang": "frf",
+   "text": "Oui ! Où est la chambre pour essayer ?",
+   "pause": 0.2
+  },
+  {
+   "id": "18q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "18c",
+   "lang": "fr",
+   "text": "La chambre ? On dit : la cabine d'essayage.",
+   "pause": 0.25
+  },
+  {
+   "id": "18e",
+   "lang": "frf",
+   "text": "La cabine d'essayage.",
+   "pause": 1.1
+  },
+  {
+   "id": "19a",
+   "lang": "fr",
+   "text": "Il vous faut autre chose ?",
+   "pause": 0.2
+  },
+  {
+   "id": "19b",
+   "lang": "frf",
+   "text": "Oui, un costume de bain pour l'été.",
+   "pause": 0.2
+  },
+  {
+   "id": "19c",
+   "lang": "fr",
+   "text": "Un costume ? Avec une cravate ? Pour nager ?! On dit : un maillot de bain.",
+   "pause": 0.25
+  },
+  {
+   "id": "19e",
+   "lang": "frf",
+   "text": "Un maillot de bain.",
+   "pause": 1.1
+  },
+  {
+   "id": "20a",
+   "lang": "fr",
+   "text": "Et ces chaussures ?",
+   "pause": 0.2
+  },
+  {
+   "id": "20b",
+   "lang": "frf",
+   "text": "Jolies, mais elles me blessent.",
+   "pause": 0.2
+  },
+  {
+   "id": "20q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "20c",
+   "lang": "fr",
+   "text": "Elles sont armées ? On dit : elles me font mal.",
+   "pause": 0.25
+  },
+  {
+   "id": "20e",
+   "lang": "frf",
+   "text": "Elles me font mal.",
+   "pause": 1.1
+  },
+  {
+   "id": "21a",
+   "lang": "fr",
+   "text": "Alors, vous prenez la robe ?",
+   "pause": 0.2
+  },
+  {
+   "id": "21b",
+   "lang": "frf",
+   "text": "Oui ! Et si ça ne va pas, je peux la retourner ?",
+   "pause": 0.2
+  },
+  {
+   "id": "21c",
+   "lang": "fr",
+   "text": "La retourner ? À l'envers ? Comme une crêpe ? On dit : l'échanger. Bon shopping !",
+   "pause": 0.25
+  },
+  {
+   "id": "21e",
+   "lang": "frf",
+   "text": "L'échanger.",
+   "pause": 1.1
+  },
+  {
+   "id": "s4",
+   "lang": "fr",
+   "text": "Chapitre quatre : le dîner chez les beaux-parents. Et là, la viande est… très bien faite.",
+   "pause": 0.3
+  },
+  {
+   "id": "22a",
+   "lang": "fr",
+   "text": "Bienvenue, Léa ! Entrez, entrez !",
+   "pause": 0.2
+  },
+  {
+   "id": "22b",
+   "lang": "frf",
+   "text": "Merci ! Vous avez une très jolie place !",
+   "pause": 0.2
+  },
+  {
+   "id": "22c",
+   "lang": "fr",
+   "text": "Une place ? De parking ? Pour une maison, on dit : c'est très joli chez vous !",
+   "pause": 0.25
+  },
+  {
+   "id": "22e",
+   "lang": "frf",
+   "text": "C'est joli chez vous.",
+   "pause": 1.1
+  },
+  {
+   "id": "23a",
+   "lang": "fr",
+   "text": "Alors, vous connaissez notre fils depuis longtemps ?",
+   "pause": 0.2
+  },
+  {
+   "id": "23b",
+   "lang": "frf",
+   "text": "Un an. Il est très attractif, j'adore !",
+   "pause": 0.2
+  },
+  {
+   "id": "23q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "23c",
+   "lang": "fr",
+   "text": "Attractif ? Comme un prix en promo ? Pour un homme, on dit : séduisant.",
+   "pause": 0.25
+  },
+  {
+   "id": "23e",
+   "lang": "frf",
+   "text": "Il est séduisant.",
+   "pause": 1.1
+  },
+  {
+   "id": "24a",
+   "lang": "fr",
+   "text": "À table ! Comment trouvez-vous la viande ?",
+   "pause": 0.2
+  },
+  {
+   "id": "24b",
+   "lang": "frf",
+   "text": "Mmm, elle est très bien faite !",
+   "pause": 0.2
+  },
+  {
+   "id": "24c",
+   "lang": "fr",
+   "text": "Bien faite ?! Elle fait du sport ?! Pour la cuisson, on dit : bien cuite.",
+   "pause": 0.25
+  },
+  {
+   "id": "24e",
+   "lang": "frf",
+   "text": "La viande est bien cuite.",
+   "pause": 1.1
+  },
+  {
+   "id": "25a",
+   "lang": "fr",
+   "text": "Vous en voulez encore ?",
+   "pause": 0.2
+  },
+  {
+   "id": "25b",
+   "lang": "frf",
+   "text": "Oui, je peux avoir une deuxième aide ?",
+   "pause": 0.2
+  },
+  {
+   "id": "25q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "25c",
+   "lang": "fr",
+   "text": "Une aide ? Vous êtes en danger ? J'appelle les pompiers ? On dit : je peux me resservir ?",
+   "pause": 0.25
+  },
+  {
+   "id": "25e",
+   "lang": "frf",
+   "text": "Me resservir.",
+   "pause": 1.1
+  },
+  {
+   "id": "26a",
+   "lang": "fr",
+   "text": "Et voici le dessert : mon gâteau au chocolat.",
+   "pause": 0.2
+  },
+  {
+   "id": "26b",
+   "lang": "frf",
+   "text": "Mmm ! Il est très doux !",
+   "pause": 0.2
+  },
+  {
+   "id": "26c",
+   "lang": "fr",
+   "text": "Doux ? Comme un chaton ? On dit : il est très sucré.",
+   "pause": 0.25
+  },
+  {
+   "id": "26e",
+   "lang": "frf",
+   "text": "Le gâteau est sucré.",
+   "pause": 1.1
+  },
+  {
+   "id": "27a",
+   "lang": "fr",
+   "text": "Bon, on débarrasse la table.",
+   "pause": 0.2
+  },
+  {
+   "id": "27b",
+   "lang": "frf",
+   "text": "Je peux vous donner une main ?",
+   "pause": 0.2
+  },
+  {
+   "id": "27q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "27c",
+   "lang": "fr",
+   "text": "Votre main ?! Gardez-la ! On dit : un coup de main.",
+   "pause": 0.25
+  },
+  {
+   "id": "27e",
+   "lang": "frf",
+   "text": "Donner un coup de main.",
+   "pause": 1.1
+  },
+  {
+   "id": "28a",
+   "lang": "fr",
+   "text": "Vous restez pour le café, Léa ?",
+   "pause": 0.2
+  },
+  {
+   "id": "28b",
+   "lang": "frf",
+   "text": "Non merci, il est tard. Je dois aller !",
+   "pause": 0.2
+  },
+  {
+   "id": "28c",
+   "lang": "fr",
+   "text": "Aller où ? Finissez la phrase ! On dit : je dois y aller. Merci d'être venue !",
+   "pause": 0.25
+  },
+  {
+   "id": "28e",
+   "lang": "frf",
+   "text": "Je dois y aller.",
+   "pause": 1.1
+  },
+  {
+   "id": "rc",
+   "lang": "fr",
+   "text": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+   "pause": 0.3
+  },
+  {
+   "id": "q1",
+   "lang": "fr",
+   "text": "Il y a beaucoup de voitures sur la route, tu es en retard.",
+   "pause": 1.5
+  },
+  {
+   "id": "q1r",
+   "lang": "frf",
+   "text": "Des bouchons.",
+   "pause": 0.5
+  },
+  {
+   "id": "q2",
+   "lang": "fr",
+   "text": "Ton patron demande les sujets de la réunion.",
+   "pause": 1.5
+  },
+  {
+   "id": "q2r",
+   "lang": "frf",
+   "text": "L'ordre du jour.",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "lang": "fr",
+   "text": "Ton collègue t'aide. Tu le remercies.",
+   "pause": 1.5
+  },
+  {
+   "id": "q3r",
+   "lang": "frf",
+   "text": "Je te dois un service.",
+   "pause": 0.5
+  },
+  {
+   "id": "q4",
+   "lang": "fr",
+   "text": "Tu veux te brosser les dents. Tu achètes…",
+   "pause": 1.5
+  },
+  {
+   "id": "q4r",
+   "lang": "frf",
+   "text": "Du dentifrice.",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "lang": "fr",
+   "text": "Tu veux de l'eau avec des bulles.",
+   "pause": 1.5
+  },
+  {
+   "id": "q5r",
+   "lang": "frf",
+   "text": "De l'eau gazeuse.",
+   "pause": 0.5
+  },
+  {
+   "id": "q6",
+   "lang": "fr",
+   "text": "Le magasin n'est plus ouvert.",
+   "pause": 1.5
+  },
+  {
+   "id": "q6r",
+   "lang": "frf",
+   "text": "Le magasin est fermé.",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "lang": "fr",
+   "text": "La vendeuse veut t'aider, mais tu veux juste regarder.",
+   "pause": 1.5
+  },
+  {
+   "id": "q7r",
+   "lang": "frf",
+   "text": "Je regarde.",
+   "pause": 0.5
+  },
+  {
+   "id": "q8",
+   "lang": "fr",
+   "text": "Tu vas à la piscine. Tu achètes…",
+   "pause": 1.5
+  },
+  {
+   "id": "q8r",
+   "lang": "frf",
+   "text": "Un maillot de bain.",
+   "pause": 0.5
+  },
+  {
+   "id": "q9",
+   "lang": "fr",
+   "text": "Tes chaussures sont trop petites.",
+   "pause": 1.5
+  },
+  {
+   "id": "q9r",
+   "lang": "frf",
+   "text": "Elles me font mal.",
+   "pause": 0.5
+  },
+  {
+   "id": "q10",
+   "lang": "fr",
+   "text": "Le plat est délicieux, tu en veux encore.",
+   "pause": 1.5
+  },
+  {
+   "id": "q10r",
+   "lang": "frf",
+   "text": "Me resservir.",
+   "pause": 0.5
+  },
+  {
+   "id": "q11",
+   "lang": "fr",
+   "text": "Il est tard, tu pars de chez tes amis.",
+   "pause": 1.5
+  },
+  {
+   "id": "q11r",
+   "lang": "frf",
+   "text": "Je dois y aller.",
+   "pause": 0.5
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+   "pause": 0
+  }
+ ]
+}

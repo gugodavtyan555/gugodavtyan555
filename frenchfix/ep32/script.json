@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Mmm, elle est très bien faite !",
+   "pause": 0.15,
+   "say": "Mmm, elle, est très bien faite !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Bien faite ?! Elle fait du sport ?! Pour la cuisson, on dit : bien cuite.",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bienvenue, Léa ! Entrez, entrez !",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Merci ! Vous avez une très jolie place !",
+   "pause": 0.2,
+   "say": "Merci ! Vous avez une très jolie place !"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Une place ? De parking ? Pour une maison, on dit : c'est très joli chez vous !",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Alors, vous connaissez notre fils depuis longtemps ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Un an. Il est très attractif, j'adore !",
+   "pause": 0.2,
+   "say": "Un an. Il est très attractif, j'adore !"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Attractif ? Comme un prix en promo ? Pour un homme, on dit : séduisant.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Vous en voulez encore ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, je peux avoir une deuxième aide ?",
+   "pause": 0.2,
+   "say": "Oui, je peux avoir une deuxième aide ?"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Une aide ? Vous êtes en danger ? J'appelle les pompiers ? On dit : je peux me resservir ?",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Et voici le dessert : mon gâteau au chocolat.",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Mmm ! Il est très doux !",
+   "pause": 0.15,
+   "say": "Mmm ! Il est très doux !"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Doux ? Comme un chaton ? On dit : il est très sucré.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Bon, on débarrasse la table.",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Je peux vous donner une main ?",
+   "pause": 0.15,
+   "say": "Je peux vous donner une main ?"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Votre main ?! Gardez-la ! On dit : un coup de main.",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Vous restez pour le café, Léa ?",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Non merci, il est tard. Je dois aller !",
+   "pause": 0.2,
+   "say": "Non merci, il est tard. Je dois aller !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Aller où ? Finissez la phrase ! On dit : je dois y aller. Merci d'être venue !",
+   "pause": 0.2
+  }
+ ]
+}

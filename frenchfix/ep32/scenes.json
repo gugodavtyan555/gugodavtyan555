@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "La viande… bien faite ?! 😳",
+ "teaser": {
+  "wrong": "La viande est bien faite",
+  "right": "La viande est bien cuite",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#fb923c",
+  "g2": "#2a1205",
+  "dk": "#120702",
+  "awn": "#c2410c",
+  "awd": "#7c2d12",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🍖"
+  ]
+ },
+ "react": [
+  "😂",
+  "🍽️",
+  "😳",
+  "🙈",
+  "😅",
+  "🍷"
+ ],
+ "cover": {
+  "a": "Bien faite",
+  "pill": "🍽️ DÎNER CHEZ LES BEAUX-PARENTS",
+  "b": "LA VIANDE ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Mmm, [[elle est très bien faite !]]",
+  "tz2": "Bien faite ?! Elle fait du sport ?! Pour la cuisson, on dit : {{bien cuite.}}",
+  "1b": "Merci ! Vous avez [[une très jolie place !]]",
+  "1c": "Une place ? De parking ? Pour une maison, on dit : {{c'est très joli chez vous !}}",
+  "2b": "Un an. [[Il est très attractif,]] j'adore !",
+  "2c": "Attractif ? Comme un prix en promo ? Pour un homme, on dit : {{séduisant.}}",
+  "3b": "Oui, je peux avoir [[une deuxième aide ?]]",
+  "3c": "Une aide ? Vous êtes en danger ? J'appelle les pompiers ? On dit : {{je peux me resservir ?}}",
+  "4b": "Mmm ! [[Il est très doux !]]",
+  "4c": "Doux ? Comme un chaton ? On dit : {{il est très sucré.}}",
+  "5b": "Je peux vous [[donner une main ?]]",
+  "5c": "Votre main ?! Gardez-la ! On dit : {{un coup de main.}}",
+  "6b": "Non merci, il est tard. [[Je dois aller !]]",
+  "6c": "Aller où ? Finissez la phrase ! On dit : {{je dois y aller.}} Merci d'être venue !"
+ },
+ "dlg": [
+  {
+   "wrong": "Une jolie place",
+   "right": "C'est joli chez vous"
+  },
+  {
+   "wrong": "Il est attractif",
+   "right": "Il est séduisant"
+  },
+  {
+   "wrong": "Une deuxième aide",
+   "right": "Me resservir"
+  },
+  {
+   "wrong": "Le gâteau est doux",
+   "right": "Le gâteau est sucré"
+  },
+  {
+   "wrong": "Donner une main",
+   "right": "Donner un coup de main"
+  },
+  {
+   "wrong": "Je dois aller",
+   "right": "Je dois y aller"
+  }
+ ]
+}

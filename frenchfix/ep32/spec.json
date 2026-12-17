@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#fb923c",
+  "g2": "#2a1205",
+  "dk": "#120702",
+  "awn": "#c2410c",
+  "awd": "#7c2d12",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🍖"
+  ]
+ },
+ "react": [
+  "😂",
+  "🍽️",
+  "😳",
+  "🙈",
+  "😅",
+  "🍷"
+ ],
+ "cover": {
+  "pill": "🍽️ DÎNER CHEZ LES BEAUX-PARENTS",
+  "a": "Bien faite",
+  "b": "LA VIANDE ?!"
+ },
+ "hookTxt": "La viande… bien faite ?! 😳",
+ "teaser": {
+  "item": 3
+ },
+ "items": [
+  {
+   "a": "Bienvenue, Léa ! Entrez, entrez !",
+   "wrong": "Merci ! Vous avez une très jolie place !",
+   "c": "Une place ? De parking ? Pour une maison, on dit : c'est très joli chez vous !",
+   "dispb": "Merci ! Vous avez [[une très jolie place !]]",
+   "dispc": "Une place ? De parking ? Pour une maison, on dit : {{c'est très joli chez vous !}}",
+   "cw": "Une jolie place",
+   "cr": "C'est joli chez vous"
+  },
+  {
+   "a": "Alors, vous connaissez notre fils depuis longtemps ?",
+   "wrong": "Un an. Il est très attractif, j'adore !",
+   "c": "Attractif ? Comme un prix en promo ? Pour un homme, on dit : séduisant.",
+   "dispb": "Un an. [[Il est très attractif,]] j'adore !",
+   "dispc": "Attractif ? Comme un prix en promo ? Pour un homme, on dit : {{séduisant.}}",
+   "cw": "Il est attractif",
+   "cr": "Il est séduisant"
+  },
+  {
+   "a": "À table ! Comment trouvez-vous la viande ?",
+   "wrong": "Mmm, elle est très bien faite !",
+   "c": "Bien faite ?! Elle fait du sport ?! Pour la cuisson, on dit : bien cuite.",
+   "dispb": "Mmm, [[elle est très bien faite !]]",
+   "dispc": "Bien faite ?! Elle fait du sport ?! Pour la cuisson, on dit : {{bien cuite.}}",
+   "cw": "La viande est bien faite",
+   "cr": "La viande est bien cuite"
+  },
+  {
+   "a": "Vous en voulez encore ?",
+   "wrong": "Oui, je peux avoir une deuxième aide ?",
+   "c": "Une aide ? Vous êtes en danger ? J'appelle les pompiers ? On dit : je peux me resservir ?",
+   "dispb": "Oui, je peux avoir [[une deuxième aide ?]]",
+   "dispc": "Une aide ? Vous êtes en danger ? J'appelle les pompiers ? On dit : {{je peux me resservir ?}}",
+   "cw": "Une deuxième aide",
+   "cr": "Me resservir"
+  },
+  {
+   "a": "Et voici le dessert : mon gâteau au chocolat.",
+   "wrong": "Mmm ! Il est très doux !",
+   "c": "Doux ? Comme un chaton ? On dit : il est très sucré.",
+   "dispb": "Mmm ! [[Il est très doux !]]",
+   "dispc": "Doux ? Comme un chaton ? On dit : {{il est très sucré.}}",
+   "cw": "Le gâteau est doux",
+   "cr": "Le gâteau est sucré"
+  },
+  {
+   "a": "Bon, on débarrasse la table.",
+   "wrong": "Je peux vous donner une main ?",
+   "c": "Votre main ?! Gardez-la ! On dit : un coup de main.",
+   "dispb": "Je peux vous [[donner une main ?]]",
+   "dispc": "Votre main ?! Gardez-la ! On dit : {{un coup de main.}}",
+   "cw": "Donner une main",
+   "cr": "Donner un coup de main"
+  },
+  {
+   "a": "Vous restez pour le café, Léa ?",
+   "wrong": "Non merci, il est tard. Je dois aller !",
+   "c": "Aller où ? Finissez la phrase ! On dit : je dois y aller. Merci d'être venue !",
+   "dispb": "Non merci, il est tard. [[Je dois aller !]]",
+   "dispc": "Aller où ? Finissez la phrase ! On dit : {{je dois y aller.}} Merci d'être venue !",
+   "cw": "Je dois aller",
+   "cr": "Je dois y aller"
+  }
+ ]
+}

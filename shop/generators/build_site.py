@@ -109,7 +109,7 @@ def layout(title, description, body, path="", image=None, extra_head=""):
 </div></header>
 {body}
 <footer><div class="wrap">
-<p><a href="/">Shop</a><a href="/blog/">Guides</a><a href="/license.html">License &amp; refunds</a><a href="/privacy.html">Privacy</a></p>
+<p><a href="/">Shop</a><a href="/blog/">Guides</a><a href="/license.html">License &amp; refunds</a><a href="/privacy.html">Privacy Policy</a></p>
 <p>&copy; {date.today().year} {BRAND}. Digital products, delivered instantly by email after checkout. Prices in USD.</p>
 </div></footer>
 </body></html>"""
@@ -244,8 +244,24 @@ def simple(title, path, inner):
 LICENSE = """<h2>License</h2><p>When you buy a template you get a personal-use license: use it for your own household or your own business, as many years as you like. Please do not resell, share or redistribute the files, or upload them to template sites.</p>
 <h2>Refunds</h2><p>Because these are instant digital downloads, sales are generally final. If a file does not work for you, contact us within 14 days through the receipt email and we will help you fix it or refund you in full.</p>
 <h2>Not financial advice</h2><p>The templates are planning tools. Results depend on the numbers you enter. For tax or legal questions, ask a qualified professional.</p>"""
-PRIVACY = """<p>This site does not use accounts. Payments are processed by our checkout provider, which receives your email and payment details to deliver your files and send a receipt; we never see your card number.</p>
-<p>We count page views and clicks on the buy buttons to see which pages are useful. We store only the page, the referring site, your country and whether you use a phone or a computer: no cookies, no IP addresses and no personal identifiers. We do not set advertising cookies and we do not sell personal data.</p>"""
+PRIVACY = """<p>Last updated: December 17, 2026</p>
+<p>This Privacy Policy explains how Penny &amp; Plan ("we", "us"), the owner of penny-and-plan.pages.dev and of the "Penny Plan Pins" Pinterest app, handles information.</p>
+<h2>Website and shop</h2>
+<p>This site does not use accounts. Payments are processed by our checkout provider, which receives your email and payment details to deliver your files and send a receipt; we never see your card number.</p>
+<p>We count page views and clicks on the buy buttons to see which pages are useful. We store only the page, the referring site, your country and whether you use a phone or a computer: no cookies, no IP addresses and no personal identifiers. We do not set advertising cookies and we do not sell personal data.</p>
+<h2>Penny Plan Pins (our Pinterest app)</h2>
+<p>Penny Plan Pins is an internal tool used only by Penny &amp; Plan to publish and schedule Pins to our own Pinterest account, through the automation service Make.com. It is not offered to other Pinterest users.</p>
+<ul>
+<li><strong>Data we access:</strong> the basic profile of our own Pinterest account, the list of our own boards, and the Pins we create.</li>
+<li><strong>Why:</strong> only to choose a board and publish or schedule our own Pins (image, title, description and link to our shop).</li>
+<li><strong>What we do not do:</strong> we do not read, collect or store data about other Pinterest users, and we do not share, sell or use Pinterest data for advertising.</li>
+<li><strong>Storage:</strong> the access token is stored encrypted in our Make.com connection. We keep no copy of Pinterest data beyond the Pins we publish.</li>
+<li><strong>Deletion:</strong> we can revoke the app's access at any time in Pinterest settings, which deletes the token; Pins we published can be deleted from our Pinterest account.</li>
+</ul>
+<h2>Your rights</h2>
+<p>You can ask us what information we hold about you, or ask us to delete it, by emailing gugodavtyan555+1@gmail.com. We reply within 14 days.</p>
+<h2>Contact</h2>
+<p>Penny &amp; Plan, Yerevan, Armenia. Email: gugodavtyan555+1@gmail.com</p>"""
 
 
 def main():
@@ -253,7 +269,8 @@ def main():
     (SITE / "blog").mkdir(parents=True, exist_ok=True)
     pages = {"index.html": home(), "blog/index.html": blog_index(),
              "license.html": simple("License & refunds", "license.html", LICENSE),
-             "privacy.html": simple("Privacy", "privacy.html", PRIVACY)}
+             "privacy.html": layout(f"Privacy Policy | {BRAND}", "How Penny & Plan and the Penny Plan Pins app handle information.",
+                                    f'<article class="post"><h1>Privacy Policy</h1>{PRIVACY}</article>', "privacy.html")}
     for p in PRODUCTS:
         pages[f"p/{p['id']}.html"] = product_page(p)
     for a in ARTICLES:

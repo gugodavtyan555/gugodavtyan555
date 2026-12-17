@@ -1152,5 +1152,126 @@
     "t": "Okay... maybe you conduct. I mean, you drive!"
    }
   ]
+ },
+ {
+  "id": "party7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "PARTY FAIL!",
+   "bad": "My anniversary party",
+   "good": "My birthday party",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, Saturday is my [[anniversary]]! Come to my party!",
+    "chip": "My anniversary",
+    "hook": "DID YOU MARRY YOURSELF?!"
+   },
+   {
+    "w": "T",
+    "t": "Your anniversary? Did you marry yourself? A wedding cake for one? You mean your birthday!",
+    "chip_ok": "My birthday"
+   },
+   {
+    "w": "T",
+    "t": "Great! What do we need?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "First, a big chocolate [[tart]].",
+    "chip": "A chocolate tart"
+   },
+   {
+    "w": "T",
+    "t": "A tart is a small fruit pie, for grandma's tea! With candles, you want a birthday cake.",
+    "chip_ok": "A chocolate cake"
+   },
+   {
+    "w": "T",
+    "t": "And decorations?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "Lots of red [[globes]]!",
+    "chip": "Red globes"
+   },
+   {
+    "w": "T",
+    "t": "Globes? Like maps of the world? Is it a geography class? You mean balloons.",
+    "chip_ok": "Red balloons"
+   },
+   {
+    "w": "T",
+    "t": "Anything else?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "And colorful [[serpentines]] on the walls.",
+    "chip": "Colorful serpentines"
+   },
+   {
+    "w": "T",
+    "t": "Serpentines? Snakes at the party?! Everybody run! Those are streamers.",
+    "chip_ok": "Colorful streamers"
+   },
+   {
+    "w": "T",
+    "t": "And the music?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "The music must be really [[strong]]!",
+    "chip": "Really strong"
+   },
+   {
+    "w": "T",
+    "t": "Strong? Did the music go to the gym and lift weights? It's loud.",
+    "chip_ok": "Really loud"
+   },
+   {
+    "w": "T",
+    "t": "And to drink?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Champagne! Everybody gets a [[cup]].",
+    "chip": "Everybody gets a cup"
+   },
+   {
+    "w": "T",
+    "t": "A cup? For tea with grandma again? Champagne goes in a glass.",
+    "chip_ok": "Everybody gets a glass"
+   },
+   {
+    "w": "T",
+    "t": "And your neighbors?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Last year they said my party was [[fatal]].",
+    "chip": "My party was fatal"
+   },
+   {
+    "w": "T",
+    "t": "Fatal? Did somebody die?! Call an ambulance! You mean it was terrible. Or just too loud!",
+    "chip_ok": "My party was terrible"
+   },
+   {
+    "w": "L",
+    "t": "This year it will be perfect. Happy anniversary to me... I mean, happy birthday!"
+   }
+  ]
  }
 ]

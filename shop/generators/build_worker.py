@@ -6,6 +6,7 @@ straight from memory with no separate asset upload. The request handling
 """
 import base64
 import json
+import re
 import mimetypes
 from pathlib import Path
 
@@ -40,7 +41,18 @@ def main():
     js = (HERE / "worker_template.js").read_text()
     pins = [{k: x.get(k, "") for k in ("title", "description", "link", "image_url", "keywords")}
             for x in json.loads((ROOT / "pins" / "pins.json").read_text())]
+    # One RSS feed per Pinterest board. Pins already created on Pinterest are left out: queue positions 0-54 and
+    # 123-147 were published by the Make scenario; 148 went into the first feed (/pins.xml); 55-122 (Make idle,
+    # Nov 23 - Dec 9) and 149+ (Make stopped Dec 15) were never created.
+    raw = json.loads((ROOT / "pins" / "pins.json").read_text())
+    feeds = {}
+    for i, x in enumerate(raw):
+        if 55 <= i <= 122 or i >= 149:
+            slug = re.sub(r"[^a-z0-9]+", "-", x["board"].lower()).strip("-")
+            feeds.setdefault(slug, {"board": x["board"], "items": []})["items"].append(i)
+    feeds["_all"] = {"board": "", "items": [148]}  # /pins.xml: frozen at the one pin it already released
     js = js.replace("/*FILES*/", json.dumps(files), 1).replace("/*GO*/", json.dumps(go), 1).replace("/*PINS*/", json.dumps(pins), 1)
+    js = js.replace("/*FEEDS*/", json.dumps(feeds), 1)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(js)
     print(f"packed {len(files)} files into {OUT} ({OUT.stat().st_size // 1024} KB)")

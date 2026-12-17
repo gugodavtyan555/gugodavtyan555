@@ -5,8 +5,9 @@
 // No cookies, no IP addresses, no user IDs. Stats page: /stats?key=STATS_KEY.
 const FILES = /*FILES*/;
 const PINS = /*PINS*/; // shop/pins/pins.json: title, description, link, image_url, keywords
-// Pinterest "Auto-publish from RSS" feed: one new pin a day from RSS_START_INDEX, released on RSS_START_DATE (UTC).
-const RSS_START_INDEX = 148; // first pin not created on Pinterest (Make stopped on Dec 15, 2026)
+// Pinterest "Auto-publish from RSS" feeds, one per board: /pins-<board-slug>.xml. Each releases one more pin a day
+// from its own list (queue positions in PINS), starting on RSS_START_DATE (UTC). /pins.xml is frozen at one pin.
+const FEEDS = /*FEEDS*/;
 const RSS_START_DATE = Date.UTC(2026, 11, 17);
 const RSS_WINDOW = 30;
 const GO = /*GO*/; // product id -> checkout URL (promo code included when a promo is running)
@@ -91,23 +92,26 @@ h2{margin-top:28px;font-size:18px}table{border-collapse:collapse;width:100%;back
 
 const xml = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));
 
-function pinsFeed(url) {
-  const day = Math.floor((Date.now() - RSS_START_DATE) / 86400000);
-  const last = Math.min(PINS.length - 1, RSS_START_INDEX + Math.max(0, day));
+function pinsFeed(url, slug) {
+  const list = FEEDS[slug].items;
+  const day = Math.max(0, Math.floor((Date.now() - RSS_START_DATE) / 86400000));
+  const last = Math.min(list.length - 1, day);
   const items = [];
-  for (let i = last; i >= Math.max(RSS_START_INDEX, last - RSS_WINDOW + 1); i--) {
-    const pin = PINS[i];
-    const date = new Date(RSS_START_DATE + (i - RSS_START_INDEX) * 86400000).toUTCString();
+  for (let k = last; k >= Math.max(0, last - RSS_WINDOW + 1); k--) {
+    const pin = PINS[list[k]];
+    const date = new Date(RSS_START_DATE + k * 86400000).toUTCString();
     const desc = pin.description + (pin.keywords ? ` Ideas for: ${pin.keywords}.` : '');
     const guid = pin.image_url.split('/').pop().replace(/\.jpg$/, '');
     items.push(`<item><title>${xml(pin.title)}</title><link>${xml(pin.link)}</link><description>${xml(desc)}</description>
 <guid isPermaLink="false">penny-pin-${xml(guid)}</guid><pubDate>${date}</pubDate>
 <enclosure url="${xml(pin.image_url)}" type="image/jpeg" length="0"/><media:content url="${xml(pin.image_url)}" medium="image" type="image/jpeg"/></item>`);
   }
+  const self = slug === '_all' ? 'pins.xml' : `pins-${slug}.xml`;
+  const title = FEEDS[slug].board ? `Penny &amp; Plan: ${xml(FEEDS[slug].board)}` : 'Penny &amp; Plan Printables';
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Penny &amp; Plan Printables</title><link>${url.origin}/</link><description>Printable planners, budget spreadsheets, puzzle books and party games.</description>
-<language>en-us</language><atom:link href="${url.origin}/pins.xml" rel="self" type="application/rss+xml"/>
+<title>${title}</title><link>${url.origin}/</link><description>Printable planners, budget spreadsheets, puzzle books and party games.</description>
+<language>en-us</language><atom:link href="${url.origin}/${self}" rel="self" type="application/rss+xml"/>
 ${items.join('\n')}
 </channel></rss>`;
   return new Response(body, { headers: { 'content-type': 'application/rss+xml; charset=utf-8', 'cache-control': 'public, max-age=900' } });
@@ -118,7 +122,8 @@ export default {
     const url = new URL(request.url);
     let p = decodeURIComponent(url.pathname);
 
-    if (p === '/pins.xml') return pinsFeed(url);
+    const feed = p === '/pins.xml' ? '_all' : (p.match(/^\/pins-([a-z0-9-]+)\.xml$/) || [])[1];
+    if (feed && FEEDS[feed]) return pinsFeed(url, feed);
 
     if (p === '/stats') {
       if (!env.STATS_KEY || url.searchParams.get('key') !== env.STATS_KEY) return new Response('Forbidden', { status: 403 });

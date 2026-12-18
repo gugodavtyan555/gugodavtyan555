@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui, et je crois qu'il n'y a plus de gaz !",
+   "pause": 0.15,
+   "say": "Oui, et je crois qu'il n'y a plus de gaz !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Du gaz ?! Vous faites la cuisine dans votre voiture ?! Pour une voiture, on dit : de l'essence !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Qu'est-ce qui vous arrive ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Bonjour ! Ma voiture est cassée, elle ne roule plus !",
+   "pause": 0.2,
+   "say": "Bonjour ! Ma voiture, est cassée, elle ne roule plus !"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Cassée ? En morceaux ? Pour une voiture qui ne marche plus, on dit : elle est en panne !",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Hmm… Et la batterie ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Je pense que la batterie est morte.",
+   "pause": 0.2,
+   "say": "Je pense que la batterie, est morte."
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Morte ?! On organise un enterrement ? Pour une batterie, on dit : elle est à plat.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Autre chose ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, j'ai aussi un pneu plat.",
+   "pause": 0.2,
+   "say": "Oui, j'ai aussi un pneu plat."
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Plat ? Comme une crêpe ? Quand il y a un trou, on dit : un pneu crevé.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Et le moteur ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Le moteur ne commence pas.",
+   "pause": 0.15,
+   "say": "Le moteur ne commence pas."
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Il ne commence pas ? On dit : il ne démarre pas.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Bon, je peux tout réparer.",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Super ! Combien vous allez me charger ?",
+   "pause": 0.15,
+   "say": "Super ! Combien vous allez me charger ?"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Charger ? Je ne suis pas un camion ! On dit : combien ça va coûter ?",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Trois cents euros. Elle sera prête demain.",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Parfait ! Je viens la ramasser demain matin !",
+   "pause": 0.2,
+   "say": "Parfait ! Je viens la ramasser demain matin !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "La ramasser ? Comme une feuille par terre ? On dit : je viens la récupérer. À demain !",
+   "pause": 0.2
+  }
+ ]
+}

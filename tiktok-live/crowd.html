@@ -194,6 +194,7 @@ function handle(m){
     const gt=pick(det,'giftType','type')??pick(d,'giftType');
     onGift({user,img,coins,gift:pick(det,'giftName','name')||pick(d,'giftName')||'',repeat:+pick(d,'repeatCount','repeat_count','comboCount')||1,end:!!pick(d,'repeatEnd','repeat_end'),streakable:gt==1,group:pick(d,'groupId','group_id')});
   }else if(/chat|comment/i.test(type))onJoin(user,img);
+  else if(/member|join/i.test(type))onJoin(user,img);
   else if(/like/i.test(type))onLike(user,+pick(d,'likeCount','count')||1,img);
   else if(/social|follow|share/i.test(type)){const t=String(pick(d,'displayType','common.displayText.key','action','label')||'')+' '+type;if(/follow|action.?1\b/i.test(t))onSocial(user,'follow',img);else if(/share/i.test(t))onSocial(user,'share',img);}
 }

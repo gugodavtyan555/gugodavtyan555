@@ -282,7 +282,8 @@ function frame(){
   txt('💬 Comment = join  ·  ❤ Like = speed',540,1810,fit('💬 Comment = join  ·  ❤ Like = speed',1020,36),'#fff');
   const h2=(tm%400<200)?'🔁 Share / Follow = extra life':'🎁 Knocked out? Any gift = COMEBACK!';
   txt(h2,540,1858,fit(h2,1020,36),'#ffd23f');
-  g.font='800 22px Rubik,sans-serif';g.textAlign='left';g.fillStyle=status==='LIVE'?'#3ddc84':'#ff8a8a';g.fillText('● '+status+(status==='LIVE'?' · '+nMsg:''),24,1905);
+  g.font='800 30px Rubik,sans-serif';g.textAlign='left';g.fillStyle=status==='LIVE'?'#3ddc84':'#ff8a8a';g.fillText('● '+status+(status==='LIVE'?' · '+nMsg+' msgs':''),24,1905);
+  if(status!=='LIVE'){rr(40,20,1000,90,24);g.fillStyle='rgba(200,20,40,.9)';g.fill();txt('⚠ '+($('st').textContent||'Not connected — tap ⚙'),540,80,fit('⚠ '+($('st').textContent||'Not connected — tap ⚙'),960,40),'#fff','center',1);}
   // banner
   const b=banners[0];
   if(b){b.t+=1/60;const a=Math.min(1,b.t*5,(b.life-b.t)*4),sc=1+Math.max(0,.3-b.t)*1.5;g.globalAlpha=Math.max(0,a);
@@ -296,6 +297,8 @@ requestAnimationFrame(frame);
 
 // ---------- UI ----------
 try{$('u').value=localStorage.getItem('bossUser')||'';$('k').value=localStorage.getItem('bossKey')||'';}catch(e){}
+setTimeout(()=>{if($('u').value&&$('k').value)connect();},800);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&want&&(!ws||ws.readyState>1)){retry=0;connect();}});
 $('gear').onclick=()=>$('sheet').classList.toggle('open');
 $('close').onclick=()=>$('sheet').classList.remove('open');
 $('go').onclick=()=>{connect();setTimeout(()=>$('sheet').classList.remove('open'),800);};

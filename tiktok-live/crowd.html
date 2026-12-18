@@ -249,6 +249,7 @@ function frame(){
   // panels
   rr(24,1430,500,330,24);g.fillStyle='rgba(0,0,0,.45)';g.fill();
   txt('CHAMPIONS',274,1485,38,'#ffd23f','center',1);
+  if(!Object.keys(wins).length)txt('Win a round to be here!',274,1600,fit('Win a round to be here!',440,32),'#b9c2f0');
   Object.entries(wins).sort((a,b)=>b[1]-a[1]).slice(0,5).forEach(([nm,w],i)=>{txt((i?i+1+'. ':'👑 ')+nm,50,1540+i*46,fit(nm,330,34),'#fff','left');txt(w+'🏆',500,1540+i*46,32,'#9ff0b0','right');});
   rr(556,1430,500,330,24);g.fillStyle='rgba(0,0,0,.45)';g.fill();
   txt('GIFT = POWER',806,1485,38,'#ff2d6f','center',1);

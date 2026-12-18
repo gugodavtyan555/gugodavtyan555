@@ -42,6 +42,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #ffd23f}
   <input id="k" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="euler_...">
   <button id="go">Connect to LIVE</button>
   <div id="st"></div>
+  <div class="note" id="raw" style="word-break:break-all;max-height:120px;overflow:auto"></div>
   <div class="note">TEST buttons, only for checking (players show as TEST):</div>
   <div class="row">
     <button data-t="bots">+10 players</button><button data-t="1">🌹 1</button><button data-t="5">5</button>
@@ -165,19 +166,41 @@ function step(){
 // ---------- Euler Stream (TikTok LIVE events) ----------
 let ws=null,want=false,retry=0;
 function pick(o,...ks){for(const k of ks){const v=k.split('.').reduce((a,b)=>a==null?a:a[b],o);if(v!=null&&v!=='')return v;}}
+let nMsg=0,lastType='',lastRaw='';
+function kindOf(m){
+  let type=String(m.type||m.method||m.event||m.messageType||m.msgType||m.name||''),d=m.data||m.message||m.payload||m.msg;
+  if(!type){const ks=Object.keys(m);if(ks.length<=2){const k=ks.find(k=>/message|chat|gift|like|social|member/i.test(k));if(k){type=k;d=m[k];}}}
+  d=d&&typeof d==='object'?d:m;
+  if(!type||!/gift|chat|comment|like|social|follow|share|member/i.test(type)){
+    if(d.giftDetails||d.giftId!=null||d.repeatCount!=null)type='gift';
+    else if(d.likeCount!=null)type='like';
+    else if(d.content!=null||d.comment!=null)type='chat';
+    else if(d.displayType!=null||d.action!=null)type='social';
+  }
+  return [type,d];
+}
 function handle(m){
-  const type=String(m.type||m.method||m.event||''),d=m.data||m;
-  const u=d.user||pick(d,'common.user')||{};
-  const user=String(pick(u,'nickname','uniqueId','displayId')||'viewer').slice(0,16);
-  const img=pick(u,'profilePictureUrl','profilePicture.url.0','profilePicture.urls.0','avatarThumb.urlList.0','avatarThumb.url_list.0','avatarThumb.urls.0');
+  if(!m||typeof m!=='object')return;
+  if(Array.isArray(m)){m.forEach(handle);return;}
+  if(Array.isArray(m.messages)){m.messages.forEach(handle);return;}
+  if(m.data&&Array.isArray(m.data.messages)){m.data.messages.forEach(handle);return;}
+  const [type,d]=kindOf(m);lastType=type||'?';
+  const u=d.user||pick(d,'common.user','userInfo','sender')||{};
+  const user=String(pick(u,'nickname','uniqueId','displayId','nickName','unique_id')||pick(d,'nickname','uniqueId')||'viewer').slice(0,16);
+  const img=pick(u,'profilePictureUrl','profilePicture.url.0','profilePicture.urls.0','profilePicture.urlList.0','avatarThumb.urlList.0','avatarThumb.url_list.0','avatarThumb.urls.0','avatarThumb.url.0');
   if(/gift/i.test(type)){
     const det=d.giftDetails||d.gift||{};
-    const coins=+pick(det,'diamondCount')||+pick(d,'diamondCount')||1;
-    const gt=pick(det,'giftType')??pick(d,'giftType');
-    onGift({user,img,coins,gift:pick(det,'giftName','name')||pick(d,'giftName')||'',repeat:+pick(d,'repeatCount')||1,end:!!pick(d,'repeatEnd'),streakable:gt==1,group:pick(d,'groupId')});
-  }else if(/chat/i.test(type))onJoin(user,img);
+    const coins=+pick(det,'diamondCount','diamond_count')||+pick(d,'diamondCount','diamond_count')||1;
+    const gt=pick(det,'giftType','type')??pick(d,'giftType');
+    onGift({user,img,coins,gift:pick(det,'giftName','name')||pick(d,'giftName')||'',repeat:+pick(d,'repeatCount','repeat_count','comboCount')||1,end:!!pick(d,'repeatEnd','repeat_end'),streakable:gt==1,group:pick(d,'groupId','group_id')});
+  }else if(/chat|comment/i.test(type))onJoin(user,img);
   else if(/like/i.test(type))onLike(user,+pick(d,'likeCount','count')||1,img);
-  else if(/social/i.test(type)){const t=String(pick(d,'displayType','common.displayText.key')||'');if(/follow/i.test(t))onSocial(user,'follow',img);else if(/share/i.test(t))onSocial(user,'share',img);}
+  else if(/social|follow|share/i.test(type)){const t=String(pick(d,'displayType','common.displayText.key','action','label')||'')+' '+type;if(/follow|action.?1\b/i.test(t))onSocial(user,'follow',img);else if(/share/i.test(t))onSocial(user,'share',img);}
+}
+function onRaw(txtData){
+  nMsg++;lastRaw=String(txtData).slice(0,600);
+  try{handle(JSON.parse(txtData));}catch(x){lastType='parse error';}
+  $('st').textContent='Connected · '+nMsg+' messages · last: '+lastType;$('raw').textContent=lastRaw;
 }
 function connect(){
   const u=$('u').value.trim().replace(/^@/,''),k=$('k').value.trim();
@@ -189,8 +212,9 @@ function open(u,k){
   try{ws&&ws.close();}catch(e){}
   setSt('Connecting…');status='CONNECTING';
   ws=new WebSocket('wss://ws.eulerstream.com?uniqueId='+encodeURIComponent(u)+'&apiKey='+encodeURIComponent(k));
-  ws.onopen=()=>{setSt('Connected, waiting for events');status='LIVE';retry=0;};
-  ws.onmessage=e=>{try{const j=JSON.parse(e.data);(j.messages||[j]).forEach(handle);}catch(x){}};
+  ws.onopen=()=>{setSt('Connected, waiting for messages…');status='LIVE';retry=0;nMsg=0;};
+  ws.binaryType='arraybuffer';
+  ws.onmessage=e=>{if(typeof e.data==='string')onRaw(e.data);else{try{onRaw(new TextDecoder().decode(e.data));}catch(x){}}};
   ws.onclose=e=>{
     const why={4401:'Wrong API key',4403:'No permission for this key',4404:'You are not LIVE yet, retrying',4429:'Too many connections',4555:'8-hour limit reached'}[e.code]||('Disconnected ('+e.code+'), retrying');
     setSt(why);status=e.code===4404?'NOT LIVE':'OFFLINE';
@@ -257,7 +281,7 @@ function frame(){
   txt('💬 Comment = join  ·  ❤ Like = speed',540,1810,fit('💬 Comment = join  ·  ❤ Like = speed',1020,36),'#fff');
   const h2=(tm%400<200)?'🔁 Share / Follow = extra life':'🎁 Knocked out? Any gift = COMEBACK!';
   txt(h2,540,1858,fit(h2,1020,36),'#ffd23f');
-  g.font='800 22px Rubik,sans-serif';g.textAlign='left';g.fillStyle=status==='LIVE'?'#3ddc84':'#ff8a8a';g.fillText('● '+status,24,1905);
+  g.font='800 22px Rubik,sans-serif';g.textAlign='left';g.fillStyle=status==='LIVE'?'#3ddc84':'#ff8a8a';g.fillText('● '+status+(status==='LIVE'?' · '+nMsg:''),24,1905);
   // banner
   const b=banners[0];
   if(b){b.t+=1/60;const a=Math.min(1,b.t*5,(b.life-b.t)*4),sc=1+Math.max(0,.3-b.t)*1.5;g.globalAlpha=Math.max(0,a);
@@ -284,7 +308,7 @@ document.querySelectorAll('[data-t]').forEach(bt=>bt.onclick=()=>{
   else if(t==='like')onLike(testP(),10);else if(t==='follow')onSocial(testP(),'follow');else if(t==='share')onSocial(testP(),'share');
   else onGift({user:testP(),coins:+t,gift:'',repeat:1});
 });
-window.crowdDebug={handle,P:()=>P,phase:()=>phase,setPhase};
+window.crowdDebug={onRaw,n:()=>nMsg,handle,P:()=>P,phase:()=>phase,setPhase};
 }
 </script>
 </body>

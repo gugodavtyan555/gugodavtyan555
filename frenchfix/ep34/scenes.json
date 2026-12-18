@@ -48,17 +48,17 @@
   "tz": "Oui, et je crois [[qu'il n'y a plus de gaz !]]",
   "tz2": "Du gaz ?! Vous faites la cuisine dans votre voiture ?! Pour une voiture, on dit : {{de l'essence !}}",
   "1b": "Bonjour ! [[Ma voiture est cassée,]] elle ne roule plus !",
-  "1c": "Cassée ? En morceaux ? Pour une voiture qui ne marche plus, on dit : {{elle est en panne !}}",
+  "1c": "Cassée ? En mille morceaux ? Mais non ! Pour une voiture qui ne marche plus, on dit : {{elle est en panne !}}",
   "2b": "Je pense que [[la batterie est morte.]]",
-  "2c": "Morte ?! On organise un enterrement ? Pour une batterie, on dit : {{elle est à plat.}}",
+  "2c": "Morte ?! On organise un enterrement ? Pas de panique ! Pour une batterie, on dit : {{elle est à plat.}}",
   "3b": "Oui, j'ai aussi [[un pneu plat.]]",
-  "3c": "Plat ? Comme une crêpe ? Quand il y a un trou, on dit : {{un pneu crevé.}}",
+  "3c": "Plat ? Comme une crêpe ? Quand il y a un trou dans le pneu, on dit : {{un pneu crevé.}}",
   "4b": "[[Le moteur ne commence pas.]]",
   "4c": "Il ne commence pas ? On dit : {{il ne démarre pas.}}",
   "5b": "Super ! [[Combien vous allez me charger ?]]",
   "5c": "Charger ? Je ne suis pas un camion ! On dit : {{combien ça va coûter ?}}",
   "6b": "Parfait ! [[Je viens la ramasser]] demain matin !",
-  "6c": "La ramasser ? Comme une feuille par terre ? On dit : {{je viens la récupérer.}} À demain !"
+  "6c": "La ramasser ? Comme une feuille par terre ? On dit : {{je viens la récupérer.}} À demain, Léa !"
  },
  "dlg": [
   {

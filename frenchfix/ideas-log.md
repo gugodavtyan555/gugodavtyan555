@@ -43,3 +43,4 @@ Format: date · status · title · hook · formula/theme
 2026-12-16 · PRODUCED (ep31, SHORT 73.5 s, 7 mistakes) · «Au magasin de vêtements» · costume de bain→maillot de bain (hook), je navigue→je regarde, une partie→une fête, ma grandeur→je fais du 38, chambre pour essayer→cabine d'essayage, elles me blessent→elles me font mal, la retourner→l'échanger
 2026-12-17 · PRODUCED (ep32, SHORT 74 s, 7 mistakes) · «Dîner chez les beaux-parents» · viande bien faite→bien cuite (hook), une jolie place→c'est joli chez vous, attractif→séduisant, une deuxième aide→me resservir, doux→sucré, donner une main→un coup de main, je dois aller→je dois y aller
 - ep33 long «La viande « bien faite » ?!» : ep30+ep20(+raisins secs)+ep31+ep32 + test 11
+2026-12-18 · PRODUCED (ep34, Short 66.1 s) · «Chez le garagiste» · plus de gaz→plus d'essence (hook), cassée→en panne, batterie morte→à plat, pneu plat→pneu crevé, ne commence pas→ne démarre pas, charger→coûter, ramasser→récupérer

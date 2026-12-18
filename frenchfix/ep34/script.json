@@ -31,7 +31,7 @@
   {
    "id": "1c",
    "lang": "fr",
-   "text": "Cassée ? En morceaux ? Pour une voiture qui ne marche plus, on dit : elle est en panne !",
+   "text": "Cassée ? En mille morceaux ? Mais non ! Pour une voiture qui ne marche plus, on dit : elle est en panne !",
    "pause": 0.35
   },
   {
@@ -50,7 +50,7 @@
   {
    "id": "2c",
    "lang": "fr",
-   "text": "Morte ?! On organise un enterrement ? Pour une batterie, on dit : elle est à plat.",
+   "text": "Morte ?! On organise un enterrement ? Pas de panique ! Pour une batterie, on dit : elle est à plat.",
    "pause": 0.35
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "3c",
    "lang": "fr",
-   "text": "Plat ? Comme une crêpe ? Quand il y a un trou, on dit : un pneu crevé.",
+   "text": "Plat ? Comme une crêpe ? Quand il y a un trou dans le pneu, on dit : un pneu crevé.",
    "pause": 0.35
   },
   {
@@ -126,7 +126,7 @@
   {
    "id": "6c",
    "lang": "fr",
-   "text": "La ramasser ? Comme une feuille par terre ? On dit : je viens la récupérer. À demain !",
+   "text": "La ramasser ? Comme une feuille par terre ? On dit : je viens la récupérer. À demain, Léa !",
    "pause": 0.2
   }
  ]

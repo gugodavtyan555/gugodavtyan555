@@ -1273,5 +1273,126 @@
     "t": "This year it will be perfect. Happy anniversary to me... I mean, happy birthday!"
    }
   ]
+ },
+ {
+  "id": "post7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "WHAT TAIL?!",
+   "bad": "The end of the tail",
+   "good": "The end of the line",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Excuse me, is this the end of the [[tail]]?",
+    "chip": "The end of the tail",
+    "hook": "DO I LOOK LIKE A DOG?!"
+   },
+   {
+    "w": "T",
+    "t": "The tail?! Do I look like a dog? Woof! It's the end of the line.",
+    "chip_ok": "The end of the line"
+   },
+   {
+    "w": "T",
+    "t": "So, what are you sending today?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "Gifts for my sister. I need a big [[carton]].",
+    "chip": "A big carton"
+   },
+   {
+    "w": "T",
+    "t": "A carton? Like for milk? Your gifts won't fit in there! You need a box.",
+    "chip_ok": "A big box"
+   },
+   {
+    "w": "T",
+    "t": "Where does it go?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "To Canada. I'm sending it to the [[exterior]].",
+    "chip": "To the exterior"
+   },
+   {
+    "w": "T",
+    "t": "The exterior? Outside the building? Into space? You're sending it abroad.",
+    "chip_ok": "Abroad"
+   },
+   {
+    "w": "T",
+    "t": "Is it important?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "Very! I want to send it [[recommended]].",
+    "chip": "Send it recommended"
+   },
+   {
+    "w": "T",
+    "t": "Recommended? By who, your mom? Five stars? You want to send it registered.",
+    "chip_ok": "Send it registered"
+   },
+   {
+    "w": "T",
+    "t": "Anything else?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "Yes, I also bought a [[postal]] for grandma.",
+    "chip": "I bought a postal"
+   },
+   {
+    "w": "T",
+    "t": "A postal? That's not a thing! It's a postcard. Grandma will love it.",
+    "chip_ok": "I bought a postcard"
+   },
+   {
+    "w": "T",
+    "t": "Need anything for it?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Can I have a [[packet]] to carry everything?",
+    "chip": "A packet"
+   },
+   {
+    "w": "T",
+    "t": "A packet? Of chips? I'm hungry now! You mean a bag.",
+    "chip_ok": "A bag"
+   },
+   {
+    "w": "T",
+    "t": "All done!",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Great! Can I have the [[recipe]], please?",
+    "chip": "Can I have the recipe?"
+   },
+   {
+    "w": "T",
+    "t": "The recipe? Are we baking a parcel? Cake with stamps? You mean the receipt!",
+    "chip_ok": "Can I have the receipt?"
+   },
+   {
+    "w": "L",
+    "t": "Perfect. My sister gets her box, and grandma gets her postcard. No tails this time!"
+   }
+  ]
  }
 ]

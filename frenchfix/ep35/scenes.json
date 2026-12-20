@@ -46,19 +46,19 @@
  },
  "disp": {
   "tz": "Oui, il est minuit et [[je suis très ennuyée !]]",
-  "tz2": "Ennuyée ? Vous vous ennuyez ? Alors venez danser ! Si le bruit vous dérange, on dit : {{je suis agacée.}}",
+  "tz2": "Ennuyée ?! Alors venez danser ! Quand le bruit dérange, on dit : {{je suis agacée.}}",
   "1b": "Bonsoir ! Je suis votre voisine, [[j'habite la porte prochaine.]]",
-  "1c": "La porte prochaine ? Elle arrive quand, cette porte ? On dit : {{j'habite à côté.}}",
+  "1c": "La porte prochaine ? On dit : {{j'habite à côté.}}",
   "2b": "Oui. Vous pouvez [[tourner la musique en bas ?]]",
-  "2c": "Tourner la musique en bas ? Je la mets dans la cave ? Pas du tout ! On dit : {{baisser la musique.}}",
+  "2c": "Tourner en bas ? Dans la cave ? On dit : {{baisser la musique.}}",
   "3b": "Non, [[je vais prendre un examen]] demain matin.",
-  "3c": "Prendre un examen ? Vous allez le voler ?! Pour un examen, on dit : {{passer un examen.}}",
+  "3c": "Prendre un examen ? Vous allez le voler ?! On dit : {{passer un examen.}}",
   "4b": "Ah ! [[Je peux joindre la fête ?]]",
   "4c": "Joindre ? Au téléphone ? On dit : {{je peux venir à la fête ?}}",
   "5b": "[[Ce n'est pas un grand affaire !]]",
   "5c": "Une affaire ? On est au tribunal ? On dit : {{ce n'est pas grave !}}",
   "6b": "Super ! [[Merci pour comprendre !]]",
-  "6c": "Merci pour comprendre ? Presque ! On dit : {{merci de votre compréhension.}} Et bonne fête !"
+  "6c": "Presque ! On dit : {{merci de votre compréhension.}} Bonne fête !"
  },
  "dlg": [
   {

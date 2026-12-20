@@ -12,7 +12,7 @@
   {
    "id": "tz2",
    "lang": "fr",
-   "text": "Au collège ?! Tu as douze ans ?! En France, le collège, c'est pour les enfants. À l'université, on dit : à la fac !",
+   "text": "Au collège ?! Tu as douze ans ?! À l'université, on dit : à la fac !",
    "pause": 0.3
   },
   {
@@ -50,7 +50,7 @@
   {
    "id": "2c",
    "lang": "fr",
-   "text": "Attendre ? Devant la porte, toute la journée ? Pour être présent en cours, on dit : assister au cours.",
+   "text": "Attendre ? Devant la porte ? Pour être présent, on dit : assister au cours.",
    "pause": 0.35
   },
   {
@@ -126,7 +126,7 @@
   {
    "id": "6c",
    "lang": "fr",
-   "text": "Se rencontrer ? Mais on se connaît déjà ! Pour un rendez-vous, on dit : on se retrouve au resto U ! À tout à l'heure !",
+   "text": "Se rencontrer ? On se connaît déjà ! On dit : on se retrouve au resto U !",
    "pause": 0.2
   }
  ]

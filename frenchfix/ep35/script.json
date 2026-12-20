@@ -12,7 +12,7 @@
   {
    "id": "tz2",
    "lang": "fr",
-   "text": "Ennuyée ? Vous vous ennuyez ? Alors venez danser ! Si le bruit vous dérange, on dit : je suis agacée.",
+   "text": "Ennuyée ?! Alors venez danser ! Quand le bruit dérange, on dit : je suis agacée.",
    "pause": 0.3
   },
   {
@@ -31,7 +31,7 @@
   {
    "id": "1c",
    "lang": "fr",
-   "text": "La porte prochaine ? Elle arrive quand, cette porte ? On dit : j'habite à côté.",
+   "text": "La porte prochaine ? On dit : j'habite à côté.",
    "pause": 0.35
   },
   {
@@ -50,13 +50,13 @@
   {
    "id": "2c",
    "lang": "fr",
-   "text": "Tourner la musique en bas ? Je la mets dans la cave ? Pas du tout ! On dit : baisser la musique.",
+   "text": "Tourner en bas ? Dans la cave ? On dit : baisser la musique.",
    "pause": 0.35
   },
   {
    "id": "3a",
    "lang": "fr",
-   "text": "Oh, pardon. Vous travaillez demain ?",
+   "text": "Vous travaillez demain ?",
    "pause": 0.1
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "3c",
    "lang": "fr",
-   "text": "Prendre un examen ? Vous allez le voler ?! Pour un examen, on dit : passer un examen.",
+   "text": "Prendre un examen ? Vous allez le voler ?! On dit : passer un examen.",
    "pause": 0.35
   },
   {
@@ -126,7 +126,7 @@
   {
    "id": "6c",
    "lang": "fr",
-   "text": "Merci pour comprendre ? Presque ! On dit : merci de votre compréhension. Et bonne fête !",
+   "text": "Presque ! On dit : merci de votre compréhension. Bonne fête !",
    "pause": 0.2
   }
  ]

@@ -46,11 +46,11 @@
  },
  "disp": {
   "tz": "Oui ! C'est mon premier jour [[au collège !]]",
-  "tz2": "Au collège ?! Tu as douze ans ?! En France, le collège, c'est pour les enfants. À l'université, on dit : {{à la fac !}}",
+  "tz2": "Au collège ?! Tu as douze ans ?! À l'université, on dit : {{à la fac !}}",
   "1b": "[[Ma majeure, c'est l'économie.]]",
   "1c": "Ta majeure ? Ton doigt ?! En France, on dit : {{je fais des études d'économie.}}",
   "2b": "Oui, [[je vais attendre le cours]] de statistiques.",
-  "2c": "Attendre ? Devant la porte, toute la journée ? Pour être présent en cours, on dit : {{assister au cours.}}",
+  "2c": "Attendre ? Devant la porte ? Pour être présent, on dit : {{assister au cours.}}",
   "3b": "[[Il est très demandant,]] beaucoup de devoirs !",
   "3c": "Demandant ? Il demande quoi, de l'argent ? Pour un prof sévère, on dit : {{il est très exigeant.}}",
   "4b": "Super ! [[J'ai eu un A !]]",
@@ -58,7 +58,7 @@
   "5b": "Non, [[éventuellement c'était dur.]]",
   "5c": "Éventuellement, c'est « peut-être ». On dit : {{finalement !}}",
   "6b": "Oui ! [[On se rencontre]] à la cafétéria ?",
-  "6c": "Se rencontrer ? Mais on se connaît déjà ! Pour un rendez-vous, on dit : {{on se retrouve au resto U !}} À tout à l'heure !"
+  "6c": "Se rencontrer ? On se connaît déjà ! On dit : {{on se retrouve au resto U !}}"
  },
  "dlg": [
   {

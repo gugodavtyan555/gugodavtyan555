@@ -1,51 +1,97 @@
 {
- "theme": {"g1": "#a78bfa","g2": "#1a0f33","dk": "#0b0616","awn": "#6d28d9","awd": "#4c1d95","c1": "#6b5a8f","c2": "#4a3a6b","c3": "#2c2147","items": ["🔊"]},
- "react": ["😂","🎶","😳","🙈","😅","🔊"],
- "cover": {"pill": "🎶 LE VOISIN BRUYANT", "a": "Ennuyée", "b": "À MINUIT ?!"},
+ "theme": {
+  "g1": "#a78bfa",
+  "g2": "#1a0f33",
+  "dk": "#0b0616",
+  "awn": "#6d28d9",
+  "awd": "#4c1d95",
+  "c1": "#6b5a8f",
+  "c2": "#4a3a6b",
+  "c3": "#2c2147",
+  "items": [
+   "🔊"
+  ]
+ },
+ "react": [
+  "😂",
+  "🎶",
+  "😳",
+  "🙈",
+  "😅",
+  "🔊"
+ ],
+ "cover": {
+  "pill": "🎶 LE VOISIN BRUYANT",
+  "a": "Ennuyée",
+  "b": "À MINUIT ?!"
+ },
  "hookTxt": "Elle s'ennuie… à minuit ?! 😳",
- "teaser": {"item": 3},
+ "teaser": {
+  "item": 3
+ },
  "items": [
-  {"a": "Oui ? Bonsoir… Vous êtes qui ?",
+  {
+   "a": "Oui ? Bonsoir… Vous êtes qui ?",
    "wrong": "Bonsoir ! Je suis votre voisine, j'habite la porte prochaine.",
-   "c": "La porte prochaine ? Elle arrive quand, cette porte ? On dit : j'habite à côté.",
+   "c": "La porte prochaine ? On dit : j'habite à côté.",
    "dispb": "Bonsoir ! Je suis votre voisine, [[j'habite la porte prochaine.]]",
-   "dispc": "La porte prochaine ? Elle arrive quand, cette porte ? On dit : {{j'habite à côté.}}",
-   "cw": "J'habite la porte prochaine", "cr": "J'habite à côté"},
-  {"a": "Ah, enchanté ! Je peux vous aider ?",
+   "dispc": "La porte prochaine ? On dit : {{j'habite à côté.}}",
+   "cw": "J'habite la porte prochaine",
+   "cr": "J'habite à côté"
+  },
+  {
+   "a": "Ah, enchanté ! Je peux vous aider ?",
    "wrong": "Oui. Vous pouvez tourner la musique en bas ?",
-   "c": "Tourner la musique en bas ? Je la mets dans la cave ? Pas du tout ! On dit : baisser la musique.",
+   "c": "Tourner en bas ? Dans la cave ? On dit : baisser la musique.",
    "dispb": "Oui. Vous pouvez [[tourner la musique en bas ?]]",
-   "dispc": "Tourner la musique en bas ? Je la mets dans la cave ? Pas du tout ! On dit : {{baisser la musique.}}",
-   "cw": "Tourner la musique en bas", "cr": "Baisser la musique"},
-  {"a": "Elle est trop forte ?",
+   "dispc": "Tourner en bas ? Dans la cave ? On dit : {{baisser la musique.}}",
+   "cw": "Tourner la musique en bas",
+   "cr": "Baisser la musique"
+  },
+  {
+   "a": "Elle est trop forte ?",
    "wrong": "Oui, il est minuit et je suis très ennuyée !",
-   "c": "Ennuyée ? Vous vous ennuyez ? Alors venez danser ! Si le bruit vous dérange, on dit : je suis agacée.",
+   "c": "Ennuyée ?! Alors venez danser ! Quand le bruit dérange, on dit : je suis agacée.",
    "dispb": "Oui, il est minuit et [[je suis très ennuyée !]]",
-   "dispc": "Ennuyée ? Vous vous ennuyez ? Alors venez danser ! Si le bruit vous dérange, on dit : {{je suis agacée.}}",
-   "cw": "Je suis ennuyée (le bruit)", "cr": "Je suis agacée"},
-  {"a": "Oh, pardon. Vous travaillez demain ?",
+   "dispc": "Ennuyée ?! Alors venez danser ! Quand le bruit dérange, on dit : {{je suis agacée.}}",
+   "cw": "Je suis ennuyée (le bruit)",
+   "cr": "Je suis agacée"
+  },
+  {
+   "a": "Vous travaillez demain ?",
    "wrong": "Non, je vais prendre un examen demain matin.",
-   "c": "Prendre un examen ? Vous allez le voler ?! Pour un examen, on dit : passer un examen.",
+   "c": "Prendre un examen ? Vous allez le voler ?! On dit : passer un examen.",
    "dispb": "Non, [[je vais prendre un examen]] demain matin.",
-   "dispc": "Prendre un examen ? Vous allez le voler ?! Pour un examen, on dit : {{passer un examen.}}",
-   "cw": "Prendre un examen", "cr": "Passer un examen"},
-  {"a": "Désolé ! C'est mon anniversaire.",
+   "dispc": "Prendre un examen ? Vous allez le voler ?! On dit : {{passer un examen.}}",
+   "cw": "Prendre un examen",
+   "cr": "Passer un examen"
+  },
+  {
+   "a": "Désolé ! C'est mon anniversaire.",
    "wrong": "Ah ! Je peux joindre la fête ?",
    "c": "Joindre ? Au téléphone ? On dit : je peux venir à la fête ?",
    "dispb": "Ah ! [[Je peux joindre la fête ?]]",
    "dispc": "Joindre ? Au téléphone ? On dit : {{je peux venir à la fête ?}}",
-   "cw": "Joindre la fête", "cr": "Venir à la fête"},
-  {"a": "Bien sûr ! Et pardon pour le bruit.",
+   "cw": "Joindre la fête",
+   "cr": "Venir à la fête"
+  },
+  {
+   "a": "Bien sûr ! Et pardon pour le bruit.",
    "wrong": "Ce n'est pas un grand affaire !",
    "c": "Une affaire ? On est au tribunal ? On dit : ce n'est pas grave !",
    "dispb": "[[Ce n'est pas un grand affaire !]]",
    "dispc": "Une affaire ? On est au tribunal ? On dit : {{ce n'est pas grave !}}",
-   "cw": "Ce n'est pas un grand affaire", "cr": "Ce n'est pas grave"},
-  {"a": "Je baisse la musique tout de suite, promis.",
+   "cw": "Ce n'est pas un grand affaire",
+   "cr": "Ce n'est pas grave"
+  },
+  {
+   "a": "Je baisse la musique tout de suite, promis.",
    "wrong": "Super ! Merci pour comprendre !",
-   "c": "Merci pour comprendre ? Presque ! On dit : merci de votre compréhension. Et bonne fête !",
+   "c": "Presque ! On dit : merci de votre compréhension. Bonne fête !",
    "dispb": "Super ! [[Merci pour comprendre !]]",
-   "dispc": "Merci pour comprendre ? Presque ! On dit : {{merci de votre compréhension.}} Et bonne fête !",
-   "cw": "Merci pour comprendre", "cr": "Merci de votre compréhension"}
+   "dispc": "Presque ! On dit : {{merci de votre compréhension.}} Bonne fête !",
+   "cw": "Merci pour comprendre",
+   "cr": "Merci de votre compréhension"
+  }
  ]
 }

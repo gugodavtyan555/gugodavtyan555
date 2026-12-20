@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Au collège… à 22 ans ?! 😳",
+ "teaser": {
+  "wrong": "Je suis au collège (22 ans)",
+  "right": "Je suis à la fac",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#4ade80",
+  "g2": "#06210f",
+  "dk": "#031008",
+  "awn": "#15803d",
+  "awd": "#14532d",
+  "c1": "#4f7d5c",
+  "c2": "#335a3f",
+  "c3": "#1e3a27",
+  "items": [
+   "🎓"
+  ]
+ },
+ "react": [
+  "😂",
+  "📚",
+  "😳",
+  "🙈",
+  "😅",
+  "🎓"
+ ],
+ "cover": {
+  "a": "Au collège",
+  "pill": "🎓 PREMIER JOUR À LA FAC",
+  "b": "À 22 ANS ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui ! C'est mon premier jour [[au collège !]]",
+  "tz2": "Au collège ?! Tu as douze ans ?! En France, le collège, c'est pour les enfants. À l'université, on dit : {{à la fac !}}",
+  "1b": "[[Ma majeure, c'est l'économie.]]",
+  "1c": "Ta majeure ? Ton doigt ?! En France, on dit : {{je fais des études d'économie.}}",
+  "2b": "Oui, [[je vais attendre le cours]] de statistiques.",
+  "2c": "Attendre ? Devant la porte, toute la journée ? Pour être présent en cours, on dit : {{assister au cours.}}",
+  "3b": "[[Il est très demandant,]] beaucoup de devoirs !",
+  "3c": "Demandant ? Il demande quoi, de l'argent ? Pour un prof sévère, on dit : {{il est très exigeant.}}",
+  "4b": "Super ! [[J'ai eu un A !]]",
+  "4c": "Un A ? En France, on note sur vingt : {{j'ai eu seize sur vingt !}}",
+  "5b": "Non, [[éventuellement c'était dur.]]",
+  "5c": "Éventuellement, c'est « peut-être ». On dit : {{finalement !}}",
+  "6b": "Oui ! [[On se rencontre]] à la cafétéria ?",
+  "6c": "Se rencontrer ? Mais on se connaît déjà ! Pour un rendez-vous, on dit : {{on se retrouve au resto U !}} À tout à l'heure !"
+ },
+ "dlg": [
+  {
+   "wrong": "Ma majeure, c'est l'économie",
+   "right": "Je fais des études d'économie"
+  },
+  {
+   "wrong": "Attendre le cours",
+   "right": "Assister au cours"
+  },
+  {
+   "wrong": "Il est demandant",
+   "right": "Il est exigeant"
+  },
+  {
+   "wrong": "J'ai eu un A",
+   "right": "J'ai eu 16 sur 20"
+  },
+  {
+   "wrong": "Éventuellement (= à la fin)",
+   "right": "Finalement"
+  },
+  {
+   "wrong": "On se rencontre (rendez-vous)",
+   "right": "On se retrouve"
+  }
+ ]
+}

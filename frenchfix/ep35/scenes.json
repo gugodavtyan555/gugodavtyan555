@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Elle s'ennuie… à minuit ?! 😳",
+ "teaser": {
+  "wrong": "Je suis ennuyée (le bruit)",
+  "right": "Je suis agacée",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#a78bfa",
+  "g2": "#1a0f33",
+  "dk": "#0b0616",
+  "awn": "#6d28d9",
+  "awd": "#4c1d95",
+  "c1": "#6b5a8f",
+  "c2": "#4a3a6b",
+  "c3": "#2c2147",
+  "items": [
+   "🔊"
+  ]
+ },
+ "react": [
+  "😂",
+  "🎶",
+  "😳",
+  "🙈",
+  "😅",
+  "🔊"
+ ],
+ "cover": {
+  "a": "Ennuyée",
+  "pill": "🎶 LE VOISIN BRUYANT",
+  "b": "À MINUIT ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui, il est minuit et [[je suis très ennuyée !]]",
+  "tz2": "Ennuyée ? Vous vous ennuyez ? Alors venez danser ! Si le bruit vous dérange, on dit : {{je suis agacée.}}",
+  "1b": "Bonsoir ! Je suis votre voisine, [[j'habite la porte prochaine.]]",
+  "1c": "La porte prochaine ? Elle arrive quand, cette porte ? On dit : {{j'habite à côté.}}",
+  "2b": "Oui. Vous pouvez [[tourner la musique en bas ?]]",
+  "2c": "Tourner la musique en bas ? Je la mets dans la cave ? Pas du tout ! On dit : {{baisser la musique.}}",
+  "3b": "Non, [[je vais prendre un examen]] demain matin.",
+  "3c": "Prendre un examen ? Vous allez le voler ?! Pour un examen, on dit : {{passer un examen.}}",
+  "4b": "Ah ! [[Je peux joindre la fête ?]]",
+  "4c": "Joindre ? Au téléphone ? On dit : {{je peux venir à la fête ?}}",
+  "5b": "[[Ce n'est pas un grand affaire !]]",
+  "5c": "Une affaire ? On est au tribunal ? On dit : {{ce n'est pas grave !}}",
+  "6b": "Super ! [[Merci pour comprendre !]]",
+  "6c": "Merci pour comprendre ? Presque ! On dit : {{merci de votre compréhension.}} Et bonne fête !"
+ },
+ "dlg": [
+  {
+   "wrong": "J'habite la porte prochaine",
+   "right": "J'habite à côté"
+  },
+  {
+   "wrong": "Tourner la musique en bas",
+   "right": "Baisser la musique"
+  },
+  {
+   "wrong": "Prendre un examen",
+   "right": "Passer un examen"
+  },
+  {
+   "wrong": "Joindre la fête",
+   "right": "Venir à la fête"
+  },
+  {
+   "wrong": "Ce n'est pas un grand affaire",
+   "right": "Ce n'est pas grave"
+  },
+  {
+   "wrong": "Merci pour comprendre",
+   "right": "Merci de votre compréhension"
+  }
+ ]
+}

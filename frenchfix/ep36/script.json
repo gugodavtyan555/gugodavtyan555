@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui ! C'est mon premier jour au collège !",
+   "pause": 0.15,
+   "say": "Oui ! C'est mon premier jour au collège !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Au collège ?! Tu as douze ans ?! En France, le collège, c'est pour les enfants. À l'université, on dit : à la fac !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Cool ! Tu étudies quoi ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Ma majeure, c'est l'économie.",
+   "pause": 0.2,
+   "say": "Ma majeure, c'est l'économie."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Ta majeure ? Ton doigt ?! En France, on dit : je fais des études d'économie.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Tu vas au cours de neuf heures ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, je vais attendre le cours de statistiques.",
+   "pause": 0.2,
+   "say": "Oui, je vais attendre le cours de statistiques."
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Attendre ? Devant la porte, toute la journée ? Pour être présent en cours, on dit : assister au cours.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Le prof de statistiques, il est comment ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Il est très demandant, beaucoup de devoirs !",
+   "pause": 0.2,
+   "say": "Il est très demandant, beaucoup de devoirs !"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Demandant ? Il demande quoi, de l'argent ? Pour un prof sévère, on dit : il est très exigeant.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Et ton premier examen ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Super ! J'ai eu un A !",
+   "pause": 0.15,
+   "say": "Super ! J'ai eu un A !"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Un A ? En France, on note sur vingt : j'ai eu seize sur vingt !",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Bravo ! Et c'était facile ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Non, éventuellement c'était dur.",
+   "pause": 0.15,
+   "say": "Non, éventuellement c'était dur."
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Éventuellement, c'est « peut-être ». On dit : finalement !",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "On mange ensemble à midi ?",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Oui ! On se rencontre à la cafétéria ?",
+   "pause": 0.2,
+   "say": "Oui ! On se rencontre à la cafétéria ?"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Se rencontrer ? Mais on se connaît déjà ! Pour un rendez-vous, on dit : on se retrouve au resto U ! À tout à l'heure !",
+   "pause": 0.2
+  }
+ ]
+}

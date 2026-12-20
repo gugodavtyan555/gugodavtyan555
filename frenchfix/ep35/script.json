@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui, il est minuit et je suis très ennuyée !",
+   "pause": 0.15,
+   "say": "Oui, il est minuit et je suis très ennuyée !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Ennuyée ? Vous vous ennuyez ? Alors venez danser ! Si le bruit vous dérange, on dit : je suis agacée.",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Oui ? Bonsoir… Vous êtes qui ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Bonsoir ! Je suis votre voisine, j'habite la porte prochaine.",
+   "pause": 0.2,
+   "say": "Bonsoir ! Je suis votre voisine, j'habite la porte prochaine."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "La porte prochaine ? Elle arrive quand, cette porte ? On dit : j'habite à côté.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Ah, enchanté ! Je peux vous aider ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui. Vous pouvez tourner la musique en bas ?",
+   "pause": 0.2,
+   "say": "Oui. Vous pouvez tourner la musique en bas ?"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Tourner la musique en bas ? Je la mets dans la cave ? Pas du tout ! On dit : baisser la musique.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Oh, pardon. Vous travaillez demain ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Non, je vais prendre un examen demain matin.",
+   "pause": 0.2,
+   "say": "Non, je vais prendre un examen demain matin."
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Prendre un examen ? Vous allez le voler ?! Pour un examen, on dit : passer un examen.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Désolé ! C'est mon anniversaire.",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Ah ! Je peux joindre la fête ?",
+   "pause": 0.15,
+   "say": "Ah ! Je peux joindre la fête ?"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Joindre ? Au téléphone ? On dit : je peux venir à la fête ?",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Bien sûr ! Et pardon pour le bruit.",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Ce n'est pas un grand affaire !",
+   "pause": 0.15,
+   "say": "Ce n'est pas un grand affaire !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Une affaire ? On est au tribunal ? On dit : ce n'est pas grave !",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Je baisse la musique tout de suite, promis.",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Super ! Merci pour comprendre !",
+   "pause": 0.2,
+   "say": "Super ! Merci pour comprendre !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Merci pour comprendre ? Presque ! On dit : merci de votre compréhension. Et bonne fête !",
+   "pause": 0.2
+  }
+ ]
+}

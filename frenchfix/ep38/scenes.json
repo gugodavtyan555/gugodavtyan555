@@ -1,0 +1,411 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "chip0": "🔧 CHEZ LE GARAGISTE",
+ "rcChip": "🎯 À TOI DE JOUER",
+ "scenes": [
+  [
+   1,
+   "🔧 CHEZ LE GARAGISTE"
+  ],
+  [
+   2,
+   "🎶 LE VOISIN BRUYANT"
+  ],
+  [
+   3,
+   "🎓 À LA FAC"
+  ],
+  [
+   4,
+   "🍳 COURS DE CUISINE"
+  ],
+  [
+   5,
+   "🎯 À TOI DE JOUER"
+  ]
+ ],
+ "chapters": [
+  {
+   "s": "s1",
+   "theme": {
+    "g1": "#60a5fa",
+    "g2": "#1e293b",
+    "dk": "#0b1020",
+    "awn": "#1d4ed8",
+    "awd": "#1e3a8a"
+   }
+  },
+  {
+   "s": "s2",
+   "theme": {
+    "g1": "#a78bfa",
+    "g2": "#1a0f33",
+    "dk": "#0b0616",
+    "awn": "#6d28d9",
+    "awd": "#4c1d95"
+   }
+  },
+  {
+   "s": "s3",
+   "theme": {
+    "g1": "#4ade80",
+    "g2": "#06210f",
+    "dk": "#031008",
+    "awn": "#15803d",
+    "awd": "#14532d"
+   }
+  },
+  {
+   "s": "s4",
+   "theme": {
+    "g1": "#f87171",
+    "g2": "#2a0808",
+    "dk": "#140303",
+    "awn": "#b91c1c",
+    "awd": "#7f1d1d"
+   }
+  },
+  {
+   "s": "rc",
+   "theme": {
+    "g1": "#22c55e",
+    "g2": "#14532d",
+    "dk": "#04140a",
+    "awn": "#22c55e",
+    "awd": "#166534"
+   }
+  }
+ ],
+ "cdq": true,
+ "teaser": {
+  "wrong": "Le poison est prêt",
+  "n": null
+ },
+ "recapMap": [
+  {
+   "wrong": "",
+   "right": "Ma voiture est en panne"
+  },
+  {
+   "wrong": "",
+   "right": "Il n'y a plus d'essence"
+  },
+  {
+   "wrong": "",
+   "right": "La batterie est à plat"
+  },
+  {
+   "wrong": "",
+   "right": "Je viens la récupérer"
+  },
+  {
+   "wrong": "",
+   "right": "J'habite à côté"
+  },
+  {
+   "wrong": "",
+   "right": "Baisser la musique"
+  },
+  {
+   "wrong": "",
+   "right": "Passer un examen"
+  },
+  {
+   "wrong": "",
+   "right": "Je suis à la fac"
+  },
+  {
+   "wrong": "",
+   "right": "Il est exigeant"
+  },
+  {
+   "wrong": "",
+   "right": "Faire bouillir l'eau"
+  },
+  {
+   "wrong": "",
+   "right": "Ça a bon goût"
+  }
+ ],
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "🔧 CHEZ LE GARAGISTE",
+  "🔧 CHEZ LE GARAGISTE",
+  "🔧 CHEZ LE GARAGISTE",
+  "🔧 CHEZ LE GARAGISTE",
+  "🔧 CHEZ LE GARAGISTE",
+  "🔧 CHEZ LE GARAGISTE",
+  "🔧 CHEZ LE GARAGISTE",
+  "🎶 LE VOISIN BRUYANT",
+  "🎶 LE VOISIN BRUYANT",
+  "🎶 LE VOISIN BRUYANT",
+  "🎶 LE VOISIN BRUYANT",
+  "🎶 LE VOISIN BRUYANT",
+  "🎶 LE VOISIN BRUYANT",
+  "🎶 LE VOISIN BRUYANT",
+  "🎓 À LA FAC",
+  "🎓 À LA FAC",
+  "🎓 À LA FAC",
+  "🎓 À LA FAC",
+  "🎓 À LA FAC",
+  "🎓 À LA FAC",
+  "🎓 À LA FAC",
+  "🍳 COURS DE CUISINE",
+  "🍳 COURS DE CUISINE",
+  "🍳 COURS DE CUISINE",
+  "🍳 COURS DE CUISINE",
+  "🍳 COURS DE CUISINE",
+  "🍳 COURS DE CUISINE",
+  "🍳 COURS DE CUISINE"
+ ],
+ "disp": {
+  "tz": "[[Oui chef ! Le poison est prêt !]]",
+  "1b": "[[Bonjour ! Ma voiture est cassée, elle ne roule plus !]]",
+  "1c": "Cassée ? En mille morceaux ? Mais non ! Pour une voiture qui ne marche plus, on dit : {{elle est en panne !}}",
+  "1e": "{{Elle est en panne !}}",
+  "2b": "[[Oui, et je crois qu'il n'y a plus de gaz !]]",
+  "2c": "Du gaz ?! Vous faites la cuisine dans votre voiture ?! Pour une voiture, on dit : {{de l'essence !}}",
+  "2e": "{{De l'essence !}}",
+  "3b": "[[Je pense que la batterie est morte.]]",
+  "3c": "Morte ?! On organise un enterrement ? Pas de panique ! Pour une batterie, on dit : {{elle est à plat.}}",
+  "3e": "{{Elle est à plat.}}",
+  "4b": "[[Oui, j'ai aussi un pneu plat.]]",
+  "4c": "Plat ? Comme une crêpe ? Quand il y a un trou dans le pneu, on dit : {{un pneu crevé.}}",
+  "4e": "{{Un pneu crevé.}}",
+  "5b": "[[Le moteur ne commence pas.]]",
+  "5c": "Il ne commence pas ? On dit : {{il ne démarre pas.}}",
+  "5e": "{{Il ne démarre pas.}}",
+  "6b": "[[Super ! Combien vous allez me charger ?]]",
+  "6c": "Charger ? Je ne suis pas un camion ! On dit : {{combien ça va coûter ?}}",
+  "6e": "{{Combien ça va coûter ?}}",
+  "7b": "[[Parfait ! Je viens la ramasser demain matin !]]",
+  "7c": "La ramasser ? Comme une feuille par terre ? On dit : {{je viens la récupérer.}} À demain, Léa !",
+  "7e": "{{Je viens la récupérer.}}",
+  "8b": "[[Bonsoir ! Je suis votre voisine, j'habite la porte prochaine.]]",
+  "8c": "La porte prochaine ? On dit : {{j'habite à côté.}}",
+  "8e": "{{J'habite à côté.}}",
+  "9b": "[[Oui. Vous pouvez tourner la musique en bas ?]]",
+  "9c": "Tourner en bas ? Dans la cave ? On dit : {{baisser la musique.}}",
+  "9e": "{{Baisser la musique.}}",
+  "10b": "[[Oui, il est minuit et je suis très ennuyée !]]",
+  "10c": "Ennuyée ?! Alors venez danser ! Quand le bruit dérange, on dit : {{je suis agacée.}}",
+  "10e": "{{Je suis agacée.}}",
+  "11b": "[[Non, je vais prendre un examen demain matin.]]",
+  "11c": "Prendre un examen ? Vous allez le voler ?! On dit : {{passer un examen.}}",
+  "11e": "{{Passer un examen.}}",
+  "12b": "[[Ah ! Je peux joindre la fête ?]]",
+  "12c": "Joindre ? Au téléphone ? On dit : {{je peux venir à la fête ?}}",
+  "12e": "{{Je peux venir à la fête ?}}",
+  "13b": "[[Ce n'est pas un grand affaire !]]",
+  "13c": "Une affaire ? On est au tribunal ? On dit : {{ce n'est pas grave !}}",
+  "13e": "{{Ce n'est pas grave !}}",
+  "14b": "[[Super ! Merci pour comprendre !]]",
+  "14c": "Presque ! On dit : {{merci de votre compréhension.}} Bonne fête !",
+  "14e": "{{Merci de votre compréhension.}}",
+  "15b": "[[Oui ! C'est mon premier jour au collège !]]",
+  "15c": "Au collège ?! Tu as douze ans ?! À l'université, on dit : {{à la fac !}}",
+  "15e": "{{À la fac !}}",
+  "16b": "[[Ma majeure, c'est l'économie.]]",
+  "16c": "Ta majeure ? Ton doigt ?! En France, on dit : {{je fais des études d'économie.}}",
+  "16e": "{{Je fais des études d'économie.}}",
+  "17b": "[[Oui, je vais attendre le cours de statistiques.]]",
+  "17c": "Attendre ? Devant la porte ? Pour être présent, on dit : {{assister au cours.}}",
+  "17e": "{{Assister au cours.}}",
+  "18b": "[[Il est très demandant, beaucoup de devoirs !]]",
+  "18c": "Demandant ? Il demande quoi, de l'argent ? Pour un prof sévère, on dit : {{il est très exigeant.}}",
+  "18e": "{{Il est très exigeant.}}",
+  "19b": "[[Super ! J'ai eu un A !]]",
+  "19c": "Un A ? En France, on note sur vingt : {{j'ai eu seize sur vingt !}}",
+  "19e": "{{J'ai eu seize sur vingt !}}",
+  "20b": "[[Non, éventuellement c'était dur.]]",
+  "20c": "Éventuellement, c'est « peut-être ». On dit : {{finalement !}}",
+  "20e": "{{Finalement !}}",
+  "21b": "[[Oui ! On se rencontre à la cafétéria ?]]",
+  "21c": "Se rencontrer ? On se connaît déjà ! On dit : {{on se retrouve au resto U !}}",
+  "21e": "{{On se retrouve au resto U !}}",
+  "22b": "[[D'accord ! Je tourne le four ?]]",
+  "22c": "Tourner le four ? Il est trop lourd, Léa ! Pour le mettre en marche, on dit : {{j'allume le four.}}",
+  "22e": "{{J'allume le four.}}",
+  "23b": "[[Je dois bouillir l'eau, c'est ça ?]]",
+  "23c": "Bouillir l'eau ? Presque ! L'eau bout toute seule. On dit : {{faire bouillir l'eau.}}",
+  "23e": "{{Faire bouillir l'eau.}}",
+  "24b": "[[Oui chef ! Le poison est prêt !]]",
+  "24c": "Du poison ?! Tu veux nous tuer ?! Avec deux S, s'il te plaît : {{le poisson est prêt !}}",
+  "24e": "{{Le poisson est prêt !}}",
+  "25b": "[[J'ajoute de la crème lourde ?]]",
+  "25c": "De la crème lourde ? On la pèse ? En France, on dit : {{de la crème entière.}}",
+  "25e": "{{De la crème entière.}}",
+  "26b": "[[Aïe ! J'ai brûlé ma main !]]",
+  "26c": "Ta main ? On dit : {{je me suis brûlé la main !}}",
+  "26e": "{{Je me suis brûlé la main !}}",
+  "27b": "[[Mmm ! Ça goûte très bon !]]",
+  "27c": "Ça goûte ? On dit : {{ça a très bon goût !}}",
+  "27e": "{{Ça a très bon goût !}}",
+  "28b": "[[Merci beaucoup pour la classe, chef !]]",
+  "28c": "La classe ? On n'est pas à l'école ! Pour une leçon, on dit : {{merci pour le cours.}} À la semaine prochaine !",
+  "28e": "{{Merci pour le cours.}}",
+  "q1r": "{{Elle est en panne !}}",
+  "q2r": "{{De l'essence !}}",
+  "q3r": "{{Elle est à plat.}}",
+  "q4r": "{{Je viens la récupérer.}}",
+  "q5r": "{{J'habite à côté.}}",
+  "q6r": "{{Baisser la musique.}}",
+  "q7r": "{{Passer un examen.}}",
+  "q8r": "{{À la fac !}}",
+  "q9r": "{{Il est très exigeant.}}",
+  "q10r": "{{Faire bouillir l'eau.}}",
+  "q11r": "{{Ça a très bon goût !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Ma voiture est cassée",
+   "right": "Ma voiture est en panne"
+  },
+  {
+   "wrong": "Il n'y a plus de gaz",
+   "right": "Il n'y a plus d'essence"
+  },
+  {
+   "wrong": "La batterie est morte",
+   "right": "La batterie est à plat"
+  },
+  {
+   "wrong": "Un pneu plat",
+   "right": "Un pneu crevé"
+  },
+  {
+   "wrong": "Le moteur ne commence pas",
+   "right": "Le moteur ne démarre pas"
+  },
+  {
+   "wrong": "Combien vous allez me charger ?",
+   "right": "Combien ça va coûter ?"
+  },
+  {
+   "wrong": "Je viens la ramasser",
+   "right": "Je viens la récupérer"
+  },
+  {
+   "wrong": "J'habite la porte prochaine",
+   "right": "J'habite à côté"
+  },
+  {
+   "wrong": "Tourner la musique en bas",
+   "right": "Baisser la musique"
+  },
+  {
+   "wrong": "Je suis ennuyée (le bruit)",
+   "right": "Je suis agacée"
+  },
+  {
+   "wrong": "Prendre un examen",
+   "right": "Passer un examen"
+  },
+  {
+   "wrong": "Joindre la fête",
+   "right": "Venir à la fête"
+  },
+  {
+   "wrong": "Ce n'est pas un grand affaire",
+   "right": "Ce n'est pas grave"
+  },
+  {
+   "wrong": "Merci pour comprendre",
+   "right": "Merci de votre compréhension"
+  },
+  {
+   "wrong": "Je suis au collège (22 ans)",
+   "right": "Je suis à la fac"
+  },
+  {
+   "wrong": "Ma majeure, c'est l'économie",
+   "right": "Je fais des études d'économie"
+  },
+  {
+   "wrong": "Attendre le cours",
+   "right": "Assister au cours"
+  },
+  {
+   "wrong": "Il est demandant",
+   "right": "Il est exigeant"
+  },
+  {
+   "wrong": "J'ai eu un A",
+   "right": "J'ai eu 16 sur 20"
+  },
+  {
+   "wrong": "Éventuellement (= à la fin)",
+   "right": "Finalement"
+  },
+  {
+   "wrong": "On se rencontre (rendez-vous)",
+   "right": "On se retrouve"
+  },
+  {
+   "wrong": "Je tourne le four",
+   "right": "J'allume le four"
+  },
+  {
+   "wrong": "Bouillir l'eau",
+   "right": "Faire bouillir l'eau"
+  },
+  {
+   "wrong": "Le poison est prêt",
+   "right": "Le poisson est prêt"
+  },
+  {
+   "wrong": "De la crème lourde",
+   "right": "De la crème entière"
+  },
+  {
+   "wrong": "J'ai brûlé ma main",
+   "right": "Je me suis brûlé la main"
+  },
+  {
+   "wrong": "Ça goûte bon",
+   "right": "Ça a bon goût"
+  },
+  {
+   "wrong": "Merci pour la classe",
+   "right": "Merci pour le cours"
+  }
+ ]
+}

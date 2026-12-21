@@ -1,0 +1,930 @@
+{
+ "lead": 0.3,
+ "tail": 1.5,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui chef ! Le poison est prêt !",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Du poison ?! Tu veux nous tuer ?! Avec deux S : le poisson est prêt !",
+   "pause": 0.3
+  },
+  {
+   "id": "s1",
+   "lang": "fr",
+   "text": "Chapitre un : chez le garagiste. La voiture de Léa ne marche plus… et son français non plus !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Qu'est-ce qui vous arrive ?",
+   "pause": 0.2
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Bonjour ! Ma voiture est cassée, elle ne roule plus !",
+   "pause": 0.2
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Cassée ? En mille morceaux ? Mais non ! Pour une voiture qui ne marche plus, on dit : elle est en panne !",
+   "pause": 0.25
+  },
+  {
+   "id": "1e",
+   "lang": "frf",
+   "text": "Elle est en panne !",
+   "pause": 1.1
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "D'accord. Vous avez vérifié le réservoir ?",
+   "pause": 0.2
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, et je crois qu'il n'y a plus de gaz !",
+   "pause": 0.2
+  },
+  {
+   "id": "2q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Du gaz ?! Vous faites la cuisine dans votre voiture ?! Pour une voiture, on dit : de l'essence !",
+   "pause": 0.25
+  },
+  {
+   "id": "2e",
+   "lang": "frf",
+   "text": "De l'essence !",
+   "pause": 1.1
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Hmm… Et la batterie ?",
+   "pause": 0.2
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Je pense que la batterie est morte.",
+   "pause": 0.2
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Morte ?! On organise un enterrement ? Pas de panique ! Pour une batterie, on dit : elle est à plat.",
+   "pause": 0.25
+  },
+  {
+   "id": "3e",
+   "lang": "frf",
+   "text": "Elle est à plat.",
+   "pause": 1.1
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Autre chose ?",
+   "pause": 0.2
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Oui, j'ai aussi un pneu plat.",
+   "pause": 0.2
+  },
+  {
+   "id": "4q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Plat ? Comme une crêpe ? Quand il y a un trou dans le pneu, on dit : un pneu crevé.",
+   "pause": 0.25
+  },
+  {
+   "id": "4e",
+   "lang": "frf",
+   "text": "Un pneu crevé.",
+   "pause": 1.1
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Et le moteur ?",
+   "pause": 0.2
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Le moteur ne commence pas.",
+   "pause": 0.2
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Il ne commence pas ? On dit : il ne démarre pas.",
+   "pause": 0.25
+  },
+  {
+   "id": "5e",
+   "lang": "frf",
+   "text": "Il ne démarre pas.",
+   "pause": 1.1
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Bon, je peux tout réparer.",
+   "pause": 0.2
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Super ! Combien vous allez me charger ?",
+   "pause": 0.2
+  },
+  {
+   "id": "6q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Charger ? Je ne suis pas un camion ! On dit : combien ça va coûter ?",
+   "pause": 0.25
+  },
+  {
+   "id": "6e",
+   "lang": "frf",
+   "text": "Combien ça va coûter ?",
+   "pause": 1.1
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Trois cents euros. Elle sera prête demain.",
+   "pause": 0.2
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Parfait ! Je viens la ramasser demain matin !",
+   "pause": 0.2
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "La ramasser ? Comme une feuille par terre ? On dit : je viens la récupérer. À demain, Léa !",
+   "pause": 0.25
+  },
+  {
+   "id": "7e",
+   "lang": "frf",
+   "text": "Je viens la récupérer.",
+   "pause": 1.1
+  },
+  {
+   "id": "s2",
+   "lang": "fr",
+   "text": "Chapitre deux : il est minuit, et le voisin de Léa fait la fête…",
+   "pause": 0.3
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Oui ? Bonsoir… Vous êtes qui ?",
+   "pause": 0.2
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "Bonsoir ! Je suis votre voisine, j'habite la porte prochaine.",
+   "pause": 0.2
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "La porte prochaine ? On dit : j'habite à côté.",
+   "pause": 0.25
+  },
+  {
+   "id": "8e",
+   "lang": "frf",
+   "text": "J'habite à côté.",
+   "pause": 1.1
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "Ah, enchanté ! Je peux vous aider ?",
+   "pause": 0.2
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "Oui. Vous pouvez tourner la musique en bas ?",
+   "pause": 0.2
+  },
+  {
+   "id": "9q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "Tourner en bas ? Dans la cave ? On dit : baisser la musique.",
+   "pause": 0.25
+  },
+  {
+   "id": "9e",
+   "lang": "frf",
+   "text": "Baisser la musique.",
+   "pause": 1.1
+  },
+  {
+   "id": "10a",
+   "lang": "fr",
+   "text": "Elle est trop forte ?",
+   "pause": 0.2
+  },
+  {
+   "id": "10b",
+   "lang": "frf",
+   "text": "Oui, il est minuit et je suis très ennuyée !",
+   "pause": 0.2
+  },
+  {
+   "id": "10c",
+   "lang": "fr",
+   "text": "Ennuyée ?! Alors venez danser ! Quand le bruit dérange, on dit : je suis agacée.",
+   "pause": 0.25
+  },
+  {
+   "id": "10e",
+   "lang": "frf",
+   "text": "Je suis agacée.",
+   "pause": 1.1
+  },
+  {
+   "id": "11a",
+   "lang": "fr",
+   "text": "Vous travaillez demain ?",
+   "pause": 0.2
+  },
+  {
+   "id": "11b",
+   "lang": "frf",
+   "text": "Non, je vais prendre un examen demain matin.",
+   "pause": 0.2
+  },
+  {
+   "id": "11q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "11c",
+   "lang": "fr",
+   "text": "Prendre un examen ? Vous allez le voler ?! On dit : passer un examen.",
+   "pause": 0.25
+  },
+  {
+   "id": "11e",
+   "lang": "frf",
+   "text": "Passer un examen.",
+   "pause": 1.1
+  },
+  {
+   "id": "12a",
+   "lang": "fr",
+   "text": "Désolé ! C'est mon anniversaire.",
+   "pause": 0.2
+  },
+  {
+   "id": "12b",
+   "lang": "frf",
+   "text": "Ah ! Je peux joindre la fête ?",
+   "pause": 0.2
+  },
+  {
+   "id": "12c",
+   "lang": "fr",
+   "text": "Joindre ? Au téléphone ? On dit : je peux venir à la fête ?",
+   "pause": 0.25
+  },
+  {
+   "id": "12e",
+   "lang": "frf",
+   "text": "Je peux venir à la fête ?",
+   "pause": 1.1
+  },
+  {
+   "id": "13a",
+   "lang": "fr",
+   "text": "Bien sûr ! Et pardon pour le bruit.",
+   "pause": 0.2
+  },
+  {
+   "id": "13b",
+   "lang": "frf",
+   "text": "Ce n'est pas un grand affaire !",
+   "pause": 0.2
+  },
+  {
+   "id": "13q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "13c",
+   "lang": "fr",
+   "text": "Une affaire ? On est au tribunal ? On dit : ce n'est pas grave !",
+   "pause": 0.25
+  },
+  {
+   "id": "13e",
+   "lang": "frf",
+   "text": "Ce n'est pas grave !",
+   "pause": 1.1
+  },
+  {
+   "id": "14a",
+   "lang": "fr",
+   "text": "Je baisse la musique tout de suite, promis.",
+   "pause": 0.2
+  },
+  {
+   "id": "14b",
+   "lang": "frf",
+   "text": "Super ! Merci pour comprendre !",
+   "pause": 0.2
+  },
+  {
+   "id": "14c",
+   "lang": "fr",
+   "text": "Presque ! On dit : merci de votre compréhension. Bonne fête !",
+   "pause": 0.25
+  },
+  {
+   "id": "14e",
+   "lang": "frf",
+   "text": "Merci de votre compréhension.",
+   "pause": 1.1
+  },
+  {
+   "id": "s3",
+   "lang": "fr",
+   "text": "Chapitre trois : premier jour à l'université. Léa est un peu perdue…",
+   "pause": 0.3
+  },
+  {
+   "id": "15a",
+   "lang": "fr",
+   "text": "Salut ! Tu es nouvelle ici ?",
+   "pause": 0.2
+  },
+  {
+   "id": "15b",
+   "lang": "frf",
+   "text": "Oui ! C'est mon premier jour au collège !",
+   "pause": 0.2
+  },
+  {
+   "id": "15c",
+   "lang": "fr",
+   "text": "Au collège ?! Tu as douze ans ?! À l'université, on dit : à la fac !",
+   "pause": 0.25
+  },
+  {
+   "id": "15e",
+   "lang": "frf",
+   "text": "À la fac !",
+   "pause": 1.1
+  },
+  {
+   "id": "16a",
+   "lang": "fr",
+   "text": "Cool ! Tu étudies quoi ?",
+   "pause": 0.2
+  },
+  {
+   "id": "16b",
+   "lang": "frf",
+   "text": "Ma majeure, c'est l'économie.",
+   "pause": 0.2
+  },
+  {
+   "id": "16q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "16c",
+   "lang": "fr",
+   "text": "Ta majeure ? Ton doigt ?! En France, on dit : je fais des études d'économie.",
+   "pause": 0.25
+  },
+  {
+   "id": "16e",
+   "lang": "frf",
+   "text": "Je fais des études d'économie.",
+   "pause": 1.1
+  },
+  {
+   "id": "17a",
+   "lang": "fr",
+   "text": "Tu vas au cours de neuf heures ?",
+   "pause": 0.2
+  },
+  {
+   "id": "17b",
+   "lang": "frf",
+   "text": "Oui, je vais attendre le cours de statistiques.",
+   "pause": 0.2
+  },
+  {
+   "id": "17c",
+   "lang": "fr",
+   "text": "Attendre ? Devant la porte ? Pour être présent, on dit : assister au cours.",
+   "pause": 0.25
+  },
+  {
+   "id": "17e",
+   "lang": "frf",
+   "text": "Assister au cours.",
+   "pause": 1.1
+  },
+  {
+   "id": "18a",
+   "lang": "fr",
+   "text": "Le prof de statistiques, il est comment ?",
+   "pause": 0.2
+  },
+  {
+   "id": "18b",
+   "lang": "frf",
+   "text": "Il est très demandant, beaucoup de devoirs !",
+   "pause": 0.2
+  },
+  {
+   "id": "18q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "18c",
+   "lang": "fr",
+   "text": "Demandant ? Il demande quoi, de l'argent ? Pour un prof sévère, on dit : il est très exigeant.",
+   "pause": 0.25
+  },
+  {
+   "id": "18e",
+   "lang": "frf",
+   "text": "Il est très exigeant.",
+   "pause": 1.1
+  },
+  {
+   "id": "19a",
+   "lang": "fr",
+   "text": "Et ton premier examen ?",
+   "pause": 0.2
+  },
+  {
+   "id": "19b",
+   "lang": "frf",
+   "text": "Super ! J'ai eu un A !",
+   "pause": 0.2
+  },
+  {
+   "id": "19c",
+   "lang": "fr",
+   "text": "Un A ? En France, on note sur vingt : j'ai eu seize sur vingt !",
+   "pause": 0.25
+  },
+  {
+   "id": "19e",
+   "lang": "frf",
+   "text": "J'ai eu seize sur vingt !",
+   "pause": 1.1
+  },
+  {
+   "id": "20a",
+   "lang": "fr",
+   "text": "Bravo ! Et c'était facile ?",
+   "pause": 0.2
+  },
+  {
+   "id": "20b",
+   "lang": "frf",
+   "text": "Non, éventuellement c'était dur.",
+   "pause": 0.2
+  },
+  {
+   "id": "20q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "20c",
+   "lang": "fr",
+   "text": "Éventuellement, c'est « peut-être ». On dit : finalement !",
+   "pause": 0.25
+  },
+  {
+   "id": "20e",
+   "lang": "frf",
+   "text": "Finalement !",
+   "pause": 1.1
+  },
+  {
+   "id": "21a",
+   "lang": "fr",
+   "text": "On mange ensemble à midi ?",
+   "pause": 0.2
+  },
+  {
+   "id": "21b",
+   "lang": "frf",
+   "text": "Oui ! On se rencontre à la cafétéria ?",
+   "pause": 0.2
+  },
+  {
+   "id": "21c",
+   "lang": "fr",
+   "text": "Se rencontrer ? On se connaît déjà ! On dit : on se retrouve au resto U !",
+   "pause": 0.25
+  },
+  {
+   "id": "21e",
+   "lang": "frf",
+   "text": "On se retrouve au resto U !",
+   "pause": 1.1
+  },
+  {
+   "id": "s4",
+   "lang": "fr",
+   "text": "Chapitre quatre : Léa prend un cours de cuisine. Attention, ça va brûler !",
+   "pause": 0.3
+  },
+  {
+   "id": "22a",
+   "lang": "fr",
+   "text": "Bienvenue au cours ! On commence : le four.",
+   "pause": 0.2
+  },
+  {
+   "id": "22b",
+   "lang": "frf",
+   "text": "D'accord ! Je tourne le four ?",
+   "pause": 0.2
+  },
+  {
+   "id": "22c",
+   "lang": "fr",
+   "text": "Tourner le four ? Il est trop lourd, Léa ! Pour le mettre en marche, on dit : j'allume le four.",
+   "pause": 0.25
+  },
+  {
+   "id": "22e",
+   "lang": "frf",
+   "text": "J'allume le four.",
+   "pause": 1.1
+  },
+  {
+   "id": "23a",
+   "lang": "fr",
+   "text": "Parfait. Maintenant, les pâtes.",
+   "pause": 0.2
+  },
+  {
+   "id": "23b",
+   "lang": "frf",
+   "text": "Je dois bouillir l'eau, c'est ça ?",
+   "pause": 0.2
+  },
+  {
+   "id": "23q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "23c",
+   "lang": "fr",
+   "text": "Bouillir l'eau ? Presque ! L'eau bout toute seule. On dit : faire bouillir l'eau.",
+   "pause": 0.25
+  },
+  {
+   "id": "23e",
+   "lang": "frf",
+   "text": "Faire bouillir l'eau.",
+   "pause": 1.1
+  },
+  {
+   "id": "24a",
+   "lang": "fr",
+   "text": "Et le plat principal, il est prêt ?",
+   "pause": 0.2
+  },
+  {
+   "id": "24b",
+   "lang": "frf",
+   "text": "Oui chef ! Le poison est prêt !",
+   "pause": 0.2
+  },
+  {
+   "id": "24c",
+   "lang": "fr",
+   "text": "Du poison ?! Tu veux nous tuer ?! Avec deux S, s'il te plaît : le poisson est prêt !",
+   "pause": 0.25
+  },
+  {
+   "id": "24e",
+   "lang": "frf",
+   "text": "Le poisson est prêt !",
+   "pause": 1.1
+  },
+  {
+   "id": "25a",
+   "lang": "fr",
+   "text": "Pour la sauce, il faut de la crème.",
+   "pause": 0.2
+  },
+  {
+   "id": "25b",
+   "lang": "frf",
+   "text": "J'ajoute de la crème lourde ?",
+   "pause": 0.2
+  },
+  {
+   "id": "25q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "25c",
+   "lang": "fr",
+   "text": "De la crème lourde ? On la pèse ? En France, on dit : de la crème entière.",
+   "pause": 0.25
+  },
+  {
+   "id": "25e",
+   "lang": "frf",
+   "text": "De la crème entière.",
+   "pause": 1.1
+  },
+  {
+   "id": "26a",
+   "lang": "fr",
+   "text": "Attention, la poêle est chaude !",
+   "pause": 0.2
+  },
+  {
+   "id": "26b",
+   "lang": "frf",
+   "text": "Aïe ! J'ai brûlé ma main !",
+   "pause": 0.2
+  },
+  {
+   "id": "26c",
+   "lang": "fr",
+   "text": "Ta main ? On dit : je me suis brûlé la main !",
+   "pause": 0.25
+  },
+  {
+   "id": "26e",
+   "lang": "frf",
+   "text": "Je me suis brûlé la main !",
+   "pause": 1.1
+  },
+  {
+   "id": "27a",
+   "lang": "fr",
+   "text": "Alors, tu goûtes ?",
+   "pause": 0.2
+  },
+  {
+   "id": "27b",
+   "lang": "frf",
+   "text": "Mmm ! Ça goûte très bon !",
+   "pause": 0.2
+  },
+  {
+   "id": "27q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "27c",
+   "lang": "fr",
+   "text": "Ça goûte ? On dit : ça a très bon goût !",
+   "pause": 0.25
+  },
+  {
+   "id": "27e",
+   "lang": "frf",
+   "text": "Ça a très bon goût !",
+   "pause": 1.1
+  },
+  {
+   "id": "28a",
+   "lang": "fr",
+   "text": "C'est fini pour aujourd'hui !",
+   "pause": 0.2
+  },
+  {
+   "id": "28b",
+   "lang": "frf",
+   "text": "Merci beaucoup pour la classe, chef !",
+   "pause": 0.2
+  },
+  {
+   "id": "28c",
+   "lang": "fr",
+   "text": "La classe ? On n'est pas à l'école ! Pour une leçon, on dit : merci pour le cours. À la semaine prochaine !",
+   "pause": 0.25
+  },
+  {
+   "id": "28e",
+   "lang": "frf",
+   "text": "Merci pour le cours.",
+   "pause": 1.1
+  },
+  {
+   "id": "rc",
+   "lang": "fr",
+   "text": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+   "pause": 0.3
+  },
+  {
+   "id": "q1",
+   "lang": "fr",
+   "text": "Ta voiture ne démarre plus du tout.",
+   "pause": 1.5
+  },
+  {
+   "id": "q1r",
+   "lang": "frf",
+   "text": "Elle est en panne !",
+   "pause": 0.5
+  },
+  {
+   "id": "q2",
+   "lang": "fr",
+   "text": "Il n'y a plus de carburant dans le réservoir.",
+   "pause": 1.5
+  },
+  {
+   "id": "q2r",
+   "lang": "frf",
+   "text": "De l'essence !",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "lang": "fr",
+   "text": "Ta batterie ne marche plus.",
+   "pause": 1.5
+  },
+  {
+   "id": "q3r",
+   "lang": "frf",
+   "text": "Elle est à plat.",
+   "pause": 0.5
+  },
+  {
+   "id": "q4",
+   "lang": "fr",
+   "text": "Tu vas chercher ta voiture au garage.",
+   "pause": 1.5
+  },
+  {
+   "id": "q4r",
+   "lang": "frf",
+   "text": "Je viens la récupérer.",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "lang": "fr",
+   "text": "Ton voisin habite juste à côté. Tu te présentes.",
+   "pause": 1.5
+  },
+  {
+   "id": "q5r",
+   "lang": "frf",
+   "text": "J'habite à côté.",
+   "pause": 0.5
+  },
+  {
+   "id": "q6",
+   "lang": "fr",
+   "text": "La musique est trop forte. Tu demandes…",
+   "pause": 1.5
+  },
+  {
+   "id": "q6r",
+   "lang": "frf",
+   "text": "Baisser la musique.",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "lang": "fr",
+   "text": "Demain, tu as un examen.",
+   "pause": 1.5
+  },
+  {
+   "id": "q7r",
+   "lang": "frf",
+   "text": "Passer un examen.",
+   "pause": 0.5
+  },
+  {
+   "id": "q8",
+   "lang": "fr",
+   "text": "Tu es à l'université. Tu dis…",
+   "pause": 1.5
+  },
+  {
+   "id": "q8r",
+   "lang": "frf",
+   "text": "À la fac !",
+   "pause": 0.5
+  },
+  {
+   "id": "q9",
+   "lang": "fr",
+   "text": "Ton prof donne beaucoup de travail.",
+   "pause": 1.5
+  },
+  {
+   "id": "q9r",
+   "lang": "frf",
+   "text": "Il est très exigeant.",
+   "pause": 0.5
+  },
+  {
+   "id": "q10",
+   "lang": "fr",
+   "text": "Tu veux cuire les pâtes. D'abord, l'eau…",
+   "pause": 1.5
+  },
+  {
+   "id": "q10r",
+   "lang": "frf",
+   "text": "Faire bouillir l'eau.",
+   "pause": 0.5
+  },
+  {
+   "id": "q11",
+   "lang": "fr",
+   "text": "Le plat est délicieux. Tu dis…",
+   "pause": 1.5
+  },
+  {
+   "id": "q11r",
+   "lang": "frf",
+   "text": "Ça a très bon goût !",
+   "pause": 0.5
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+   "pause": 0
+  }
+ ]
+}

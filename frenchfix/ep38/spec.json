@@ -1,0 +1,400 @@
+{
+ "teaser": {
+  "chapter": 4,
+  "item": 3,
+  "react": "Du poison ?! Tu veux nous tuer ?! Avec deux S : le poisson est prêt !"
+ },
+ "ask": "Et toi, comment tu dirais ça ?",
+ "chapters": [
+  {
+   "title": "🔧 CHEZ LE GARAGISTE",
+   "hook": "Chapitre un : chez le garagiste. La voiture de Léa ne marche plus… et son français non plus !",
+   "theme": {
+    "g1": "#60a5fa",
+    "g2": "#1e293b",
+    "dk": "#0b1020",
+    "awn": "#1d4ed8",
+    "awd": "#1e3a8a"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Qu'est-ce qui vous arrive ?",
+     "wrong": "Bonjour ! Ma voiture est cassée, elle ne roule plus !",
+     "c": "Cassée ? En mille morceaux ? Mais non ! Pour une voiture qui ne marche plus, on dit : {{elle est en panne !}}",
+     "right": "Elle est en panne !",
+     "cw": "Ma voiture est cassée",
+     "cr": "Ma voiture est en panne"
+    },
+    {
+     "a": "D'accord. Vous avez vérifié le réservoir ?",
+     "wrong": "Oui, et je crois qu'il n'y a plus de gaz !",
+     "c": "Du gaz ?! Vous faites la cuisine dans votre voiture ?! Pour une voiture, on dit : {{de l'essence !}}",
+     "right": "De l'essence !",
+     "cw": "Il n'y a plus de gaz",
+     "cr": "Il n'y a plus d'essence"
+    },
+    {
+     "a": "Hmm… Et la batterie ?",
+     "wrong": "Je pense que la batterie est morte.",
+     "c": "Morte ?! On organise un enterrement ? Pas de panique ! Pour une batterie, on dit : {{elle est à plat.}}",
+     "right": "Elle est à plat.",
+     "cw": "La batterie est morte",
+     "cr": "La batterie est à plat"
+    },
+    {
+     "a": "Autre chose ?",
+     "wrong": "Oui, j'ai aussi un pneu plat.",
+     "c": "Plat ? Comme une crêpe ? Quand il y a un trou dans le pneu, on dit : {{un pneu crevé.}}",
+     "right": "Un pneu crevé.",
+     "cw": "Un pneu plat",
+     "cr": "Un pneu crevé"
+    },
+    {
+     "a": "Et le moteur ?",
+     "wrong": "Le moteur ne commence pas.",
+     "c": "Il ne commence pas ? On dit : {{il ne démarre pas.}}",
+     "right": "Il ne démarre pas.",
+     "cw": "Le moteur ne commence pas",
+     "cr": "Le moteur ne démarre pas"
+    },
+    {
+     "a": "Bon, je peux tout réparer.",
+     "wrong": "Super ! Combien vous allez me charger ?",
+     "c": "Charger ? Je ne suis pas un camion ! On dit : {{combien ça va coûter ?}}",
+     "right": "Combien ça va coûter ?",
+     "cw": "Combien vous allez me charger ?",
+     "cr": "Combien ça va coûter ?"
+    },
+    {
+     "a": "Trois cents euros. Elle sera prête demain.",
+     "wrong": "Parfait ! Je viens la ramasser demain matin !",
+     "c": "La ramasser ? Comme une feuille par terre ? On dit : {{je viens la récupérer.}} À demain, Léa !",
+     "right": "Je viens la récupérer.",
+     "cw": "Je viens la ramasser",
+     "cr": "Je viens la récupérer"
+    }
+   ]
+  },
+  {
+   "title": "🎶 LE VOISIN BRUYANT",
+   "hook": "Chapitre deux : il est minuit, et le voisin de Léa fait la fête…",
+   "theme": {
+    "g1": "#a78bfa",
+    "g2": "#1a0f33",
+    "dk": "#0b0616",
+    "awn": "#6d28d9",
+    "awd": "#4c1d95"
+   },
+   "items": [
+    {
+     "a": "Oui ? Bonsoir… Vous êtes qui ?",
+     "wrong": "Bonsoir ! Je suis votre voisine, j'habite la porte prochaine.",
+     "c": "La porte prochaine ? On dit : {{j'habite à côté.}}",
+     "right": "J'habite à côté.",
+     "cw": "J'habite la porte prochaine",
+     "cr": "J'habite à côté"
+    },
+    {
+     "a": "Ah, enchanté ! Je peux vous aider ?",
+     "wrong": "Oui. Vous pouvez tourner la musique en bas ?",
+     "c": "Tourner en bas ? Dans la cave ? On dit : {{baisser la musique.}}",
+     "right": "Baisser la musique.",
+     "cw": "Tourner la musique en bas",
+     "cr": "Baisser la musique"
+    },
+    {
+     "a": "Elle est trop forte ?",
+     "wrong": "Oui, il est minuit et je suis très ennuyée !",
+     "c": "Ennuyée ?! Alors venez danser ! Quand le bruit dérange, on dit : {{je suis agacée.}}",
+     "right": "Je suis agacée.",
+     "cw": "Je suis ennuyée (le bruit)",
+     "cr": "Je suis agacée"
+    },
+    {
+     "a": "Vous travaillez demain ?",
+     "wrong": "Non, je vais prendre un examen demain matin.",
+     "c": "Prendre un examen ? Vous allez le voler ?! On dit : {{passer un examen.}}",
+     "right": "Passer un examen.",
+     "cw": "Prendre un examen",
+     "cr": "Passer un examen"
+    },
+    {
+     "a": "Désolé ! C'est mon anniversaire.",
+     "wrong": "Ah ! Je peux joindre la fête ?",
+     "c": "Joindre ? Au téléphone ? On dit : {{je peux venir à la fête ?}}",
+     "right": "Je peux venir à la fête ?",
+     "cw": "Joindre la fête",
+     "cr": "Venir à la fête"
+    },
+    {
+     "a": "Bien sûr ! Et pardon pour le bruit.",
+     "wrong": "Ce n'est pas un grand affaire !",
+     "c": "Une affaire ? On est au tribunal ? On dit : {{ce n'est pas grave !}}",
+     "right": "Ce n'est pas grave !",
+     "cw": "Ce n'est pas un grand affaire",
+     "cr": "Ce n'est pas grave"
+    },
+    {
+     "a": "Je baisse la musique tout de suite, promis.",
+     "wrong": "Super ! Merci pour comprendre !",
+     "c": "Presque ! On dit : {{merci de votre compréhension.}} Bonne fête !",
+     "right": "Merci de votre compréhension.",
+     "cw": "Merci pour comprendre",
+     "cr": "Merci de votre compréhension"
+    }
+   ]
+  },
+  {
+   "title": "🎓 À LA FAC",
+   "hook": "Chapitre trois : premier jour à l'université. Léa est un peu perdue…",
+   "theme": {
+    "g1": "#4ade80",
+    "g2": "#06210f",
+    "dk": "#031008",
+    "awn": "#15803d",
+    "awd": "#14532d"
+   },
+   "items": [
+    {
+     "a": "Salut ! Tu es nouvelle ici ?",
+     "wrong": "Oui ! C'est mon premier jour au collège !",
+     "c": "Au collège ?! Tu as douze ans ?! À l'université, on dit : {{à la fac !}}",
+     "right": "À la fac !",
+     "cw": "Je suis au collège (22 ans)",
+     "cr": "Je suis à la fac"
+    },
+    {
+     "a": "Cool ! Tu étudies quoi ?",
+     "wrong": "Ma majeure, c'est l'économie.",
+     "c": "Ta majeure ? Ton doigt ?! En France, on dit : {{je fais des études d'économie.}}",
+     "right": "Je fais des études d'économie.",
+     "cw": "Ma majeure, c'est l'économie",
+     "cr": "Je fais des études d'économie"
+    },
+    {
+     "a": "Tu vas au cours de neuf heures ?",
+     "wrong": "Oui, je vais attendre le cours de statistiques.",
+     "c": "Attendre ? Devant la porte ? Pour être présent, on dit : {{assister au cours.}}",
+     "right": "Assister au cours.",
+     "cw": "Attendre le cours",
+     "cr": "Assister au cours"
+    },
+    {
+     "a": "Le prof de statistiques, il est comment ?",
+     "wrong": "Il est très demandant, beaucoup de devoirs !",
+     "c": "Demandant ? Il demande quoi, de l'argent ? Pour un prof sévère, on dit : {{il est très exigeant.}}",
+     "right": "Il est très exigeant.",
+     "cw": "Il est demandant",
+     "cr": "Il est exigeant"
+    },
+    {
+     "a": "Et ton premier examen ?",
+     "wrong": "Super ! J'ai eu un A !",
+     "c": "Un A ? En France, on note sur vingt : {{j'ai eu seize sur vingt !}}",
+     "right": "J'ai eu seize sur vingt !",
+     "cw": "J'ai eu un A",
+     "cr": "J'ai eu 16 sur 20"
+    },
+    {
+     "a": "Bravo ! Et c'était facile ?",
+     "wrong": "Non, éventuellement c'était dur.",
+     "c": "Éventuellement, c'est « peut-être ». On dit : {{finalement !}}",
+     "right": "Finalement !",
+     "cw": "Éventuellement (= à la fin)",
+     "cr": "Finalement"
+    },
+    {
+     "a": "On mange ensemble à midi ?",
+     "wrong": "Oui ! On se rencontre à la cafétéria ?",
+     "c": "Se rencontrer ? On se connaît déjà ! On dit : {{on se retrouve au resto U !}}",
+     "right": "On se retrouve au resto U !",
+     "cw": "On se rencontre (rendez-vous)",
+     "cr": "On se retrouve"
+    }
+   ]
+  },
+  {
+   "title": "🍳 COURS DE CUISINE",
+   "hook": "Chapitre quatre : Léa prend un cours de cuisine. Attention, ça va brûler !",
+   "theme": {
+    "g1": "#f87171",
+    "g2": "#2a0808",
+    "dk": "#140303",
+    "awn": "#b91c1c",
+    "awd": "#7f1d1d"
+   },
+   "items": [
+    {
+     "a": "Bienvenue au cours ! On commence : le four.",
+     "wrong": "D'accord ! Je tourne le four ?",
+     "c": "Tourner le four ? Il est trop lourd, Léa ! Pour le mettre en marche, on dit : {{j'allume le four.}}",
+     "right": "J'allume le four.",
+     "cw": "Je tourne le four",
+     "cr": "J'allume le four"
+    },
+    {
+     "a": "Parfait. Maintenant, les pâtes.",
+     "wrong": "Je dois bouillir l'eau, c'est ça ?",
+     "c": "Bouillir l'eau ? Presque ! L'eau bout toute seule. On dit : {{faire bouillir l'eau.}}",
+     "right": "Faire bouillir l'eau.",
+     "cw": "Bouillir l'eau",
+     "cr": "Faire bouillir l'eau"
+    },
+    {
+     "a": "Et le plat principal, il est prêt ?",
+     "wrong": "Oui chef ! Le poison est prêt !",
+     "c": "Du poison ?! Tu veux nous tuer ?! Avec deux S, s'il te plaît : {{le poisson est prêt !}}",
+     "right": "Le poisson est prêt !",
+     "cw": "Le poison est prêt",
+     "cr": "Le poisson est prêt"
+    },
+    {
+     "a": "Pour la sauce, il faut de la crème.",
+     "wrong": "J'ajoute de la crème lourde ?",
+     "c": "De la crème lourde ? On la pèse ? En France, on dit : {{de la crème entière.}}",
+     "right": "De la crème entière.",
+     "cw": "De la crème lourde",
+     "cr": "De la crème entière"
+    },
+    {
+     "a": "Attention, la poêle est chaude !",
+     "wrong": "Aïe ! J'ai brûlé ma main !",
+     "c": "Ta main ? On dit : {{je me suis brûlé la main !}}",
+     "right": "Je me suis brûlé la main !",
+     "cw": "J'ai brûlé ma main",
+     "cr": "Je me suis brûlé la main"
+    },
+    {
+     "a": "Alors, tu goûtes ?",
+     "wrong": "Mmm ! Ça goûte très bon !",
+     "c": "Ça goûte ? On dit : {{ça a très bon goût !}}",
+     "right": "Ça a très bon goût !",
+     "cw": "Ça goûte bon",
+     "cr": "Ça a bon goût"
+    },
+    {
+     "a": "C'est fini pour aujourd'hui !",
+     "wrong": "Merci beaucoup pour la classe, chef !",
+     "c": "La classe ? On n'est pas à l'école ! Pour une leçon, on dit : {{merci pour le cours.}} À la semaine prochaine !",
+     "right": "Merci pour le cours.",
+     "cw": "Merci pour la classe",
+     "cr": "Merci pour le cours"
+    }
+   ]
+  }
+ ],
+ "test": {
+  "title": "🎯 À TOI DE JOUER",
+  "hook": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+  "theme": {
+   "g1": "#22c55e",
+   "g2": "#14532d",
+   "dk": "#04140a",
+   "awn": "#22c55e",
+   "awd": "#166534"
+  },
+  "items": [
+   {
+    "prompt": "Ta voiture ne démarre plus du tout.",
+    "ref": [
+     1,
+     1
+    ]
+   },
+   {
+    "prompt": "Il n'y a plus de carburant dans le réservoir.",
+    "ref": [
+     1,
+     2
+    ]
+   },
+   {
+    "prompt": "Ta batterie ne marche plus.",
+    "ref": [
+     1,
+     3
+    ]
+   },
+   {
+    "prompt": "Tu vas chercher ta voiture au garage.",
+    "ref": [
+     1,
+     7
+    ]
+   },
+   {
+    "prompt": "Ton voisin habite juste à côté. Tu te présentes.",
+    "ref": [
+     2,
+     1
+    ]
+   },
+   {
+    "prompt": "La musique est trop forte. Tu demandes…",
+    "ref": [
+     2,
+     2
+    ]
+   },
+   {
+    "prompt": "Demain, tu as un examen.",
+    "ref": [
+     2,
+     4
+    ]
+   },
+   {
+    "prompt": "Tu es à l'université. Tu dis…",
+    "ref": [
+     3,
+     1
+    ]
+   },
+   {
+    "prompt": "Ton prof donne beaucoup de travail.",
+    "ref": [
+     3,
+     4
+    ]
+   },
+   {
+    "prompt": "Tu veux cuire les pâtes. D'abord, l'eau…",
+    "ref": [
+     4,
+     2
+    ]
+   },
+   {
+    "prompt": "Le plat est délicieux. Tu dis…",
+    "ref": [
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ "outro": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ]
+}

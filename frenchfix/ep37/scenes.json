@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Du poison… dans la poêle ?! 😳",
+ "teaser": {
+  "wrong": "Le poison est prêt",
+  "right": "Le poisson est prêt",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#f87171",
+  "g2": "#2a0808",
+  "dk": "#140303",
+  "awn": "#b91c1c",
+  "awd": "#7f1d1d",
+  "c1": "#8f4b4b",
+  "c2": "#6b2f2f",
+  "c3": "#471c1c",
+  "items": [
+   "🍳"
+  ]
+ },
+ "react": [
+  "😂",
+  "🍳",
+  "😳",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "cover": {
+  "a": "Du poison",
+  "pill": "🍳 COURS DE CUISINE",
+  "b": "DANS LA POÊLE ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui chef ! [[Le poison est prêt !]]",
+  "tz2": "Du poison ?! Tu veux nous tuer ?! Avec deux S, s'il te plaît : {{le poisson est prêt !}}",
+  "1b": "D'accord ! [[Je tourne le four ?]]",
+  "1c": "Tourner le four ? Il est trop lourd, Léa ! Pour le mettre en marche, on dit : {{j'allume le four.}}",
+  "2b": "[[Je dois bouillir l'eau,]] c'est ça ?",
+  "2c": "Bouillir l'eau ? Presque ! L'eau bout toute seule. On dit : {{faire bouillir l'eau.}}",
+  "3b": "[[J'ajoute de la crème lourde ?]]",
+  "3c": "De la crème lourde ? On la pèse ? En France, on dit : {{de la crème entière.}}",
+  "4b": "Aïe ! [[J'ai brûlé ma main !]]",
+  "4c": "Ta main ? On dit : {{je me suis brûlé la main !}}",
+  "5b": "Mmm ! [[Ça goûte très bon !]]",
+  "5c": "Ça goûte ? On dit : {{ça a très bon goût !}}",
+  "6b": "Merci beaucoup [[pour la classe,]] chef !",
+  "6c": "La classe ? On n'est pas à l'école ! Pour une leçon, on dit : {{merci pour le cours.}} À la semaine prochaine !"
+ },
+ "dlg": [
+  {
+   "wrong": "Je tourne le four",
+   "right": "J'allume le four"
+  },
+  {
+   "wrong": "Bouillir l'eau",
+   "right": "Faire bouillir l'eau"
+  },
+  {
+   "wrong": "De la crème lourde",
+   "right": "De la crème entière"
+  },
+  {
+   "wrong": "J'ai brûlé ma main",
+   "right": "Je me suis brûlé la main"
+  },
+  {
+   "wrong": "Ça goûte bon",
+   "right": "Ça a bon goût"
+  },
+  {
+   "wrong": "Merci pour la classe",
+   "right": "Merci pour le cours"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui chef ! Le poison est prêt !",
+   "pause": 0.15,
+   "say": "Oui chef ! Le poison est prêt !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Du poison ?! Tu veux nous tuer ?! Avec deux S, s'il te plaît : le poisson est prêt !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bienvenue au cours ! On commence : le four.",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "D'accord ! Je tourne le four ?",
+   "pause": 0.2,
+   "say": "D'accord ! Je tourne le four ?"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Tourner le four ? Il est trop lourd, Léa ! Pour le mettre en marche, on dit : j'allume le four.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Parfait. Maintenant, les pâtes.",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Je dois bouillir l'eau, c'est ça ?",
+   "pause": 0.2,
+   "say": "Je dois bouillir l'eau, c'est ça ?"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Bouillir l'eau ? Presque ! L'eau bout toute seule. On dit : faire bouillir l'eau.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Pour la sauce, il faut de la crème.",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "J'ajoute de la crème lourde ?",
+   "pause": 0.2,
+   "say": "J'ajoute de la crème lourde ?"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "De la crème lourde ? On la pèse ? En France, on dit : de la crème entière.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Attention, la poêle est chaude !",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Aïe ! J'ai brûlé ma main !",
+   "pause": 0.15,
+   "say": "Aïe ! J'ai brûlé ma main !"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Ta main ? On dit : je me suis brûlé la main !",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Alors, tu goûtes ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Mmm ! Ça goûte très bon !",
+   "pause": 0.15,
+   "say": "Mmm ! Ça goûte très bon !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Ça goûte ? On dit : ça a très bon goût !",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "C'est fini pour aujourd'hui !",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Merci beaucoup pour la classe, chef !",
+   "pause": 0.2,
+   "say": "Merci beaucoup pour la classe, chef !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "La classe ? On n'est pas à l'école ! Pour une leçon, on dit : merci pour le cours. À la semaine prochaine !",
+   "pause": 0.2
+  }
+ ]
+}

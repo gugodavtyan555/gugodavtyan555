@@ -1,0 +1,603 @@
+{
+ "id": "moving",
+ "title": "Don't Say \"Lavatory\"! English False Friends for Moving Day: Furniture Store, Bank, New Apartment & Clinic",
+ "thumb": {
+  "words": "MOVING DAY!",
+  "good": "WASHING MACHINE",
+  "bad": "LAVATORY",
+  "good_icon": "🧺",
+  "bad_icon": "🚽",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT THE FURNITURE STORE",
+   "scene": "store",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, I need a [[lavatory]] for my dirty clothes!",
+     "chip": "A lavatory for my clothes"
+    },
+    {
+     "w": "T",
+     "t": "A lavatory?! That's a toilet! Please don't put your clothes in the toilet. You need a washing machine.",
+     "chip_ok": "A washing machine",
+     "icon": "🚽",
+     "lit": "lavatory = a toilet"
+    },
+    {
+     "w": "T",
+     "t": "Today Lily is moving into her new apartment. First the furniture store, then the bank, then the new home, and finally the doctor. Every stop has a trap. Let's fix them all!"
+    },
+    {
+     "w": "L",
+     "t": "And a big [[frigorific]] for the kitchen.",
+     "chip": "A big frigorific"
+    },
+    {
+     "w": "T",
+     "t": "Frigorific? It sounds like a dinosaur! Frigorificus rex! In English, it's a fridge.",
+     "chip_ok": "A big fridge",
+     "icon": "🦖",
+     "lit": "frigorific = sounds like a dinosaur"
+    },
+    {
+     "w": "L",
+     "t": "I also need an [[aspirator]] for the floor.",
+     "chip": "An aspirator"
+    },
+    {
+     "w": "T",
+     "t": "An aspirator? Is that an aspirin for the floor? Does the floor have a headache? It's a vacuum cleaner.",
+     "chip_ok": "A vacuum cleaner",
+     "icon": "💊",
+     "lit": "aspirator = sounds like aspirin"
+    },
+    {
+     "w": "L",
+     "t": "Look! A nice [[bureau]] for my computer.",
+     "chip": "A bureau for my computer"
+    },
+    {
+     "w": "T",
+     "t": "In American English, a bureau is a chest of drawers for your socks. For your computer, you need a desk.",
+     "chip_ok": "A desk for my computer",
+     "icon": "🧦",
+     "lit": "bureau = drawers for socks"
+    },
+    {
+     "w": "L",
+     "t": "And white [[stores]] for the windows.",
+     "chip": "Stores for the windows"
+    },
+    {
+     "w": "T",
+     "t": "Stores? You want little shops on your windows? Selling what? You mean blinds.",
+     "chip_ok": "Blinds for the windows",
+     "icon": "🏪",
+     "lit": "store = a shop"
+    },
+    {
+     "w": "L",
+     "t": "Oh, and a [[robot of kitchen]]!",
+     "chip": "A robot of kitchen"
+    },
+    {
+     "w": "T",
+     "t": "A robot of kitchen? Does it walk and talk and cook dinner for you? It's a food processor.",
+     "chip_ok": "A food processor",
+     "icon": "🤖",
+     "lit": "robot = a metal man"
+    },
+    {
+     "w": "L",
+     "t": "Do you have a [[liquidation]]?",
+     "chip": "Do you have a liquidation?"
+    },
+    {
+     "w": "T",
+     "t": "A liquidation? Is the store closing forever? Are they going bankrupt? You mean a clearance sale.",
+     "chip_ok": "A clearance sale",
+     "icon": "💸",
+     "lit": "liquidation = a company closing"
+    },
+    {
+     "w": "L",
+     "t": "Can I pay in [[deadlines]]?",
+     "chip": "Pay in deadlines"
+    },
+    {
+     "w": "T",
+     "t": "Deadlines? Like at work? Panic! Stress! You mean you want to pay in installments.",
+     "chip_ok": "Pay in installments",
+     "icon": "⏰",
+     "lit": "deadline = last day for work"
+    },
+    {
+     "w": "L",
+     "t": "Do you do [[envoys]] to my home?",
+     "chip": "Do you do envoys?"
+    },
+    {
+     "w": "T",
+     "t": "Envoys? Ambassadors from another country? With flags? They don't bring sofas! You mean delivery.",
+     "chip_ok": "Do you do delivery?",
+     "icon": "🏳",
+     "lit": "envoy = a diplomat"
+    },
+    {
+     "w": "L",
+     "t": "And can your team [[mount]] the bed?",
+     "chip": "Mount the bed"
+    },
+    {
+     "w": "T",
+     "t": "Mount the bed? Like a horse? Yeehaw! You want them to assemble the bed.",
+     "chip_ok": "Assemble the bed",
+     "icon": "🐎",
+     "lit": "mount = get on a horse"
+    },
+    {
+     "ask": "Quick test! How would you say it? Can I pay in deadlines?",
+     "answer": "Can I pay in installments?"
+    }
+   ]
+  },
+  {
+   "name": "AT THE BANK",
+   "scene": "bank",
+   "lines": [
+    {
+     "w": "L",
+     "t": "I need a [[lend]] for my new apartment.",
+     "chip": "I need a lend"
+    },
+    {
+     "w": "T",
+     "t": "A lend? That's not a thing! The verb is lend, but the money you get is a loan.",
+     "chip_ok": "I need a loan",
+     "icon": "❓",
+     "lit": "lend = only a verb"
+    },
+    {
+     "w": "L",
+     "t": "Are the [[interests]] high?",
+     "chip": "Are the interests high?"
+    },
+    {
+     "w": "T",
+     "t": "Interests? Like your hobbies? Tennis and painting? You mean the interest rate.",
+     "chip_ok": "Is the interest rate high?",
+     "icon": "🎾",
+     "lit": "interests = hobbies"
+    },
+    {
+     "w": "L",
+     "t": "Is there a [[commission]] for that?",
+     "chip": "Is there a commission?"
+    },
+    {
+     "w": "T",
+     "t": "A commission? Am I selling paintings? Do I get a percentage? You mean a fee.",
+     "chip_ok": "Is there a fee?",
+     "icon": "🖼",
+     "lit": "commission = money for selling"
+    },
+    {
+     "w": "L",
+     "t": "Where do I [[firm]]?",
+     "chip": "Where do I firm?"
+    },
+    {
+     "w": "T",
+     "t": "Firm? A firm is a company! You can't company a paper! You mean, where do I sign?",
+     "chip_ok": "Where do I sign?",
+     "icon": "🏢",
+     "lit": "firm = a company"
+    },
+    {
+     "w": "L",
+     "t": "My [[proprietary]] wants a big [[caution]].",
+     "chip": "Proprietary wants a caution"
+    },
+    {
+     "w": "T",
+     "t": "Two mistakes! The owner of your apartment is the landlord. And he wants a security deposit, not a caution sign!",
+     "chip_ok": "Landlord wants a deposit",
+     "icon": "⚠",
+     "lit": "caution = a warning sign"
+    },
+    {
+     "w": "L",
+     "t": "The monthly [[quote]] is five hundred.",
+     "chip": "The monthly quote"
+    },
+    {
+     "w": "T",
+     "t": "A quote? Like a famous sentence? To be or not to be? It's the monthly payment.",
+     "chip_ok": "The monthly payment",
+     "icon": "💬",
+     "lit": "quote = famous words"
+    },
+    {
+     "w": "L",
+     "t": "Can I [[extract]] some money today?",
+     "chip": "Extract some money"
+    },
+    {
+     "w": "T",
+     "t": "Extract? Like a dentist with a tooth? Ouch! From a bank account, you withdraw money.",
+     "chip_ok": "Withdraw some money",
+     "icon": "🦷",
+     "lit": "extract = pull out a tooth"
+    },
+    {
+     "w": "L",
+     "t": "Can I take it in [[effective]]?",
+     "chip": "Can I take it in effective?"
+    },
+    {
+     "w": "T",
+     "t": "Effective? Like a good medicine? Very effective! You mean in cash.",
+     "chip_ok": "Can I take it in cash?",
+     "icon": "💉",
+     "lit": "effective = it works well"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, I forgot my [[secret number]]!",
+     "chip": "My secret number"
+    },
+    {
+     "w": "T",
+     "t": "A secret number? Are you a spy? Agent double-oh-seven? It's your PIN.",
+     "chip_ok": "I forgot my PIN",
+     "icon": "🕵",
+     "lit": "secret number = spy stuff"
+    },
+    {
+     "w": "L",
+     "t": "Where is the [[cashier automatic]]?",
+     "chip": "The cashier automatic"
+    },
+    {
+     "w": "T",
+     "t": "Cashier automatic? Is it a robot lady? In English, it's an ATM. Or a cash machine.",
+     "chip_ok": "Where is the ATM?",
+     "icon": "👩‍💼",
+     "lit": "cashier = a person"
+    },
+    {
+     "ask": "Quick test! How would you say it? My proprietary wants a caution.",
+     "answer": "My landlord wants a security deposit."
+    }
+   ],
+   "intro": "Lily has furniture. Now she needs money! And the bank is full of tricky words."
+  },
+  {
+   "name": "AT THE NEW APARTMENT",
+   "scene": "home",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, my new [[floor]] is so big!",
+     "chip": "My new floor"
+    },
+    {
+     "w": "T",
+     "t": "Your floor? So only the floor is big? What about the walls? You mean your apartment.",
+     "chip_ok": "My new apartment",
+     "icon": "🕺",
+     "lit": "floor = what you walk on"
+    },
+    {
+     "w": "L",
+     "t": "Let's take the [[scale]] to the third floor.",
+     "chip": "Take the scale"
+    },
+    {
+     "w": "T",
+     "t": "The scale? To weigh yourself? You'll be heavier after the boxes! Take the stairs.",
+     "chip_ok": "Take the stairs",
+     "icon": "⚖",
+     "lit": "scale = to weigh things"
+    },
+    {
+     "w": "L",
+     "t": "Oh, hello! Are you my [[vicinity]]?",
+     "chip": "Are you my vicinity?"
+    },
+    {
+     "w": "T",
+     "t": "Vicinity means the area around a place. A person living next door is a neighbor.",
+     "chip_ok": "Are you my neighbor?",
+     "icon": "🗺",
+     "lit": "vicinity = the area nearby"
+    },
+    {
+     "w": "L",
+     "t": "Sorry to [[molest]] you!",
+     "chip": "Sorry to molest you"
+    },
+    {
+     "w": "T",
+     "t": "Whoa! Stop! Never say that! Molest is a terrible crime word! Say, sorry to bother you.",
+     "chip_ok": "Sorry to bother you",
+     "icon": "🚨",
+     "lit": "molest = a crime word"
+    },
+    {
+     "w": "T",
+     "t": "Plot twist! That one can get you in real trouble. Listen carefully."
+    },
+    {
+     "w": "L",
+     "t": "Do you hear a lot of [[rumor]] at night?",
+     "chip": "A lot of rumor"
+    },
+    {
+     "w": "T",
+     "t": "Rumors? Gossip about the neighbors? Well, maybe! But loud sounds are noise.",
+     "chip_ok": "A lot of noise",
+     "icon": "🗣",
+     "lit": "rumor = gossip"
+    },
+    {
+     "w": "L",
+     "t": "Wow, the living room has a [[chimney]]!",
+     "chip": "It has a chimney"
+    },
+    {
+     "w": "T",
+     "t": "A chimney is on the roof! Are you Santa Claus? The fire inside the room is a fireplace.",
+     "chip_ok": "It has a fireplace",
+     "icon": "🎅",
+     "lit": "chimney = on the roof"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, the [[tube]] under the sink is leaking!",
+     "chip": "The tube is leaking"
+    },
+    {
+     "w": "T",
+     "t": "A tube? Like the London subway? Or toothpaste? Water goes through a pipe.",
+     "chip_ok": "The pipe is leaking",
+     "icon": "🪥",
+     "lit": "tube = toothpaste or subway"
+    },
+    {
+     "w": "L",
+     "t": "Can I [[extend]] my clothes on the balcony?",
+     "chip": "Extend my clothes"
+    },
+    {
+     "w": "T",
+     "t": "Extend? Make your clothes longer? Like magic pants? You hang your clothes out to dry.",
+     "chip_ok": "Hang my clothes out",
+     "icon": "👖",
+     "lit": "extend = make longer"
+    },
+    {
+     "w": "L",
+     "t": "Put the soup in a plastic [[recipient]].",
+     "chip": "A plastic recipient"
+    },
+    {
+     "w": "T",
+     "t": "A recipient? The person who gets a letter? Put the soup in a plastic container.",
+     "chip_ok": "A plastic container",
+     "icon": "✉",
+     "lit": "recipient = a person who gets mail"
+    },
+    {
+     "w": "L",
+     "t": "On Friday I'll have an [[inauguration]] party!",
+     "chip": "An inauguration party"
+    },
+    {
+     "w": "T",
+     "t": "An inauguration? Are you the new president? Speech! Flags! It's a housewarming party.",
+     "chip_ok": "A housewarming party",
+     "icon": "🎖",
+     "lit": "inauguration = new president"
+    },
+    {
+     "ask": "Quick test! How would you say it? Do you hear a lot of rumor at night?",
+     "answer": "Do you hear a lot of noise at night?"
+    }
+   ],
+   "intro": "Lily got the keys! But wait until you hear what she says to her new neighbor."
+  },
+  {
+   "name": "AT THE CLINIC",
+   "scene": "clinic",
+   "lines": [
+    {
+     "w": "L",
+     "t": "I need a [[medic]], please!",
+     "chip": "I need a medic"
+    },
+    {
+     "w": "T",
+     "t": "A medic? Are we at war? Is there a battle? In a clinic, you ask for a doctor.",
+     "chip_ok": "I need a doctor",
+     "icon": "🪖",
+     "lit": "medic = a soldier doctor"
+    },
+    {
+     "w": "L",
+     "t": "I have a terrible [[pain of head]].",
+     "chip": "A pain of head"
+    },
+    {
+     "w": "T",
+     "t": "A pain of head? Sounds like an old poem. In English, it's a headache.",
+     "chip_ok": "A terrible headache",
+     "icon": "📜",
+     "lit": "pain of head = poetry"
+    },
+    {
+     "w": "L",
+     "t": "I think I also have [[catarrh]].",
+     "chip": "I have catarrh"
+    },
+    {
+     "w": "T",
+     "t": "Catarrh? That sounds like a disease from an old Victorian novel! You just have a cold.",
+     "chip_ok": "I have a cold",
+     "icon": "🎩",
+     "lit": "catarrh = an old-fashioned word"
+    },
+    {
+     "w": "L",
+     "t": "I'm here for a [[revision]].",
+     "chip": "I'm here for a revision"
+    },
+    {
+     "w": "T",
+     "t": "A revision? Are you studying for exams? Your body is not homework! It's a check-up.",
+     "chip_ok": "I'm here for a check-up",
+     "icon": "📚",
+     "lit": "revision = studying for exams"
+    },
+    {
+     "w": "L",
+     "t": "And can you check my [[tension]]?",
+     "chip": "Check my tension"
+    },
+    {
+     "w": "T",
+     "t": "Your tension? Are you stressed? Well, after moving, yes! You mean your blood pressure.",
+     "chip_ok": "Check my blood pressure",
+     "icon": "😬",
+     "lit": "tension = stress"
+    },
+    {
+     "w": "L",
+     "t": "Here is my [[assurance]] card.",
+     "chip": "My assurance card"
+    },
+    {
+     "w": "T",
+     "t": "Assurance means confidence. I'm sure! For a doctor, you need health insurance.",
+     "chip_ok": "My insurance card",
+     "icon": "💪",
+     "lit": "assurance = confidence"
+    },
+    {
+     "w": "L",
+     "t": "Do I need a [[radiography]]?",
+     "chip": "Do I need a radiography?"
+    },
+    {
+     "w": "T",
+     "t": "Radiography is the name of the science. The picture of your bones is an X-ray.",
+     "chip_ok": "Do I need an X-ray?",
+     "icon": "🔬",
+     "lit": "radiography = the science"
+    },
+    {
+     "w": "L",
+     "t": "Should I take [[pastilles]]?",
+     "chip": "Should I take pastilles?"
+    },
+    {
+     "w": "T",
+     "t": "Pastilles are little sweets for your throat! Candy won't help! Take pills.",
+     "chip_ok": "Should I take pills?",
+     "icon": "🍬",
+     "lit": "pastille = a candy"
+    },
+    {
+     "w": "L",
+     "t": "If it gets worse, I go to [[urgencies]]?",
+     "chip": "I go to urgencies?"
+    },
+    {
+     "w": "T",
+     "t": "Urgencies? That's not a place! It's the emergency room. Or the E.R.",
+     "chip_ok": "I go to the emergency room",
+     "icon": "🏥",
+     "lit": "urgency = a feeling"
+    },
+    {
+     "w": "L",
+     "t": "And I need new [[glasses of contact]].",
+     "chip": "Glasses of contact"
+    },
+    {
+     "w": "T",
+     "t": "Glasses of contact? Glasses that call people? You need contact lenses.",
+     "chip_ok": "Contact lenses",
+     "icon": "📞",
+     "lit": "glasses of contact = glasses that call"
+    },
+    {
+     "ask": "Quick test! How would you say it? Should I take pastilles?",
+     "answer": "Should I take pills?"
+    }
+   ],
+   "intro": "After moving day, Lily is exhausted. Next stop: a new doctor. Watch out!"
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "I need a lavatory for my clothes.",
+     "I need a washing machine for my clothes."
+    ],
+    [
+     "I need an aspirator for the floor.",
+     "I need a vacuum cleaner for the floor."
+    ],
+    [
+     "Do you do envoys?",
+     "Do you do delivery?"
+    ],
+    [
+     "I need a lend.",
+     "I need a loan."
+    ],
+    [
+     "Where do I firm?",
+     "Where do I sign?"
+    ],
+    [
+     "I forgot my secret number.",
+     "I forgot my PIN."
+    ],
+    [
+     "Sorry to molest you.",
+     "Sorry to bother you."
+    ],
+    [
+     "The tube is leaking.",
+     "The pipe is leaking."
+    ],
+    [
+     "I have a pain of head.",
+     "I have a headache."
+    ],
+    [
+     "I'm here for a revision.",
+     "I'm here for a check-up."
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Now I need a lavatory... I mean, a washing machine!"
+    }
+   ]
+  }
+ ]
+}

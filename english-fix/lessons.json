@@ -1394,5 +1394,368 @@
     "t": "Perfect. My sister gets her box, and grandma gets her postcard. No tails this time!"
    }
   ]
+ },
+ {
+  "id": "wedding7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "COMPROMISED?!",
+   "bad": "My sister is compromised",
+   "good": "My sister is engaged",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Big news, Ben! My sister is [[compromised]]!",
+    "chip": "My sister is compromised",
+    "hook": "WAS SHE HACKED?!"
+   },
+   {
+    "w": "T",
+    "t": "Compromised?! Like a hacked bank account? Call the police! You mean she's engaged.",
+    "chip_ok": "My sister is engaged"
+   },
+   {
+    "w": "T",
+    "t": "Congratulations! Did he give her a ring?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "Yes! A gold [[alliance]].",
+    "chip": "A gold alliance"
+   },
+   {
+    "w": "T",
+    "t": "An alliance? Is it a wedding or a war treaty? It's a wedding ring.",
+    "chip_ok": "A gold wedding ring"
+   },
+   {
+    "w": "T",
+    "t": "Who stands next to the groom?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "My brother. He's the [[godfather]].",
+    "chip": "He's the godfather"
+   },
+   {
+    "w": "T",
+    "t": "The godfather? A mafia wedding? Nobody move! He's the best man.",
+    "chip_ok": "He's the best man"
+   },
+   {
+    "w": "T",
+    "t": "Big party?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "Huge! Two hundred [[invited]].",
+    "chip": "Two hundred invited"
+   },
+   {
+    "w": "T",
+    "t": "Two hundred invited? Invited to what, a robbery? The people at a wedding are guests.",
+    "chip_ok": "Two hundred guests"
+   },
+   {
+    "w": "T",
+    "t": "And what will you wear?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "I bought a beautiful new [[toilet]]!",
+    "chip": "A new toilet"
+   },
+   {
+    "w": "T",
+    "t": "A toilet?! You'll wear a toilet to a wedding? It's an outfit! Or a dress.",
+    "chip_ok": "A new outfit"
+   },
+   {
+    "w": "T",
+    "t": "And the dessert?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "A giant [[cake of wedding]].",
+    "chip": "A cake of wedding"
+   },
+   {
+    "w": "T",
+    "t": "Cake of wedding? That sounds like a sad old poem. In English, just say wedding cake.",
+    "chip_ok": "A wedding cake"
+   },
+   {
+    "w": "T",
+    "t": "And after the party?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "They go on a [[travel of honey]] to Bali.",
+    "chip": "A travel of honey"
+   },
+   {
+    "w": "T",
+    "t": "A travel of honey? Are they bees? It's a honeymoon!",
+    "chip_ok": "A honeymoon"
+   },
+   {
+    "w": "L",
+    "t": "Okay! Engaged, wedding ring, best man, guests, outfit... and a honeymoon. Nobody's compromised!"
+   }
+  ]
+ },
+ {
+  "id": "vet7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "EMBARRASSED DOG?!",
+   "bad": "My dog is embarrassed",
+   "good": "My dog is pregnant",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Doctor, help! My dog Luna is [[embarrassed]]!",
+    "chip": "My dog is embarrassed",
+    "hook": "DID SHE TRIP IN PUBLIC?!"
+   },
+   {
+    "w": "T",
+    "t": "Embarrassed? Did she trip in front of the other dogs? Oh! You mean she's pregnant! Puppies!",
+    "chip_ok": "My dog is pregnant"
+   },
+   {
+    "w": "T",
+    "t": "Wonderful! What kind of dog is she?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "What [[race]]? She's a poodle.",
+    "chip": "What race is she?"
+   },
+   {
+    "w": "T",
+    "t": "A race? Is she running in the Olympics? Gold medal for Luna! You mean a breed.",
+    "chip_ok": "What breed is she?"
+   },
+   {
+    "w": "T",
+    "t": "Does she behave well?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "Mostly. But sometimes she does her [[necessities]] on the kitchen floor.",
+    "chip": "She does her necessities"
+   },
+   {
+    "w": "T",
+    "t": "Her necessities? Like bread and milk? Say she does her business. Or she has accidents.",
+    "chip_ok": "She does her business"
+   },
+   {
+    "w": "T",
+    "t": "Does she have a name tag?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "Yes, on her pink [[necklace]].",
+    "chip": "Her pink necklace"
+   },
+   {
+    "w": "T",
+    "t": "A necklace? Is she a fashion model? Dogs wear a collar.",
+    "chip_ok": "Her pink collar"
+   },
+   {
+    "w": "T",
+    "t": "Is she protected?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "She needs her [[vacuum]] today.",
+    "chip": "She needs her vacuum"
+   },
+   {
+    "w": "T",
+    "t": "A vacuum? To clean the dog?! She needs her vaccine.",
+    "chip_ok": "She needs her vaccine"
+   },
+   {
+    "w": "T",
+    "t": "What does she eat?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Only [[croquettes]].",
+    "chip": "Only croquettes"
+   },
+   {
+    "w": "T",
+    "t": "Croquettes? Fried potato snacks? That's my dinner! For dogs, it's dry food. Kibble.",
+    "chip_ok": "Only dry food"
+   },
+   {
+    "w": "T",
+    "t": "Any other problem?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "She's very [[sensible]] when I leave.",
+    "chip": "She's very sensible"
+   },
+   {
+    "w": "T",
+    "t": "Sensible? Does she pay her taxes? She's very sensitive.",
+    "chip_ok": "She's very sensitive"
+   },
+   {
+    "w": "L",
+    "t": "Thanks, doctor! Pregnant, sensitive, and she needs a collar. Not embarrassed!"
+   }
+  ]
+ },
+ {
+  "id": "train7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "LOST A TRAIN?!",
+   "bad": "I lost the train",
+   "good": "I missed the train",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, it's a disaster! I [[lost]] the train!",
+    "chip": "I lost the train",
+    "hook": "A WHOLE TRAIN?!"
+   },
+   {
+    "w": "T",
+    "t": "You lost a whole train? Check your pockets! You mean you missed the train.",
+    "chip_ok": "I missed the train"
+   },
+   {
+    "w": "T",
+    "t": "Okay, buy a new ticket. What kind?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "A [[go and back]] ticket, please.",
+    "chip": "A go and back ticket"
+   },
+   {
+    "w": "T",
+    "t": "Go and back? That sounds like a dance move! Left, right, go and back! It's a round-trip ticket.",
+    "chip_ok": "A round-trip ticket"
+   },
+   {
+    "w": "T",
+    "t": "Where do you sit?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "I want a [[place]] by the window.",
+    "chip": "A place by the window"
+   },
+   {
+    "w": "T",
+    "t": "A place? Like a city? A whole town by the window? You want a seat by the window.",
+    "chip_ok": "A seat by the window"
+   },
+   {
+    "w": "T",
+    "t": "Where's the train?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "On [[quay]] number five.",
+    "chip": "On quay five"
+   },
+   {
+    "w": "T",
+    "t": "Quay? Are we taking a boat now? Where's my captain's hat? It's platform five.",
+    "chip_ok": "On platform five"
+   },
+   {
+    "w": "T",
+    "t": "Which part of the train?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "[[Wagon]] number three.",
+    "chip": "Wagon three"
+   },
+   {
+    "w": "T",
+    "t": "Wagon? Are we cowboys now? Yeehaw! It's car number three. Or carriage.",
+    "chip_ok": "Car three"
+   },
+   {
+    "w": "T",
+    "t": "Who checks the tickets?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "The [[controller]].",
+    "chip": "The controller"
+   },
+   {
+    "w": "T",
+    "t": "A controller? Like for a PlayStation? Press X to check tickets! It's the conductor.",
+    "chip_ok": "The conductor"
+   },
+   {
+    "w": "T",
+    "t": "Do you change trains?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Yes, in Paris. I really can't lose my [[correspondence]] there.",
+    "chip": "My correspondence"
+   },
+   {
+    "w": "T",
+    "t": "Your correspondence? Your letters? You mean your connection!",
+    "chip_ok": "My connection"
+   },
+   {
+    "w": "L",
+    "t": "Got it. Round trip, platform five, car three. And this time, I won't miss the train!"
+   }
+  ]
  }
 ]

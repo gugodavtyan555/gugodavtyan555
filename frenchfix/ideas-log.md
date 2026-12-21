@@ -47,3 +47,4 @@ Format: date · status · title · hook · formula/theme
 2026-12-19 · PRODUCED (ep35, Short 73.5 s) · «Le voisin bruyant» · je suis ennuyée→agacée (hook), la porte prochaine→à côté, tourner en bas→baisser, prendre un examen→passer, joindre la fête→venir, pas un grand affaire→pas grave, merci pour comprendre→de votre compréhension
 2026-12-20 · PRODUCED (ep36, Short 69.1 s) · «Premier jour à la fac» · collège→fac (hook), ma majeure→je fais des études de, attendre le cours→assister, demandant→exigeant, un A→16 sur 20, éventuellement→finalement, se rencontrer→se retrouver
 2026-12-21 · PRODUCED (ep37, Short 73.8 s) · «Cours de cuisine» · poison→poisson (hook), tourner le four→allumer, bouillir l'eau→faire bouillir, crème lourde→entière, j'ai brûlé ma main→je me suis brûlé la main, ça goûte bon→ça a bon goût, merci pour la classe→pour le cours
+2026-12-21 · PRODUCED (ep38 LONG) · «Le poison est prêt ?!» : ep34+ep35+ep36+ep37 + test 11

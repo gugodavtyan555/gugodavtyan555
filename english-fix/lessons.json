@@ -1757,5 +1757,126 @@
     "t": "Got it. Round trip, platform five, car three. And this time, I won't miss the train!"
    }
   ]
+ },
+ {
+  "id": "xmas7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "BALLS ON TREE?!",
+   "bad": "Balls on the tree",
+   "good": "Ornaments on the tree",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, help me hang these shiny [[balls]] on the tree!",
+    "chip": "Balls on the tree",
+    "hook": "IS THE TREE PLAYING FOOTBALL?!"
+   },
+   {
+    "w": "T",
+    "t": "Balls? Is the tree playing football now? Goal! Those are ornaments. Or baubles.",
+    "chip_ok": "Ornaments on the tree"
+   },
+   {
+    "w": "T",
+    "t": "Nice! What goes on the door?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "A big green [[crown]]!",
+    "chip": "A green crown"
+   },
+   {
+    "w": "T",
+    "t": "A crown? Is the door a king now? Your majesty, the door! It's a wreath.",
+    "chip_ok": "A green wreath"
+   },
+   {
+    "w": "T",
+    "t": "And by the fireplace?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "Our [[Christmas socks]] for the presents.",
+    "chip": "Christmas socks"
+   },
+   {
+    "w": "T",
+    "t": "Socks? Santa won't put gifts in your dirty socks! The big ones are Christmas stockings.",
+    "chip_ok": "Christmas stockings"
+   },
+   {
+    "w": "T",
+    "t": "Did you write to your friends?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "Yes, I sent [[felicitations]] to everyone.",
+    "chip": "I sent felicitations"
+   },
+   {
+    "w": "T",
+    "t": "Felicitations? So formal! Did you write to the queen? You sent Christmas cards.",
+    "chip_ok": "I sent Christmas cards"
+   },
+   {
+    "w": "T",
+    "t": "What about outside?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "Let's build a [[man of snow]]!",
+    "chip": "A man of snow"
+   },
+   {
+    "w": "T",
+    "t": "A man of snow? That sounds like a sad movie title. Just say snowman!",
+    "chip_ok": "A snowman"
+   },
+   {
+    "w": "T",
+    "t": "And on December thirty-first?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "We celebrate the [[old night]]!",
+    "chip": "The old night"
+   },
+   {
+    "w": "T",
+    "t": "The old night? Is the night tired? Does it need glasses? It's New Year's Eve.",
+    "chip_ok": "New Year's Eve"
+   },
+   {
+    "w": "T",
+    "t": "And at midnight?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "We watch the [[artificial fires]]!",
+    "chip": "The artificial fires"
+   },
+   {
+    "w": "T",
+    "t": "Artificial fires? Fake fire? Plastic flames? Boom in the sky is fireworks!",
+    "chip_ok": "The fireworks"
+   },
+   {
+    "w": "L",
+    "t": "Okay! Ornaments, a wreath, stockings and fireworks. Merry Christmas, Ben! No balls this year!"
+   }
+  ]
  }
 ]

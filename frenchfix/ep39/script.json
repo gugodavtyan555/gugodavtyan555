@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Avec toutes mes relations ! Elles arrivent ce soir !",
+   "pause": 0.15,
+   "say": "Avec toutes mes relations ! Elles arrivent ce soir !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Tes relations ?! Tous tes ex à Noël ?! Bonne chance ! Pour la famille, on dit : avec tous mes proches.",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Super ! Et la maison est prête ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Presque ! Je dois encore décorer l'arbre.",
+   "pause": 0.2,
+   "say": "Presque ! Je dois encore décorer l'arbre."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "L'arbre ? Dans le jardin ? À Noël, on décore le sapin !",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Et dehors, sur le balcon ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "J'ai mis des lumières de Noël partout !",
+   "pause": 0.2,
+   "say": "J'ai mis des lumières de Noël partout !"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Des lumières ? Comme des lampes de bureau ? Pour Noël, on dit : des guirlandes lumineuses.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et toi, tu portes quoi ce soir ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Un pull de Noël très laid ! C'est la tradition !",
+   "pause": 0.2,
+   "say": "Un pull de Noël très laid ! C'est la tradition !"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Laid, c'est correct, mais un peu formel. Pour un pull de Noël, on dit : un pull moche !",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Le dîner est servi !",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Venez, prenez un siège !",
+   "pause": 0.15,
+   "say": "Venez, prenez un siège !"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Prendre un siège ? Pour l'emporter ? On dit : asseyez-vous !",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Et maintenant, le champagne !",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Je fais un toast !",
+   "pause": 0.15,
+   "say": "Je fais un toast !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Un toast ? Avec du beurre ? On dit : je porte un toast !",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Merci pour cette belle soirée, Léa !",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Merci à vous ! Joyeuses vacances à tous !",
+   "pause": 0.2,
+   "say": "Merci à vous ! Joyeuses vacances à tous !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Joyeuses vacances ? On part à la plage ? Pour Noël et le Nouvel An, on dit : bonnes fêtes ! Bonnes fêtes à tous !",
+   "pause": 0.2
+  }
+ ]
+}

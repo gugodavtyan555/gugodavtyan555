@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Toutes ses relations… à Noël ?! 😳",
+ "teaser": {
+  "wrong": "Toutes mes relations",
+  "right": "Tous mes proches",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#34d399",
+  "g2": "#3b0a0a",
+  "dk": "#160303",
+  "awn": "#b91c1c",
+  "awd": "#14532d",
+  "c1": "#8f4b4b",
+  "c2": "#2f6b4a",
+  "c3": "#1c4731",
+  "items": [
+   "🎄"
+  ]
+ },
+ "react": [
+  "😂",
+  "🎄",
+  "😳",
+  "🙈",
+  "😅",
+  "🎁"
+ ],
+ "cover": {
+  "a": "Tous ses ex",
+  "pill": "🎄 LE RÉVEILLON EN FAMILLE",
+  "b": "À NOËL ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Avec [[toutes mes relations !]] Elles arrivent ce soir !",
+  "tz2": "Tes relations ?! Tous tes ex à Noël ?! Bonne chance ! Pour la famille, on dit : {{avec tous mes proches.}}",
+  "1b": "Presque ! Je dois encore [[décorer l'arbre.]]",
+  "1c": "L'arbre ? Dans le jardin ? À Noël, on décore {{le sapin !}}",
+  "2b": "J'ai mis [[des lumières de Noël]] partout !",
+  "2c": "Des lumières ? Comme des lampes de bureau ? Pour Noël, on dit : {{des guirlandes lumineuses.}}",
+  "3b": "[[Un pull de Noël très laid !]] C'est la tradition !",
+  "3c": "Laid, c'est correct, mais un peu formel. Pour un pull de Noël, on dit : {{un pull moche !}}",
+  "4b": "Venez, [[prenez un siège !]]",
+  "4c": "Prendre un siège ? Pour l'emporter ? On dit : {{asseyez-vous !}}",
+  "5b": "[[Je fais un toast !]]",
+  "5c": "Un toast ? Avec du beurre ? On dit : {{je porte un toast !}}",
+  "6b": "Merci à vous ! [[Joyeuses vacances]] à tous !",
+  "6c": "Joyeuses vacances ? On part à la plage ? Pour Noël et le Nouvel An, on dit : {{bonnes fêtes !}} Bonnes fêtes à tous !"
+ },
+ "dlg": [
+  {
+   "wrong": "Décorer l'arbre",
+   "right": "Décorer le sapin"
+  },
+  {
+   "wrong": "Des lumières de Noël",
+   "right": "Des guirlandes lumineuses"
+  },
+  {
+   "wrong": "Un pull laid",
+   "right": "Un pull moche"
+  },
+  {
+   "wrong": "Prenez un siège",
+   "right": "Asseyez-vous"
+  },
+  {
+   "wrong": "Faire un toast",
+   "right": "Porter un toast"
+  },
+  {
+   "wrong": "Joyeuses vacances",
+   "right": "Bonnes fêtes"
+  }
+ ]
+}

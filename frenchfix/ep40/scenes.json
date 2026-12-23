@@ -50,15 +50,15 @@
   "1b": "Non, je dois louer [[des bottes de ski.]]",
   "1c": "Des bottes ? Pour aller à la ferme ? Pour skier, on dit : {{des chaussures de ski.}}",
   "2b": "J'ai [[mes lunettes de ski,]] c'est bon !",
-  "2c": "Des lunettes, c'est possible, mais les grandes lunettes qui couvrent les yeux, on dit : {{un masque de ski.}}",
+  "2c": "Pour les grandes lunettes de ski, on dit : {{un masque de ski.}}",
   "3b": "Oui, [[une leçon privée avec un instructeur.]]",
-  "3c": "Une leçon privée, un instructeur ? On est à l'armée ? Au ski, on dit : {{un cours particulier avec un moniteur.}}",
+  "3c": "Un instructeur ? On est à l'armée ? Au ski, on dit : {{un cours particulier avec un moniteur.}}",
   "4b": "Non, [[je ne peux pas skier très bien.]]",
   "4c": "Tu ne peux pas ? Ou tu ne sais pas ? On dit : {{je ne sais pas bien skier.}}",
   "5b": "Par [[la course noire !]]",
   "5c": "Une course ? C'est un marathon ? On dit : {{la piste noire !}}",
   "6b": "D'accord… Je vais commencer par [[la colline des bébés.]]",
-  "6c": "La colline des bébés ? Pour les débutants, on dit : {{la piste verte.}} Ou le jardin des neiges ! Allez, bon ski, Léa !"
+  "6c": "La colline des bébés ? Pour les débutants, on dit : {{la piste verte.}} Bon ski, Léa !"
  },
  "dlg": [
   {

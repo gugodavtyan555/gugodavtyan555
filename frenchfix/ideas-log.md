@@ -49,3 +49,4 @@ Format: date · status · title · hook · formula/theme
 2026-12-21 · PRODUCED (ep37, Short 73.8 s) · «Cours de cuisine» · poison→poisson (hook), tourner le four→allumer, bouillir l'eau→faire bouillir, crème lourde→entière, j'ai brûlé ma main→je me suis brûlé la main, ça goûte bon→ça a bon goût, merci pour la classe→pour le cours
 2026-12-21 · PRODUCED (ep38 LONG) · «Le poison est prêt ?!» : ep34+ep35+ep36+ep37 + test 11
 2026-12-22 · PRODUCED (ep39, Short 73.8 s) · «Le réveillon en famille» · mes relations→mes proches (hook), l'arbre→le sapin, lumières→guirlandes lumineuses, pull laid→moche, prenez un siège→asseyez-vous, faire un toast→porter, joyeuses vacances→bonnes fêtes
+2026-12-23 · PRODUCED (ep40, Short 74.2 s) · «Au ski» · billet pour l'ascenseur→forfait (hook), bottes de ski→chaussures, lunettes de ski→masque, leçon privée/instructeur→cours particulier/moniteur, je ne peux pas skier→je ne sais pas, course noire→piste noire, colline des bébés→piste verte

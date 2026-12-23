@@ -1,0 +1,411 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "chip0": "🚕 EN TAXI",
+ "rcChip": "🎯 À TOI DE JOUER",
+ "scenes": [
+  [
+   1,
+   "🚕 EN TAXI"
+  ],
+  [
+   2,
+   "🩺 CHEZ LE MÉDECIN"
+  ],
+  [
+   3,
+   "🎄 LE RÉVEILLON"
+  ],
+  [
+   4,
+   "⛷️ AU SKI"
+  ],
+  [
+   5,
+   "🎯 À TOI DE JOUER"
+  ]
+ ],
+ "chapters": [
+  {
+   "s": "s1",
+   "theme": {
+    "g1": "#facc15",
+    "g2": "#1e293b",
+    "dk": "#0b1020",
+    "awn": "#ca8a04",
+    "awd": "#713f12"
+   }
+  },
+  {
+   "s": "s2",
+   "theme": {
+    "g1": "#60a5fa",
+    "g2": "#0c2a40",
+    "dk": "#04121c",
+    "awn": "#2563eb",
+    "awd": "#1e3a8a"
+   }
+  },
+  {
+   "s": "s3",
+   "theme": {
+    "g1": "#34d399",
+    "g2": "#3b0a0a",
+    "dk": "#160303",
+    "awn": "#b91c1c",
+    "awd": "#14532d"
+   }
+  },
+  {
+   "s": "s4",
+   "theme": {
+    "g1": "#7dd3fc",
+    "g2": "#0c2a40",
+    "dk": "#04121c",
+    "awn": "#0369a1",
+    "awd": "#0c4a6e"
+   }
+  },
+  {
+   "s": "rc",
+   "theme": {
+    "g1": "#22c55e",
+    "g2": "#14532d",
+    "dk": "#04140a",
+    "awn": "#22c55e",
+    "awd": "#166534"
+   }
+  }
+ ],
+ "cdq": true,
+ "teaser": {
+  "wrong": "Toutes mes relations",
+  "n": null
+ },
+ "recapMap": [
+  {
+   "wrong": "",
+   "right": "La gare"
+  },
+  {
+   "wrong": "",
+   "right": "Je suis pressée"
+  },
+  {
+   "wrong": "",
+   "right": "Gardez la monnaie"
+  },
+  {
+   "wrong": "",
+   "right": "Un rendez-vous"
+  },
+  {
+   "wrong": "",
+   "right": "Une ordonnance"
+  },
+  {
+   "wrong": "",
+   "right": "J'ai le nez bouché"
+  },
+  {
+   "wrong": "",
+   "right": "Tous mes proches"
+  },
+  {
+   "wrong": "",
+   "right": "Porter un toast"
+  },
+  {
+   "wrong": "",
+   "right": "Un forfait"
+  },
+  {
+   "wrong": "",
+   "right": "Des chaussures de ski"
+  },
+  {
+   "wrong": "",
+   "right": "Je ne sais pas bien skier"
+  }
+ ],
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "🚕 EN TAXI",
+  "🚕 EN TAXI",
+  "🚕 EN TAXI",
+  "🚕 EN TAXI",
+  "🚕 EN TAXI",
+  "🚕 EN TAXI",
+  "🚕 EN TAXI",
+  "🩺 CHEZ LE MÉDECIN",
+  "🩺 CHEZ LE MÉDECIN",
+  "🩺 CHEZ LE MÉDECIN",
+  "🩺 CHEZ LE MÉDECIN",
+  "🩺 CHEZ LE MÉDECIN",
+  "🩺 CHEZ LE MÉDECIN",
+  "🩺 CHEZ LE MÉDECIN",
+  "🎄 LE RÉVEILLON",
+  "🎄 LE RÉVEILLON",
+  "🎄 LE RÉVEILLON",
+  "🎄 LE RÉVEILLON",
+  "🎄 LE RÉVEILLON",
+  "🎄 LE RÉVEILLON",
+  "🎄 LE RÉVEILLON",
+  "⛷️ AU SKI",
+  "⛷️ AU SKI",
+  "⛷️ AU SKI",
+  "⛷️ AU SKI",
+  "⛷️ AU SKI",
+  "⛷️ AU SKI",
+  "⛷️ AU SKI"
+ ],
+ "disp": {
+  "tz": "[[Avec toutes mes relations ! Elles arrivent ce soir !]]",
+  "1b": "[[À la station de train, s'il vous plaît.]]",
+  "1c": "La station ? Pour faire le plein ? Pour les trains, on dit : {{à la gare.}}",
+  "1e": "{{À la gare.}}",
+  "2b": "[[Oui, pouvez-vous ouvrir le tronc ?]]",
+  "2c": "Le tronc, c'est pour les arbres ! Dans une voiture, on dit : {{le coffre.}}",
+  "2e": "{{Le coffre.}}",
+  "3b": "[[Oui, vite, je suis en hâte !]]",
+  "3c": "En hâte ? C'est du français du Moyen Âge ! On dit : {{je suis pressée !}}",
+  "3e": "{{Je suis pressée !}}",
+  "4b": "[[Au centre, et tournez à la droite.]]",
+  "4c": "Pas d'article ici ! On dit simplement : {{tournez à droite.}}",
+  "4e": "{{Tournez à droite.}}",
+  "5b": "[[Non, allez directement, c'est plus court.]]",
+  "5c": "Directement, ça veut dire sans s'arrêter ! Pour la direction, on dit : {{allez tout droit.}}",
+  "5e": "{{Allez tout droit.}}",
+  "6b": "[[Super ! Combien coûte le trip ?]]",
+  "6c": "Le trip ?! Ici, c'est un taxi, pas une soirée ! On dit : {{la course.}}",
+  "6e": "{{La course.}}",
+  "7b": "[[Voilà vingt-cinq. Gardez le change !]]",
+  "7c": "Le change ? Je ne suis pas une banque ! On dit : {{gardez la monnaie.}} Merci !",
+  "7e": "{{Gardez la monnaie.}}",
+  "8b": "[[Oui, j'ai un appointement à dix heures.]]",
+  "8c": "Un appointement, c'est un salaire ! On dit : {{un rendez-vous.}}",
+  "8e": "{{Un rendez-vous.}}",
+  "9b": "[[J'ai une température depuis hier.]]",
+  "9c": "Tout le monde a une température ! Quand elle est trop haute, on dit : {{j'ai de la fièvre.}}",
+  "9e": "{{J'ai de la fièvre.}}",
+  "10b": "[[Non, je suis très constipée.]]",
+  "10c": "Constipée ?! Ça, c'est le ventre ! Pour le nez, on dit : {{j'ai le nez bouché.}}",
+  "10e": "{{J'ai le nez bouché.}}",
+  "11b": "[[Oui, j'ai une injure au genou.]]",
+  "11c": "Une injure ? Votre genou vous a insultée ? On dit : {{une blessure.}}",
+  "11e": "{{Une blessure.}}",
+  "12b": "[[Oui, une médecine contre la douleur.]]",
+  "12c": "La médecine, c'est ce que j'ai étudié pendant dix ans ! On dit : {{un médicament.}}",
+  "12e": "{{Un médicament.}}",
+  "13b": "[[D'accord. Vous pouvez me donner une note pour mon travail ?]]",
+  "13c": "Une note ? Comme à l'école ? Pour le travail, on dit : {{un arrêt de travail.}}",
+  "13e": "{{Un arrêt de travail.}}",
+  "14b": "[[Merci ! Vous me donnez une prescription ?]]",
+  "14c": "Une prescription ? Pour les médicaments, on dit : {{une ordonnance.}} Reposez-vous !",
+  "14e": "{{Une ordonnance.}}",
+  "15b": "[[Avec toutes mes relations ! Elles arrivent ce soir !]]",
+  "15c": "Tes relations ?! Tous tes ex à Noël ?! Bonne chance ! Pour la famille, on dit : {{avec tous mes proches.}}",
+  "15e": "{{Avec tous mes proches.}}",
+  "16b": "[[Presque ! Je dois encore décorer l'arbre.]]",
+  "16c": "L'arbre ? Dans le jardin ? À Noël, on décore {{le sapin !}}",
+  "16e": "{{Le sapin !}}",
+  "17b": "[[J'ai mis des lumières de Noël partout !]]",
+  "17c": "Des lumières ? Comme des lampes de bureau ? Pour Noël, on dit : {{des guirlandes lumineuses.}}",
+  "17e": "{{Des guirlandes lumineuses.}}",
+  "18b": "[[Un pull de Noël très laid ! C'est la tradition !]]",
+  "18c": "Laid, c'est correct, mais un peu formel. Pour un pull de Noël, on dit : {{un pull moche !}}",
+  "18e": "{{Un pull moche !}}",
+  "19b": "[[Venez, prenez un siège !]]",
+  "19c": "Prendre un siège ? Pour l'emporter ? On dit : {{asseyez-vous !}}",
+  "19e": "{{Asseyez-vous !}}",
+  "20b": "[[Je fais un toast !]]",
+  "20c": "Un toast ? Avec du beurre ? On dit : {{je porte un toast !}}",
+  "20e": "{{Je porte un toast !}}",
+  "21b": "[[Merci à vous ! Joyeuses vacances à tous !]]",
+  "21c": "Joyeuses vacances ? On part à la plage ? Pour Noël et le Nouvel An, on dit : {{bonnes fêtes !}} Bonnes fêtes à tous !",
+  "21e": "{{Bonnes fêtes !}}",
+  "22b": "[[Oui ! Je voudrais un billet pour l'ascenseur, s'il vous plaît.]]",
+  "22c": "L'ascenseur ?! Tu skies dans un immeuble ?! Pour les remontées mécaniques, on dit : {{un forfait, s'il vous plaît !}}",
+  "22e": "{{Un forfait, s'il vous plaît !}}",
+  "23b": "[[Non, je dois louer des bottes de ski.]]",
+  "23c": "Des bottes ? Pour aller à la ferme ? Pour skier, on dit : {{des chaussures de ski.}}",
+  "23e": "{{Des chaussures de ski.}}",
+  "24b": "[[J'ai mes lunettes de ski, c'est bon !]]",
+  "24c": "Pour les grandes lunettes de ski, on dit : {{un masque de ski.}}",
+  "24e": "{{Un masque de ski.}}",
+  "25b": "[[Oui, une leçon privée avec un instructeur.]]",
+  "25c": "Un instructeur ? On est à l'armée ? Au ski, on dit : {{un cours particulier avec un moniteur.}}",
+  "25e": "{{Un cours particulier avec un moniteur.}}",
+  "26b": "[[Non, je ne peux pas skier très bien.]]",
+  "26c": "Tu ne peux pas ? Ou tu ne sais pas ? On dit : {{je ne sais pas bien skier.}}",
+  "26e": "{{Je ne sais pas bien skier.}}",
+  "27b": "[[Par la course noire !]]",
+  "27c": "Une course ? C'est un marathon ? On dit : {{la piste noire !}}",
+  "27e": "{{La piste noire !}}",
+  "28b": "[[D'accord… Je vais commencer par la colline des bébés.]]",
+  "28c": "La colline des bébés ? Pour les débutants, on dit : {{la piste verte.}} Bon ski, Léa !",
+  "28e": "{{La piste verte.}}",
+  "q1r": "{{À la gare.}}",
+  "q2r": "{{Je suis pressée !}}",
+  "q3r": "{{Gardez la monnaie.}}",
+  "q4r": "{{Un rendez-vous.}}",
+  "q5r": "{{Une ordonnance.}}",
+  "q6r": "{{J'ai le nez bouché.}}",
+  "q7r": "{{Avec tous mes proches.}}",
+  "q8r": "{{Je porte un toast !}}",
+  "q9r": "{{Un forfait, s'il vous plaît !}}",
+  "q10r": "{{Des chaussures de ski.}}",
+  "q11r": "{{Je ne sais pas bien skier.}}"
+ },
+ "dlg": [
+  {
+   "wrong": "La station de train",
+   "right": "La gare"
+  },
+  {
+   "wrong": "Le tronc",
+   "right": "Le coffre"
+  },
+  {
+   "wrong": "Je suis en hâte",
+   "right": "Je suis pressée"
+  },
+  {
+   "wrong": "Tournez à la droite",
+   "right": "Tournez à droite"
+  },
+  {
+   "wrong": "Allez directement",
+   "right": "Allez tout droit"
+  },
+  {
+   "wrong": "Le trip",
+   "right": "La course"
+  },
+  {
+   "wrong": "Gardez le change",
+   "right": "Gardez la monnaie"
+  },
+  {
+   "wrong": "Un appointement",
+   "right": "Un rendez-vous"
+  },
+  {
+   "wrong": "J'ai une température",
+   "right": "J'ai de la fièvre"
+  },
+  {
+   "wrong": "Je suis constipée",
+   "right": "J'ai le nez bouché"
+  },
+  {
+   "wrong": "Une injure",
+   "right": "Une blessure"
+  },
+  {
+   "wrong": "Une médecine",
+   "right": "Un médicament"
+  },
+  {
+   "wrong": "Une note pour le travail",
+   "right": "Un arrêt de travail"
+  },
+  {
+   "wrong": "Une prescription",
+   "right": "Une ordonnance"
+  },
+  {
+   "wrong": "Toutes mes relations",
+   "right": "Tous mes proches"
+  },
+  {
+   "wrong": "Décorer l'arbre",
+   "right": "Décorer le sapin"
+  },
+  {
+   "wrong": "Des lumières de Noël",
+   "right": "Des guirlandes lumineuses"
+  },
+  {
+   "wrong": "Un pull laid",
+   "right": "Un pull moche"
+  },
+  {
+   "wrong": "Prenez un siège",
+   "right": "Asseyez-vous"
+  },
+  {
+   "wrong": "Faire un toast",
+   "right": "Porter un toast"
+  },
+  {
+   "wrong": "Joyeuses vacances",
+   "right": "Bonnes fêtes"
+  },
+  {
+   "wrong": "Un billet pour l'ascenseur",
+   "right": "Un forfait"
+  },
+  {
+   "wrong": "Des bottes de ski",
+   "right": "Des chaussures de ski"
+  },
+  {
+   "wrong": "Des lunettes de ski (grandes)",
+   "right": "Un masque de ski"
+  },
+  {
+   "wrong": "Une leçon privée, un instructeur",
+   "right": "Un cours particulier, un moniteur"
+  },
+  {
+   "wrong": "Je ne peux pas skier bien",
+   "right": "Je ne sais pas bien skier"
+  },
+  {
+   "wrong": "La course noire",
+   "right": "La piste noire"
+  },
+  {
+   "wrong": "La colline des bébés",
+   "right": "La piste verte"
+  }
+ ]
+}

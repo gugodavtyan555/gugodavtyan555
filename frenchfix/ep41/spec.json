@@ -1,0 +1,400 @@
+{
+ "teaser": {
+  "chapter": 3,
+  "item": 1,
+  "react": "Tes relations ?! Tous tes ex à Noël ?! On dit : tous mes proches !"
+ },
+ "ask": "Et toi, comment tu dirais ça ?",
+ "chapters": [
+  {
+   "title": "🚕 EN TAXI",
+   "hook": "Chapitre un : Léa prend un taxi… et le chauffeur ne comprend rien !",
+   "theme": {
+    "g1": "#facc15",
+    "g2": "#1e293b",
+    "dk": "#0b1020",
+    "awn": "#ca8a04",
+    "awd": "#713f12"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Vous allez où ?",
+     "wrong": "À la station de train, s'il vous plaît.",
+     "c": "La station ? Pour faire le plein ? Pour les trains, on dit : {{à la gare.}}",
+     "right": "À la gare.",
+     "cw": "La station de train",
+     "cr": "La gare"
+    },
+    {
+     "a": "Bonjour ! Vous avez des bagages ?",
+     "wrong": "Oui, pouvez-vous ouvrir le tronc ?",
+     "c": "Le tronc, c'est pour les arbres ! Dans une voiture, on dit : {{le coffre.}}",
+     "right": "Le coffre.",
+     "cw": "Le tronc",
+     "cr": "Le coffre"
+    },
+    {
+     "a": "Il y a des bouchons. On prend l'autoroute ?",
+     "wrong": "Oui, vite, je suis en hâte !",
+     "c": "En hâte ? C'est du français du Moyen Âge ! On dit : {{je suis pressée !}}",
+     "right": "Je suis pressée !",
+     "cw": "Je suis en hâte",
+     "cr": "Je suis pressée"
+    },
+    {
+     "a": "Où est-ce qu'on va ?",
+     "wrong": "Au centre, et tournez à la droite.",
+     "c": "Pas d'article ici ! On dit simplement : {{tournez à droite.}}",
+     "right": "Tournez à droite.",
+     "cw": "Tournez à la droite",
+     "cr": "Tournez à droite"
+    },
+    {
+     "a": "On prend l'autoroute ?",
+     "wrong": "Non, allez directement, c'est plus court.",
+     "c": "Directement, ça veut dire sans s'arrêter ! Pour la direction, on dit : {{allez tout droit.}}",
+     "right": "Allez tout droit.",
+     "cw": "Allez directement",
+     "cr": "Allez tout droit"
+    },
+    {
+     "a": "Et voilà, on est arrivés !",
+     "wrong": "Super ! Combien coûte le trip ?",
+     "c": "Le trip ?! Ici, c'est un taxi, pas une soirée ! On dit : {{la course.}}",
+     "right": "La course.",
+     "cw": "Le trip",
+     "cr": "La course"
+    },
+    {
+     "a": "Ça fait vingt euros.",
+     "wrong": "Voilà vingt-cinq. Gardez le change !",
+     "c": "Le change ? Je ne suis pas une banque ! On dit : {{gardez la monnaie.}} Merci !",
+     "right": "Gardez la monnaie.",
+     "cw": "Gardez le change",
+     "cr": "Gardez la monnaie"
+    }
+   ]
+  },
+  {
+   "title": "🩺 CHEZ LE MÉDECIN",
+   "hook": "Chapitre deux : Léa est malade. Le médecin va avoir une surprise…",
+   "theme": {
+    "g1": "#60a5fa",
+    "g2": "#0c2a40",
+    "dk": "#04121c",
+    "awn": "#2563eb",
+    "awd": "#1e3a8a"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Je peux vous aider ?",
+     "wrong": "Oui, j'ai un appointement à dix heures.",
+     "c": "Un appointement, c'est un salaire ! On dit : {{un rendez-vous.}}",
+     "right": "Un rendez-vous.",
+     "cw": "Un appointement",
+     "cr": "Un rendez-vous"
+    },
+    {
+     "a": "Alors, qu'est-ce qui ne va pas ?",
+     "wrong": "J'ai une température depuis hier.",
+     "c": "Tout le monde a une température ! Quand elle est trop haute, on dit : {{j'ai de la fièvre.}}",
+     "right": "J'ai de la fièvre.",
+     "cw": "J'ai une température",
+     "cr": "J'ai de la fièvre"
+    },
+    {
+     "a": "D'accord. Et le nez, ça va ?",
+     "wrong": "Non, je suis très constipée.",
+     "c": "Constipée ?! Ça, c'est le ventre ! Pour le nez, on dit : {{j'ai le nez bouché.}}",
+     "right": "J'ai le nez bouché.",
+     "cw": "Je suis constipée",
+     "cr": "J'ai le nez bouché"
+    },
+    {
+     "a": "Autre chose ?",
+     "wrong": "Oui, j'ai une injure au genou.",
+     "c": "Une injure ? Votre genou vous a insultée ? On dit : {{une blessure.}}",
+     "right": "Une blessure.",
+     "cw": "Une injure",
+     "cr": "Une blessure"
+    },
+    {
+     "a": "Vous prenez quelque chose ?",
+     "wrong": "Oui, une médecine contre la douleur.",
+     "c": "La médecine, c'est ce que j'ai étudié pendant dix ans ! On dit : {{un médicament.}}",
+     "right": "Un médicament.",
+     "cw": "Une médecine",
+     "cr": "Un médicament"
+    },
+    {
+     "a": "Vous devez rester à la maison trois jours.",
+     "wrong": "D'accord. Vous pouvez me donner une note pour mon travail ?",
+     "c": "Une note ? Comme à l'école ? Pour le travail, on dit : {{un arrêt de travail.}}",
+     "right": "Un arrêt de travail.",
+     "cw": "Une note pour le travail",
+     "cr": "Un arrêt de travail"
+    },
+    {
+     "a": "Bon, c'est fini pour aujourd'hui.",
+     "wrong": "Merci ! Vous me donnez une prescription ?",
+     "c": "Une prescription ? Pour les médicaments, on dit : {{une ordonnance.}} Reposez-vous !",
+     "right": "Une ordonnance.",
+     "cw": "Une prescription",
+     "cr": "Une ordonnance"
+    }
+   ]
+  },
+  {
+   "title": "🎄 LE RÉVEILLON",
+   "hook": "Chapitre trois : c'est Noël ! Léa invite toute sa famille… ou toutes ses relations ?!",
+   "theme": {
+    "g1": "#34d399",
+    "g2": "#3b0a0a",
+    "dk": "#160303",
+    "awn": "#b91c1c",
+    "awd": "#14532d"
+   },
+   "items": [
+    {
+     "a": "Léa ! Joyeux Noël ! Tu fêtes Noël avec qui ?",
+     "wrong": "Avec toutes mes relations ! Elles arrivent ce soir !",
+     "c": "Tes relations ?! Tous tes ex à Noël ?! Bonne chance ! Pour la famille, on dit : {{avec tous mes proches.}}",
+     "right": "Avec tous mes proches.",
+     "cw": "Toutes mes relations",
+     "cr": "Tous mes proches"
+    },
+    {
+     "a": "Super ! Et la maison est prête ?",
+     "wrong": "Presque ! Je dois encore décorer l'arbre.",
+     "c": "L'arbre ? Dans le jardin ? À Noël, on décore {{le sapin !}}",
+     "right": "Le sapin !",
+     "cw": "Décorer l'arbre",
+     "cr": "Décorer le sapin"
+    },
+    {
+     "a": "Et dehors, sur le balcon ?",
+     "wrong": "J'ai mis des lumières de Noël partout !",
+     "c": "Des lumières ? Comme des lampes de bureau ? Pour Noël, on dit : {{des guirlandes lumineuses.}}",
+     "right": "Des guirlandes lumineuses.",
+     "cw": "Des lumières de Noël",
+     "cr": "Des guirlandes lumineuses"
+    },
+    {
+     "a": "Et toi, tu portes quoi ce soir ?",
+     "wrong": "Un pull de Noël très laid ! C'est la tradition !",
+     "c": "Laid, c'est correct, mais un peu formel. Pour un pull de Noël, on dit : {{un pull moche !}}",
+     "right": "Un pull moche !",
+     "cw": "Un pull laid",
+     "cr": "Un pull moche"
+    },
+    {
+     "a": "Le dîner est servi !",
+     "wrong": "Venez, prenez un siège !",
+     "c": "Prendre un siège ? Pour l'emporter ? On dit : {{asseyez-vous !}}",
+     "right": "Asseyez-vous !",
+     "cw": "Prenez un siège",
+     "cr": "Asseyez-vous"
+    },
+    {
+     "a": "Et maintenant, le champagne !",
+     "wrong": "Je fais un toast !",
+     "c": "Un toast ? Avec du beurre ? On dit : {{je porte un toast !}}",
+     "right": "Je porte un toast !",
+     "cw": "Faire un toast",
+     "cr": "Porter un toast"
+    },
+    {
+     "a": "Merci pour cette belle soirée, Léa !",
+     "wrong": "Merci à vous ! Joyeuses vacances à tous !",
+     "c": "Joyeuses vacances ? On part à la plage ? Pour Noël et le Nouvel An, on dit : {{bonnes fêtes !}} Bonnes fêtes à tous !",
+     "right": "Bonnes fêtes !",
+     "cw": "Joyeuses vacances",
+     "cr": "Bonnes fêtes"
+    }
+   ]
+  },
+  {
+   "title": "⛷️ AU SKI",
+   "hook": "Chapitre quatre : Léa part au ski. Attention à la piste noire !",
+   "theme": {
+    "g1": "#7dd3fc",
+    "g2": "#0c2a40",
+    "dk": "#04121c",
+    "awn": "#0369a1",
+    "awd": "#0c4a6e"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Je peux vous aider ?",
+     "wrong": "Oui ! Je voudrais un billet pour l'ascenseur, s'il vous plaît.",
+     "c": "L'ascenseur ?! Tu skies dans un immeuble ?! Pour les remontées mécaniques, on dit : {{un forfait, s'il vous plaît !}}",
+     "right": "Un forfait, s'il vous plaît !",
+     "cw": "Un billet pour l'ascenseur",
+     "cr": "Un forfait"
+    },
+    {
+     "a": "Voilà votre forfait. Vous avez tout le matériel ?",
+     "wrong": "Non, je dois louer des bottes de ski.",
+     "c": "Des bottes ? Pour aller à la ferme ? Pour skier, on dit : {{des chaussures de ski.}}",
+     "right": "Des chaussures de ski.",
+     "cw": "Des bottes de ski",
+     "cr": "Des chaussures de ski"
+    },
+    {
+     "a": "Et pour les yeux ? Il y a beaucoup de soleil.",
+     "wrong": "J'ai mes lunettes de ski, c'est bon !",
+     "c": "Pour les grandes lunettes de ski, on dit : {{un masque de ski.}}",
+     "right": "Un masque de ski.",
+     "cw": "Des lunettes de ski (grandes)",
+     "cr": "Un masque de ski"
+    },
+    {
+     "a": "Vous avez réservé un cours ?",
+     "wrong": "Oui, une leçon privée avec un instructeur.",
+     "c": "Un instructeur ? On est à l'armée ? Au ski, on dit : {{un cours particulier avec un moniteur.}}",
+     "right": "Un cours particulier avec un moniteur.",
+     "cw": "Une leçon privée, un instructeur",
+     "cr": "Un cours particulier, un moniteur"
+    },
+    {
+     "a": "Vous skiez bien ?",
+     "wrong": "Non, je ne peux pas skier très bien.",
+     "c": "Tu ne peux pas ? Ou tu ne sais pas ? On dit : {{je ne sais pas bien skier.}}",
+     "right": "Je ne sais pas bien skier.",
+     "cw": "Je ne peux pas skier bien",
+     "cr": "Je ne sais pas bien skier"
+    },
+    {
+     "a": "Alors, on commence par où ?",
+     "wrong": "Par la course noire !",
+     "c": "Une course ? C'est un marathon ? On dit : {{la piste noire !}}",
+     "right": "La piste noire !",
+     "cw": "La course noire",
+     "cr": "La piste noire"
+    },
+    {
+     "a": "La piste noire ? Pour une débutante ?! Hmm…",
+     "wrong": "D'accord… Je vais commencer par la colline des bébés.",
+     "c": "La colline des bébés ? Pour les débutants, on dit : {{la piste verte.}} Bon ski, Léa !",
+     "right": "La piste verte.",
+     "cw": "La colline des bébés",
+     "cr": "La piste verte"
+    }
+   ]
+  }
+ ],
+ "test": {
+  "title": "🎯 À TOI DE JOUER",
+  "hook": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+  "theme": {
+   "g1": "#22c55e",
+   "g2": "#14532d",
+   "dk": "#04140a",
+   "awn": "#22c55e",
+   "awd": "#166534"
+  },
+  "items": [
+   {
+    "prompt": "Tu prends le train. Tu dis au chauffeur de taxi…",
+    "ref": [
+     1,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu es en retard, tu dis…",
+    "ref": [
+     1,
+     3
+    ]
+   },
+   {
+    "prompt": "Tu laisses le reste de l'argent au chauffeur.",
+    "ref": [
+     1,
+     7
+    ]
+   },
+   {
+    "prompt": "Tu as rendez-vous chez le docteur. Tu dis à la secrétaire…",
+    "ref": [
+     2,
+     1
+    ]
+   },
+   {
+    "prompt": "Le docteur te donne un papier pour la pharmacie.",
+    "ref": [
+     2,
+     7
+    ]
+   },
+   {
+    "prompt": "Ton nez ne respire plus.",
+    "ref": [
+     2,
+     3
+    ]
+   },
+   {
+    "prompt": "Ta tante, ton oncle, tes cousins viennent ce soir.",
+    "ref": [
+     3,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu lèves ton verre de champagne.",
+    "ref": [
+     3,
+     6
+    ]
+   },
+   {
+    "prompt": "Tu achètes le ticket pour les remontées.",
+    "ref": [
+     4,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu loues ce que tu mets aux pieds pour skier.",
+    "ref": [
+     4,
+     2
+    ]
+   },
+   {
+    "prompt": "Tu ne skies pas bien.",
+    "ref": [
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ "outro": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ]
+}

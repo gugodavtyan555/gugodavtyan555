@@ -1,0 +1,930 @@
+{
+ "lead": 0.3,
+ "tail": 1.5,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Avec toutes mes relations ! Elles arrivent ce soir !",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Tes relations ?! Tous tes ex à Noël ?! On dit : tous mes proches !",
+   "pause": 0.3
+  },
+  {
+   "id": "s1",
+   "lang": "fr",
+   "text": "Chapitre un : Léa prend un taxi… et le chauffeur ne comprend rien !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Vous allez où ?",
+   "pause": 0.2
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "À la station de train, s'il vous plaît.",
+   "pause": 0.2
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "La station ? Pour faire le plein ? Pour les trains, on dit : à la gare.",
+   "pause": 0.25
+  },
+  {
+   "id": "1e",
+   "lang": "frf",
+   "text": "À la gare.",
+   "pause": 1.1
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Bonjour ! Vous avez des bagages ?",
+   "pause": 0.2
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, pouvez-vous ouvrir le tronc ?",
+   "pause": 0.2
+  },
+  {
+   "id": "2q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Le tronc, c'est pour les arbres ! Dans une voiture, on dit : le coffre.",
+   "pause": 0.25
+  },
+  {
+   "id": "2e",
+   "lang": "frf",
+   "text": "Le coffre.",
+   "pause": 1.1
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Il y a des bouchons. On prend l'autoroute ?",
+   "pause": 0.2
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, vite, je suis en hâte !",
+   "pause": 0.2
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "En hâte ? C'est du français du Moyen Âge ! On dit : je suis pressée !",
+   "pause": 0.25
+  },
+  {
+   "id": "3e",
+   "lang": "frf",
+   "text": "Je suis pressée !",
+   "pause": 1.1
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Où est-ce qu'on va ?",
+   "pause": 0.2
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Au centre, et tournez à la droite.",
+   "pause": 0.2
+  },
+  {
+   "id": "4q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Pas d'article ici ! On dit simplement : tournez à droite.",
+   "pause": 0.25
+  },
+  {
+   "id": "4e",
+   "lang": "frf",
+   "text": "Tournez à droite.",
+   "pause": 1.1
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "On prend l'autoroute ?",
+   "pause": 0.2
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Non, allez directement, c'est plus court.",
+   "pause": 0.2
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Directement, ça veut dire sans s'arrêter ! Pour la direction, on dit : allez tout droit.",
+   "pause": 0.25
+  },
+  {
+   "id": "5e",
+   "lang": "frf",
+   "text": "Allez tout droit.",
+   "pause": 1.1
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Et voilà, on est arrivés !",
+   "pause": 0.2
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Super ! Combien coûte le trip ?",
+   "pause": 0.2
+  },
+  {
+   "id": "6q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Le trip ?! Ici, c'est un taxi, pas une soirée ! On dit : la course.",
+   "pause": 0.25
+  },
+  {
+   "id": "6e",
+   "lang": "frf",
+   "text": "La course.",
+   "pause": 1.1
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Ça fait vingt euros.",
+   "pause": 0.2
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Voilà vingt-cinq. Gardez le change !",
+   "pause": 0.2
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Le change ? Je ne suis pas une banque ! On dit : gardez la monnaie. Merci !",
+   "pause": 0.25
+  },
+  {
+   "id": "7e",
+   "lang": "frf",
+   "text": "Gardez la monnaie.",
+   "pause": 1.1
+  },
+  {
+   "id": "s2",
+   "lang": "fr",
+   "text": "Chapitre deux : Léa est malade. Le médecin va avoir une surprise…",
+   "pause": 0.3
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Bonjour ! Je peux vous aider ?",
+   "pause": 0.2
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "Oui, j'ai un appointement à dix heures.",
+   "pause": 0.2
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Un appointement, c'est un salaire ! On dit : un rendez-vous.",
+   "pause": 0.25
+  },
+  {
+   "id": "8e",
+   "lang": "frf",
+   "text": "Un rendez-vous.",
+   "pause": 1.1
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "Alors, qu'est-ce qui ne va pas ?",
+   "pause": 0.2
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "J'ai une température depuis hier.",
+   "pause": 0.2
+  },
+  {
+   "id": "9q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "Tout le monde a une température ! Quand elle est trop haute, on dit : j'ai de la fièvre.",
+   "pause": 0.25
+  },
+  {
+   "id": "9e",
+   "lang": "frf",
+   "text": "J'ai de la fièvre.",
+   "pause": 1.1
+  },
+  {
+   "id": "10a",
+   "lang": "fr",
+   "text": "D'accord. Et le nez, ça va ?",
+   "pause": 0.2
+  },
+  {
+   "id": "10b",
+   "lang": "frf",
+   "text": "Non, je suis très constipée.",
+   "pause": 0.2
+  },
+  {
+   "id": "10c",
+   "lang": "fr",
+   "text": "Constipée ?! Ça, c'est le ventre ! Pour le nez, on dit : j'ai le nez bouché.",
+   "pause": 0.25
+  },
+  {
+   "id": "10e",
+   "lang": "frf",
+   "text": "J'ai le nez bouché.",
+   "pause": 1.1
+  },
+  {
+   "id": "11a",
+   "lang": "fr",
+   "text": "Autre chose ?",
+   "pause": 0.2
+  },
+  {
+   "id": "11b",
+   "lang": "frf",
+   "text": "Oui, j'ai une injure au genou.",
+   "pause": 0.2
+  },
+  {
+   "id": "11q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "11c",
+   "lang": "fr",
+   "text": "Une injure ? Votre genou vous a insultée ? On dit : une blessure.",
+   "pause": 0.25
+  },
+  {
+   "id": "11e",
+   "lang": "frf",
+   "text": "Une blessure.",
+   "pause": 1.1
+  },
+  {
+   "id": "12a",
+   "lang": "fr",
+   "text": "Vous prenez quelque chose ?",
+   "pause": 0.2
+  },
+  {
+   "id": "12b",
+   "lang": "frf",
+   "text": "Oui, une médecine contre la douleur.",
+   "pause": 0.2
+  },
+  {
+   "id": "12c",
+   "lang": "fr",
+   "text": "La médecine, c'est ce que j'ai étudié pendant dix ans ! On dit : un médicament.",
+   "pause": 0.25
+  },
+  {
+   "id": "12e",
+   "lang": "frf",
+   "text": "Un médicament.",
+   "pause": 1.1
+  },
+  {
+   "id": "13a",
+   "lang": "fr",
+   "text": "Vous devez rester à la maison trois jours.",
+   "pause": 0.2
+  },
+  {
+   "id": "13b",
+   "lang": "frf",
+   "text": "D'accord. Vous pouvez me donner une note pour mon travail ?",
+   "pause": 0.2
+  },
+  {
+   "id": "13q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "13c",
+   "lang": "fr",
+   "text": "Une note ? Comme à l'école ? Pour le travail, on dit : un arrêt de travail.",
+   "pause": 0.25
+  },
+  {
+   "id": "13e",
+   "lang": "frf",
+   "text": "Un arrêt de travail.",
+   "pause": 1.1
+  },
+  {
+   "id": "14a",
+   "lang": "fr",
+   "text": "Bon, c'est fini pour aujourd'hui.",
+   "pause": 0.2
+  },
+  {
+   "id": "14b",
+   "lang": "frf",
+   "text": "Merci ! Vous me donnez une prescription ?",
+   "pause": 0.2
+  },
+  {
+   "id": "14c",
+   "lang": "fr",
+   "text": "Une prescription ? Pour les médicaments, on dit : une ordonnance. Reposez-vous !",
+   "pause": 0.25
+  },
+  {
+   "id": "14e",
+   "lang": "frf",
+   "text": "Une ordonnance.",
+   "pause": 1.1
+  },
+  {
+   "id": "s3",
+   "lang": "fr",
+   "text": "Chapitre trois : c'est Noël ! Léa invite toute sa famille… ou toutes ses relations ?!",
+   "pause": 0.3
+  },
+  {
+   "id": "15a",
+   "lang": "fr",
+   "text": "Léa ! Joyeux Noël ! Tu fêtes Noël avec qui ?",
+   "pause": 0.2
+  },
+  {
+   "id": "15b",
+   "lang": "frf",
+   "text": "Avec toutes mes relations ! Elles arrivent ce soir !",
+   "pause": 0.2
+  },
+  {
+   "id": "15c",
+   "lang": "fr",
+   "text": "Tes relations ?! Tous tes ex à Noël ?! Bonne chance ! Pour la famille, on dit : avec tous mes proches.",
+   "pause": 0.25
+  },
+  {
+   "id": "15e",
+   "lang": "frf",
+   "text": "Avec tous mes proches.",
+   "pause": 1.1
+  },
+  {
+   "id": "16a",
+   "lang": "fr",
+   "text": "Super ! Et la maison est prête ?",
+   "pause": 0.2
+  },
+  {
+   "id": "16b",
+   "lang": "frf",
+   "text": "Presque ! Je dois encore décorer l'arbre.",
+   "pause": 0.2
+  },
+  {
+   "id": "16q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "16c",
+   "lang": "fr",
+   "text": "L'arbre ? Dans le jardin ? À Noël, on décore le sapin !",
+   "pause": 0.25
+  },
+  {
+   "id": "16e",
+   "lang": "frf",
+   "text": "Le sapin !",
+   "pause": 1.1
+  },
+  {
+   "id": "17a",
+   "lang": "fr",
+   "text": "Et dehors, sur le balcon ?",
+   "pause": 0.2
+  },
+  {
+   "id": "17b",
+   "lang": "frf",
+   "text": "J'ai mis des lumières de Noël partout !",
+   "pause": 0.2
+  },
+  {
+   "id": "17c",
+   "lang": "fr",
+   "text": "Des lumières ? Comme des lampes de bureau ? Pour Noël, on dit : des guirlandes lumineuses.",
+   "pause": 0.25
+  },
+  {
+   "id": "17e",
+   "lang": "frf",
+   "text": "Des guirlandes lumineuses.",
+   "pause": 1.1
+  },
+  {
+   "id": "18a",
+   "lang": "fr",
+   "text": "Et toi, tu portes quoi ce soir ?",
+   "pause": 0.2
+  },
+  {
+   "id": "18b",
+   "lang": "frf",
+   "text": "Un pull de Noël très laid ! C'est la tradition !",
+   "pause": 0.2
+  },
+  {
+   "id": "18q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "18c",
+   "lang": "fr",
+   "text": "Laid, c'est correct, mais un peu formel. Pour un pull de Noël, on dit : un pull moche !",
+   "pause": 0.25
+  },
+  {
+   "id": "18e",
+   "lang": "frf",
+   "text": "Un pull moche !",
+   "pause": 1.1
+  },
+  {
+   "id": "19a",
+   "lang": "fr",
+   "text": "Le dîner est servi !",
+   "pause": 0.2
+  },
+  {
+   "id": "19b",
+   "lang": "frf",
+   "text": "Venez, prenez un siège !",
+   "pause": 0.2
+  },
+  {
+   "id": "19c",
+   "lang": "fr",
+   "text": "Prendre un siège ? Pour l'emporter ? On dit : asseyez-vous !",
+   "pause": 0.25
+  },
+  {
+   "id": "19e",
+   "lang": "frf",
+   "text": "Asseyez-vous !",
+   "pause": 1.1
+  },
+  {
+   "id": "20a",
+   "lang": "fr",
+   "text": "Et maintenant, le champagne !",
+   "pause": 0.2
+  },
+  {
+   "id": "20b",
+   "lang": "frf",
+   "text": "Je fais un toast !",
+   "pause": 0.2
+  },
+  {
+   "id": "20q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "20c",
+   "lang": "fr",
+   "text": "Un toast ? Avec du beurre ? On dit : je porte un toast !",
+   "pause": 0.25
+  },
+  {
+   "id": "20e",
+   "lang": "frf",
+   "text": "Je porte un toast !",
+   "pause": 1.1
+  },
+  {
+   "id": "21a",
+   "lang": "fr",
+   "text": "Merci pour cette belle soirée, Léa !",
+   "pause": 0.2
+  },
+  {
+   "id": "21b",
+   "lang": "frf",
+   "text": "Merci à vous ! Joyeuses vacances à tous !",
+   "pause": 0.2
+  },
+  {
+   "id": "21c",
+   "lang": "fr",
+   "text": "Joyeuses vacances ? On part à la plage ? Pour Noël et le Nouvel An, on dit : bonnes fêtes ! Bonnes fêtes à tous !",
+   "pause": 0.25
+  },
+  {
+   "id": "21e",
+   "lang": "frf",
+   "text": "Bonnes fêtes !",
+   "pause": 1.1
+  },
+  {
+   "id": "s4",
+   "lang": "fr",
+   "text": "Chapitre quatre : Léa part au ski. Attention à la piste noire !",
+   "pause": 0.3
+  },
+  {
+   "id": "22a",
+   "lang": "fr",
+   "text": "Bonjour ! Je peux vous aider ?",
+   "pause": 0.2
+  },
+  {
+   "id": "22b",
+   "lang": "frf",
+   "text": "Oui ! Je voudrais un billet pour l'ascenseur, s'il vous plaît.",
+   "pause": 0.2
+  },
+  {
+   "id": "22c",
+   "lang": "fr",
+   "text": "L'ascenseur ?! Tu skies dans un immeuble ?! Pour les remontées mécaniques, on dit : un forfait, s'il vous plaît !",
+   "pause": 0.25
+  },
+  {
+   "id": "22e",
+   "lang": "frf",
+   "text": "Un forfait, s'il vous plaît !",
+   "pause": 1.1
+  },
+  {
+   "id": "23a",
+   "lang": "fr",
+   "text": "Voilà votre forfait. Vous avez tout le matériel ?",
+   "pause": 0.2
+  },
+  {
+   "id": "23b",
+   "lang": "frf",
+   "text": "Non, je dois louer des bottes de ski.",
+   "pause": 0.2
+  },
+  {
+   "id": "23q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "23c",
+   "lang": "fr",
+   "text": "Des bottes ? Pour aller à la ferme ? Pour skier, on dit : des chaussures de ski.",
+   "pause": 0.25
+  },
+  {
+   "id": "23e",
+   "lang": "frf",
+   "text": "Des chaussures de ski.",
+   "pause": 1.1
+  },
+  {
+   "id": "24a",
+   "lang": "fr",
+   "text": "Et pour les yeux ? Il y a beaucoup de soleil.",
+   "pause": 0.2
+  },
+  {
+   "id": "24b",
+   "lang": "frf",
+   "text": "J'ai mes lunettes de ski, c'est bon !",
+   "pause": 0.2
+  },
+  {
+   "id": "24c",
+   "lang": "fr",
+   "text": "Pour les grandes lunettes de ski, on dit : un masque de ski.",
+   "pause": 0.25
+  },
+  {
+   "id": "24e",
+   "lang": "frf",
+   "text": "Un masque de ski.",
+   "pause": 1.1
+  },
+  {
+   "id": "25a",
+   "lang": "fr",
+   "text": "Vous avez réservé un cours ?",
+   "pause": 0.2
+  },
+  {
+   "id": "25b",
+   "lang": "frf",
+   "text": "Oui, une leçon privée avec un instructeur.",
+   "pause": 0.2
+  },
+  {
+   "id": "25q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "25c",
+   "lang": "fr",
+   "text": "Un instructeur ? On est à l'armée ? Au ski, on dit : un cours particulier avec un moniteur.",
+   "pause": 0.25
+  },
+  {
+   "id": "25e",
+   "lang": "frf",
+   "text": "Un cours particulier avec un moniteur.",
+   "pause": 1.1
+  },
+  {
+   "id": "26a",
+   "lang": "fr",
+   "text": "Vous skiez bien ?",
+   "pause": 0.2
+  },
+  {
+   "id": "26b",
+   "lang": "frf",
+   "text": "Non, je ne peux pas skier très bien.",
+   "pause": 0.2
+  },
+  {
+   "id": "26c",
+   "lang": "fr",
+   "text": "Tu ne peux pas ? Ou tu ne sais pas ? On dit : je ne sais pas bien skier.",
+   "pause": 0.25
+  },
+  {
+   "id": "26e",
+   "lang": "frf",
+   "text": "Je ne sais pas bien skier.",
+   "pause": 1.1
+  },
+  {
+   "id": "27a",
+   "lang": "fr",
+   "text": "Alors, on commence par où ?",
+   "pause": 0.2
+  },
+  {
+   "id": "27b",
+   "lang": "frf",
+   "text": "Par la course noire !",
+   "pause": 0.2
+  },
+  {
+   "id": "27q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "27c",
+   "lang": "fr",
+   "text": "Une course ? C'est un marathon ? On dit : la piste noire !",
+   "pause": 0.25
+  },
+  {
+   "id": "27e",
+   "lang": "frf",
+   "text": "La piste noire !",
+   "pause": 1.1
+  },
+  {
+   "id": "28a",
+   "lang": "fr",
+   "text": "La piste noire ? Pour une débutante ?! Hmm…",
+   "pause": 0.2
+  },
+  {
+   "id": "28b",
+   "lang": "frf",
+   "text": "D'accord… Je vais commencer par la colline des bébés.",
+   "pause": 0.2
+  },
+  {
+   "id": "28c",
+   "lang": "fr",
+   "text": "La colline des bébés ? Pour les débutants, on dit : la piste verte. Bon ski, Léa !",
+   "pause": 0.25
+  },
+  {
+   "id": "28e",
+   "lang": "frf",
+   "text": "La piste verte.",
+   "pause": 1.1
+  },
+  {
+   "id": "rc",
+   "lang": "fr",
+   "text": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+   "pause": 0.3
+  },
+  {
+   "id": "q1",
+   "lang": "fr",
+   "text": "Tu prends le train. Tu dis au chauffeur de taxi…",
+   "pause": 1.5
+  },
+  {
+   "id": "q1r",
+   "lang": "frf",
+   "text": "À la gare.",
+   "pause": 0.5
+  },
+  {
+   "id": "q2",
+   "lang": "fr",
+   "text": "Tu es en retard, tu dis…",
+   "pause": 1.5
+  },
+  {
+   "id": "q2r",
+   "lang": "frf",
+   "text": "Je suis pressée !",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "lang": "fr",
+   "text": "Tu laisses le reste de l'argent au chauffeur.",
+   "pause": 1.5
+  },
+  {
+   "id": "q3r",
+   "lang": "frf",
+   "text": "Gardez la monnaie.",
+   "pause": 0.5
+  },
+  {
+   "id": "q4",
+   "lang": "fr",
+   "text": "Tu as rendez-vous chez le docteur. Tu dis à la secrétaire…",
+   "pause": 1.5
+  },
+  {
+   "id": "q4r",
+   "lang": "frf",
+   "text": "Un rendez-vous.",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "lang": "fr",
+   "text": "Le docteur te donne un papier pour la pharmacie.",
+   "pause": 1.5
+  },
+  {
+   "id": "q5r",
+   "lang": "frf",
+   "text": "Une ordonnance.",
+   "pause": 0.5
+  },
+  {
+   "id": "q6",
+   "lang": "fr",
+   "text": "Ton nez ne respire plus.",
+   "pause": 1.5
+  },
+  {
+   "id": "q6r",
+   "lang": "frf",
+   "text": "J'ai le nez bouché.",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "lang": "fr",
+   "text": "Ta tante, ton oncle, tes cousins viennent ce soir.",
+   "pause": 1.5
+  },
+  {
+   "id": "q7r",
+   "lang": "frf",
+   "text": "Avec tous mes proches.",
+   "pause": 0.5
+  },
+  {
+   "id": "q8",
+   "lang": "fr",
+   "text": "Tu lèves ton verre de champagne.",
+   "pause": 1.5
+  },
+  {
+   "id": "q8r",
+   "lang": "frf",
+   "text": "Je porte un toast !",
+   "pause": 0.5
+  },
+  {
+   "id": "q9",
+   "lang": "fr",
+   "text": "Tu achètes le ticket pour les remontées.",
+   "pause": 1.5
+  },
+  {
+   "id": "q9r",
+   "lang": "frf",
+   "text": "Un forfait, s'il vous plaît !",
+   "pause": 0.5
+  },
+  {
+   "id": "q10",
+   "lang": "fr",
+   "text": "Tu loues ce que tu mets aux pieds pour skier.",
+   "pause": 1.5
+  },
+  {
+   "id": "q10r",
+   "lang": "frf",
+   "text": "Des chaussures de ski.",
+   "pause": 0.5
+  },
+  {
+   "id": "q11",
+   "lang": "fr",
+   "text": "Tu ne skies pas bien.",
+   "pause": 1.5
+  },
+  {
+   "id": "q11r",
+   "lang": "frf",
+   "text": "Je ne sais pas bien skier.",
+   "pause": 0.5
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+   "pause": 0
+  }
+ ]
+}

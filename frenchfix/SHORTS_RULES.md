@@ -14,3 +14,6 @@
 Budget: ~950–1 050 characters for 7 exchanges (Pierre = one punchline + the correction). ~880 chars ≈ 62 s.
 Before rendering also run `python3 textcheck.py <ep>` (glued words, spaces, spelling) and `node checktr.js <ep>` (every N°2…N°7 visible).
 Voices are local (see LOCAL_TTS.md). Pipeline: write <ep>/spec.json → `python3 mkshort.py <ep>` (prints estimated seconds; target 65–75) → `/opt/cbvenv/bin/python tts.py <ep>` → mix.py → checkd.js → render.js.
+
+## Music
+NO background music (owner request 2026-12-23). Run `python3 mix.py <ep>` without a music file; only voice + SFX.

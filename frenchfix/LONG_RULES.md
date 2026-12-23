@@ -8,3 +8,6 @@ Keep 8–10 min, but:
 4c. Before rendering, run `python3 textcheck.py <ep>` (glued words like «premierrendez-vous», missing/double spaces, unknown words) and fix every ❌.
 5. Titles: concrete situation or word contrast (e.g. "Ces erreurs en français vont te mettre mal à l'aise"), never generic.
 Pipeline: <ep>/spec.json → `python3 mklong2.py <ep>` → tts.py → mix.py → checkl.js → render_long.js. Budget ≈ 5 500–6 000 voice characters.
+
+## Music
+NO background music (owner request 2026-12-23). Run `python3 mix.py <ep>` without a music file; only voice + SFX.

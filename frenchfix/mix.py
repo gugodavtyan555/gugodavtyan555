@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Usage: mix.py <episode_dir> <music.mp3> — voice + looped music + synthesized sfx → mix.wav"""
+"""Usage: mix.py <episode_dir> [music.mp3] — voice + synthesized sfx (+ looped music only if given; owner: NO music by default) → mix.wav"""
 import sys, json, subprocess, wave, numpy as np
-ep, music = sys.argv[1], sys.argv[2]
+ep = sys.argv[1]; music = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] != "none" else None
 T = json.load(open(f"{ep}/timeline.json")); sr = 44100; n = int(T["total"] * sr); x = np.zeros(n)
 def add(t0, s):
     i = int(t0 * sr); s = s[:max(0, n - i)]; x[i:i + len(s)] += s
@@ -47,7 +47,13 @@ print(f"sfx: {len(banners)} whoosh on banners, {len(greens)} ding on ✅ cards")
 w = wave.open(f"{ep}/sfx.wav", "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
 w.writeframes((np.clip(x, -1, 1) * 32767 * .6).astype("<i2").tobytes()); w.close()
 tot = T["total"]
-subprocess.check_call(["ffmpeg", "-y", "-v", "error", "-i", f"{ep}/voice.wav", "-stream_loop", "-1", "-i", music, "-i", f"{ep}/sfx.wav",
-  "-filter_complex", f"[0]acompressor=threshold=0.1:ratio=3:attack=5:release=80,loudnorm=I=-10:TP=-1:LRA=6,aresample=44100[v];[1]volume=0.055,afade=t=in:d=0.4,afade=t=out:st={tot-1.5}:d=1.5[m];[2]volume=0.8[s];[v][m][s]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.95,volume=enable='lt(t,0.25)':volume=0[o]",
-  "-map", "[o]", "-t", str(tot), f"{ep}/mix.wav"])
+V = "[0]acompressor=threshold=0.1:ratio=3:attack=5:release=80,loudnorm=I=-10:TP=-1:LRA=6,aresample=44100[v];"
+if music:
+    ins = ["-i", f"{ep}/voice.wav", "-stream_loop", "-1", "-i", music, "-i", f"{ep}/sfx.wav"]
+    fc = V + f"[1]volume=0.055,afade=t=in:d=0.4,afade=t=out:st={tot-1.5}:d=1.5[m];[2]volume=0.8[s];[v][m][s]amix=inputs=3:normalize=0:duration=first,"
+else:
+    ins = ["-i", f"{ep}/voice.wav", "-i", f"{ep}/sfx.wav"]
+    fc = V + "[1]volume=0.8[s];[v][s]amix=inputs=2:normalize=0:duration=first,"
+fc += "alimiter=limit=0.95,volume=enable='lt(t,0.25)':volume=0[o]"
+subprocess.check_call(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[o]", "-t", str(tot), f"{ep}/mix.wav"])
 print("mix ok")

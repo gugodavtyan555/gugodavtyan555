@@ -1,0 +1,98 @@
+{
+ "three": true,
+ "theme": {
+  "g1": "#38bdf8",
+  "g2": "#1e1b4b",
+  "dk": "#0b1026",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "☔"
+  ]
+ },
+ "react": [
+  "😂",
+  "☔",
+  "😳",
+  "🙈",
+  "😅",
+  "🐸"
+ ],
+ "cover": {
+  "pill": "☔ UN CAFÉ SOUS LA PLUIE",
+  "a": "Des chats",
+  "b": "TOMBENT DU CIEL ?!"
+ },
+ "hookTxt": "Il pleut… des chats ?! 😳",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "Léa ! Tu es toute mouillée !",
+   "wrong": "Oui ! Il pleut des chats et des chiens !",
+   "c": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : il pleut des cordes !",
+   "dispb": "Oui ! [[Il pleut des chats et des chiens !]]",
+   "dispc": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : {{il pleut des cordes !}}",
+   "cw": "Il pleut des chats et des chiens",
+   "cr": "Il pleut des cordes"
+  },
+  {
+   "a": "Assieds-toi ! Mais… tu as une drôle de voix !",
+   "wrong": "Oui, j'ai une grenouille dans la gorge.",
+   "c": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : j'ai un chat dans la gorge !",
+   "dispb": "Oui, [[j'ai une grenouille dans la gorge.]]",
+   "dispc": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : {{j'ai un chat dans la gorge !}}",
+   "cw": "Une grenouille dans la gorge",
+   "cr": "Un chat dans la gorge"
+  },
+  {
+   "a": "Tu es malade, alors ?",
+   "wrong": "Un peu. Je suis sous la météo.",
+   "c": "Sous la météo ? Nous aussi, regarde le ciel ! On dit : je ne suis pas dans mon assiette.",
+   "dispb": "Un peu. [[Je suis sous la météo.]]",
+   "dispc": "Sous la météo ? Nous aussi, regarde le ciel ! On dit : {{je ne suis pas dans mon assiette.}}",
+   "cw": "Je suis sous la météo",
+   "cr": "Je ne suis pas dans mon assiette"
+  },
+  {
+   "a": "Tiens, un chocolat chaud. Douze euros !",
+   "wrong": "Quoi ?! Ça coûte un bras et une jambe !",
+   "c": "Garde ta jambe, on accepte la carte ! En français, on dit : ça coûte les yeux de la tête !",
+   "dispb": "Quoi ?! [[Ça coûte un bras et une jambe !]]",
+   "dispc": "Garde ta jambe, on accepte la carte ! En français, on dit : {{ça coûte les yeux de la tête !}}",
+   "cw": "Ça coûte un bras et une jambe",
+   "cr": "Ça coûte les yeux de la tête"
+  },
+  {
+   "a": "Le français, c'est difficile, non ?",
+   "wrong": "Non ! C'est un morceau de gâteau !",
+   "c": "Où ça, du gâteau ? On dit : c'est simple comme bonjour !",
+   "dispb": "Non ! [[C'est un morceau de gâteau !]]",
+   "dispc": "Où ça, du gâteau ? On dit : {{c'est simple comme bonjour !}}",
+   "cw": "C'est un morceau de gâteau",
+   "cr": "C'est simple comme bonjour"
+  },
+  {
+   "a": "Tu parles comme une vraie Parisienne !",
+   "wrong": "Arrête ! Tu tires ma jambe !",
+   "c": "Moi ? Je n'ai rien touché ! On dit : tu me fais marcher !",
+   "dispb": "Arrête ! [[Tu tires ma jambe !]]",
+   "dispc": "Moi ? Je n'ai rien touché ! On dit : {{tu me fais marcher !}}",
+   "cw": "Tu tires ma jambe",
+   "cr": "Tu me fais marcher"
+  },
+  {
+   "a": "Alors, bientôt zéro erreur ?",
+   "wrong": "Oui… quand les cochons voleront !",
+   "c": "Des cochons volants ? Chez nous, on attend autre chose : quand les poules auront des dents !",
+   "dispb": "Oui… [[quand les cochons voleront !]]",
+   "dispc": "Des cochons volants ? Chez nous, on attend autre chose : {{quand les poules auront des dents !}}",
+   "cw": "Quand les cochons voleront",
+   "cr": "Quand les poules auront des dents"
+  }
+ ]
+}

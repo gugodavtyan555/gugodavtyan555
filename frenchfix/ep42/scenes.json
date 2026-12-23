@@ -1,0 +1,90 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Il pleut… des chats ?! 😳",
+ "teaser": {
+  "wrong": "Il pleut des chats et des chiens",
+  "right": "Il pleut des cordes",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#38bdf8",
+  "g2": "#1e1b4b",
+  "dk": "#0b1026",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "☔"
+  ]
+ },
+ "react": [
+  "😂",
+  "☔",
+  "😳",
+  "🙈",
+  "😅",
+  "🐸"
+ ],
+ "three": true,
+ "cover": {
+  "a": "Des chats",
+  "pill": "☔ UN CAFÉ SOUS LA PLUIE",
+  "b": "TOMBENT DU CIEL ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui ! [[Il pleut des chats et des chiens !]]",
+  "tz2": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : {{il pleut des cordes !}}",
+  "1b": "Oui, [[j'ai une grenouille dans la gorge.]]",
+  "1c": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : {{j'ai un chat dans la gorge !}}",
+  "2b": "Un peu. [[Je suis sous la météo.]]",
+  "2c": "Sous la météo ? Nous aussi, regarde le ciel ! On dit : {{je ne suis pas dans mon assiette.}}",
+  "3b": "Quoi ?! [[Ça coûte un bras et une jambe !]]",
+  "3c": "Garde ta jambe, on accepte la carte ! En français, on dit : {{ça coûte les yeux de la tête !}}",
+  "4b": "Non ! [[C'est un morceau de gâteau !]]",
+  "4c": "Où ça, du gâteau ? On dit : {{c'est simple comme bonjour !}}",
+  "5b": "Arrête ! [[Tu tires ma jambe !]]",
+  "5c": "Moi ? Je n'ai rien touché ! On dit : {{tu me fais marcher !}}",
+  "6b": "Oui… [[quand les cochons voleront !]]",
+  "6c": "Des cochons volants ? Chez nous, on attend autre chose : {{quand les poules auront des dents !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Une grenouille dans la gorge",
+   "right": "Un chat dans la gorge"
+  },
+  {
+   "wrong": "Je suis sous la météo",
+   "right": "Je ne suis pas dans mon assiette"
+  },
+  {
+   "wrong": "Ça coûte un bras et une jambe",
+   "right": "Ça coûte les yeux de la tête"
+  },
+  {
+   "wrong": "C'est un morceau de gâteau",
+   "right": "C'est simple comme bonjour"
+  },
+  {
+   "wrong": "Tu tires ma jambe",
+   "right": "Tu me fais marcher"
+  },
+  {
+   "wrong": "Quand les cochons voleront",
+   "right": "Quand les poules auront des dents"
+  }
+ ]
+}

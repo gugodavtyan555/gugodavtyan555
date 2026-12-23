@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui ! Il pleut des chats et des chiens !",
+   "pause": 0.15,
+   "say": "Oui ! Il pleut des chats et des chiens !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : il pleut des cordes !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Assieds-toi ! Mais… tu as une drôle de voix !",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui, j'ai une grenouille dans la gorge.",
+   "pause": 0.2,
+   "say": "Oui, j'ai une grenouille dans la gorge."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : j'ai un chat dans la gorge !",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Tu es malade, alors ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Un peu. Je suis sous la météo.",
+   "pause": 0.2,
+   "say": "Un peu. Je suis sous la météo."
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Sous la météo ? Nous aussi, regarde le ciel ! On dit : je ne suis pas dans mon assiette.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Tiens, un chocolat chaud. Douze euros !",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Quoi ?! Ça coûte un bras et une jambe !",
+   "pause": 0.2,
+   "say": "Quoi ?! Ça coûte un bras et une jambe !"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Garde ta jambe, on accepte la carte ! En français, on dit : ça coûte les yeux de la tête !",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Le français, c'est difficile, non ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Non ! C'est un morceau de gâteau !",
+   "pause": 0.15,
+   "say": "Non ! C'est un morceau de gâteau !"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Où ça, du gâteau ? On dit : c'est simple comme bonjour !",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Tu parles comme une vraie Parisienne !",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Arrête ! Tu tires ma jambe !",
+   "pause": 0.15,
+   "say": "Arrête ! Tu tires ma jambe !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Moi ? Je n'ai rien touché ! On dit : tu me fais marcher !",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Alors, bientôt zéro erreur ?",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Oui… quand les cochons voleront !",
+   "pause": 0.2,
+   "say": "Oui… quand les cochons voleront !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Des cochons volants ? Chez nous, on attend autre chose : quand les poules auront des dents !",
+   "pause": 0.2
+  }
+ ]
+}

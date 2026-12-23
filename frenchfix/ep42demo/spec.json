@@ -1,0 +1,53 @@
+{
+ "three": true,
+ "theme": {
+  "g1": "#38bdf8",
+  "g2": "#1e1b4b",
+  "dk": "#0b1026",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "☔"
+  ]
+ },
+ "react": [
+  "😂",
+  "☔",
+  "😳",
+  "🙈",
+  "😅",
+  "🐸"
+ ],
+ "cover": {
+  "pill": "☔ UN CAFÉ SOUS LA PLUIE",
+  "a": "Des chats",
+  "b": "TOMBENT DU CIEL ?!"
+ },
+ "hookTxt": "Il pleut… des chats ?! 😳",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "Léa ! Tu es toute mouillée !",
+   "wrong": "Oui ! Il pleut des chats et des chiens !",
+   "c": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : il pleut des cordes !",
+   "dispb": "Oui ! [[Il pleut des chats et des chiens !]]",
+   "dispc": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : {{il pleut des cordes !}}",
+   "cw": "Il pleut des chats et des chiens",
+   "cr": "Il pleut des cordes"
+  },
+  {
+   "a": "Assieds-toi ! Mais… tu as une drôle de voix !",
+   "wrong": "Oui, j'ai une grenouille dans la gorge.",
+   "c": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : j'ai un chat dans la gorge !",
+   "dispb": "Oui, [[j'ai une grenouille dans la gorge.]]",
+   "dispc": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : {{j'ai un chat dans la gorge !}}",
+   "cw": "Une grenouille dans la gorge",
+   "cr": "Un chat dans la gorge"
+  }
+ ]
+}

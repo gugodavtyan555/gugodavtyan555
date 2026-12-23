@@ -1,0 +1,60 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Il pleut… des chats ?! 😳",
+ "teaser": {
+  "wrong": "Il pleut des chats et des chiens",
+  "right": "Il pleut des cordes",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#38bdf8",
+  "g2": "#1e1b4b",
+  "dk": "#0b1026",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "☔"
+  ]
+ },
+ "react": [
+  "😂",
+  "☔",
+  "😳",
+  "🙈",
+  "😅",
+  "🐸"
+ ],
+ "three": true,
+ "cover": {
+  "a": "Des chats",
+  "pill": "☔ UN CAFÉ SOUS LA PLUIE",
+  "b": "TOMBENT DU CIEL ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui ! [[Il pleut des chats et des chiens !]]",
+  "tz2": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : {{il pleut des cordes !}}",
+  "1b": "Oui, [[j'ai une grenouille dans la gorge.]]",
+  "1c": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : {{j'ai un chat dans la gorge !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Une grenouille dans la gorge",
+   "right": "Un chat dans la gorge"
+  }
+ ]
+}

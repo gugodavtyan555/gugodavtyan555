@@ -1,0 +1,38 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui ! Il pleut des chats et des chiens !",
+   "pause": 0.15,
+   "say": "Oui ! Il pleut des chats et des chiens !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : il pleut des cordes !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Assieds-toi ! Mais… tu as une drôle de voix !",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui, j'ai une grenouille dans la gorge.",
+   "pause": 0.2,
+   "say": "Oui, j'ai une grenouille dans la gorge."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : j'ai un chat dans la gorge !",
+   "pause": 0.2
+  }
+ ]
+}

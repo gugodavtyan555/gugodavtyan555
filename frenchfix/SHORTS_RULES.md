@@ -17,3 +17,7 @@ Voices are local (see LOCAL_TTS.md). Pipeline: write <ep>/spec.json → `python3
 
 ## Music
 NO background music (owner request 2026-12-23). Run `python3 mix.py <ep>` without a music file; only voice + SFX.
+
+## 3D Shorts (trial, waiting for the owner's approval — the daily Short stays 2D)
+spec.json `"three": true` → same pipeline, but `node render3d.js <ep>` instead of render.js. Scene + characters: three/stage3d.src.js (props are written per episode).
+Rebuild after edits: `/opt/three/node_modules/.bin/esbuild three/stage3d.src.js --bundle --minify --format=iife --outfile=three/stage3d.js` (needs three@0.160.0 + esbuild@0.21.5 in /opt/three, three/node_modules symlinked to it).

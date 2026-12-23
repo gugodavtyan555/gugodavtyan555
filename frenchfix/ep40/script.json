@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui ! Je voudrais un billet pour l'ascenseur, s'il vous plaît.",
+   "pause": 0.15,
+   "say": "Oui ! Je voudrais un billet pour l'ascenseur, s'il vous plaît."
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "L'ascenseur ?! Tu skies dans un immeuble ?! Pour les remontées mécaniques, on dit : un forfait, s'il vous plaît !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Voilà votre forfait. Vous avez tout le matériel ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Non, je dois louer des bottes de ski.",
+   "pause": 0.2,
+   "say": "Non, je dois louer des bottes de ski."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Des bottes ? Pour aller à la ferme ? Pour skier, on dit : des chaussures de ski.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Et pour les yeux ? Il y a beaucoup de soleil.",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "J'ai mes lunettes de ski, c'est bon !",
+   "pause": 0.2,
+   "say": "J'ai mes lunettes de ski, c'est bon !"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Des lunettes, c'est possible, mais les grandes lunettes qui couvrent les yeux, on dit : un masque de ski.",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Vous avez réservé un cours ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui, une leçon privée avec un instructeur.",
+   "pause": 0.2,
+   "say": "Oui, une leçon privée avec un instructeur."
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Une leçon privée, un instructeur ? On est à l'armée ? Au ski, on dit : un cours particulier avec un moniteur.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Vous skiez bien ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Non, je ne peux pas skier très bien.",
+   "pause": 0.15,
+   "say": "Non, je ne peux pas skier très bien."
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Tu ne peux pas ? Ou tu ne sais pas ? On dit : je ne sais pas bien skier.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Alors, on commence par où ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Par la course noire !",
+   "pause": 0.15,
+   "say": "Par la course noire !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Une course ? C'est un marathon ? On dit : la piste noire !",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "La piste noire ? Pour une débutante ?! Hmm…",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "D'accord… Je vais commencer par la colline des bébés.",
+   "pause": 0.2,
+   "say": "D'accord… Je vais commencer par la colline des bébés."
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "La colline des bébés ? Pour les débutants, on dit : la piste verte. Ou le jardin des neiges ! Allez, bon ski, Léa !",
+   "pause": 0.2
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Un ascenseur… sur la montagne ?! 😳",
+ "teaser": {
+  "wrong": "Un billet pour l'ascenseur",
+  "right": "Un forfait",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#7dd3fc",
+  "g2": "#0c2a40",
+  "dk": "#04121c",
+  "awn": "#0369a1",
+  "awd": "#0c4a6e",
+  "c1": "#5b7d96",
+  "c2": "#3d5a70",
+  "c3": "#253c4d",
+  "items": [
+   "⛷️"
+  ]
+ },
+ "react": [
+  "😂",
+  "⛷️",
+  "😳",
+  "🙈",
+  "😅",
+  "❄️"
+ ],
+ "cover": {
+  "a": "Un ascenseur",
+  "pill": "⛷️ AU SKI",
+  "b": "SUR LA MONTAGNE ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui ! Je voudrais [[un billet pour l'ascenseur,]] s'il vous plaît.",
+  "tz2": "L'ascenseur ?! Tu skies dans un immeuble ?! Pour les remontées mécaniques, on dit : {{un forfait, s'il vous plaît !}}",
+  "1b": "Non, je dois louer [[des bottes de ski.]]",
+  "1c": "Des bottes ? Pour aller à la ferme ? Pour skier, on dit : {{des chaussures de ski.}}",
+  "2b": "J'ai [[mes lunettes de ski,]] c'est bon !",
+  "2c": "Des lunettes, c'est possible, mais les grandes lunettes qui couvrent les yeux, on dit : {{un masque de ski.}}",
+  "3b": "Oui, [[une leçon privée avec un instructeur.]]",
+  "3c": "Une leçon privée, un instructeur ? On est à l'armée ? Au ski, on dit : {{un cours particulier avec un moniteur.}}",
+  "4b": "Non, [[je ne peux pas skier très bien.]]",
+  "4c": "Tu ne peux pas ? Ou tu ne sais pas ? On dit : {{je ne sais pas bien skier.}}",
+  "5b": "Par [[la course noire !]]",
+  "5c": "Une course ? C'est un marathon ? On dit : {{la piste noire !}}",
+  "6b": "D'accord… Je vais commencer par [[la colline des bébés.]]",
+  "6c": "La colline des bébés ? Pour les débutants, on dit : {{la piste verte.}} Ou le jardin des neiges ! Allez, bon ski, Léa !"
+ },
+ "dlg": [
+  {
+   "wrong": "Des bottes de ski",
+   "right": "Des chaussures de ski"
+  },
+  {
+   "wrong": "Des lunettes de ski (grandes)",
+   "right": "Un masque de ski"
+  },
+  {
+   "wrong": "Une leçon privée, un instructeur",
+   "right": "Un cours particulier, un moniteur"
+  },
+  {
+   "wrong": "Je ne peux pas skier bien",
+   "right": "Je ne sais pas bien skier"
+  },
+  {
+   "wrong": "La course noire",
+   "right": "La piste noire"
+  },
+  {
+   "wrong": "La colline des bébés",
+   "right": "La piste verte"
+  }
+ ]
+}

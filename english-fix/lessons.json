@@ -1878,5 +1878,126 @@
     "t": "Okay! Ornaments, a wreath, stockings and fireworks. Merry Christmas, Ben! No balls this year!"
    }
   ]
+ },
+ {
+  "id": "cook7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "COOK A HORN?!",
+   "bad": "Put it in the horn",
+   "good": "Put it in the oven",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, the chicken is ready. Put it in the [[horn]]!",
+    "chip": "Put it in the horn",
+    "hook": "ARE WE COOKING A TRUMPET?!"
+   },
+   {
+    "w": "T",
+    "t": "The horn?! Are we cooking a trumpet? Toot toot! Roast chicken goes in the oven.",
+    "chip_ok": "Put it in the oven"
+   },
+   {
+    "w": "T",
+    "t": "Okay, what's next?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "Welcome to my [[cuisine]]! It's small but cozy.",
+    "chip": "Welcome to my cuisine"
+   },
+   {
+    "w": "T",
+    "t": "Your cuisine? Like French cuisine? Fancy food style? The room where you cook is the kitchen.",
+    "chip_ok": "Welcome to my kitchen"
+   },
+   {
+    "w": "T",
+    "t": "And for the sauce?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "Pass me the small [[casserole]].",
+    "chip": "The small casserole"
+   },
+   {
+    "w": "T",
+    "t": "A casserole is a whole dish baked in the oven! The little pot with a handle is a saucepan.",
+    "chip_ok": "The small saucepan"
+   },
+   {
+    "w": "T",
+    "t": "What do we do with the eggs?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "Now [[batter]] the eggs, please.",
+    "chip": "Batter the eggs"
+   },
+   {
+    "w": "T",
+    "t": "Batter? Like baseball? Hit them with a bat? Poor eggs! You beat the eggs. Or whisk them.",
+    "chip_ok": "Beat the eggs"
+   },
+   {
+    "w": "T",
+    "t": "Need anything else?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "Some [[species]] for the soup.",
+    "chip": "Some species"
+   },
+   {
+    "w": "T",
+    "t": "Species? Like animals in the zoo? A tiger in the soup? You mean spices!",
+    "chip_ok": "Some spices"
+   },
+   {
+    "w": "T",
+    "t": "And for dessert?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Let's bake a chocolate [[pastel]]!",
+    "chip": "A chocolate pastel"
+   },
+   {
+    "w": "T",
+    "t": "Pastel? A soft pink color? You can't eat a color! You bake a chocolate cake.",
+    "chip_ok": "A chocolate cake"
+   },
+   {
+    "w": "T",
+    "t": "Okay, dinner time!",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Put the white [[mantle]] on the table.",
+    "chip": "The white mantle"
+   },
+   {
+    "w": "T",
+    "t": "A mantle? Like a king's royal cape? Is the table a king? It's a tablecloth.",
+    "chip_ok": "The white tablecloth"
+   },
+   {
+    "w": "L",
+    "t": "Dinner is served! Chicken from the oven, spices in the soup, and chocolate cake. No trumpets!"
+   }
+  ]
  }
 ]

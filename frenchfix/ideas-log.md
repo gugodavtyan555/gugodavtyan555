@@ -56,3 +56,8 @@ Format: date · status · title · hook · formula/theme
   · téléphone (new): Léa parlant→à l'appareil, parler en haut→plus fort, vous cassez→ça coupe, tenez la ligne→ne quittez pas, nombre→numéro de téléphone, je vous texte→j'envoie un message, appeler en arrière→rappeler
   · mariage (new): marie Paul→épouse, engagement→fiançailles, robe de mariage→de mariée, meilleur homme→témoin, filles de la mariée→demoiselles d'honneur, seule→célibataire, heureux pour toujours après→ils vécurent heureux
   · cinéma (new): remorques→bandes-annonces, ligne→rangée, directeur→réalisateur, complot→intrigue, caractère→personnage, gâter le film→raconter la fin, déceptive→décevante
+2026-12-24 · PRODUCED (ep44 LONG 8:02, no music, voices cleaned) · «Il a besoin de son tir ?!» : 4 NEW scenes + test 11
+  · musée: exhibition→exposition, garde-robe→vestiaire, tour guidé→visite guidée, fameux→célèbre, pièce d'art→œuvre d'art, antiques→anciens, le temps vole→passe vite
+  · vétérinaire: tir→vaccin, écorce→aboie, pied→patte, cheveux→poils, marcher le chien→promener, nourriture pour chiens→croquettes, bon garçon→sage
+  · plage: poissons gelée→méduses, lotion de soleil→crème solaire, brûlure de soleil→coup de soleil, sauveteur de vie→maître-nageur, ondes→vagues, devenir brune→bronzer, cône→cornet
+  · ordinateur: s'est écrasé→a planté, gelé→figé, tourner off et on→éteindre/rallumer, mot de passage→mot de passe, charger en bas→télécharger, sauver→enregistrer, insecte→bug

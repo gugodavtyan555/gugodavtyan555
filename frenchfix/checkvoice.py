@@ -8,10 +8,12 @@ Then run tts.py again (it regenerates deleted clips and rebuilds timeline.json +
 Setup: python3 -m venv /opt/asrvenv && /opt/asrvenv/bin/pip install faster-whisper"""
 import json, sys, os, re, difflib, unicodedata, subprocess, hashlib, numpy as np
 from faster_whisper import WhisperModel
+from num2words import num2words
 ep, FIX = sys.argv[1], "--fix" in sys.argv
 VO = {"fr": ("cb", "pierre_ref_928.wav"), "frf": ("cb", "fr_f1.flac")}   # same as tts.py
 m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
-norm = lambda s: re.sub(r"[^a-z0-9]", "", "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("œ", "oe")) if unicodedata.category(c) != "Mn"))
+norm = lambda s: _norm(re.sub(r"\d+", lambda m: num2words(int(m.group()), lang="fr"), s))
+_norm = lambda s: re.sub(r"[^a-z0-9]", "", "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("œ", "oe")) if unicodedata.category(c) != "Mn"))
 pcm = lambda f, sr: np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", str(sr), "-f", "s16le", "-"], capture_output=True).stdout, "<i2").astype(np.float32) / 32768
 seen, bad, fixed, dele = set(), 0, 0, 0
 for s in json.load(open(f"{ep}/script.json"))["segments"]:

@@ -1,0 +1,539 @@
+{
+ "id": "tech",
+ "title": "Don't Say \"I Need a Thief\"! English False Friends for Technology: Electronics Store, Office, Home & Café",
+ "thumb": {
+  "words": "TECH FAIL!",
+  "good": "POWER STRIP",
+  "bad": "THIEF",
+  "good_icon": "🔌",
+  "bad_icon": "🦹",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT THE ELECTRONICS STORE",
+   "scene": "store",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, I have so many plugs. I need a [[thief]]!",
+     "chip": "I need a thief"
+    },
+    {
+     "w": "T",
+     "t": "A thief?! Call the police! Somebody hold your wallet! The long thing with many sockets is a power strip.",
+     "chip_ok": "I need a power strip",
+     "icon": "🦹",
+     "lit": "thief = steals your wallet"
+    },
+    {
+     "w": "T",
+     "t": "Today is technology day! Lily buys new gadgets, works on her computer, posts videos at home, and surfs the internet at a café. Tech English is full of traps. Let's fix them!"
+    },
+    {
+     "w": "L",
+     "t": "And an [[enlarger]], because the cable is short.",
+     "chip": "An enlarger"
+    },
+    {
+     "w": "T",
+     "t": "An enlarger? Is it a machine to make things bigger? A giant phone? A longer cable is an extension cord.",
+     "chip_ok": "An extension cord",
+     "icon": "🔍",
+     "lit": "enlarger = makes things bigger"
+    },
+    {
+     "w": "L",
+     "t": "I also want a new [[portable]].",
+     "chip": "A new portable"
+    },
+    {
+     "w": "T",
+     "t": "A portable what? Portable toilet? Portable radio? The small computer you carry is a laptop.",
+     "chip_ok": "A new laptop",
+     "icon": "🚽",
+     "lit": "portable = only an adjective"
+    },
+    {
+     "w": "L",
+     "t": "With a [[tactile screen]].",
+     "chip": "A tactile screen"
+    },
+    {
+     "w": "T",
+     "t": "Tactile? Sounds like a science word from a biology class! A screen you touch is a touchscreen.",
+     "chip_ok": "A touchscreen",
+     "icon": "🔬",
+     "lit": "tactile = a science word"
+    },
+    {
+     "w": "L",
+     "t": "And a [[photo machine]] for my trip.",
+     "chip": "A photo machine"
+    },
+    {
+     "w": "T",
+     "t": "A photo machine? Sounds like a big old machine from nineteen hundred! Today, it's just a camera.",
+     "chip_ok": "A camera",
+     "icon": "📷",
+     "lit": "photo machine = a huge old machine"
+    },
+    {
+     "w": "L",
+     "t": "And these [[helmets]] for music.",
+     "chip": "These helmets"
+    },
+    {
+     "w": "T",
+     "t": "Helmets? Are you riding a motorbike? Going to war? For music on your ears, you need headphones.",
+     "chip_ok": "These headphones",
+     "icon": "⛑",
+     "lit": "helmet = protects your head"
+    },
+    {
+     "w": "L",
+     "t": "Do you have a [[high voice]] for my party?",
+     "chip": "A high voice"
+    },
+    {
+     "w": "T",
+     "t": "A high voice? Like a little mouse? Squeak squeak! The box that plays loud music is a speaker.",
+     "chip_ok": "A speaker",
+     "icon": "🐭",
+     "lit": "high voice = a squeaky voice"
+    },
+    {
+     "w": "L",
+     "t": "And a pink [[fund]] for my phone.",
+     "chip": "A fund for my phone"
+    },
+    {
+     "w": "T",
+     "t": "A fund? Is your phone collecting money? Investing in stocks? The cover for a phone is a phone case.",
+     "chip_ok": "A phone case",
+     "icon": "💰",
+     "lit": "fund = a lot of money"
+    },
+    {
+     "ask": "Quick test! How would you say it? I need a thief.",
+     "answer": "I need a power strip."
+    }
+   ]
+  },
+  {
+   "name": "AT THE OFFICE",
+   "scene": "office",
+   "lines": [
+    {
+     "w": "L",
+     "t": "First, I [[light]] the computer.",
+     "chip": "I light the computer"
+    },
+    {
+     "w": "T",
+     "t": "Light it? With a match? Fire! Don't burn the office! You turn on the computer.",
+     "chip_ok": "I turn on the computer",
+     "icon": "🔥",
+     "lit": "light = with fire"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, what is my [[countersign]]?",
+     "chip": "My countersign"
+    },
+    {
+     "w": "T",
+     "t": "A countersign? Like a secret word for soldiers at the castle gate? Okay, almost! For a computer, it's your password.",
+     "chip_ok": "My password",
+     "icon": "🏰",
+     "lit": "countersign = an old army word"
+    },
+    {
+     "w": "L",
+     "t": "The computer says I need to [[actualize]] it.",
+     "chip": "Actualize it"
+    },
+    {
+     "w": "T",
+     "t": "Actualize? That's a word for dreams! Actualize your dreams! For a computer, you update it.",
+     "chip_ok": "Update it",
+     "icon": "🌠",
+     "lit": "actualize = make a dream real"
+    },
+    {
+     "w": "L",
+     "t": "Now it's slow. Let me [[reinitiate]] it.",
+     "chip": "Reinitiate it"
+    },
+    {
+     "w": "T",
+     "t": "Reinitiate? Sounds like a secret club ceremony! When you turn it off and on again, you restart it.",
+     "chip_ok": "Restart it",
+     "icon": "🕯",
+     "lit": "initiate = join a secret club"
+    },
+    {
+     "w": "L",
+     "t": "Let me open a new [[eyelash]].",
+     "chip": "A new eyelash"
+    },
+    {
+     "w": "T",
+     "t": "An eyelash?! On your computer screen? Gross! The little page at the top of a browser is a tab.",
+     "chip_ok": "A new tab",
+     "icon": "👁",
+     "lit": "eyelash = above your eye"
+    },
+    {
+     "w": "T",
+     "t": "Plot twist! The next one is a little gross. Look at the screen!"
+    },
+    {
+     "w": "L",
+     "t": "I want to [[discharge]] this file.",
+     "chip": "Discharge this file"
+    },
+    {
+     "w": "T",
+     "t": "Discharge? From a hospital? Or a gun? Bang! When you get a file from the internet, you download it.",
+     "chip_ok": "Download this file",
+     "icon": "🔫",
+     "lit": "discharge = fire a gun"
+    },
+    {
+     "w": "L",
+     "t": "Now [[pinch]] on this link.",
+     "chip": "Pinch on the link"
+    },
+    {
+     "w": "T",
+     "t": "Pinch? Ouch! Don't pinch the computer! It didn't do anything! With the mouse, you click on the link.",
+     "chip_ok": "Click on the link",
+     "icon": "🦀",
+     "lit": "pinch = squeeze with fingers"
+    },
+    {
+     "w": "L",
+     "t": "I'm sending you an email with an [[adjunct]].",
+     "chip": "An adjunct"
+    },
+    {
+     "w": "T",
+     "t": "An adjunct? A part-time university teacher? Inside an email? The file in an email is an attachment.",
+     "chip_ok": "An attachment",
+     "icon": "👨‍🏫",
+     "lit": "adjunct = a part-time teacher"
+    },
+    {
+     "w": "L",
+     "t": "Where is the [[impressor]]?",
+     "chip": "Where is the impressor?"
+    },
+    {
+     "w": "T",
+     "t": "An impressor? A person who impresses people? Wow, so cool! The machine that prints paper is a printer.",
+     "chip_ok": "Where is the printer?",
+     "icon": "😎",
+     "lit": "impressor = someone impressive"
+    },
+    {
+     "w": "L",
+     "t": "Always make a [[security copy]]!",
+     "chip": "A security copy"
+    },
+    {
+     "w": "T",
+     "t": "Security copy? Is there a guard watching your files? An extra copy of your files is a backup.",
+     "chip_ok": "A backup",
+     "icon": "💂",
+     "lit": "security = a guard"
+    },
+    {
+     "w": "L",
+     "t": "Okay, time to go home. I [[extinguish]] the computer.",
+     "chip": "Extinguish the computer"
+    },
+    {
+     "w": "T",
+     "t": "Extinguish? Is the computer on fire? Get the fire extinguisher! You turn off the computer. Or shut it down.",
+     "chip_ok": "Turn off the computer",
+     "icon": "🧯",
+     "lit": "extinguish = stop a fire"
+    },
+    {
+     "ask": "Quick test! How would you say it? Let me open a new eyelash.",
+     "answer": "Let me open a new tab."
+    }
+   ],
+   "intro": "Lily goes to work with her brand new laptop and her new headphones. Let's see if her tech English works better than her old computer!"
+  },
+  {
+   "name": "AT HOME",
+   "scene": "home",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ding dong! Somebody rang the [[timber]].",
+     "chip": "Rang the timber"
+    },
+    {
+     "w": "T",
+     "t": "Timber? That's wood! Or what you shout when a tree falls! Timber! The button at the door is the doorbell.",
+     "chip_ok": "Rang the doorbell",
+     "icon": "🌲",
+     "lit": "timber = wood from trees"
+    },
+    {
+     "w": "L",
+     "t": "Let's watch a new [[serial]].",
+     "chip": "A new serial"
+    },
+    {
+     "w": "T",
+     "t": "A serial? Like a serial killer? Scary! A show with many parts is a series. Or a TV show.",
+     "chip_ok": "A new series",
+     "icon": "🔪",
+     "lit": "serial = a killer word"
+    },
+    {
+     "w": "L",
+     "t": "I'm on [[chapter]] three.",
+     "chip": "On chapter three"
+    },
+    {
+     "w": "T",
+     "t": "Chapter? Are you reading a book? On TV, one part of a series is an episode.",
+     "chip_ok": "On episode three",
+     "icon": "📖",
+     "lit": "chapter = part of a book"
+    },
+    {
+     "w": "T",
+     "t": "Three mistakes at home already! Lily, your followers are going to love this. But wait, the next one is even better. Listen!"
+    },
+    {
+     "w": "L",
+     "t": "Now I'll [[grab]] a video for my followers.",
+     "chip": "Grab a video"
+    },
+    {
+     "w": "T",
+     "t": "Grab? Take it with your hands? Quick, grab it! When you make a video with your phone, you record it. Or film it.",
+     "chip_ok": "Record a video",
+     "icon": "✊",
+     "lit": "grab = take with your hand"
+    },
+    {
+     "w": "L",
+     "t": "I'll [[etiquette]] my friends in the photo.",
+     "chip": "Etiquette my friends"
+    },
+    {
+     "w": "T",
+     "t": "Etiquette? Good manners? Elbows off the table? When you add friends' names to a photo, you tag them.",
+     "chip_ok": "Tag my friends",
+     "icon": "🎩",
+     "lit": "etiquette = good manners"
+    },
+    {
+     "w": "L",
+     "t": "Tonight I'm going [[in direct]]!",
+     "chip": "Going in direct"
+    },
+    {
+     "w": "T",
+     "t": "In direct? Direct to where? A video people watch right now is a live video. You're going live!",
+     "chip_ok": "Going live",
+     "icon": "🎯",
+     "lit": "in direct = straight to a target"
+    },
+    {
+     "w": "L",
+     "t": "And my brother plays the [[battery]].",
+     "chip": "He plays the battery"
+    },
+    {
+     "w": "T",
+     "t": "The battery? Does he play with an energy cell? Boom boom boom! That instrument is the drums.",
+     "chip_ok": "He plays the drums",
+     "icon": "🔋",
+     "lit": "battery = gives power"
+    },
+    {
+     "w": "L",
+     "t": "And my son loves a [[game in line]].",
+     "chip": "A game in line"
+    },
+    {
+     "w": "T",
+     "t": "A game in line? Do you wait in a long line to play? It's an online game.",
+     "chip_ok": "An online game",
+     "icon": "🧍",
+     "lit": "in line = waiting in a queue"
+    },
+    {
+     "ask": "Quick test! How would you say it? I'm on chapter three.",
+     "answer": "I'm on episode three."
+    }
+   ],
+   "intro": "Lily is home after work. Time for social media, TV shows and music with the family. Ready for more mistakes? Here we go!"
+  },
+  {
+   "name": "AT THE CAFÉ",
+   "scene": "cafe",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Look at my new [[screen bottom]].",
+     "chip": "My new screen bottom"
+    },
+    {
+     "w": "L",
+     "t": "Look, I made a [[capture]] of the funny post.",
+     "chip": "I made a capture"
+    },
+    {
+     "w": "T",
+     "t": "A capture? Did you catch a criminal? Hands up! A photo of your screen is a screenshot.",
+     "chip_ok": "I took a screenshot",
+     "icon": "🚔",
+     "lit": "capture = catch a criminal"
+    },
+    {
+     "w": "T",
+     "t": "Screen bottom? The bottom of the screen? The picture behind your apps is your wallpaper. Or background.",
+     "chip_ok": "My new wallpaper",
+     "icon": "⬇",
+     "lit": "bottom = the lowest part"
+    },
+    {
+     "w": "T",
+     "t": "Ha! Wifi, phones, screens... Technology changes every year, but these mistakes never change. Let's finish strong!"
+    },
+    {
+     "w": "L",
+     "t": "Can I [[connect me]] to the wifi?",
+     "chip": "Connect me to the wifi"
+    },
+    {
+     "w": "T",
+     "t": "Connect me? Are you plugging yourself into the wall? In English, you just connect to the wifi.",
+     "chip_ok": "Connect to the wifi",
+     "icon": "🔌",
+     "lit": "connect me = plug yourself in"
+    },
+    {
+     "w": "L",
+     "t": "Which [[navigator]] do you use?",
+     "chip": "Which navigator?"
+    },
+    {
+     "w": "T",
+     "t": "A navigator? Like Christopher Columbus on a ship? Land ahoy! The program for the internet is a browser.",
+     "chip_ok": "Which browser?",
+     "icon": "🧭",
+     "lit": "navigator = a sailor with a map"
+    },
+    {
+     "w": "L",
+     "t": "I always use the same [[searcher]].",
+     "chip": "The same searcher"
+    },
+    {
+     "w": "T",
+     "t": "A searcher? Is someone searching for you? A detective? A website to find things is a search engine.",
+     "chip_ok": "The same search engine",
+     "icon": "🕵",
+     "lit": "searcher = a person who looks"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, my phone is [[blocked]]!",
+     "chip": "My phone is blocked"
+    },
+    {
+     "w": "T",
+     "t": "Blocked? Like when someone blocks you on Instagram? When a phone stops moving and nothing works, it's frozen.",
+     "chip_ok": "My phone is frozen",
+     "icon": "🚫",
+     "lit": "blocked = on social media"
+    },
+    {
+     "w": "L",
+     "t": "Ugh, my inbox is full of [[garbage mail]]!",
+     "chip": "Garbage mail"
+    },
+    {
+     "w": "T",
+     "t": "Garbage mail? Do you get trash in the mail? Banana peels? Junk email is spam.",
+     "chip_ok": "Spam",
+     "icon": "🍌",
+     "lit": "garbage = trash"
+    },
+    {
+     "ask": "Quick test! How would you say it? Which navigator do you use?",
+     "answer": "Which browser do you use?"
+    }
+   ],
+   "intro": "Finally, Lily goes to a café to work with free wifi and a big cappuccino. The last chapter, and the last traps. Stay focused!"
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "I need a thief for my plugs.",
+     "I need a power strip for my plugs."
+    ],
+    [
+     "I want a new portable.",
+     "I want a new laptop."
+    ],
+    [
+     "These helmets for music.",
+     "These headphones for music."
+    ],
+    [
+     "I light the computer.",
+     "I turn on the computer."
+    ],
+    [
+     "Open a new eyelash.",
+     "Open a new tab."
+    ],
+    [
+     "Discharge this file.",
+     "Download this file."
+    ],
+    [
+     "Pinch on the link.",
+     "Click on the link."
+    ],
+    [
+     "Let's watch a new serial.",
+     "Let's watch a new series."
+    ],
+    [
+     "He plays the battery.",
+     "He plays the drums."
+    ],
+    [
+     "My inbox is full of garbage mail.",
+     "My inbox is full of spam."
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Now I'll extinguish my computer... I mean, turn it off!"
+    }
+   ]
+  }
+ ]
+}

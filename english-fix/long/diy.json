@@ -1,0 +1,547 @@
+{
+ "id": "diy",
+ "title": "Don't Say \"I Need Cola to Fix My Chair\"! English False Friends for Home: Hardware Store, Repairs, Cleaning & Weather",
+ "thumb": {
+  "words": "DIY FAIL!",
+  "good": "GLUE",
+  "bad": "COLA",
+  "good_icon": "🧴",
+  "bad_icon": "🥤",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT THE HARDWARE STORE",
+   "scene": "store",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, my chair is broken. I need some [[cola]] to fix it!",
+     "chip": "I need cola"
+    },
+    {
+     "w": "T",
+     "t": "Cola?! Coca-Cola? Is your chair thirsty? Will it drink and feel better? To stick things together, you need glue.",
+     "chip_ok": "I need glue",
+     "icon": "🥤",
+     "lit": "cola = a sweet drink"
+    },
+    {
+     "w": "T",
+     "t": "Lily has a busy weekend at home. The hardware store, fixing things, cleaning day, and a chat about the weather. Home English is full of traps. Let's fix them!"
+    },
+    {
+     "w": "L",
+     "t": "And a box of [[cloves]] for the wall.",
+     "chip": "A box of cloves"
+    },
+    {
+     "w": "T",
+     "t": "Cloves? The little spice for Christmas cookies? Your wall will smell nice! The metal things you hit with a hammer are nails.",
+     "chip_ok": "A box of nails",
+     "icon": "🍪",
+     "lit": "clove = a spice"
+    },
+    {
+     "w": "L",
+     "t": "And some [[tacos]] for the shelf.",
+     "chip": "Some tacos"
+    },
+    {
+     "w": "T",
+     "t": "Tacos? Mexican food in the wall? Delicious, but no! The plastic things that hold screws in the wall are wall plugs. Or anchors.",
+     "chip_ok": "Some wall plugs",
+     "icon": "🌮",
+     "lit": "taco = Mexican food"
+    },
+    {
+     "w": "L",
+     "t": "Where is the [[unscrewer]]?",
+     "chip": "Where is the unscrewer?"
+    },
+    {
+     "w": "T",
+     "t": "An unscrewer? Sounds like a robot from a cartoon! The tool for screws is a screwdriver.",
+     "chip_ok": "Where is the screwdriver?",
+     "icon": "🤖",
+     "lit": "unscrewer = a cartoon robot"
+    },
+    {
+     "w": "L",
+     "t": "I need a [[metric tape]] for the window.",
+     "chip": "A metric tape"
+    },
+    {
+     "w": "T",
+     "t": "A metric tape? Is it a cassette with math music? The tool to measure things is a tape measure.",
+     "chip_ok": "A tape measure",
+     "icon": "📼",
+     "lit": "tape = an old cassette"
+    },
+    {
+     "w": "L",
+     "t": "And a big [[pot of paint]].",
+     "chip": "A pot of paint"
+    },
+    {
+     "w": "T",
+     "t": "A pot? Are you cooking the paint? Soup of paint! Paint comes in a can. A can of paint.",
+     "chip_ok": "A can of paint",
+     "icon": "🍲",
+     "lit": "pot = for cooking"
+    },
+    {
+     "w": "L",
+     "t": "And a [[sierra]] to cut the wood.",
+     "chip": "A sierra"
+    },
+    {
+     "w": "T",
+     "t": "A sierra? A mountain range? You can't cut wood with mountains! The tool with teeth for wood is a saw.",
+     "chip_ok": "A saw",
+     "icon": "⛰",
+     "lit": "sierra = mountains"
+    },
+    {
+     "w": "L",
+     "t": "And a [[brooch]] to paint the door.",
+     "chip": "A brooch to paint"
+    },
+    {
+     "w": "T",
+     "t": "A brooch? Grandma's jewelry with diamonds? Don't paint with jewelry! It's a paintbrush.",
+     "chip_ok": "A paintbrush",
+     "icon": "💎",
+     "lit": "brooch = jewelry"
+    },
+    {
+     "w": "L",
+     "t": "Oh, and black [[isolating tape]] for the cables.",
+     "chip": "Isolating tape"
+    },
+    {
+     "w": "T",
+     "t": "Isolating tape? Does it make the cables feel lonely? Poor cables! It's electrical tape.",
+     "chip_ok": "Electrical tape",
+     "icon": "😢",
+     "lit": "isolate = make lonely"
+    },
+    {
+     "w": "L",
+     "t": "I love [[bricolage]]!",
+     "chip": "I love bricolage"
+    },
+    {
+     "w": "T",
+     "t": "Bricolage? Sounds like an art class in Paris! In English, fixing things yourself is DIY. Do it yourself!",
+     "chip_ok": "I love DIY",
+     "icon": "🎨",
+     "lit": "bricolage = an art word"
+    },
+    {
+     "ask": "Quick test! How would you say it? I need cola to fix my chair.",
+     "answer": "I need glue to fix my chair."
+    }
+   ]
+  },
+  {
+   "name": "FIXING THINGS AT HOME",
+   "scene": "home",
+   "lines": [
+    {
+     "w": "L",
+     "t": "First, the door of the [[armory]] is broken.",
+     "chip": "The armory door"
+    },
+    {
+     "w": "T",
+     "t": "The armory? Full of swords and guns? Are you going to war? The cupboard for clothes is a closet. Or a wardrobe.",
+     "chip_ok": "The closet door",
+     "icon": "⚔",
+     "lit": "armory = full of weapons"
+    },
+    {
+     "w": "L",
+     "t": "And this [[cajon]] doesn't open.",
+     "chip": "This cajon"
+    },
+    {
+     "w": "T",
+     "t": "A cajon? That's a box drum! Boom, boom! The box in a desk that slides out is a drawer.",
+     "chip_ok": "This drawer",
+     "icon": "🥁",
+     "lit": "cajon = a box drum"
+    },
+    {
+     "w": "L",
+     "t": "Where is the [[interrupter]] for the light?",
+     "chip": "The interrupter"
+    },
+    {
+     "w": "T",
+     "t": "An interrupter? Someone who interrupts people? Excuse me, I'm talking! The thing on the wall for the light is the light switch.",
+     "chip_ok": "The light switch",
+     "icon": "🙋",
+     "lit": "interrupter = a rude person"
+    },
+    {
+     "w": "L",
+     "t": "I also want to paint my [[commode]].",
+     "chip": "Paint my commode"
+    },
+    {
+     "w": "T",
+     "t": "A commode? That's an old toilet chair! You want to paint a toilet? The furniture with drawers is a dresser. Or chest of drawers.",
+     "chip_ok": "Paint my dresser",
+     "icon": "🚽",
+     "lit": "commode = an old toilet chair"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, there's [[oxide]] on the pipe.",
+     "chip": "Oxide on the pipe"
+    },
+    {
+     "w": "T",
+     "t": "Oxide? Are we in a chemistry class? The orange stuff on old metal is rust.",
+     "chip_ok": "Rust on the pipe",
+     "icon": "🧪",
+     "lit": "oxide = a chemistry word"
+    },
+    {
+     "w": "T",
+     "t": "Plot twist! Lily, this house needs a lot of work. And so does your English!"
+    },
+    {
+     "w": "L",
+     "t": "And the [[caldron]] is making noise.",
+     "chip": "The caldron"
+    },
+    {
+     "w": "T",
+     "t": "A caldron? Are you a witch? Making a magic potion? The machine that heats water in a house is the boiler.",
+     "chip_ok": "The boiler",
+     "icon": "🧙",
+     "lit": "caldron = a witch's pot"
+    },
+    {
+     "w": "L",
+     "t": "Let me check the electricity [[counter]].",
+     "chip": "The electricity counter"
+    },
+    {
+     "w": "T",
+     "t": "A counter? In a kitchen? At a bank? The machine that measures electricity is the meter.",
+     "chip_ok": "The electricity meter",
+     "icon": "🏪",
+     "lit": "counter = a kitchen top"
+    },
+    {
+     "w": "L",
+     "t": "And now let me check the [[buzzer]] for letters.",
+     "chip": "Check the buzzer"
+    },
+    {
+     "w": "T",
+     "t": "The buzzer? The button that goes bzzz? You can't put letters there! The box for letters is the mailbox.",
+     "chip_ok": "Check the mailbox",
+     "icon": "🐝",
+     "lit": "buzzer = goes bzzz"
+    },
+    {
+     "ask": "Quick test! How would you say it? The caldron is making noise.",
+     "answer": "The boiler is making noise."
+    }
+   ],
+   "intro": "Lily is home with her new tools: a hammer, nails, glue and a big saw. Time to fix everything! What could possibly go wrong?"
+  },
+  {
+   "name": "CLEANING DAY AT HOME",
+   "scene": "home",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Wow, there's [[powder]] everywhere!",
+     "chip": "Powder everywhere"
+    },
+    {
+     "w": "T",
+     "t": "Powder? Baby powder? Makeup? Did someone explode a cake? The gray stuff on old furniture is dust.",
+     "chip_ok": "Dust everywhere",
+     "icon": "💄",
+     "lit": "powder = makeup or baby powder"
+    },
+    {
+     "w": "L",
+     "t": "Where is the [[plumber]] for the dust?",
+     "chip": "Where is the plumber?"
+    },
+    {
+     "w": "T",
+     "t": "The plumber? Is he hiding in the closet? He fixes pipes! The stick with soft feathers is a feather duster.",
+     "chip_ok": "The feather duster",
+     "icon": "🔧",
+     "lit": "plumber = fixes pipes"
+    },
+    {
+     "w": "L",
+     "t": "Pass me that wet [[trap]].",
+     "chip": "Pass me the trap"
+    },
+    {
+     "w": "T",
+     "t": "A trap? For mice? Snap! Careful, your fingers! The cloth for cleaning is a rag. Or a cleaning cloth.",
+     "chip_ok": "Pass me the rag",
+     "icon": "🪤",
+     "lit": "trap = catches animals"
+    },
+    {
+     "w": "L",
+     "t": "Pass me the [[collector]] for the dust.",
+     "chip": "The collector"
+    },
+    {
+     "w": "T",
+     "t": "A collector? Someone who collects stamps and coins? The little shovel for dust is a dustpan.",
+     "chip_ok": "The dustpan",
+     "icon": "🪙",
+     "lit": "collector = collects stamps"
+    },
+    {
+     "w": "L",
+     "t": "Now let's clean the [[crystals]].",
+     "chip": "Clean the crystals"
+    },
+    {
+     "w": "T",
+     "t": "Crystals? Diamonds? Magic stones? The glass in your house is the windows.",
+     "chip_ok": "Clean the windows",
+     "icon": "🔮",
+     "lit": "crystals = magic stones"
+    },
+    {
+     "w": "L",
+     "t": "Then I'll do the [[colada]].",
+     "chip": "I'll do the colada"
+    },
+    {
+     "w": "T",
+     "t": "The colada? Like a piña colada? A cocktail on the beach? Washing clothes is doing the laundry.",
+     "chip_ok": "I'll do the laundry",
+     "icon": "🍹",
+     "lit": "colada = a cocktail"
+    },
+    {
+     "w": "L",
+     "t": "Where are the [[pincers]] for the clothes?",
+     "chip": "The pincers"
+    },
+    {
+     "w": "T",
+     "t": "Pincers? Like a crab? Snip snip! The little things that hold wet clothes on a line are clothespins.",
+     "chip_ok": "The clothespins",
+     "icon": "🦀",
+     "lit": "pincers = crab claws"
+    },
+    {
+     "w": "L",
+     "t": "And I need more [[perches]] for my shirts.",
+     "chip": "More perches"
+    },
+    {
+     "w": "T",
+     "t": "Perches? For birds? Tweet tweet! Your shirts are not parrots! You hang shirts on hangers.",
+     "chip_ok": "More hangers",
+     "icon": "🦜",
+     "lit": "perch = where birds sit"
+    },
+    {
+     "w": "L",
+     "t": "Finally, I'll clean the [[congealer]].",
+     "chip": "The congealer"
+    },
+    {
+     "w": "T",
+     "t": "A congealer? Sounds like a science machine for making jelly! The cold box for ice is the freezer.",
+     "chip_ok": "The freezer",
+     "icon": "🍮",
+     "lit": "congeal = turn into jelly"
+    },
+    {
+     "ask": "Quick test! How would you say it? Pass me the trap.",
+     "answer": "Pass me the rag."
+    }
+   ],
+   "intro": "Everything is fixed! Well, almost. Now it's cleaning day. Lily puts on her gloves and opens the windows. Let's go!"
+  },
+  {
+   "name": "AT THE CAFÉ",
+   "scene": "cafe",
+   "lines": [
+    {
+     "w": "L",
+     "t": "What's the [[time]] like tomorrow?",
+     "chip": "What's the time like?"
+    },
+    {
+     "w": "L",
+     "t": "Don't forget your [[impermeable]]!",
+     "chip": "Your impermeable"
+    },
+    {
+     "w": "T",
+     "t": "Impermeable is an adjective. Water can't go through! But the coat for rain is a raincoat.",
+     "chip_ok": "Your raincoat",
+     "icon": "💧",
+     "lit": "impermeable = only an adjective"
+    },
+    {
+     "w": "T",
+     "t": "The time? It's three o'clock! Sun, rain and snow are the weather. What's the weather like?",
+     "chip_ok": "What's the weather like?",
+     "icon": "🕒",
+     "lit": "time = hours on a clock"
+    },
+    {
+     "w": "T",
+     "t": "Ha! Every country talks about the weather. In England, people talk about it all day long! So these words are really important."
+    },
+    {
+     "w": "L",
+     "t": "The [[prognostic]] says rain.",
+     "chip": "The prognostic"
+    },
+    {
+     "w": "T",
+     "t": "A prognostic? Is it a doctor's opinion? A TV prediction for the weather is the forecast.",
+     "chip_ok": "The forecast",
+     "icon": "🩺",
+     "lit": "prognostic = a doctor's word"
+    },
+    {
+     "w": "L",
+     "t": "Look outside. It's so [[nebulous]].",
+     "chip": "It's nebulous"
+    },
+    {
+     "w": "T",
+     "t": "Nebulous? That's a fancy word for unclear ideas! When the sky is gray, it's cloudy.",
+     "chip_ok": "It's cloudy",
+     "icon": "🌫",
+     "lit": "nebulous = an unclear idea"
+    },
+    {
+     "w": "L",
+     "t": "And at night, a big [[torment]].",
+     "chip": "A big torment"
+    },
+    {
+     "w": "T",
+     "t": "A torment? Like terrible pain? Torture? Rain, wind and thunder are a storm.",
+     "chip_ok": "A big storm",
+     "icon": "⛓",
+     "lit": "torment = terrible pain"
+    },
+    {
+     "w": "L",
+     "t": "I'm scared of the [[rays]].",
+     "chip": "Scared of the rays"
+    },
+    {
+     "w": "T",
+     "t": "Rays? Like sun rays? Or X-rays? The bright flashes in the sky are lightning.",
+     "chip_ok": "Scared of the lightning",
+     "icon": "☀",
+     "lit": "ray = a line of sunlight"
+    },
+    {
+     "w": "L",
+     "t": "Next week, there's a [[wave of heat]].",
+     "chip": "A wave of heat"
+    },
+    {
+     "w": "T",
+     "t": "A wave of heat? Sounds like a hot ocean! Hot days in a row are a heat wave.",
+     "chip_ok": "A heat wave",
+     "icon": "🌊",
+     "lit": "wave = in the ocean"
+    },
+    {
+     "w": "L",
+     "t": "It will be forty [[grades]]!",
+     "chip": "Forty grades"
+    },
+    {
+     "w": "T",
+     "t": "Grades? Like at school? A plus! For temperature, you say degrees. Forty degrees!",
+     "chip_ok": "Forty degrees",
+     "icon": "📝",
+     "lit": "grades = school marks"
+    },
+    {
+     "ask": "Quick test! How would you say it? It will be forty grades.",
+     "answer": "It will be forty degrees."
+    }
+   ],
+   "intro": "After all that work, Lily meets Ben at the café. They talk about everyone's favorite topic: the weather!"
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "I need cola to fix my chair.",
+     "I need glue to fix my chair."
+    ],
+    [
+     "A box of cloves for the wall.",
+     "A box of nails for the wall."
+    ],
+    [
+     "A brooch to paint the door.",
+     "A paintbrush to paint the door."
+    ],
+    [
+     "The armory door is broken.",
+     "The closet door is broken."
+    ],
+    [
+     "The caldron is making noise.",
+     "The boiler is making noise."
+    ],
+    [
+     "There's powder everywhere.",
+     "There's dust everywhere."
+    ],
+    [
+     "I'll do the colada.",
+     "I'll do the laundry."
+    ],
+    [
+     "More perches for my shirts.",
+     "More hangers for my shirts."
+    ],
+    [
+     "What's the time like tomorrow?",
+     "What's the weather like tomorrow?"
+    ],
+    [
+     "A big torment tonight.",
+     "A big storm tonight."
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Now I need a big cola... this time, the drink!"
+    }
+   ]
+  }
+ ]
+}

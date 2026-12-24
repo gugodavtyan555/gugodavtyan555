@@ -1,0 +1,547 @@
+{
+ "id": "business",
+ "title": "Don't Say \"We Contracted Ten People\"! English False Friends for a Business Trip: Office, Airport, Bank & Dinner",
+ "thumb": {
+  "words": "BUSINESS TRIP!",
+  "good": "HIRED",
+  "bad": "CONTRACTED",
+  "good_icon": "🤝",
+  "bad_icon": "🦠",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT THE OFFICE",
+   "scene": "office",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, great news! Our company [[contracted]] ten new people!",
+     "chip": "We contracted ten people"
+    },
+    {
+     "w": "T",
+     "t": "Contracted?! Did they get a disease? Call the doctor! When a company gives people new jobs, it hired them.",
+     "chip_ok": "We hired ten people",
+     "icon": "🦠",
+     "lit": "contract = catch a disease"
+    },
+    {
+     "w": "T",
+     "t": "Lily is going on her first business trip! The office, the airport, the bank, and a big business dinner. Every place has a word trap. Let's fix them!"
+    },
+    {
+     "w": "L",
+     "t": "And my [[chief]] is sending me on a business trip!",
+     "chip": "My chief"
+    },
+    {
+     "w": "T",
+     "t": "Your chief? Does he wear feathers? Or is he the police chief? The person you work for is your boss.",
+     "chip_ok": "My boss",
+     "icon": "👮",
+     "lit": "chief = police chief"
+    },
+    {
+     "w": "L",
+     "t": "I need to [[order]] my desk before I go.",
+     "chip": "Order my desk"
+    },
+    {
+     "w": "T",
+     "t": "Order your desk? From a restaurant? One desk with fries, please! When you clean and organize it, you tidy your desk.",
+     "chip_ok": "Tidy my desk",
+     "icon": "🍟",
+     "lit": "order = ask for food"
+    },
+    {
+     "w": "L",
+     "t": "Come to my [[dispatch]].",
+     "chip": "Come to my dispatch"
+    },
+    {
+     "w": "T",
+     "t": "Dispatch? Like sending a package? Is someone delivering you? Your own room at work is your office.",
+     "chip_ok": "Come to my office",
+     "icon": "📦",
+     "lit": "dispatch = send a package"
+    },
+    {
+     "w": "L",
+     "t": "Our [[enterprise]] is growing fast.",
+     "chip": "Our enterprise"
+    },
+    {
+     "w": "T",
+     "t": "Enterprise? Like the spaceship in Star Trek? Beam me up! In normal English, it's our company.",
+     "chip_ok": "Our company",
+     "icon": "🚀",
+     "lit": "enterprise = a famous spaceship"
+    },
+    {
+     "w": "L",
+     "t": "Our [[facturation]] doubled this year.",
+     "chip": "Our facturation"
+    },
+    {
+     "w": "T",
+     "t": "Facturation? That's not an English word! The money a company makes is revenue. Or sales.",
+     "chip_ok": "Our revenue",
+     "icon": "❓",
+     "lit": "facturation = not English"
+    },
+    {
+     "w": "L",
+     "t": "But I worked a lot of [[extra hours]].",
+     "chip": "Extra hours"
+    },
+    {
+     "w": "T",
+     "t": "Extra hours sounds like a day with twenty-five hours! Hours after your normal work are overtime.",
+     "chip_ok": "A lot of overtime",
+     "icon": "🕰",
+     "lit": "extra hours = a longer day"
+    },
+    {
+     "w": "L",
+     "t": "Today I have the night [[turn]].",
+     "chip": "The night turn"
+    },
+    {
+     "w": "T",
+     "t": "A turn? Like in a board game? Your turn, roll the dice! Your work time is a shift. The night shift.",
+     "chip_ok": "The night shift",
+     "icon": "🎲",
+     "lit": "turn = in a game"
+    },
+    {
+     "w": "L",
+     "t": "My little brother is doing his [[practices]] here.",
+     "chip": "He's doing his practices"
+    },
+    {
+     "w": "T",
+     "t": "Practices? Like football practice? Work experience for students is an internship. He's an intern.",
+     "chip_ok": "He's doing an internship",
+     "icon": "⚽",
+     "lit": "practice = sports training"
+    },
+    {
+     "w": "L",
+     "t": "Where is my [[nomination]] for this month?",
+     "chip": "My nomination"
+    },
+    {
+     "w": "T",
+     "t": "Nomination? For an Oscar? And the winner is... The paper with your salary is your payslip.",
+     "chip_ok": "My payslip",
+     "icon": "🏆",
+     "lit": "nomination = for an award"
+    },
+    {
+     "w": "L",
+     "t": "The [[syndicate]] wants higher salaries.",
+     "chip": "The syndicate"
+    },
+    {
+     "w": "T",
+     "t": "A syndicate? Like the mafia? Should we be scared? Workers together are a union. A labor union.",
+     "chip_ok": "The union",
+     "icon": "🕴",
+     "lit": "syndicate = a crime group"
+    },
+    {
+     "ask": "Quick test! How would you say it? Our company contracted ten people.",
+     "answer": "Our company hired ten people."
+    }
+   ]
+  },
+  {
+   "name": "AT THE AIRPORT",
+   "scene": "airport",
+   "lines": [
+    {
+     "w": "L",
+     "t": "I always travel [[in plane]].",
+     "chip": "I travel in plane"
+    },
+    {
+     "w": "T",
+     "t": "In plane? Well yes, inside the plane, not on the wing! But in English, you travel by plane.",
+     "chip_ok": "I travel by plane",
+     "icon": "✈",
+     "lit": "in plane = sitting inside"
+    },
+    {
+     "w": "L",
+     "t": "And today I fly in [[executive class]]!",
+     "chip": "Executive class"
+    },
+    {
+     "w": "T",
+     "t": "Executive class? Sounds like a school for bosses! On a plane, it's business class.",
+     "chip_ok": "Business class",
+     "icon": "🎓",
+     "lit": "executive class = a school"
+    },
+    {
+     "w": "T",
+     "t": "Business class! Big seats, free food, and nice blankets. Lily, your boss must really love you! But careful, the next mistakes are about your bags and your time."
+    },
+    {
+     "w": "L",
+     "t": "Where can I leave my [[luggages]]?",
+     "chip": "My luggages"
+    },
+    {
+     "w": "T",
+     "t": "Luggages? In English, luggage has no S! One bag or ten bags, it's always luggage. My luggage.",
+     "chip_ok": "My luggage",
+     "icon": "🧳",
+     "lit": "luggage = no plural S"
+    },
+    {
+     "w": "L",
+     "t": "Let me hold my [[portfolio]].",
+     "chip": "My portfolio"
+    },
+    {
+     "w": "T",
+     "t": "A portfolio? Are you an artist with paintings? Or do you have stocks? The bag for your papers is a briefcase.",
+     "chip_ok": "My briefcase",
+     "icon": "🎨",
+     "lit": "portfolio = art or investments"
+    },
+    {
+     "w": "L",
+     "t": "Is the flight [[on hour]]?",
+     "chip": "On hour"
+    },
+    {
+     "w": "T",
+     "t": "On hour? Sounds like a robot! In English, a flight that's not late is on time.",
+     "chip_ok": "On time",
+     "icon": "🤖",
+     "lit": "on hour = robot English"
+    },
+    {
+     "w": "L",
+     "t": "Can I wait in the VIP [[salon]]?",
+     "chip": "The VIP salon"
+    },
+    {
+     "w": "T",
+     "t": "A salon? Do you want a haircut before the flight? The room for waiting at an airport is the lounge.",
+     "chip_ok": "The VIP lounge",
+     "icon": "💇",
+     "lit": "salon = for a haircut"
+    },
+    {
+     "w": "L",
+     "t": "I [[have sleep]]. I woke up at four.",
+     "chip": "I have sleep"
+    },
+    {
+     "w": "T",
+     "t": "You have sleep? Where? In your pocket? You mean you're sleepy. Or you're tired.",
+     "chip_ok": "I'm sleepy",
+     "icon": "😴",
+     "lit": "have sleep = carry sleep"
+    },
+    {
+     "w": "L",
+     "t": "We landed! Where is the [[taxi stop]]?",
+     "chip": "The taxi stop"
+    },
+    {
+     "w": "T",
+     "t": "Taxi stop sounds like a bus stop for taxis. Close! The place to get a taxi is the taxi stand.",
+     "chip_ok": "The taxi stand",
+     "icon": "🚏",
+     "lit": "stop = for buses"
+    },
+    {
+     "ask": "Quick test! How would you say it? I have sleep.",
+     "answer": "I'm sleepy."
+    }
+   ],
+   "intro": "Lily is ready to fly to London for work. She has her bags, her papers, and her passport. But her English is flying in the wrong direction!"
+  },
+  {
+   "name": "AT THE BANK",
+   "scene": "bank",
+   "lines": [
+    {
+     "w": "L",
+     "t": "I need to change my money. What is the local [[devise]]?",
+     "chip": "The local devise"
+    },
+    {
+     "w": "T",
+     "t": "Devise? Like a plan? I devised a plan! The money of a country is the currency.",
+     "chip_ok": "The local currency",
+     "icon": "📝",
+     "lit": "devise = make a plan"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, I lost my credit [[target]]!",
+     "chip": "My credit target"
+    },
+    {
+     "w": "T",
+     "t": "A target? Like in archery? Bullseye! The plastic thing you pay with is a credit card.",
+     "chip_ok": "My credit card",
+     "icon": "🎯",
+     "lit": "target = shoot at it"
+    },
+    {
+     "w": "L",
+     "t": "First, I want to [[ingress]] some money.",
+     "chip": "Ingress some money"
+    },
+    {
+     "w": "T",
+     "t": "Ingress? Like a secret door into a castle? Money you put in the bank, you pay in. Or deposit.",
+     "chip_ok": "Pay in some money",
+     "icon": "🏰",
+     "lit": "ingress = a way in"
+    },
+    {
+     "w": "L",
+     "t": "The client wants to make an [[inversion]].",
+     "chip": "Make an inversion"
+    },
+    {
+     "w": "T",
+     "t": "An inversion? Turning things upside down? Like yoga? Money you put in a business is an investment.",
+     "chip_ok": "An investment",
+     "icon": "🙃",
+     "lit": "inversion = upside down"
+    },
+    {
+     "w": "L",
+     "t": "He buys a lot of [[actions]].",
+     "chip": "He buys actions"
+    },
+    {
+     "w": "T",
+     "t": "Actions? Like in a movie? Boom! Car chase! Pieces of a company are shares. Or stocks.",
+     "chip_ok": "He buys shares",
+     "icon": "🎬",
+     "lit": "action = movie fights"
+    },
+    {
+     "w": "L",
+     "t": "But the [[bag]] is falling today.",
+     "chip": "The bag is falling"
+    },
+    {
+     "w": "T",
+     "t": "The bag is falling? Catch it! Your purse fell! The place where shares are sold is the stock market.",
+     "chip_ok": "The stock market",
+     "icon": "👜",
+     "lit": "bag = a handbag"
+    },
+    {
+     "w": "T",
+     "t": "Plot twist! Money words can be really confusing. Let's keep going."
+    },
+    {
+     "w": "L",
+     "t": "This business has good [[rentability]].",
+     "chip": "Good rentability"
+    },
+    {
+     "w": "T",
+     "t": "Rentability? Is the company for rent? A business that makes money has good profitability. It's profitable.",
+     "chip_ok": "Good profitability",
+     "icon": "🏠",
+     "lit": "rent = pay for a house"
+    },
+    {
+     "w": "L",
+     "t": "And he has a big [[hypothec]] on his house.",
+     "chip": "A big hypothec"
+    },
+    {
+     "w": "T",
+     "t": "Hypothec? Sounds like a pharmacy or a library! The loan for a house is a mortgage.",
+     "chip_ok": "A big mortgage",
+     "icon": "💊",
+     "lit": "hypothec = sounds like a pharmacy"
+    },
+    {
+     "ask": "Quick test! How would you say it? Oh no, I lost my credit target.",
+     "answer": "Oh no, I lost my credit card."
+    }
+   ],
+   "intro": "Lily lands and goes to a bank with an important client. Money words are tricky in every language. Let's see how she does!"
+  },
+  {
+   "name": "AT THE RESTAURANT",
+   "scene": "restaurant",
+   "lines": [
+    {
+     "w": "L",
+     "t": "For me, the fish [[on the plank]], please.",
+     "chip": "Fish on the plank"
+    },
+    {
+     "w": "T",
+     "t": "On the plank? Like a pirate? Walk the plank! Fish cooked on a hot metal plate is grilled fish.",
+     "chip_ok": "Grilled fish",
+     "icon": "🏴‍☠",
+     "lit": "plank = a pirate's board"
+    },
+    {
+     "w": "L",
+     "t": "And the [[fumed]] salmon to start.",
+     "chip": "The fumed salmon"
+    },
+    {
+     "w": "T",
+     "t": "Fumed? Is the salmon angry? Fumed means very, very angry! Salmon cooked with smoke is smoked salmon.",
+     "chip_ok": "The smoked salmon",
+     "icon": "😤",
+     "lit": "fumed = very angry"
+    },
+    {
+     "w": "L",
+     "t": "Can you pass the [[pimento]]?",
+     "chip": "Pass the pimento"
+    },
+    {
+     "w": "T",
+     "t": "Pimento? That's the little red thing inside olives! The black powder for your food is pepper.",
+     "chip_ok": "Pass the pepper",
+     "icon": "🫒",
+     "lit": "pimento = inside olives"
+    },
+    {
+     "w": "L",
+     "t": "What is the [[garnish]]?",
+     "chip": "What is the garnish?"
+    },
+    {
+     "w": "T",
+     "t": "A garnish is a tiny green leaf for decoration! You can't eat that for dinner. You mean the side dish.",
+     "chip_ok": "What is the side dish?",
+     "icon": "🌿",
+     "lit": "garnish = a decoration leaf"
+    },
+    {
+     "w": "L",
+     "t": "The client wants his steak [[well made]].",
+     "chip": "Steak well made"
+    },
+    {
+     "w": "T",
+     "t": "Well made? Like a good chair? The chef is a great carpenter? For steak cooked a long time, say well done.",
+     "chip_ok": "Steak well done",
+     "icon": "🪚",
+     "lit": "well made = good furniture"
+    },
+    {
+     "w": "L",
+     "t": "Just a glass of [[water of the tap]].",
+     "chip": "Water of the tap"
+    },
+    {
+     "w": "T",
+     "t": "Water of the tap sounds like a fairy tale! The tap water. Short and simple.",
+     "chip_ok": "A glass of tap water",
+     "icon": "🧚",
+     "lit": "water of the = fairy tale"
+    },
+    {
+     "w": "L",
+     "t": "And now, a little [[digestive]].",
+     "chip": "A little digestive"
+    },
+    {
+     "w": "T",
+     "t": "A digestive? Like a cookie? Or your stomach? A small drink after dinner is an after-dinner drink. Or a digestif.",
+     "chip_ok": "An after-dinner drink",
+     "icon": "🍪",
+     "lit": "digestive = a British cookie"
+    },
+    {
+     "w": "L",
+     "t": "Dinner was great! Let's pay [[at halves]].",
+     "chip": "Pay at halves"
+    },
+    {
+     "w": "T",
+     "t": "At halves? Did you cut the money with scissors? When you pay half each, you split the bill.",
+     "chip_ok": "Split the bill",
+     "icon": "✂",
+     "lit": "halves = cut in two"
+    },
+    {
+     "ask": "Quick test! How would you say it? Let's pay at halves.",
+     "answer": "Let's split the bill."
+    }
+   ],
+   "intro": "The big business dinner! Lily wants to impress the client with her perfect English. Will her English impress him too? Let's find out."
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "We contracted ten people.",
+     "We hired ten people."
+    ],
+    [
+     "My chief is sending me.",
+     "My boss is sending me."
+    ],
+    [
+     "I worked extra hours.",
+     "I worked overtime."
+    ],
+    [
+     "Where is my nomination?",
+     "Where is my payslip?"
+    ],
+    [
+     "Is the flight on hour?",
+     "Is the flight on time?"
+    ],
+    [
+     "I have sleep.",
+     "I'm sleepy."
+    ],
+    [
+     "I lost my credit target.",
+     "I lost my credit card."
+    ],
+    [
+     "He buys actions.",
+     "He buys shares."
+    ],
+    [
+     "The fumed salmon.",
+     "The smoked salmon."
+    ],
+    [
+     "Let's pay at halves.",
+     "Let's split the bill."
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Now I'm going to tell my chief... I mean, my boss!"
+    }
+   ]
+  }
+ ]
+}

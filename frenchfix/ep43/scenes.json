@@ -1,0 +1,411 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "chip0": "☔ UN CAFÉ SOUS LA PLUIE",
+ "rcChip": "🎯 À TOI DE JOUER",
+ "scenes": [
+  [
+   1,
+   "☔ UN CAFÉ SOUS LA PLUIE"
+  ],
+  [
+   2,
+   "📞 AU TÉLÉPHONE"
+  ],
+  [
+   3,
+   "💍 AU MARIAGE"
+  ],
+  [
+   4,
+   "🎬 AU CINÉMA"
+  ],
+  [
+   5,
+   "🎯 À TOI DE JOUER"
+  ]
+ ],
+ "chapters": [
+  {
+   "s": "s1",
+   "theme": {
+    "g1": "#38bdf8",
+    "g2": "#1e1b4b",
+    "dk": "#0b1026",
+    "awn": "#e63946",
+    "awd": "#8d1f2c"
+   }
+  },
+  {
+   "s": "s2",
+   "theme": {
+    "g1": "#4ade80",
+    "g2": "#0f2e1c",
+    "dk": "#04140b",
+    "awn": "#15803d",
+    "awd": "#14532d"
+   }
+  },
+  {
+   "s": "s3",
+   "theme": {
+    "g1": "#f9a8d4",
+    "g2": "#4a1033",
+    "dk": "#1c0513",
+    "awn": "#db2777",
+    "awd": "#831843"
+   }
+  },
+  {
+   "s": "s4",
+   "theme": {
+    "g1": "#facc15",
+    "g2": "#3b1d06",
+    "dk": "#140a02",
+    "awn": "#b45309",
+    "awd": "#713f12"
+   }
+  },
+  {
+   "s": "rc",
+   "theme": {
+    "g1": "#22c55e",
+    "g2": "#14532d",
+    "dk": "#04140a",
+    "awn": "#22c55e",
+    "awd": "#166534"
+   }
+  }
+ ],
+ "cdq": true,
+ "teaser": {
+  "wrong": "C'est le meilleur homme",
+  "n": null
+ },
+ "recapMap": [
+  {
+   "wrong": "",
+   "right": "Il pleut des cordes"
+  },
+  {
+   "wrong": "",
+   "right": "Je ne suis pas dans mon assiette"
+  },
+  {
+   "wrong": "",
+   "right": "Ça coûte les yeux de la tête"
+  },
+  {
+   "wrong": "",
+   "right": "C'est Léa à l'appareil"
+  },
+  {
+   "wrong": "",
+   "right": "Ne quittez pas"
+  },
+  {
+   "wrong": "",
+   "right": "Je vous rappelle"
+  },
+  {
+   "wrong": "",
+   "right": "C'est le témoin"
+  },
+  {
+   "wrong": "",
+   "right": "Je suis célibataire"
+  },
+  {
+   "wrong": "",
+   "right": "Les bandes-annonces"
+  },
+  {
+   "wrong": "",
+   "right": "Le réalisateur du film"
+  },
+  {
+   "wrong": "",
+   "right": "Ne raconte pas la fin"
+  }
+ ],
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "☔ UN CAFÉ SOUS LA PLUIE",
+  "☔ UN CAFÉ SOUS LA PLUIE",
+  "☔ UN CAFÉ SOUS LA PLUIE",
+  "☔ UN CAFÉ SOUS LA PLUIE",
+  "☔ UN CAFÉ SOUS LA PLUIE",
+  "☔ UN CAFÉ SOUS LA PLUIE",
+  "☔ UN CAFÉ SOUS LA PLUIE",
+  "📞 AU TÉLÉPHONE",
+  "📞 AU TÉLÉPHONE",
+  "📞 AU TÉLÉPHONE",
+  "📞 AU TÉLÉPHONE",
+  "📞 AU TÉLÉPHONE",
+  "📞 AU TÉLÉPHONE",
+  "📞 AU TÉLÉPHONE",
+  "💍 AU MARIAGE",
+  "💍 AU MARIAGE",
+  "💍 AU MARIAGE",
+  "💍 AU MARIAGE",
+  "💍 AU MARIAGE",
+  "💍 AU MARIAGE",
+  "💍 AU MARIAGE",
+  "🎬 AU CINÉMA",
+  "🎬 AU CINÉMA",
+  "🎬 AU CINÉMA",
+  "🎬 AU CINÉMA",
+  "🎬 AU CINÉMA",
+  "🎬 AU CINÉMA",
+  "🎬 AU CINÉMA"
+ ],
+ "disp": {
+  "tz": "[[C'est le meilleur homme !]]",
+  "1b": "[[Oui ! Il pleut des chats et des chiens !]]",
+  "1c": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : {{il pleut des cordes !}}",
+  "1e": "{{Il pleut des cordes !}}",
+  "2b": "[[Oui, j'ai une grenouille dans la gorge.]]",
+  "2c": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : {{j'ai un chat dans la gorge !}}",
+  "2e": "{{J'ai un chat dans la gorge !}}",
+  "3b": "[[Un peu. Je suis sous la météo.]]",
+  "3c": "Sous la météo ? Nous aussi, regarde le ciel ! On dit : {{je ne suis pas dans mon assiette.}}",
+  "3e": "{{Je ne suis pas dans mon assiette.}}",
+  "4b": "[[Quoi ?! Ça coûte un bras et une jambe !]]",
+  "4c": "Garde ta jambe, on accepte la carte ! En français, on dit : {{ça coûte les yeux de la tête !}}",
+  "4e": "{{Ça coûte les yeux de la tête !}}",
+  "5b": "[[Non ! C'est un morceau de gâteau !]]",
+  "5c": "Où ça, du gâteau ? On dit : {{c'est simple comme bonjour !}}",
+  "5e": "{{C'est simple comme bonjour !}}",
+  "6b": "[[Arrête ! Tu tires ma jambe !]]",
+  "6c": "Moi ? Je n'ai rien touché ! On dit : {{tu me fais marcher !}}",
+  "6e": "{{Tu me fais marcher !}}",
+  "7b": "[[Oui… quand les cochons voleront !]]",
+  "7c": "Des cochons volants ? Chez nous, on attend autre chose : {{quand les poules auront des dents !}}",
+  "7e": "{{Quand les poules auront des dents !}}",
+  "8b": "[[Bonjour ! C'est Léa parlant !]]",
+  "8c": "Léa parlant ? Comme un vieux film ? Au téléphone, on dit : {{c'est Léa à l'appareil !}}",
+  "8e": "{{C'est Léa à l'appareil !}}",
+  "9b": "[[Je vous entends mal ! Vous pouvez parler en haut ?]]",
+  "9c": "En haut ? Au premier étage ? Quand on n'entend pas bien, on dit : {{vous pouvez parler plus fort ?}}",
+  "9e": "{{Vous pouvez parler plus fort ?}}",
+  "10b": "[[Non ! Allô ? Vous cassez !]]",
+  "10c": "Je casse quoi ? La vaisselle ? Quand le réseau est mauvais, on dit : {{ça coupe !}}",
+  "10e": "{{Ça coupe !}}",
+  "11b": "[[Oui, je le cherche ! Tenez la ligne !]]",
+  "11c": "Quelle ligne ? On va à la pêche ? Au téléphone, on dit : {{ne quittez pas !}}",
+  "11e": "{{Ne quittez pas !}}",
+  "12b": "[[Je vous donne mon nombre de téléphone !]]",
+  "12c": "Un nombre ? C'est un cours de maths ? On dit : {{mon numéro de téléphone !}}",
+  "12e": "{{Mon numéro de téléphone !}}",
+  "13b": "[[Attendez, je vous texte l'adresse !]]",
+  "13c": "Ça, c'est joli, mais ça se dit au Québec ! En France, on dit : {{je vous envoie un message !}}",
+  "13e": "{{Je vous envoie un message !}}",
+  "14b": "[[Oui ! Je vous appelle en arrière !]]",
+  "14c": "En arrière ? Vous marchez à reculons ? On dit : {{je vous rappelle !}}",
+  "14e": "{{Je vous rappelle !}}",
+  "15b": "[[Oui ! Ma cousine marie Paul !]]",
+  "15c": "Elle le marie ? Elle travaille à la mairie ? On dit : {{ma cousine épouse Paul !}}",
+  "15e": "{{Ma cousine épouse Paul !}}",
+  "16b": "[[Oui, leur engagement a duré deux mois !]]",
+  "16c": "Un engagement ? Dans l'armée ? Avant le mariage, ce sont {{les fiançailles !}}",
+  "16e": "{{Les fiançailles !}}",
+  "17b": "[[Superbe ! J'adore sa robe de mariage !]]",
+  "17c": "Presque ! La robe est pour elle, pas pour la fête. On dit : {{sa robe de mariée !}}",
+  "17e": "{{Sa robe de mariée !}}",
+  "18b": "[[C'est le meilleur homme !]]",
+  "18c": "Le meilleur homme ?! Et le marié, il est quoi, alors ? On dit : {{c'est le témoin !}}",
+  "18e": "{{C'est le témoin !}}",
+  "19b": "[[Ce sont les filles de la mariée !]]",
+  "19c": "Ses filles ? Elle a déjà cinq enfants ?! On dit : {{les demoiselles d'honneur !}}",
+  "19e": "{{Les demoiselles d'honneur !}}",
+  "20b": "[[Non, moi, je suis seule.]]",
+  "20c": "Seule ? Mais non, je suis là ! Quand on n'est pas en couple, on dit : {{je suis célibataire !}}",
+  "20e": "{{Je suis célibataire !}}",
+  "21b": "[[Ils vont vivre heureux pour toujours après !]]",
+  "21c": "Après quoi ? Après le dessert ? À la fin des contes, on dit : {{ils vécurent heureux et eurent beaucoup d'enfants !}}",
+  "21e": "{{Ils vécurent heureux et eurent beaucoup d'enfants !}}",
+  "22b": "[[Vite ! Je ne veux pas rater les remorques !]]",
+  "22c": "Les remorques ? Derrière les camions ?! Avant le film, on regarde {{les bandes-annonces !}}",
+  "22e": "{{Les bandes-annonces !}}",
+  "23b": "[[Là-bas, dans la ligne cinq !]]",
+  "23c": "La ligne cinq ? Ça, c'est le métro ! Au cinéma, on dit : {{la rangée cinq !}}",
+  "23e": "{{La rangée cinq !}}",
+  "24b": "[[Oui, le directeur est très célèbre !]]",
+  "24c": "Le directeur ? De la banque ? Pour un film, on dit : {{le réalisateur !}}",
+  "24e": "{{Le réalisateur !}}",
+  "25b": "[[Oui, le complot est génial !]]",
+  "25c": "Un complot ?! Contre qui ? Pour l'histoire d'un film, on dit : {{l'intrigue !}}",
+  "25e": "{{L'intrigue !}}",
+  "26b": "[[C'est le caractère principal !]]",
+  "26c": "Un caractère ? Bon ou mauvais ? Dans un film, on dit : {{le personnage principal !}}",
+  "26e": "{{Le personnage principal !}}",
+  "27b": "[[Chut ! Ne gâte pas le film !]]",
+  "27c": "Gâter le film ? Avec des bonbons ? On dit : {{ne raconte pas la fin !}}",
+  "27e": "{{Ne raconte pas la fin !}}",
+  "28b": "[[Non, la fin était déceptive !]]",
+  "28c": "Déceptive ? Ce mot n'existe pas ! Quand on est déçu, on dit : {{la fin était décevante !}}",
+  "28e": "{{La fin était décevante !}}",
+  "q1r": "{{Il pleut des cordes !}}",
+  "q2r": "{{Je ne suis pas dans mon assiette.}}",
+  "q3r": "{{Ça coûte les yeux de la tête !}}",
+  "q4r": "{{C'est Léa à l'appareil !}}",
+  "q5r": "{{Ne quittez pas !}}",
+  "q6r": "{{Je vous rappelle !}}",
+  "q7r": "{{C'est le témoin !}}",
+  "q8r": "{{Je suis célibataire !}}",
+  "q9r": "{{Les bandes-annonces !}}",
+  "q10r": "{{Le réalisateur !}}",
+  "q11r": "{{Ne raconte pas la fin !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Il pleut des chats et des chiens",
+   "right": "Il pleut des cordes"
+  },
+  {
+   "wrong": "Une grenouille dans la gorge",
+   "right": "Un chat dans la gorge"
+  },
+  {
+   "wrong": "Je suis sous la météo",
+   "right": "Je ne suis pas dans mon assiette"
+  },
+  {
+   "wrong": "Ça coûte un bras et une jambe",
+   "right": "Ça coûte les yeux de la tête"
+  },
+  {
+   "wrong": "C'est un morceau de gâteau",
+   "right": "C'est simple comme bonjour"
+  },
+  {
+   "wrong": "Tu tires ma jambe",
+   "right": "Tu me fais marcher"
+  },
+  {
+   "wrong": "Quand les cochons voleront",
+   "right": "Quand les poules auront des dents"
+  },
+  {
+   "wrong": "C'est Léa parlant",
+   "right": "C'est Léa à l'appareil"
+  },
+  {
+   "wrong": "Parler en haut",
+   "right": "Parler plus fort"
+  },
+  {
+   "wrong": "Vous cassez !",
+   "right": "Ça coupe !"
+  },
+  {
+   "wrong": "Tenez la ligne",
+   "right": "Ne quittez pas"
+  },
+  {
+   "wrong": "Mon nombre de téléphone",
+   "right": "Mon numéro de téléphone"
+  },
+  {
+   "wrong": "Je vous texte",
+   "right": "Je vous envoie un message"
+  },
+  {
+   "wrong": "Je vous appelle en arrière",
+   "right": "Je vous rappelle"
+  },
+  {
+   "wrong": "Ma cousine marie Paul",
+   "right": "Ma cousine épouse Paul"
+  },
+  {
+   "wrong": "Leur engagement",
+   "right": "Leurs fiançailles"
+  },
+  {
+   "wrong": "Sa robe de mariage",
+   "right": "Sa robe de mariée"
+  },
+  {
+   "wrong": "C'est le meilleur homme",
+   "right": "C'est le témoin"
+  },
+  {
+   "wrong": "Les filles de la mariée",
+   "right": "Les demoiselles d'honneur"
+  },
+  {
+   "wrong": "Je suis seule (pas en couple)",
+   "right": "Je suis célibataire"
+  },
+  {
+   "wrong": "Heureux pour toujours après",
+   "right": "Ils vécurent heureux…"
+  },
+  {
+   "wrong": "Les remorques",
+   "right": "Les bandes-annonces"
+  },
+  {
+   "wrong": "La ligne cinq",
+   "right": "La rangée cinq"
+  },
+  {
+   "wrong": "Le directeur du film",
+   "right": "Le réalisateur du film"
+  },
+  {
+   "wrong": "Le complot du film",
+   "right": "L'intrigue du film"
+  },
+  {
+   "wrong": "Le caractère principal",
+   "right": "Le personnage principal"
+  },
+  {
+   "wrong": "Ne gâte pas le film",
+   "right": "Ne raconte pas la fin"
+  },
+  {
+   "wrong": "La fin était déceptive",
+   "right": "La fin était décevante"
+  }
+ ]
+}

@@ -1,0 +1,930 @@
+{
+ "lead": 0.3,
+ "tail": 1.5,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "C'est le meilleur homme !",
+   "pause": 0.15
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Le meilleur homme ?! Et le marié, il est quoi, alors ? On dit : c'est le témoin !",
+   "pause": 0.3
+  },
+  {
+   "id": "s1",
+   "lang": "fr",
+   "text": "Chapitre un : Léa arrive au café, toute mouillée. Et elle traduit… tout !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Léa ! Tu es toute mouillée !",
+   "pause": 0.2
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui ! Il pleut des chats et des chiens !",
+   "pause": 0.2
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : il pleut des cordes !",
+   "pause": 0.25
+  },
+  {
+   "id": "1e",
+   "lang": "frf",
+   "text": "Il pleut des cordes !",
+   "pause": 1.1
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Assieds-toi ! Mais… tu as une drôle de voix !",
+   "pause": 0.2
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, j'ai une grenouille dans la gorge.",
+   "pause": 0.2
+  },
+  {
+   "id": "2q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : j'ai un chat dans la gorge !",
+   "pause": 0.25
+  },
+  {
+   "id": "2e",
+   "lang": "frf",
+   "text": "J'ai un chat dans la gorge !",
+   "pause": 1.1
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Tu es malade, alors ?",
+   "pause": 0.2
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Un peu. Je suis sous la météo.",
+   "pause": 0.2
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Sous la météo ? Nous aussi, regarde le ciel ! On dit : je ne suis pas dans mon assiette.",
+   "pause": 0.25
+  },
+  {
+   "id": "3e",
+   "lang": "frf",
+   "text": "Je ne suis pas dans mon assiette.",
+   "pause": 1.1
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Tiens, un chocolat chaud. Douze euros !",
+   "pause": 0.2
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Quoi ?! Ça coûte un bras et une jambe !",
+   "pause": 0.2
+  },
+  {
+   "id": "4q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Garde ta jambe, on accepte la carte ! En français, on dit : ça coûte les yeux de la tête !",
+   "pause": 0.25
+  },
+  {
+   "id": "4e",
+   "lang": "frf",
+   "text": "Ça coûte les yeux de la tête !",
+   "pause": 1.1
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Le français, c'est difficile, non ?",
+   "pause": 0.2
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Non ! C'est un morceau de gâteau !",
+   "pause": 0.2
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Où ça, du gâteau ? On dit : c'est simple comme bonjour !",
+   "pause": 0.25
+  },
+  {
+   "id": "5e",
+   "lang": "frf",
+   "text": "C'est simple comme bonjour !",
+   "pause": 1.1
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Tu parles comme une vraie Parisienne !",
+   "pause": 0.2
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Arrête ! Tu tires ma jambe !",
+   "pause": 0.2
+  },
+  {
+   "id": "6q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Moi ? Je n'ai rien touché ! On dit : tu me fais marcher !",
+   "pause": 0.25
+  },
+  {
+   "id": "6e",
+   "lang": "frf",
+   "text": "Tu me fais marcher !",
+   "pause": 1.1
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Alors, bientôt zéro erreur ?",
+   "pause": 0.2
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Oui… quand les cochons voleront !",
+   "pause": 0.2
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Des cochons volants ? Chez nous, on attend autre chose : quand les poules auront des dents !",
+   "pause": 0.25
+  },
+  {
+   "id": "7e",
+   "lang": "frf",
+   "text": "Quand les poules auront des dents !",
+   "pause": 1.1
+  },
+  {
+   "id": "s2",
+   "lang": "fr",
+   "text": "Chapitre deux : Léa téléphone. Attention, la ligne est mauvaise… et son français aussi !",
+   "pause": 0.3
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Allô ? Bonjour !",
+   "pause": 0.2
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "Bonjour ! C'est Léa parlant !",
+   "pause": 0.2
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Léa parlant ? Comme un vieux film ? Au téléphone, on dit : c'est Léa à l'appareil !",
+   "pause": 0.25
+  },
+  {
+   "id": "8e",
+   "lang": "frf",
+   "text": "C'est Léa à l'appareil !",
+   "pause": 1.1
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "Bonjour, Léa ! Je vous écoute.",
+   "pause": 0.2
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "Je vous entends mal ! Vous pouvez parler en haut ?",
+   "pause": 0.2
+  },
+  {
+   "id": "9q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "En haut ? Au premier étage ? Quand on n'entend pas bien, on dit : vous pouvez parler plus fort ?",
+   "pause": 0.25
+  },
+  {
+   "id": "9e",
+   "lang": "frf",
+   "text": "Vous pouvez parler plus fort ?",
+   "pause": 1.1
+  },
+  {
+   "id": "10a",
+   "lang": "fr",
+   "text": "Et là, c'est mieux ?",
+   "pause": 0.2
+  },
+  {
+   "id": "10b",
+   "lang": "frf",
+   "text": "Non ! Allô ? Vous cassez !",
+   "pause": 0.2
+  },
+  {
+   "id": "10c",
+   "lang": "fr",
+   "text": "Je casse quoi ? La vaisselle ? Quand le réseau est mauvais, on dit : ça coupe !",
+   "pause": 0.25
+  },
+  {
+   "id": "10e",
+   "lang": "frf",
+   "text": "Ça coupe !",
+   "pause": 1.1
+  },
+  {
+   "id": "11a",
+   "lang": "fr",
+   "text": "Vous avez un stylo pour noter ?",
+   "pause": 0.2
+  },
+  {
+   "id": "11b",
+   "lang": "frf",
+   "text": "Oui, je le cherche ! Tenez la ligne !",
+   "pause": 0.2
+  },
+  {
+   "id": "11q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "11c",
+   "lang": "fr",
+   "text": "Quelle ligne ? On va à la pêche ? Au téléphone, on dit : ne quittez pas !",
+   "pause": 0.25
+  },
+  {
+   "id": "11e",
+   "lang": "frf",
+   "text": "Ne quittez pas !",
+   "pause": 1.1
+  },
+  {
+   "id": "12a",
+   "lang": "fr",
+   "text": "Et moi, comment je vous contacte ?",
+   "pause": 0.2
+  },
+  {
+   "id": "12b",
+   "lang": "frf",
+   "text": "Je vous donne mon nombre de téléphone !",
+   "pause": 0.2
+  },
+  {
+   "id": "12c",
+   "lang": "fr",
+   "text": "Un nombre ? C'est un cours de maths ? On dit : mon numéro de téléphone !",
+   "pause": 0.25
+  },
+  {
+   "id": "12e",
+   "lang": "frf",
+   "text": "Mon numéro de téléphone !",
+   "pause": 1.1
+  },
+  {
+   "id": "13a",
+   "lang": "fr",
+   "text": "Merci ! Et l'adresse du rendez-vous ?",
+   "pause": 0.2
+  },
+  {
+   "id": "13b",
+   "lang": "frf",
+   "text": "Attendez, je vous texte l'adresse !",
+   "pause": 0.2
+  },
+  {
+   "id": "13q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "13c",
+   "lang": "fr",
+   "text": "Ça, c'est joli, mais ça se dit au Québec ! En France, on dit : je vous envoie un message !",
+   "pause": 0.25
+  },
+  {
+   "id": "13e",
+   "lang": "frf",
+   "text": "Je vous envoie un message !",
+   "pause": 1.1
+  },
+  {
+   "id": "14a",
+   "lang": "fr",
+   "text": "Parfait ! On en parle ce soir ?",
+   "pause": 0.2
+  },
+  {
+   "id": "14b",
+   "lang": "frf",
+   "text": "Oui ! Je vous appelle en arrière !",
+   "pause": 0.2
+  },
+  {
+   "id": "14c",
+   "lang": "fr",
+   "text": "En arrière ? Vous marchez à reculons ? On dit : je vous rappelle !",
+   "pause": 0.25
+  },
+  {
+   "id": "14e",
+   "lang": "frf",
+   "text": "Je vous rappelle !",
+   "pause": 1.1
+  },
+  {
+   "id": "s3",
+   "lang": "fr",
+   "text": "Chapitre trois : la cousine de Léa se marie. Que d'émotions… et que d'erreurs !",
+   "pause": 0.3
+  },
+  {
+   "id": "15a",
+   "lang": "fr",
+   "text": "Léa ! Tu connais les mariés ?",
+   "pause": 0.2
+  },
+  {
+   "id": "15b",
+   "lang": "frf",
+   "text": "Oui ! Ma cousine marie Paul !",
+   "pause": 0.2
+  },
+  {
+   "id": "15c",
+   "lang": "fr",
+   "text": "Elle le marie ? Elle travaille à la mairie ? On dit : ma cousine épouse Paul !",
+   "pause": 0.25
+  },
+  {
+   "id": "15e",
+   "lang": "frf",
+   "text": "Ma cousine épouse Paul !",
+   "pause": 1.1
+  },
+  {
+   "id": "16a",
+   "lang": "fr",
+   "text": "Ils ont décidé ça très vite, non ?",
+   "pause": 0.2
+  },
+  {
+   "id": "16b",
+   "lang": "frf",
+   "text": "Oui, leur engagement a duré deux mois !",
+   "pause": 0.2
+  },
+  {
+   "id": "16q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "16c",
+   "lang": "fr",
+   "text": "Un engagement ? Dans l'armée ? Avant le mariage, ce sont les fiançailles !",
+   "pause": 0.25
+  },
+  {
+   "id": "16e",
+   "lang": "frf",
+   "text": "Les fiançailles !",
+   "pause": 1.1
+  },
+  {
+   "id": "17a",
+   "lang": "fr",
+   "text": "Et la mariée, comment tu la trouves ?",
+   "pause": 0.2
+  },
+  {
+   "id": "17b",
+   "lang": "frf",
+   "text": "Superbe ! J'adore sa robe de mariage !",
+   "pause": 0.2
+  },
+  {
+   "id": "17c",
+   "lang": "fr",
+   "text": "Presque ! La robe est pour elle, pas pour la fête. On dit : sa robe de mariée !",
+   "pause": 0.25
+  },
+  {
+   "id": "17e",
+   "lang": "frf",
+   "text": "Sa robe de mariée !",
+   "pause": 1.1
+  },
+  {
+   "id": "18a",
+   "lang": "fr",
+   "text": "Et qui est cet homme, à côté du marié ?",
+   "pause": 0.2
+  },
+  {
+   "id": "18b",
+   "lang": "frf",
+   "text": "C'est le meilleur homme !",
+   "pause": 0.2
+  },
+  {
+   "id": "18q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "18c",
+   "lang": "fr",
+   "text": "Le meilleur homme ?! Et le marié, il est quoi, alors ? On dit : c'est le témoin !",
+   "pause": 0.25
+  },
+  {
+   "id": "18e",
+   "lang": "frf",
+   "text": "C'est le témoin !",
+   "pause": 1.1
+  },
+  {
+   "id": "19a",
+   "lang": "fr",
+   "text": "Et ces jeunes femmes en rose ?",
+   "pause": 0.2
+  },
+  {
+   "id": "19b",
+   "lang": "frf",
+   "text": "Ce sont les filles de la mariée !",
+   "pause": 0.2
+  },
+  {
+   "id": "19c",
+   "lang": "fr",
+   "text": "Ses filles ? Elle a déjà cinq enfants ?! On dit : les demoiselles d'honneur !",
+   "pause": 0.25
+  },
+  {
+   "id": "19e",
+   "lang": "frf",
+   "text": "Les demoiselles d'honneur !",
+   "pause": 1.1
+  },
+  {
+   "id": "20a",
+   "lang": "fr",
+   "text": "Et toi, Léa, tu es mariée ?",
+   "pause": 0.2
+  },
+  {
+   "id": "20b",
+   "lang": "frf",
+   "text": "Non, moi, je suis seule.",
+   "pause": 0.2
+  },
+  {
+   "id": "20q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "20c",
+   "lang": "fr",
+   "text": "Seule ? Mais non, je suis là ! Quand on n'est pas en couple, on dit : je suis célibataire !",
+   "pause": 0.25
+  },
+  {
+   "id": "20e",
+   "lang": "frf",
+   "text": "Je suis célibataire !",
+   "pause": 1.1
+  },
+  {
+   "id": "21a",
+   "lang": "fr",
+   "text": "Regarde, les mariés s'en vont !",
+   "pause": 0.2
+  },
+  {
+   "id": "21b",
+   "lang": "frf",
+   "text": "Ils vont vivre heureux pour toujours après !",
+   "pause": 0.2
+  },
+  {
+   "id": "21c",
+   "lang": "fr",
+   "text": "Après quoi ? Après le dessert ? À la fin des contes, on dit : ils vécurent heureux et eurent beaucoup d'enfants !",
+   "pause": 0.25
+  },
+  {
+   "id": "21e",
+   "lang": "frf",
+   "text": "Ils vécurent heureux et eurent beaucoup d'enfants !",
+   "pause": 1.1
+  },
+  {
+   "id": "s4",
+   "lang": "fr",
+   "text": "Chapitre quatre : ce soir, Léa va au cinéma. Silence, ça tourne !",
+   "pause": 0.3
+  },
+  {
+   "id": "22a",
+   "lang": "fr",
+   "text": "J'ai les billets ! On entre ?",
+   "pause": 0.2
+  },
+  {
+   "id": "22b",
+   "lang": "frf",
+   "text": "Vite ! Je ne veux pas rater les remorques !",
+   "pause": 0.2
+  },
+  {
+   "id": "22c",
+   "lang": "fr",
+   "text": "Les remorques ? Derrière les camions ?! Avant le film, on regarde les bandes-annonces !",
+   "pause": 0.25
+  },
+  {
+   "id": "22e",
+   "lang": "frf",
+   "text": "Les bandes-annonces !",
+   "pause": 1.1
+  },
+  {
+   "id": "23a",
+   "lang": "fr",
+   "text": "On s'assoit où ?",
+   "pause": 0.2
+  },
+  {
+   "id": "23b",
+   "lang": "frf",
+   "text": "Là-bas, dans la ligne cinq !",
+   "pause": 0.2
+  },
+  {
+   "id": "23q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "23c",
+   "lang": "fr",
+   "text": "La ligne cinq ? Ça, c'est le métro ! Au cinéma, on dit : la rangée cinq !",
+   "pause": 0.25
+  },
+  {
+   "id": "23e",
+   "lang": "frf",
+   "text": "La rangée cinq !",
+   "pause": 1.1
+  },
+  {
+   "id": "24a",
+   "lang": "fr",
+   "text": "Tu sais qui a fait ce film ?",
+   "pause": 0.2
+  },
+  {
+   "id": "24b",
+   "lang": "frf",
+   "text": "Oui, le directeur est très célèbre !",
+   "pause": 0.2
+  },
+  {
+   "id": "24c",
+   "lang": "fr",
+   "text": "Le directeur ? De la banque ? Pour un film, on dit : le réalisateur !",
+   "pause": 0.25
+  },
+  {
+   "id": "24e",
+   "lang": "frf",
+   "text": "Le réalisateur !",
+   "pause": 1.1
+  },
+  {
+   "id": "25a",
+   "lang": "fr",
+   "text": "Et l'histoire, elle est bien ?",
+   "pause": 0.2
+  },
+  {
+   "id": "25b",
+   "lang": "frf",
+   "text": "Oui, le complot est génial !",
+   "pause": 0.2
+  },
+  {
+   "id": "25q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "25c",
+   "lang": "fr",
+   "text": "Un complot ?! Contre qui ? Pour l'histoire d'un film, on dit : l'intrigue !",
+   "pause": 0.25
+  },
+  {
+   "id": "25e",
+   "lang": "frf",
+   "text": "L'intrigue !",
+   "pause": 1.1
+  },
+  {
+   "id": "26a",
+   "lang": "fr",
+   "text": "Et ce monsieur, à l'écran ?",
+   "pause": 0.2
+  },
+  {
+   "id": "26b",
+   "lang": "frf",
+   "text": "C'est le caractère principal !",
+   "pause": 0.2
+  },
+  {
+   "id": "26c",
+   "lang": "fr",
+   "text": "Un caractère ? Bon ou mauvais ? Dans un film, on dit : le personnage principal !",
+   "pause": 0.25
+  },
+  {
+   "id": "26e",
+   "lang": "frf",
+   "text": "Le personnage principal !",
+   "pause": 1.1
+  },
+  {
+   "id": "27a",
+   "lang": "fr",
+   "text": "Attends… je crois qu'il meurt à la fin !",
+   "pause": 0.2
+  },
+  {
+   "id": "27b",
+   "lang": "frf",
+   "text": "Chut ! Ne gâte pas le film !",
+   "pause": 0.2
+  },
+  {
+   "id": "27q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.4
+  },
+  {
+   "id": "27c",
+   "lang": "fr",
+   "text": "Gâter le film ? Avec des bonbons ? On dit : ne raconte pas la fin !",
+   "pause": 0.25
+  },
+  {
+   "id": "27e",
+   "lang": "frf",
+   "text": "Ne raconte pas la fin !",
+   "pause": 1.1
+  },
+  {
+   "id": "28a",
+   "lang": "fr",
+   "text": "Alors, le film t'a plu ?",
+   "pause": 0.2
+  },
+  {
+   "id": "28b",
+   "lang": "frf",
+   "text": "Non, la fin était déceptive !",
+   "pause": 0.2
+  },
+  {
+   "id": "28c",
+   "lang": "fr",
+   "text": "Déceptive ? Ce mot n'existe pas ! Quand on est déçu, on dit : la fin était décevante !",
+   "pause": 0.25
+  },
+  {
+   "id": "28e",
+   "lang": "frf",
+   "text": "La fin était décevante !",
+   "pause": 1.1
+  },
+  {
+   "id": "rc",
+   "lang": "fr",
+   "text": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+   "pause": 0.3
+  },
+  {
+   "id": "q1",
+   "lang": "fr",
+   "text": "Dehors, il pleut très, très fort.",
+   "pause": 1.5
+  },
+  {
+   "id": "q1r",
+   "lang": "frf",
+   "text": "Il pleut des cordes !",
+   "pause": 0.5
+  },
+  {
+   "id": "q2",
+   "lang": "fr",
+   "text": "Tu es un peu malade, tu ne te sens pas bien.",
+   "pause": 1.5
+  },
+  {
+   "id": "q2r",
+   "lang": "frf",
+   "text": "Je ne suis pas dans mon assiette.",
+   "pause": 0.5
+  },
+  {
+   "id": "q3",
+   "lang": "fr",
+   "text": "C'est vraiment très, très cher.",
+   "pause": 1.5
+  },
+  {
+   "id": "q3r",
+   "lang": "frf",
+   "text": "Ça coûte les yeux de la tête !",
+   "pause": 0.5
+  },
+  {
+   "id": "q4",
+   "lang": "fr",
+   "text": "Tu téléphones. Tu dis qui tu es.",
+   "pause": 1.5
+  },
+  {
+   "id": "q4r",
+   "lang": "frf",
+   "text": "C'est Léa à l'appareil !",
+   "pause": 0.5
+  },
+  {
+   "id": "q5",
+   "lang": "fr",
+   "text": "Au téléphone, la personne doit attendre un peu.",
+   "pause": 1.5
+  },
+  {
+   "id": "q5r",
+   "lang": "frf",
+   "text": "Ne quittez pas !",
+   "pause": 0.5
+  },
+  {
+   "id": "q6",
+   "lang": "fr",
+   "text": "Tu vas téléphoner encore une fois, plus tard.",
+   "pause": 1.5
+  },
+  {
+   "id": "q6r",
+   "lang": "frf",
+   "text": "Je vous rappelle !",
+   "pause": 0.5
+  },
+  {
+   "id": "q7",
+   "lang": "fr",
+   "text": "L'homme qui accompagne le marié à la mairie.",
+   "pause": 1.5
+  },
+  {
+   "id": "q7r",
+   "lang": "frf",
+   "text": "C'est le témoin !",
+   "pause": 0.5
+  },
+  {
+   "id": "q8",
+   "lang": "fr",
+   "text": "Tu n'as pas de mari, pas de femme, pas de copain.",
+   "pause": 1.5
+  },
+  {
+   "id": "q8r",
+   "lang": "frf",
+   "text": "Je suis célibataire !",
+   "pause": 0.5
+  },
+  {
+   "id": "q9",
+   "lang": "fr",
+   "text": "Les petites vidéos avant le film.",
+   "pause": 1.5
+  },
+  {
+   "id": "q9r",
+   "lang": "frf",
+   "text": "Les bandes-annonces !",
+   "pause": 0.5
+  },
+  {
+   "id": "q10",
+   "lang": "fr",
+   "text": "La personne qui a fait le film.",
+   "pause": 1.5
+  },
+  {
+   "id": "q10r",
+   "lang": "frf",
+   "text": "Le réalisateur !",
+   "pause": 0.5
+  },
+  {
+   "id": "q11",
+   "lang": "fr",
+   "text": "Ton ami va te dire comment le film finit !",
+   "pause": 1.5
+  },
+  {
+   "id": "q11r",
+   "lang": "frf",
+   "text": "Ne raconte pas la fin !",
+   "pause": 0.5
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+   "pause": 0
+  }
+ ]
+}

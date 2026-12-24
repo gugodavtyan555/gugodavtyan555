@@ -1,0 +1,400 @@
+{
+ "teaser": {
+  "chapter": 3,
+  "item": 4,
+  "react": "Le meilleur homme ?! Et le marié, il est quoi, alors ? On dit : c'est le témoin !"
+ },
+ "ask": "Et toi, comment tu dirais ça ?",
+ "chapters": [
+  {
+   "title": "☔ UN CAFÉ SOUS LA PLUIE",
+   "hook": "Chapitre un : Léa arrive au café, toute mouillée. Et elle traduit… tout !",
+   "theme": {
+    "g1": "#38bdf8",
+    "g2": "#1e1b4b",
+    "dk": "#0b1026",
+    "awn": "#e63946",
+    "awd": "#8d1f2c"
+   },
+   "items": [
+    {
+     "a": "Léa ! Tu es toute mouillée !",
+     "wrong": "Oui ! Il pleut des chats et des chiens !",
+     "c": "Des chats et des chiens ?! Vite, un parapluie ! En français, on dit : {{il pleut des cordes !}}",
+     "right": "Il pleut des cordes !",
+     "cw": "Il pleut des chats et des chiens",
+     "cr": "Il pleut des cordes"
+    },
+    {
+     "a": "Assieds-toi ! Mais… tu as une drôle de voix !",
+     "wrong": "Oui, j'ai une grenouille dans la gorge.",
+     "c": "Une grenouille ?! Ne la mange pas ! Chez nous, c'est un autre animal : {{j'ai un chat dans la gorge !}}",
+     "right": "J'ai un chat dans la gorge !",
+     "cw": "Une grenouille dans la gorge",
+     "cr": "Un chat dans la gorge"
+    },
+    {
+     "a": "Tu es malade, alors ?",
+     "wrong": "Un peu. Je suis sous la météo.",
+     "c": "Sous la météo ? Nous aussi, regarde le ciel ! On dit : {{je ne suis pas dans mon assiette.}}",
+     "right": "Je ne suis pas dans mon assiette.",
+     "cw": "Je suis sous la météo",
+     "cr": "Je ne suis pas dans mon assiette"
+    },
+    {
+     "a": "Tiens, un chocolat chaud. Douze euros !",
+     "wrong": "Quoi ?! Ça coûte un bras et une jambe !",
+     "c": "Garde ta jambe, on accepte la carte ! En français, on dit : {{ça coûte les yeux de la tête !}}",
+     "right": "Ça coûte les yeux de la tête !",
+     "cw": "Ça coûte un bras et une jambe",
+     "cr": "Ça coûte les yeux de la tête"
+    },
+    {
+     "a": "Le français, c'est difficile, non ?",
+     "wrong": "Non ! C'est un morceau de gâteau !",
+     "c": "Où ça, du gâteau ? On dit : {{c'est simple comme bonjour !}}",
+     "right": "C'est simple comme bonjour !",
+     "cw": "C'est un morceau de gâteau",
+     "cr": "C'est simple comme bonjour"
+    },
+    {
+     "a": "Tu parles comme une vraie Parisienne !",
+     "wrong": "Arrête ! Tu tires ma jambe !",
+     "c": "Moi ? Je n'ai rien touché ! On dit : {{tu me fais marcher !}}",
+     "right": "Tu me fais marcher !",
+     "cw": "Tu tires ma jambe",
+     "cr": "Tu me fais marcher"
+    },
+    {
+     "a": "Alors, bientôt zéro erreur ?",
+     "wrong": "Oui… quand les cochons voleront !",
+     "c": "Des cochons volants ? Chez nous, on attend autre chose : {{quand les poules auront des dents !}}",
+     "right": "Quand les poules auront des dents !",
+     "cw": "Quand les cochons voleront",
+     "cr": "Quand les poules auront des dents"
+    }
+   ]
+  },
+  {
+   "title": "📞 AU TÉLÉPHONE",
+   "hook": "Chapitre deux : Léa téléphone. Attention, la ligne est mauvaise… et son français aussi !",
+   "theme": {
+    "g1": "#4ade80",
+    "g2": "#0f2e1c",
+    "dk": "#04140b",
+    "awn": "#15803d",
+    "awd": "#14532d"
+   },
+   "items": [
+    {
+     "a": "Allô ? Bonjour !",
+     "wrong": "Bonjour ! C'est Léa parlant !",
+     "c": "Léa parlant ? Comme un vieux film ? Au téléphone, on dit : {{c'est Léa à l'appareil !}}",
+     "right": "C'est Léa à l'appareil !",
+     "cw": "C'est Léa parlant",
+     "cr": "C'est Léa à l'appareil"
+    },
+    {
+     "a": "Bonjour, Léa ! Je vous écoute.",
+     "wrong": "Je vous entends mal ! Vous pouvez parler en haut ?",
+     "c": "En haut ? Au premier étage ? Quand on n'entend pas bien, on dit : {{vous pouvez parler plus fort ?}}",
+     "right": "Vous pouvez parler plus fort ?",
+     "cw": "Parler en haut",
+     "cr": "Parler plus fort"
+    },
+    {
+     "a": "Et là, c'est mieux ?",
+     "wrong": "Non ! Allô ? Vous cassez !",
+     "c": "Je casse quoi ? La vaisselle ? Quand le réseau est mauvais, on dit : {{ça coupe !}}",
+     "right": "Ça coupe !",
+     "cw": "Vous cassez !",
+     "cr": "Ça coupe !"
+    },
+    {
+     "a": "Vous avez un stylo pour noter ?",
+     "wrong": "Oui, je le cherche ! Tenez la ligne !",
+     "c": "Quelle ligne ? On va à la pêche ? Au téléphone, on dit : {{ne quittez pas !}}",
+     "right": "Ne quittez pas !",
+     "cw": "Tenez la ligne",
+     "cr": "Ne quittez pas"
+    },
+    {
+     "a": "Et moi, comment je vous contacte ?",
+     "wrong": "Je vous donne mon nombre de téléphone !",
+     "c": "Un nombre ? C'est un cours de maths ? On dit : {{mon numéro de téléphone !}}",
+     "right": "Mon numéro de téléphone !",
+     "cw": "Mon nombre de téléphone",
+     "cr": "Mon numéro de téléphone"
+    },
+    {
+     "a": "Merci ! Et l'adresse du rendez-vous ?",
+     "wrong": "Attendez, je vous texte l'adresse !",
+     "c": "Ça, c'est joli, mais ça se dit au Québec ! En France, on dit : {{je vous envoie un message !}}",
+     "right": "Je vous envoie un message !",
+     "cw": "Je vous texte",
+     "cr": "Je vous envoie un message"
+    },
+    {
+     "a": "Parfait ! On en parle ce soir ?",
+     "wrong": "Oui ! Je vous appelle en arrière !",
+     "c": "En arrière ? Vous marchez à reculons ? On dit : {{je vous rappelle !}}",
+     "right": "Je vous rappelle !",
+     "cw": "Je vous appelle en arrière",
+     "cr": "Je vous rappelle"
+    }
+   ]
+  },
+  {
+   "title": "💍 AU MARIAGE",
+   "hook": "Chapitre trois : la cousine de Léa se marie. Que d'émotions… et que d'erreurs !",
+   "theme": {
+    "g1": "#f9a8d4",
+    "g2": "#4a1033",
+    "dk": "#1c0513",
+    "awn": "#db2777",
+    "awd": "#831843"
+   },
+   "items": [
+    {
+     "a": "Léa ! Tu connais les mariés ?",
+     "wrong": "Oui ! Ma cousine marie Paul !",
+     "c": "Elle le marie ? Elle travaille à la mairie ? On dit : {{ma cousine épouse Paul !}}",
+     "right": "Ma cousine épouse Paul !",
+     "cw": "Ma cousine marie Paul",
+     "cr": "Ma cousine épouse Paul"
+    },
+    {
+     "a": "Ils ont décidé ça très vite, non ?",
+     "wrong": "Oui, leur engagement a duré deux mois !",
+     "c": "Un engagement ? Dans l'armée ? Avant le mariage, ce sont {{les fiançailles !}}",
+     "right": "Les fiançailles !",
+     "cw": "Leur engagement",
+     "cr": "Leurs fiançailles"
+    },
+    {
+     "a": "Et la mariée, comment tu la trouves ?",
+     "wrong": "Superbe ! J'adore sa robe de mariage !",
+     "c": "Presque ! La robe est pour elle, pas pour la fête. On dit : {{sa robe de mariée !}}",
+     "right": "Sa robe de mariée !",
+     "cw": "Sa robe de mariage",
+     "cr": "Sa robe de mariée"
+    },
+    {
+     "a": "Et qui est cet homme, à côté du marié ?",
+     "wrong": "C'est le meilleur homme !",
+     "c": "Le meilleur homme ?! Et le marié, il est quoi, alors ? On dit : {{c'est le témoin !}}",
+     "right": "C'est le témoin !",
+     "cw": "C'est le meilleur homme",
+     "cr": "C'est le témoin"
+    },
+    {
+     "a": "Et ces jeunes femmes en rose ?",
+     "wrong": "Ce sont les filles de la mariée !",
+     "c": "Ses filles ? Elle a déjà cinq enfants ?! On dit : {{les demoiselles d'honneur !}}",
+     "right": "Les demoiselles d'honneur !",
+     "cw": "Les filles de la mariée",
+     "cr": "Les demoiselles d'honneur"
+    },
+    {
+     "a": "Et toi, Léa, tu es mariée ?",
+     "wrong": "Non, moi, je suis seule.",
+     "c": "Seule ? Mais non, je suis là ! Quand on n'est pas en couple, on dit : {{je suis célibataire !}}",
+     "right": "Je suis célibataire !",
+     "cw": "Je suis seule (pas en couple)",
+     "cr": "Je suis célibataire"
+    },
+    {
+     "a": "Regarde, les mariés s'en vont !",
+     "wrong": "Ils vont vivre heureux pour toujours après !",
+     "c": "Après quoi ? Après le dessert ? À la fin des contes, on dit : {{ils vécurent heureux et eurent beaucoup d'enfants !}}",
+     "right": "Ils vécurent heureux et eurent beaucoup d'enfants !",
+     "cw": "Heureux pour toujours après",
+     "cr": "Ils vécurent heureux…"
+    }
+   ]
+  },
+  {
+   "title": "🎬 AU CINÉMA",
+   "hook": "Chapitre quatre : ce soir, Léa va au cinéma. Silence, ça tourne !",
+   "theme": {
+    "g1": "#facc15",
+    "g2": "#3b1d06",
+    "dk": "#140a02",
+    "awn": "#b45309",
+    "awd": "#713f12"
+   },
+   "items": [
+    {
+     "a": "J'ai les billets ! On entre ?",
+     "wrong": "Vite ! Je ne veux pas rater les remorques !",
+     "c": "Les remorques ? Derrière les camions ?! Avant le film, on regarde {{les bandes-annonces !}}",
+     "right": "Les bandes-annonces !",
+     "cw": "Les remorques",
+     "cr": "Les bandes-annonces"
+    },
+    {
+     "a": "On s'assoit où ?",
+     "wrong": "Là-bas, dans la ligne cinq !",
+     "c": "La ligne cinq ? Ça, c'est le métro ! Au cinéma, on dit : {{la rangée cinq !}}",
+     "right": "La rangée cinq !",
+     "cw": "La ligne cinq",
+     "cr": "La rangée cinq"
+    },
+    {
+     "a": "Tu sais qui a fait ce film ?",
+     "wrong": "Oui, le directeur est très célèbre !",
+     "c": "Le directeur ? De la banque ? Pour un film, on dit : {{le réalisateur !}}",
+     "right": "Le réalisateur !",
+     "cw": "Le directeur du film",
+     "cr": "Le réalisateur du film"
+    },
+    {
+     "a": "Et l'histoire, elle est bien ?",
+     "wrong": "Oui, le complot est génial !",
+     "c": "Un complot ?! Contre qui ? Pour l'histoire d'un film, on dit : {{l'intrigue !}}",
+     "right": "L'intrigue !",
+     "cw": "Le complot du film",
+     "cr": "L'intrigue du film"
+    },
+    {
+     "a": "Et ce monsieur, à l'écran ?",
+     "wrong": "C'est le caractère principal !",
+     "c": "Un caractère ? Bon ou mauvais ? Dans un film, on dit : {{le personnage principal !}}",
+     "right": "Le personnage principal !",
+     "cw": "Le caractère principal",
+     "cr": "Le personnage principal"
+    },
+    {
+     "a": "Attends… je crois qu'il meurt à la fin !",
+     "wrong": "Chut ! Ne gâte pas le film !",
+     "c": "Gâter le film ? Avec des bonbons ? On dit : {{ne raconte pas la fin !}}",
+     "right": "Ne raconte pas la fin !",
+     "cw": "Ne gâte pas le film",
+     "cr": "Ne raconte pas la fin"
+    },
+    {
+     "a": "Alors, le film t'a plu ?",
+     "wrong": "Non, la fin était déceptive !",
+     "c": "Déceptive ? Ce mot n'existe pas ! Quand on est déçu, on dit : {{la fin était décevante !}}",
+     "right": "La fin était décevante !",
+     "cw": "La fin était déceptive",
+     "cr": "La fin était décevante"
+    }
+   ]
+  }
+ ],
+ "test": {
+  "title": "🎯 À TOI DE JOUER",
+  "hook": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+  "theme": {
+   "g1": "#22c55e",
+   "g2": "#14532d",
+   "dk": "#04140a",
+   "awn": "#22c55e",
+   "awd": "#166534"
+  },
+  "items": [
+   {
+    "prompt": "Dehors, il pleut très, très fort.",
+    "ref": [
+     1,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu es un peu malade, tu ne te sens pas bien.",
+    "ref": [
+     1,
+     3
+    ]
+   },
+   {
+    "prompt": "C'est vraiment très, très cher.",
+    "ref": [
+     1,
+     4
+    ]
+   },
+   {
+    "prompt": "Tu téléphones. Tu dis qui tu es.",
+    "ref": [
+     2,
+     1
+    ]
+   },
+   {
+    "prompt": "Au téléphone, la personne doit attendre un peu.",
+    "ref": [
+     2,
+     4
+    ]
+   },
+   {
+    "prompt": "Tu vas téléphoner encore une fois, plus tard.",
+    "ref": [
+     2,
+     7
+    ]
+   },
+   {
+    "prompt": "L'homme qui accompagne le marié à la mairie.",
+    "ref": [
+     3,
+     4
+    ]
+   },
+   {
+    "prompt": "Tu n'as pas de mari, pas de femme, pas de copain.",
+    "ref": [
+     3,
+     6
+    ]
+   },
+   {
+    "prompt": "Les petites vidéos avant le film.",
+    "ref": [
+     4,
+     1
+    ]
+   },
+   {
+    "prompt": "La personne qui a fait le film.",
+    "ref": [
+     4,
+     3
+    ]
+   },
+   {
+    "prompt": "Ton ami va te dire comment le film finit !",
+    "ref": [
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ "outro": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ]
+}

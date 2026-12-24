@@ -1,0 +1,567 @@
+{
+ "id": "sports",
+ "title": "Don't Say \"Camisole\"! English False Friends for Sports: Sports Store, Beach, the Big Game & the Clinic",
+ "thumb": {
+  "words": "SPORTS FAIL!",
+  "good": "JERSEYS",
+  "bad": "CAMISOLES",
+  "good_icon": "👕",
+  "bad_icon": "👙",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT THE SPORTS STORE",
+   "scene": "store",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, I need eleven [[camisoles]] for my football team!",
+     "chip": "Eleven camisoles"
+    },
+    {
+     "w": "T",
+     "t": "Camisoles?! That's silky lingerie! Eleven big football players in lingerie? Wow! You need T-shirts. Or team jerseys.",
+     "chip_ok": "Eleven jerseys",
+     "icon": "👙",
+     "lit": "camisole = silky lingerie"
+    },
+    {
+     "w": "T",
+     "t": "Today is sports day! Lily buys sports gear, plays at the beach, watches a big game at home, and then... visits the doctor. Sports English is full of traps. Let's fix them!"
+    },
+    {
+     "w": "L",
+     "t": "And for running, where are the [[slippers]]?",
+     "chip": "Where are the slippers?"
+    },
+    {
+     "w": "T",
+     "t": "Slippers? Are you running a marathon in your pajamas? Shoes for sport are running shoes.",
+     "chip_ok": "Where are the running shoes?",
+     "icon": "🥿",
+     "lit": "slippers = soft house shoes"
+    },
+    {
+     "w": "L",
+     "t": "I want to lift heavy [[pesos]].",
+     "chip": "Lift heavy pesos"
+    },
+    {
+     "w": "T",
+     "t": "Pesos? Mexican money? Are you lifting a bag of coins? At the gym, you lift weights.",
+     "chip_ok": "Lift heavy weights",
+     "icon": "💵",
+     "lit": "peso = money in Mexico"
+    },
+    {
+     "w": "L",
+     "t": "For my home gym, a [[static bike]].",
+     "chip": "A static bike"
+    },
+    {
+     "w": "T",
+     "t": "A static bike? A bike that doesn't move? Well, true! But in English, it's an exercise bike.",
+     "chip_ok": "An exercise bike",
+     "icon": "🚲",
+     "lit": "static = no movement at all"
+    },
+    {
+     "w": "L",
+     "t": "And a [[running ribbon]].",
+     "chip": "A running ribbon"
+    },
+    {
+     "w": "T",
+     "t": "A running ribbon? A ribbon that runs away? Catch it! The machine you run on is a treadmill.",
+     "chip_ok": "A treadmill",
+     "icon": "🎀",
+     "lit": "ribbon = for gifts and hair"
+    },
+    {
+     "w": "L",
+     "t": "And a [[rope of jump]] for my niece.",
+     "chip": "A rope of jump"
+    },
+    {
+     "w": "T",
+     "t": "A rope of jump? Sounds like a strange sentence from a robot! It's a jump rope.",
+     "chip_ok": "A jump rope",
+     "icon": "🤖",
+     "lit": "rope of jump = robot English"
+    },
+    {
+     "w": "L",
+     "t": "Do you have a [[chronometer]]?",
+     "chip": "A chronometer"
+    },
+    {
+     "w": "T",
+     "t": "A chronometer? For old sailors on a ship? The little clock for sports is a stopwatch.",
+     "chip_ok": "A stopwatch",
+     "icon": "⚓",
+     "lit": "chronometer = old sailor clock"
+    },
+    {
+     "w": "L",
+     "t": "And a [[boxing sack]] for my brother.",
+     "chip": "A boxing sack"
+    },
+    {
+     "w": "T",
+     "t": "A boxing sack? A sack of potatoes for boxing? The heavy bag you hit is a punching bag.",
+     "chip_ok": "A punching bag",
+     "icon": "🥔",
+     "lit": "sack = for potatoes"
+    },
+    {
+     "w": "L",
+     "t": "And a [[surf table]]!",
+     "chip": "A surf table"
+    },
+    {
+     "w": "T",
+     "t": "A surf table? Are you surfing on a dining table? Dinner in the ocean! It's a surfboard.",
+     "chip_ok": "A surfboard",
+     "icon": "🍽",
+     "lit": "table = for dinner"
+    },
+    {
+     "ask": "Quick test! How would you say it? Lift heavy pesos.",
+     "answer": "Lift heavy weights."
+    }
+   ]
+  },
+  {
+   "name": "AT THE BEACH",
+   "scene": "beach",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Okay team, first let's [[heat]].",
+     "chip": "Let's heat"
+    },
+    {
+     "w": "T",
+     "t": "Heat? Are we cooking? Put the players in the oven? Before sport, you warm up.",
+     "chip_ok": "Let's warm up",
+     "icon": "🍳",
+     "lit": "heat = cook food"
+    },
+    {
+     "w": "L",
+     "t": "Come on, let's [[juggle]] volleyball!",
+     "chip": "Let's juggle volleyball"
+    },
+    {
+     "w": "T",
+     "t": "Juggle? Like a clown at the circus with three balls in the air? Let's just play volleyball.",
+     "chip_ok": "Let's play volleyball",
+     "icon": "🤡",
+     "lit": "juggle = circus trick"
+    },
+    {
+     "w": "L",
+     "t": "My [[equip]] is the best!",
+     "chip": "My equip is the best"
+    },
+    {
+     "w": "T",
+     "t": "Your equip? That's not a word! Your group of players is your team. Go team!",
+     "chip_ok": "My team is the best",
+     "icon": "❓",
+     "lit": "equip = not a noun"
+    },
+    {
+     "w": "L",
+     "t": "The [[arbitrator]] says it's a point for us!",
+     "chip": "The arbitrator says"
+    },
+    {
+     "w": "T",
+     "t": "An arbitrator? Is this a court case? Order in the court! In sports, the judge is the referee.",
+     "chip_ok": "The referee says",
+     "icon": "⚖",
+     "lit": "arbitrator = for legal fights"
+    },
+    {
+     "w": "T",
+     "t": "Plot twist! The game is getting serious. And so are the mistakes!"
+    },
+    {
+     "w": "L",
+     "t": "Oh no! The ball touched the [[red]].",
+     "chip": "The ball touched the red"
+    },
+    {
+     "w": "T",
+     "t": "The red? The color red? The thing in the middle of the court is the net.",
+     "chip_ok": "The ball touched the net",
+     "icon": "🔴",
+     "lit": "red = a color"
+    },
+    {
+     "w": "L",
+     "t": "Listen to the [[public]]! They love us!",
+     "chip": "Listen to the public"
+    },
+    {
+     "w": "T",
+     "t": "The public? All the people in the country? The people watching a game are the crowd. Or the fans.",
+     "chip_ok": "Listen to the crowd",
+     "icon": "🏛",
+     "lit": "the public = everybody in a country"
+    },
+    {
+     "w": "L",
+     "t": "We [[won them]] three to one!",
+     "chip": "We won them"
+    },
+    {
+     "w": "T",
+     "t": "You won them? Are they prizes? Did you take them home? When you win against a team, you beat them.",
+     "chip_ok": "We beat them",
+     "icon": "🏆",
+     "lit": "won them = they are prizes"
+    },
+    {
+     "w": "L",
+     "t": "My cousin is a real [[deportist]].",
+     "chip": "A real deportist"
+    },
+    {
+     "w": "T",
+     "t": "A deportist? Someone who deports people from the country? Scary! A sports person is an athlete.",
+     "chip_ok": "A real athlete",
+     "icon": "🛂",
+     "lit": "deport = send out of a country"
+    },
+    {
+     "w": "T",
+     "t": "What a game! Lily's team won, but her English lost a few points. Don't worry, Lily. At home, we'll watch the professionals."
+    },
+    {
+     "ask": "Quick test! How would you say it? We won them three to one.",
+     "answer": "We beat them three to one."
+    }
+   ],
+   "intro": "After shopping, Lily and her friends play beach volleyball. The sun is hot, the sand is soft. Time to win, and time for mistakes!"
+  },
+  {
+   "name": "WATCHING THE GAME AT HOME",
+   "scene": "home",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Quick! The [[party]] is starting!",
+     "chip": "The party is starting"
+    },
+    {
+     "w": "T",
+     "t": "A party? With music and cake? Is the team dancing? On TV, sports is a game. Or a match.",
+     "chip_ok": "The game is starting",
+     "icon": "🎂",
+     "lit": "party = music and dancing"
+    },
+    {
+     "w": "L",
+     "t": "Shh, they're singing the [[hymn]].",
+     "chip": "They're singing the hymn"
+    },
+    {
+     "w": "T",
+     "t": "A hymn? Are we in church? Amen! The country's song before the game is the national anthem.",
+     "chip_ok": "The national anthem",
+     "icon": "⛪",
+     "lit": "hymn = a church song"
+    },
+    {
+     "w": "L",
+     "t": "Look, my favorite [[porter]]!",
+     "chip": "My favorite porter"
+    },
+    {
+     "w": "T",
+     "t": "A porter? Does he carry suitcases at a hotel? The player who stops the ball is the goalkeeper.",
+     "chip_ok": "My favorite goalkeeper",
+     "icon": "🧳",
+     "lit": "porter = carries hotel bags"
+    },
+    {
+     "w": "L",
+     "t": "Why is my favorite player on the [[bank]]?",
+     "chip": "On the bank"
+    },
+    {
+     "w": "T",
+     "t": "On the bank? Is he getting a loan? Opening an account? The seat for players who aren't playing is the bench.",
+     "chip_ok": "On the bench",
+     "icon": "🏦",
+     "lit": "bank = money place"
+    },
+    {
+     "w": "L",
+     "t": "What is the [[marker]]?",
+     "chip": "What is the marker?"
+    },
+    {
+     "w": "T",
+     "t": "A marker? A pen for the whiteboard? The numbers that show who's winning are the score.",
+     "chip_ok": "What is the score?",
+     "icon": "🖊",
+     "lit": "marker = a big pen"
+    },
+    {
+     "w": "L",
+     "t": "And look how angry the [[mister]] is!",
+     "chip": "The mister is angry"
+    },
+    {
+     "w": "T",
+     "t": "The mister? Mister who? Mister Smith? The person who trains the team is the coach.",
+     "chip_ok": "The coach is angry",
+     "icon": "🎩",
+     "lit": "mister = Mr. Somebody"
+    },
+    {
+     "w": "L",
+     "t": "That's a [[fault]]! He kicked him!",
+     "chip": "That's a fault"
+    },
+    {
+     "w": "T",
+     "t": "A fault? Like it's your fault? When a player breaks the rules, it's a foul.",
+     "chip_ok": "That's a foul",
+     "icon": "🙇",
+     "lit": "fault = your mistake"
+    },
+    {
+     "w": "L",
+     "t": "No! He was [[out of game]]!",
+     "chip": "Out of game"
+    },
+    {
+     "w": "T",
+     "t": "Out of game? Did he go home? Is he sitting at the café? When a player is too far forward, he's offside.",
+     "chip_ok": "He was offside",
+     "icon": "☕",
+     "lit": "out of game = left the game"
+    },
+    {
+     "w": "L",
+     "t": "Ha! He scored a [[goal in own]]!",
+     "chip": "A goal in own"
+    },
+    {
+     "w": "T",
+     "t": "A goal in own? Own what? When a player scores for the other team by mistake, it's an own goal. Oops!",
+     "chip_ok": "An own goal",
+     "icon": "🙈",
+     "lit": "goal in own = wrong order"
+    },
+    {
+     "w": "L",
+     "t": "Okay, it's the [[rest]]. Let's get snacks.",
+     "chip": "It's the rest"
+    },
+    {
+     "w": "T",
+     "t": "The rest? Of the pizza? The break in the middle of the game is halftime.",
+     "chip_ok": "It's halftime",
+     "icon": "🍕",
+     "lit": "rest = what's left"
+    },
+    {
+     "w": "L",
+     "t": "Wait, let's watch the [[repetition]].",
+     "chip": "Watch the repetition"
+    },
+    {
+     "w": "T",
+     "t": "Repetition? Like a teacher saying the same thing ten times? The same moment again on TV is the replay.",
+     "chip_ok": "Watch the replay",
+     "icon": "🔁",
+     "lit": "repetition = say it again"
+    },
+    {
+     "w": "L",
+     "t": "One-one! Now there's [[prorogation]]!",
+     "chip": "There's prorogation"
+    },
+    {
+     "w": "T",
+     "t": "Prorogation? That's for politicians and parliament! When the game needs more time, it's extra time. Or overtime.",
+     "chip_ok": "There's extra time",
+     "icon": "🏛",
+     "lit": "prorogation = stops parliament"
+    },
+    {
+     "ask": "Quick test! How would you say it? What is the marker?",
+     "answer": "What is the score?"
+    }
+   ],
+   "intro": "Evening! Lily and Ben watch the big football game on TV at home. Pizza, popcorn and drinks are ready. Let's go!"
+  },
+  {
+   "name": "AT THE CLINIC",
+   "scene": "clinic",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Doctor, I have a sports [[lesion]].",
+     "chip": "A sports lesion"
+    },
+    {
+     "w": "T",
+     "t": "A lesion is a doctor's word for damaged skin. When you get hurt playing sports, it's an injury.",
+     "chip_ok": "A sports injury",
+     "icon": "🩻",
+     "lit": "lesion = damaged skin"
+    },
+    {
+     "w": "L",
+     "t": "I think I have a [[distension]] in my leg.",
+     "chip": "A distension"
+    },
+    {
+     "w": "T",
+     "t": "A distension? Like a big balloon belly? When you hurt a muscle, you pulled a muscle.",
+     "chip_ok": "I pulled a muscle",
+     "icon": "🎈",
+     "lit": "distension = swelling up"
+    },
+    {
+     "w": "L",
+     "t": "And look, a big [[cardinal]] on my knee!",
+     "chip": "A big cardinal"
+    },
+    {
+     "w": "T",
+     "t": "A cardinal? From the Vatican? On your knee? The purple mark on your skin is a bruise.",
+     "chip_ok": "A big bruise",
+     "icon": "⛪",
+     "lit": "cardinal = a church leader"
+    },
+    {
+     "w": "T",
+     "t": "Lily, you're hurt, but your English is getting stronger! Just a few more mistakes. Then you can rest. Really rest!"
+    },
+    {
+     "w": "L",
+     "t": "Can you give me a [[pomade]]?",
+     "chip": "Give me a pomade"
+    },
+    {
+     "w": "T",
+     "t": "Pomade? That's hair gel! For a cool hairstyle! The cream for pain is an ointment.",
+     "chip_ok": "Give me an ointment",
+     "icon": "💇",
+     "lit": "pomade = hair gel"
+    },
+    {
+     "w": "T",
+     "t": "Poor Lily! A pulled muscle and a big bruise after one game of volleyball. Next time, warm up first! And remember the right words for the doctor."
+    },
+    {
+     "w": "L",
+     "t": "Do I need [[mules]] to walk?",
+     "chip": "Do I need mules?"
+    },
+    {
+     "w": "T",
+     "t": "Mules?! Donkeys? You want to ride a donkey home? The sticks to help you walk are crutches.",
+     "chip_ok": "Do I need crutches?",
+     "icon": "🫏",
+     "lit": "mule = a donkey"
+    },
+    {
+     "w": "L",
+     "t": "Or a [[chair of wheels]]?",
+     "chip": "A chair of wheels"
+    },
+    {
+     "w": "T",
+     "t": "A chair of wheels? Sounds like a funny invention! It's a wheelchair. One word.",
+     "chip_ok": "A wheelchair",
+     "icon": "🛞",
+     "lit": "chair of wheels = funny invention"
+    },
+    {
+     "w": "L",
+     "t": "I'll see the [[physic]] next week.",
+     "chip": "I'll see the physic"
+    },
+    {
+     "w": "T",
+     "t": "A physic? Like a psychic who reads your future? The doctor who fixes muscles is a physical therapist.",
+     "chip_ok": "A physical therapist",
+     "icon": "🔮",
+     "lit": "physic = sounds like psychic"
+    },
+    {
+     "ask": "Quick test! How would you say it? Do I need mules?",
+     "answer": "Do I need crutches?"
+    }
+   ],
+   "intro": "Oh no! Lily played too hard at the beach, and now her leg hurts. Next stop: the doctor at the clinic!"
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "Eleven camisoles for my team.",
+     "Eleven jerseys for my team."
+    ],
+    [
+     "Lift heavy pesos.",
+     "Lift heavy weights."
+    ],
+    [
+     "A running ribbon.",
+     "A treadmill."
+    ],
+    [
+     "The arbitrator says.",
+     "The referee says."
+    ],
+    [
+     "We won them three to one.",
+     "We beat them three to one."
+    ],
+    [
+     "The party is starting.",
+     "The game is starting."
+    ],
+    [
+     "My favorite porter.",
+     "My favorite goalkeeper."
+    ],
+    [
+     "That's a fault.",
+     "That's a foul."
+    ],
+    [
+     "A big cardinal on my knee.",
+     "A big bruise on my knee."
+    ],
+    [
+     "Do I need mules?",
+     "Do I need crutches?"
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Now give me my mules... I mean, my crutches!"
+    }
+   ]
+  }
+ ]
+}

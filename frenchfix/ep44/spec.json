@@ -1,0 +1,400 @@
+{
+ "teaser": {
+  "chapter": 2,
+  "item": 1,
+  "react": "Son tir ?! On n'est pas à la chasse ! On dit : son vaccin !"
+ },
+ "ask": "Et toi, comment tu dirais ça ?",
+ "chapters": [
+  {
+   "title": "🖼️ AU MUSÉE",
+   "hook": "Chapitre un : Léa visite un musée à Paris. L'art, c'est beau… le français, un peu moins !",
+   "theme": {
+    "g1": "#c084fc",
+    "g2": "#2e1065",
+    "dk": "#12052a",
+    "awn": "#7e22ce",
+    "awd": "#4c1d95"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Je peux vous aider ?",
+     "wrong": "Oui ! Un billet pour l'exhibition, s'il vous plaît.",
+     "c": "L'exhibition ?! Attention, ça veut dire autre chose ! Au musée, on dit : {{un billet pour l'exposition !}}",
+     "right": "Un billet pour l'exposition !",
+     "cw": "Un billet pour l'exhibition",
+     "cr": "Un billet pour l'exposition"
+    },
+    {
+     "a": "Voilà ! Vous voulez laisser votre manteau ?",
+     "wrong": "Oui ! Où est la garde-robe ?",
+     "c": "La garde-robe ? C'est chez toi, dans ta chambre ! Au musée, on dit : {{le vestiaire.}}",
+     "right": "Le vestiaire.",
+     "cw": "La garde-robe",
+     "cr": "Le vestiaire"
+    },
+    {
+     "a": "Vous voulez un guide ?",
+     "wrong": "Oui ! Je voudrais faire un tour guidé.",
+     "c": "Un tour ? On va tourner en rond ? Au musée, on dit : {{une visite guidée.}}",
+     "right": "Une visite guidée.",
+     "cw": "Un tour guidé",
+     "cr": "Une visite guidée"
+    },
+    {
+     "a": "Regardez ce tableau de Monet !",
+     "wrong": "Oh ! Ce peintre est très fameux !",
+     "c": "Fameux, c'est pour un bon gâteau ! Pour un artiste connu, on dit : {{il est très célèbre !}}",
+     "right": "Il est très célèbre !",
+     "cw": "Ce peintre est fameux",
+     "cr": "Ce peintre est célèbre"
+    },
+    {
+     "a": "Et cette sculpture, elle vous plaît ?",
+     "wrong": "Oui, c'est une pièce d'art magnifique !",
+     "c": "Une pièce ? De théâtre ? On dit : {{une œuvre d'art !}}",
+     "right": "Une œuvre d'art !",
+     "cw": "Une pièce d'art",
+     "cr": "Une œuvre d'art"
+    },
+    {
+     "a": "Et ces vases grecs, là-bas ?",
+     "wrong": "Ils sont très antiques !",
+     "c": "Antiques ? On dit : {{ils sont très anciens !}}",
+     "right": "Ils sont très anciens !",
+     "cw": "Ils sont très antiques",
+     "cr": "Ils sont très anciens"
+    },
+    {
+     "a": "Désolé, le musée ferme dans cinq minutes !",
+     "wrong": "Déjà ?! Le temps vole !",
+     "c": "Le temps vole ? Il a des ailes ?! On dit : {{le temps passe vite !}} À bientôt !",
+     "right": "Le temps passe vite !",
+     "cw": "Le temps vole",
+     "cr": "Le temps passe vite"
+    }
+   ]
+  },
+  {
+   "title": "🐶 CHEZ LE VÉTÉRINAIRE",
+   "hook": "Chapitre deux : Léa emmène son chien chez le vétérinaire. Le pauvre vétérinaire…",
+   "theme": {
+    "g1": "#fb923c",
+    "g2": "#3b1a06",
+    "dk": "#160902",
+    "awn": "#ea580c",
+    "awd": "#7c2d12"
+   },
+   "items": [
+    {
+     "a": "Bonjour ! Qu'est-ce qui arrive à votre chien ?",
+     "wrong": "Rien, il a juste besoin de son tir !",
+     "c": "Son tir ?! On n'est pas à la chasse ! Pour protéger un animal, on dit : {{son vaccin !}}",
+     "right": "Son vaccin !",
+     "cw": "Il a besoin de son tir",
+     "cr": "Il a besoin de son vaccin"
+    },
+    {
+     "a": "D'accord. Il est sage, à la maison ?",
+     "wrong": "Non ! Il écorce toute la nuit !",
+     "c": "Il écorce ? C'est un arbre, ton chien ? Pour un chien, on dit : {{il aboie !}}",
+     "right": "Il aboie !",
+     "cw": "Il écorce",
+     "cr": "Il aboie"
+    },
+    {
+     "a": "Il marche bien ?",
+     "wrong": "Non, il a mal à son pied.",
+     "c": "Son pied ? Il porte des chaussures ? Pour un animal, on dit : {{il a mal à la patte.}}",
+     "right": "Il a mal à la patte.",
+     "cw": "Il a mal au pied",
+     "cr": "Il a mal à la patte"
+    },
+    {
+     "a": "Et votre chat, il va bien ?",
+     "wrong": "Non, il perd tous ses cheveux !",
+     "c": "Ses cheveux ? Il va chez le coiffeur ? Pour un animal, on dit : {{il perd ses poils !}}",
+     "right": "Il perd ses poils !",
+     "cw": "Il perd ses cheveux",
+     "cr": "Il perd ses poils"
+    },
+    {
+     "a": "Votre chien doit bouger plus.",
+     "wrong": "D'accord, je vais le marcher tous les jours.",
+     "c": "Le marcher ? On dit : {{je vais le promener !}}",
+     "right": "Je vais le promener !",
+     "cw": "Je vais le marcher",
+     "cr": "Je vais le promener"
+    },
+    {
+     "a": "Et qu'est-ce qu'il mange ?",
+     "wrong": "De la nourriture pour chiens.",
+     "c": "C'est vrai, mais en France, on dit : {{des croquettes.}}",
+     "right": "Des croquettes.",
+     "cw": "De la nourriture pour chiens",
+     "cr": "Des croquettes"
+    },
+    {
+     "a": "Voilà, c'est fini ! Il a été parfait.",
+     "wrong": "Oh, qui est un bon garçon ?",
+     "c": "Un bon garçon ? C'est un chien, pas ton fils ! Pour un animal calme, on dit : {{il est très sage !}}",
+     "right": "Il est très sage !",
+     "cw": "Qui est un bon garçon ?",
+     "cr": "Il est très sage !"
+    }
+   ]
+  },
+  {
+   "title": "🏖️ À LA PLAGE",
+   "hook": "Chapitre trois : il fait beau ! Léa passe la journée à la plage.",
+   "theme": {
+    "g1": "#38bdf8",
+    "g2": "#0c3a52",
+    "dk": "#04141e",
+    "awn": "#0284c7",
+    "awd": "#075985"
+   },
+   "items": [
+    {
+     "a": "Léa ! Tu ne vas pas dans l'eau ?",
+     "wrong": "Non ! Il y a des poissons gelée partout !",
+     "c": "Des poissons en gelée ?! Comme un dessert ? Ce sont {{des méduses !}}",
+     "right": "Des méduses !",
+     "cw": "Des poissons gelée",
+     "cr": "Des méduses"
+    },
+    {
+     "a": "Tu as mis de la crème ?",
+     "wrong": "Oui, de la lotion de soleil !",
+     "c": "De la lotion de soleil ? Pour protéger la peau, on dit : {{de la crème solaire !}}",
+     "right": "De la crème solaire !",
+     "cw": "De la lotion de soleil",
+     "cr": "De la crème solaire"
+    },
+    {
+     "a": "Mais tu es toute rouge !",
+     "wrong": "Oui, j'ai pris une brûlure de soleil.",
+     "c": "Une brûlure ? Tu as touché le soleil ?! On dit : {{j'ai pris un coup de soleil.}}",
+     "right": "J'ai pris un coup de soleil.",
+     "cw": "Une brûlure de soleil",
+     "cr": "Un coup de soleil"
+    },
+    {
+     "a": "Et ce monsieur sur la chaise haute ?",
+     "wrong": "C'est le sauveteur de vie !",
+     "c": "Sauveteur de vie ? C'est un super-héros ? À la plage, on dit : {{le maître-nageur !}}",
+     "right": "Le maître-nageur !",
+     "cw": "Le sauveteur de vie",
+     "cr": "Le maître-nageur"
+    },
+    {
+     "a": "Tu veux faire du surf ?",
+     "wrong": "Oui ! Les ondes sont parfaites !",
+     "c": "Les ondes ? C'est la radio ! On dit : {{les vagues !}}",
+     "right": "Les vagues !",
+     "cw": "Les ondes",
+     "cr": "Les vagues"
+    },
+    {
+     "a": "Et tu restes au soleil tout l'après-midi ?",
+     "wrong": "Oui, je veux devenir brune !",
+     "c": "Brune ? On dit : {{je veux bronzer !}}",
+     "right": "Je veux bronzer !",
+     "cw": "Je veux devenir brune",
+     "cr": "Je veux bronzer"
+    },
+    {
+     "a": "On prend une glace ?",
+     "wrong": "Oui ! Un cône à la fraise !",
+     "c": "Un cône ? Comme sur la route ?! Pour une glace, on dit : {{un cornet à la fraise !}} Miam !",
+     "right": "Un cornet à la fraise !",
+     "cw": "Un cône à la fraise",
+     "cr": "Un cornet à la fraise"
+    }
+   ]
+  },
+  {
+   "title": "💻 L'ORDINATEUR EN PANNE",
+   "hook": "Chapitre quatre : l'ordinateur de Léa ne marche plus. Elle appelle le service informatique !",
+   "theme": {
+    "g1": "#4ade80",
+    "g2": "#0f2e1c",
+    "dk": "#04140b",
+    "awn": "#16a34a",
+    "awd": "#14532d"
+   },
+   "items": [
+    {
+     "a": "Service informatique, bonjour !",
+     "wrong": "Bonjour ! Mon ordinateur s'est écrasé !",
+     "c": "Écrasé ? Comme un avion ?! Pour un ordinateur, on dit : {{mon ordinateur a planté !}}",
+     "right": "Mon ordinateur a planté !",
+     "cw": "Mon ordinateur s'est écrasé",
+     "cr": "Mon ordinateur a planté"
+    },
+    {
+     "a": "Ah. Et l'écran, il fait quoi ?",
+     "wrong": "L'écran est gelé !",
+     "c": "Gelé ? Tu l'as mis au congélateur ? On dit : {{l'écran est figé !}}",
+     "right": "L'écran est figé !",
+     "cw": "L'écran est gelé",
+     "cr": "L'écran est figé"
+    },
+    {
+     "a": "Bon, d'abord, vous redémarrez.",
+     "wrong": "D'accord ! Je le tourne off et on ?",
+     "c": "Off et on ? C'est du franglais ! On dit : {{je l'éteins et je le rallume !}}",
+     "right": "Je l'éteins et je le rallume !",
+     "cw": "Je le tourne off et on",
+     "cr": "Je l'éteins et je le rallume"
+    },
+    {
+     "a": "Il redémarre ? Connectez-vous.",
+     "wrong": "Oh non ! J'ai oublié mon mot de passage !",
+     "c": "Mot de passage ? Comme un piéton ? On dit : {{mon mot de passe !}}",
+     "right": "Mon mot de passe !",
+     "cw": "Mon mot de passage",
+     "cr": "Mon mot de passe"
+    },
+    {
+     "a": "Voilà, je l'ai réinitialisé. Et ensuite ?",
+     "wrong": "Je dois charger en bas un fichier.",
+     "c": "Charger en bas ? On dit : {{télécharger !}}",
+     "right": "Télécharger !",
+     "cw": "Charger en bas",
+     "cr": "Télécharger"
+    },
+    {
+     "a": "Et quand vous avez fini ?",
+     "wrong": "Je sauve le document !",
+     "c": "Le sauver ? Il est en danger ? On dit : {{j'enregistre le document !}}",
+     "right": "J'enregistre le document !",
+     "cw": "Je sauve le document",
+     "cr": "J'enregistre le document"
+    },
+    {
+     "a": "Parfait ! Autre chose ?",
+     "wrong": "Oui… il y a un insecte dans le programme !",
+     "c": "Un insecte ?! Appelle le vétérinaire ! En informatique, on dit : {{un bug !}} Bonne journée !",
+     "right": "Un bug !",
+     "cw": "Un insecte dans le programme",
+     "cr": "Un bug"
+    }
+   ]
+  }
+ ],
+ "test": {
+  "title": "🎯 À TOI DE JOUER",
+  "hook": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+  "theme": {
+   "g1": "#22c55e",
+   "g2": "#14532d",
+   "dk": "#04140a",
+   "awn": "#22c55e",
+   "awd": "#166534"
+  },
+  "items": [
+   {
+    "prompt": "Tu veux voir les tableaux d'un nouvel artiste au musée.",
+    "ref": [
+     1,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu laisses ton manteau au musée.",
+    "ref": [
+     1,
+     2
+    ]
+   },
+   {
+    "prompt": "Le temps passe trop vite !",
+    "ref": [
+     1,
+     7
+    ]
+   },
+   {
+    "prompt": "Ton chien a besoin de sa piqûre de protection.",
+    "ref": [
+     2,
+     1
+    ]
+   },
+   {
+    "prompt": "Ton chien fait « ouaf ouaf » toute la nuit.",
+    "ref": [
+     2,
+     2
+    ]
+   },
+   {
+    "prompt": "Tu sors ton chien dans le parc.",
+    "ref": [
+     2,
+     5
+    ]
+   },
+   {
+    "prompt": "Ta peau est toute rouge après la plage.",
+    "ref": [
+     3,
+     3
+    ]
+   },
+   {
+    "prompt": "L'homme qui surveille la mer.",
+    "ref": [
+     3,
+     4
+    ]
+   },
+   {
+    "prompt": "Ton ordinateur ne répond plus du tout.",
+    "ref": [
+     4,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu oublies le code secret de ton ordinateur.",
+    "ref": [
+     4,
+     4
+    ]
+   },
+   {
+    "prompt": "Tu gardes ton travail sur l'ordinateur.",
+    "ref": [
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ "outro": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "chip0": "🖼️ AU MUSÉE",
+ "rcChip": "🎯 À TOI DE JOUER",
+ "scenes": [
+  [
+   1,
+   "🖼️ AU MUSÉE"
+  ],
+  [
+   2,
+   "🐶 CHEZ LE VÉTÉRINAIRE"
+  ],
+  [
+   3,
+   "🏖️ À LA PLAGE"
+  ],
+  [
+   4,
+   "💻 L'ORDINATEUR EN PANNE"
+  ],
+  [
+   5,
+   "🎯 À TOI DE JOUER"
+  ]
+ ],
+ "chapters": [
+  {
+   "s": "s1",
+   "theme": {
+    "g1": "#c084fc",
+    "g2": "#2e1065",
+    "dk": "#12052a",
+    "awn": "#7e22ce",
+    "awd": "#4c1d95"
+   }
+  },
+  {
+   "s": "s2",
+   "theme": {
+    "g1": "#fb923c",
+    "g2": "#3b1a06",
+    "dk": "#160902",
+    "awn": "#ea580c",
+    "awd": "#7c2d12"
+   }
+  },
+  {
+   "s": "s3",
+   "theme": {
+    "g1": "#38bdf8",
+    "g2": "#0c3a52",
+    "dk": "#04141e",
+    "awn": "#0284c7",
+    "awd": "#075985"
+   }
+  },
+  {
+   "s": "s4",
+   "theme": {
+    "g1": "#4ade80",
+    "g2": "#0f2e1c",
+    "dk": "#04140b",
+    "awn": "#16a34a",
+    "awd": "#14532d"
+   }
+  },
+  {
+   "s": "rc",
+   "theme": {
+    "g1": "#22c55e",
+    "g2": "#14532d",
+    "dk": "#04140a",
+    "awn": "#22c55e",
+    "awd": "#166534"
+   }
+  }
+ ],
+ "cdq": true,
+ "teaser": {
+  "wrong": "Il a besoin de son tir",
+  "n": null
+ },
+ "recapMap": [
+  {
+   "wrong": "",
+   "right": "Un billet pour l'exposition"
+  },
+  {
+   "wrong": "",
+   "right": "Le vestiaire"
+  },
+  {
+   "wrong": "",
+   "right": "Le temps passe vite"
+  },
+  {
+   "wrong": "",
+   "right": "Il a besoin de son vaccin"
+  },
+  {
+   "wrong": "",
+   "right": "Il aboie"
+  },
+  {
+   "wrong": "",
+   "right": "Je vais le promener"
+  },
+  {
+   "wrong": "",
+   "right": "Un coup de soleil"
+  },
+  {
+   "wrong": "",
+   "right": "Le maître-nageur"
+  },
+  {
+   "wrong": "",
+   "right": "Mon ordinateur a planté"
+  },
+  {
+   "wrong": "",
+   "right": "Mon mot de passe"
+  },
+  {
+   "wrong": "",
+   "right": "J'enregistre le document"
+  }
+ ],
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "🖼️ AU MUSÉE",
+  "🖼️ AU MUSÉE",
+  "🖼️ AU MUSÉE",
+  "🖼️ AU MUSÉE",
+  "🖼️ AU MUSÉE",
+  "🖼️ AU MUSÉE",
+  "🖼️ AU MUSÉE",
+  "🐶 CHEZ LE VÉTÉRINAIRE",
+  "🐶 CHEZ LE VÉTÉRINAIRE",
+  "🐶 CHEZ LE VÉTÉRINAIRE",
+  "🐶 CHEZ LE VÉTÉRINAIRE",
+  "🐶 CHEZ LE VÉTÉRINAIRE",
+  "🐶 CHEZ LE VÉTÉRINAIRE",
+  "🐶 CHEZ LE VÉTÉRINAIRE",
+  "🏖️ À LA PLAGE",
+  "🏖️ À LA PLAGE",
+  "🏖️ À LA PLAGE",
+  "🏖️ À LA PLAGE",
+  "🏖️ À LA PLAGE",
+  "🏖️ À LA PLAGE",
+  "🏖️ À LA PLAGE",
+  "💻 L'ORDINATEUR EN PANNE",
+  "💻 L'ORDINATEUR EN PANNE",
+  "💻 L'ORDINATEUR EN PANNE",
+  "💻 L'ORDINATEUR EN PANNE",
+  "💻 L'ORDINATEUR EN PANNE",
+  "💻 L'ORDINATEUR EN PANNE",
+  "💻 L'ORDINATEUR EN PANNE"
+ ],
+ "disp": {
+  "tz": "[[Rien, il a juste besoin de son tir !]]",
+  "1b": "[[Oui ! Un billet pour l'exhibition, s'il vous plaît.]]",
+  "1c": "L'exhibition ?! Attention, ça veut dire autre chose ! Au musée, on dit : {{un billet pour l'exposition !}}",
+  "1e": "{{Un billet pour l'exposition !}}",
+  "2b": "[[Oui ! Où est la garde-robe ?]]",
+  "2c": "La garde-robe ? C'est chez toi, dans ta chambre ! Au musée, on dit : {{le vestiaire.}}",
+  "2e": "{{Le vestiaire.}}",
+  "3b": "[[Oui ! Je voudrais faire un tour guidé.]]",
+  "3c": "Un tour ? On va tourner en rond ? Au musée, on dit : {{une visite guidée.}}",
+  "3e": "{{Une visite guidée.}}",
+  "4b": "[[Oh ! Ce peintre est très fameux !]]",
+  "4c": "Fameux, c'est pour un bon gâteau ! Pour un artiste connu, on dit : {{il est très célèbre !}}",
+  "4e": "{{Il est très célèbre !}}",
+  "5b": "[[Oui, c'est une pièce d'art magnifique !]]",
+  "5c": "Une pièce ? De théâtre ? On dit : {{une œuvre d'art !}}",
+  "5e": "{{Une œuvre d'art !}}",
+  "6b": "[[Ils sont très antiques !]]",
+  "6c": "Antiques ? On dit : {{ils sont très anciens !}}",
+  "6e": "{{Ils sont très anciens !}}",
+  "7b": "[[Déjà ?! Le temps vole !]]",
+  "7c": "Le temps vole ? Il a des ailes ?! On dit : {{le temps passe vite !}} À bientôt !",
+  "7e": "{{Le temps passe vite !}}",
+  "8b": "[[Rien, il a juste besoin de son tir !]]",
+  "8c": "Son tir ?! On n'est pas à la chasse ! Pour protéger un animal, on dit : {{son vaccin !}}",
+  "8e": "{{Son vaccin !}}",
+  "9b": "[[Non ! Il écorce toute la nuit !]]",
+  "9c": "Il écorce ? C'est un arbre, ton chien ? Pour un chien, on dit : {{il aboie !}}",
+  "9e": "{{Il aboie !}}",
+  "10b": "[[Non, il a mal à son pied.]]",
+  "10c": "Son pied ? Il porte des chaussures ? Pour un animal, on dit : {{il a mal à la patte.}}",
+  "10e": "{{Il a mal à la patte.}}",
+  "11b": "[[Non, il perd tous ses cheveux !]]",
+  "11c": "Ses cheveux ? Il va chez le coiffeur ? Pour un animal, on dit : {{il perd ses poils !}}",
+  "11e": "{{Il perd ses poils !}}",
+  "12b": "[[D'accord, je vais le marcher tous les jours.]]",
+  "12c": "Le marcher ? On dit : {{je vais le promener !}}",
+  "12e": "{{Je vais le promener !}}",
+  "13b": "[[De la nourriture pour chiens.]]",
+  "13c": "C'est vrai, mais en France, on dit : {{des croquettes.}}",
+  "13e": "{{Des croquettes.}}",
+  "14b": "[[Oh, qui est un bon garçon ?]]",
+  "14c": "Un bon garçon ? C'est un chien, pas ton fils ! Pour un animal calme, on dit : {{il est très sage !}}",
+  "14e": "{{Il est très sage !}}",
+  "15b": "[[Non ! Il y a des poissons gelée partout !]]",
+  "15c": "Des poissons en gelée ?! Comme un dessert ? Ce sont {{des méduses !}}",
+  "15e": "{{Des méduses !}}",
+  "16b": "[[Oui, de la lotion de soleil !]]",
+  "16c": "De la lotion de soleil ? Pour protéger la peau, on dit : {{de la crème solaire !}}",
+  "16e": "{{De la crème solaire !}}",
+  "17b": "[[Oui, j'ai pris une brûlure de soleil.]]",
+  "17c": "Une brûlure ? Tu as touché le soleil ?! On dit : {{j'ai pris un coup de soleil.}}",
+  "17e": "{{J'ai pris un coup de soleil.}}",
+  "18b": "[[C'est le sauveteur de vie !]]",
+  "18c": "Sauveteur de vie ? C'est un super-héros ? À la plage, on dit : {{le maître-nageur !}}",
+  "18e": "{{Le maître-nageur !}}",
+  "19b": "[[Oui ! Les ondes sont parfaites !]]",
+  "19c": "Les ondes ? C'est la radio ! On dit : {{les vagues !}}",
+  "19e": "{{Les vagues !}}",
+  "20b": "[[Oui, je veux devenir brune !]]",
+  "20c": "Brune ? On dit : {{je veux bronzer !}}",
+  "20e": "{{Je veux bronzer !}}",
+  "21b": "[[Oui ! Un cône à la fraise !]]",
+  "21c": "Un cône ? Comme sur la route ?! Pour une glace, on dit : {{un cornet à la fraise !}} Miam !",
+  "21e": "{{Un cornet à la fraise !}}",
+  "22b": "[[Bonjour ! Mon ordinateur s'est écrasé !]]",
+  "22c": "Écrasé ? Comme un avion ?! Pour un ordinateur, on dit : {{mon ordinateur a planté !}}",
+  "22e": "{{Mon ordinateur a planté !}}",
+  "23b": "[[L'écran est gelé !]]",
+  "23c": "Gelé ? Tu l'as mis au congélateur ? On dit : {{l'écran est figé !}}",
+  "23e": "{{L'écran est figé !}}",
+  "24b": "[[D'accord ! Je le tourne off et on ?]]",
+  "24c": "Off et on ? C'est du franglais ! On dit : {{je l'éteins et je le rallume !}}",
+  "24e": "{{Je l'éteins et je le rallume !}}",
+  "25b": "[[Oh non ! J'ai oublié mon mot de passage !]]",
+  "25c": "Mot de passage ? Comme un piéton ? On dit : {{mon mot de passe !}}",
+  "25e": "{{Mon mot de passe !}}",
+  "26b": "[[Je dois charger en bas un fichier.]]",
+  "26c": "Charger en bas ? On dit : {{télécharger !}}",
+  "26e": "{{Télécharger !}}",
+  "27b": "[[Je sauve le document !]]",
+  "27c": "Le sauver ? Il est en danger ? On dit : {{j'enregistre le document !}}",
+  "27e": "{{J'enregistre le document !}}",
+  "28b": "[[Oui… il y a un insecte dans le programme !]]",
+  "28c": "Un insecte ?! Appelle le vétérinaire ! En informatique, on dit : {{un bug !}} Bonne journée !",
+  "28e": "{{Un bug !}}",
+  "q1r": "{{Un billet pour l'exposition !}}",
+  "q2r": "{{Le vestiaire.}}",
+  "q3r": "{{Le temps passe vite !}}",
+  "q4r": "{{Son vaccin !}}",
+  "q5r": "{{Il aboie !}}",
+  "q6r": "{{Je vais le promener !}}",
+  "q7r": "{{J'ai pris un coup de soleil.}}",
+  "q8r": "{{Le maître-nageur !}}",
+  "q9r": "{{Mon ordinateur a planté !}}",
+  "q10r": "{{Mon mot de passe !}}",
+  "q11r": "{{J'enregistre le document !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Un billet pour l'exhibition",
+   "right": "Un billet pour l'exposition"
+  },
+  {
+   "wrong": "La garde-robe",
+   "right": "Le vestiaire"
+  },
+  {
+   "wrong": "Un tour guidé",
+   "right": "Une visite guidée"
+  },
+  {
+   "wrong": "Ce peintre est fameux",
+   "right": "Ce peintre est célèbre"
+  },
+  {
+   "wrong": "Une pièce d'art",
+   "right": "Une œuvre d'art"
+  },
+  {
+   "wrong": "Ils sont très antiques",
+   "right": "Ils sont très anciens"
+  },
+  {
+   "wrong": "Le temps vole",
+   "right": "Le temps passe vite"
+  },
+  {
+   "wrong": "Il a besoin de son tir",
+   "right": "Il a besoin de son vaccin"
+  },
+  {
+   "wrong": "Il écorce",
+   "right": "Il aboie"
+  },
+  {
+   "wrong": "Il a mal au pied",
+   "right": "Il a mal à la patte"
+  },
+  {
+   "wrong": "Il perd ses cheveux",
+   "right": "Il perd ses poils"
+  },
+  {
+   "wrong": "Je vais le marcher",
+   "right": "Je vais le promener"
+  },
+  {
+   "wrong": "De la nourriture pour chiens",
+   "right": "Des croquettes"
+  },
+  {
+   "wrong": "Qui est un bon garçon ?",
+   "right": "Il est très sage !"
+  },
+  {
+   "wrong": "Des poissons gelée",
+   "right": "Des méduses"
+  },
+  {
+   "wrong": "De la lotion de soleil",
+   "right": "De la crème solaire"
+  },
+  {
+   "wrong": "Une brûlure de soleil",
+   "right": "Un coup de soleil"
+  },
+  {
+   "wrong": "Le sauveteur de vie",
+   "right": "Le maître-nageur"
+  },
+  {
+   "wrong": "Les ondes",
+   "right": "Les vagues"
+  },
+  {
+   "wrong": "Je veux devenir brune",
+   "right": "Je veux bronzer"
+  },
+  {
+   "wrong": "Un cône à la fraise",
+   "right": "Un cornet à la fraise"
+  },
+  {
+   "wrong": "Mon ordinateur s'est écrasé",
+   "right": "Mon ordinateur a planté"
+  },
+  {
+   "wrong": "L'écran est gelé",
+   "right": "L'écran est figé"
+  },
+  {
+   "wrong": "Je le tourne off et on",
+   "right": "Je l'éteins et je le rallume"
+  },
+  {
+   "wrong": "Mon mot de passage",
+   "right": "Mon mot de passe"
+  },
+  {
+   "wrong": "Charger en bas",
+   "right": "Télécharger"
+  },
+  {
+   "wrong": "Je sauve le document",
+   "right": "J'enregistre le document"
+  },
+  {
+   "wrong": "Un insecte dans le programme",
+   "right": "Un bug"
+  }
+ ]
+}

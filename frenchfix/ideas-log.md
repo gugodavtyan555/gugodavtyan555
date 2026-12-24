@@ -61,3 +61,8 @@ Format: date · status · title · hook · formula/theme
   · vétérinaire: tir→vaccin, écorce→aboie, pied→patte, cheveux→poils, marcher le chien→promener, nourriture pour chiens→croquettes, bon garçon→sage
   · plage: poissons gelée→méduses, lotion de soleil→crème solaire, brûlure de soleil→coup de soleil, sauveteur de vie→maître-nageur, ondes→vagues, devenir brune→bronzer, cône→cornet
   · ordinateur: s'est écrasé→a planté, gelé→figé, tourner off et on→éteindre/rallumer, mot de passage→mot de passe, charger en bas→télécharger, sauver→enregistrer, insecte→bug
+2026-12-24 · PRODUCED (ep45 LONG 8:07, no music, voices cleaned) · «Avec la faucheuse au jardin ?!» : 4 NEW scenes + test 11
+  · anniversaire: je suis trente→j'ai trente ans, heureux anniversaire→joyeux, givre→glaçage, explosé les bougies→soufflé, souhait→vœu, carte de jour de naissance→carte d'anniversaire, eu un bon temps→je me suis bien amusée
+  · camping: mettre en haut la tente→monter, sac de dormir→sac de couchage, un plus léger→briquet, moustique m'a mordue→piquée, toaster les marshmallows→griller des guimauves, étoile tirante→filante, dors serré→fais de beaux rêves
+  · zoo: long nez→trompe, pingouins→manchots, lignes→rayures, endangée→en voie de disparition, change sa peau→fait sa mue, sac du kangourou→poche, ouvre sa queue→fait la roue
+  · jardin: doigts verts→main verte, saleté→terre, faucheuse→tondeuse, herbes méchantes→mauvaises herbes, fleurs de soleil→tournesols, peigne pour les feuilles→râteau, endroit heureux→petit coin de paradis

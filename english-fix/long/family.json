@@ -1,0 +1,559 @@
+{
+ "id": "family",
+ "title": "Don't Say \"The Baby Has Hippo\"! English False Friends for a Family Day: Home, Toy Store, Beach & Café",
+ "thumb": {
+  "words": "FAMILY DAY!",
+  "good": "HICCUPS",
+  "bad": "HIPPO",
+  "good_icon": "😮",
+  "bad_icon": "🦛",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT HOME",
+   "scene": "home",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, help! The baby has [[hippo]]!",
+     "chip": "The baby has hippo"
+    },
+    {
+     "w": "T",
+     "t": "A hippo?! In the house? A giant animal in the kitchen? Call the zoo! Oh, you mean the baby has hiccups. Hic!",
+     "chip_ok": "The baby has hiccups",
+     "icon": "🦛",
+     "lit": "hippo = a giant animal"
+    },
+    {
+     "w": "T",
+     "t": "It's a family day! Lily is with the kids: at home, at the toy store, at the beach, and at a café. Kids say funny things, but Lily says funnier ones. Let's fix them!"
+    },
+    {
+     "w": "L",
+     "t": "And he needs a new [[pamper]].",
+     "chip": "A new pamper"
+    },
+    {
+     "w": "T",
+     "t": "A pamper? Like a spa day? Massage for the baby? The thing a baby wears is a diaper.",
+     "chip_ok": "A new diaper",
+     "icon": "💆",
+     "lit": "pamper = spa and massage"
+    },
+    {
+     "w": "L",
+     "t": "Kids, brush your [[dents]]!",
+     "chip": "Brush your dents"
+    },
+    {
+     "w": "T",
+     "t": "Dents? Like when a car crashes into a wall? Kids don't have dents! They brush their teeth.",
+     "chip_ok": "Brush your teeth",
+     "icon": "🚗",
+     "lit": "dent = a hole in a car"
+    },
+    {
+     "w": "L",
+     "t": "Did you do your [[duties]]?",
+     "chip": "Did you do your duties?"
+    },
+    {
+     "w": "T",
+     "t": "Duties? Is he a soldier? Guard the castle! The work from school is homework.",
+     "chip_ok": "Did you do your homework?",
+     "icon": "💂",
+     "lit": "duty = a soldier's job"
+    },
+    {
+     "w": "L",
+     "t": "Can I borrow your [[gum]]? I made a mistake.",
+     "chip": "Can I borrow your gum?"
+    },
+    {
+     "w": "T",
+     "t": "Your gum? Already chewed? Yuck! The thing that removes pencil mistakes is an eraser.",
+     "chip_ok": "Can I borrow your eraser?",
+     "icon": "🫧",
+     "lit": "gum = chewing gum"
+    },
+    {
+     "w": "L",
+     "t": "My [[professor]] gave me a star!",
+     "chip": "My professor"
+    },
+    {
+     "w": "T",
+     "t": "A professor? At university? He's only seven! At school, it's his teacher.",
+     "chip_ok": "My teacher",
+     "icon": "🎓",
+     "lit": "professor = at university"
+    },
+    {
+     "w": "L",
+     "t": "Today my son is very [[moved]]. He can't sit still!",
+     "chip": "He's very moved"
+    },
+    {
+     "w": "T",
+     "t": "Moved? Emotional? Is he crying at a sad movie? A kid with too much energy is hyper. Or restless.",
+     "chip_ok": "He's very hyper",
+     "icon": "😢",
+     "lit": "moved = emotional"
+    },
+    {
+     "w": "L",
+     "t": "Can we watch [[animated drawings]]?",
+     "chip": "Animated drawings"
+    },
+    {
+     "w": "T",
+     "t": "Animated drawings? Sounds like an art museum. Kids watch cartoons!",
+     "chip_ok": "Can we watch cartoons?",
+     "icon": "🖼",
+     "lit": "drawings = art museum"
+    },
+    {
+     "w": "L",
+     "t": "Where is the [[command]] of the TV?",
+     "chip": "The command of the TV"
+    },
+    {
+     "w": "T",
+     "t": "A command? Are you a general? Attack! The thing for the TV is the remote. Or remote control.",
+     "chip_ok": "The remote",
+     "icon": "🎖",
+     "lit": "command = army orders"
+    },
+    {
+     "w": "L",
+     "t": "Mom, tell me a [[history]]!",
+     "chip": "Tell me a history"
+    },
+    {
+     "w": "T",
+     "t": "A history? About Napoleon and Rome? That's not a bedtime story! Say, tell me a story.",
+     "chip_ok": "Tell me a story",
+     "icon": "🏛",
+     "lit": "history = school subject"
+    },
+    {
+     "w": "L",
+     "t": "Put on your [[baskets]], we're going out!",
+     "chip": "Put on your baskets"
+    },
+    {
+     "w": "T",
+     "t": "Baskets? For apples and bread? On your feet? Running shoes are sneakers.",
+     "chip_ok": "Put on your sneakers",
+     "icon": "🧺",
+     "lit": "basket = for fruit"
+    },
+    {
+     "w": "L",
+     "t": "Put the baby in the [[little car]]. We're going out!",
+     "chip": "The little car"
+    },
+    {
+     "w": "T",
+     "t": "A little car? Can the baby drive? Vroom! The baby's chair with wheels is a stroller.",
+     "chip_ok": "The stroller",
+     "icon": "🏎",
+     "lit": "little car = a toy car"
+    },
+    {
+     "ask": "Quick test! How would you say it? Brush your dents!",
+     "answer": "Brush your teeth!"
+    }
+   ]
+  },
+  {
+   "name": "AT THE TOY STORE",
+   "scene": "store",
+   "lines": [
+    {
+     "w": "L",
+     "t": "I want a [[wrist]] for my daughter.",
+     "chip": "I want a wrist"
+    },
+    {
+     "w": "T",
+     "t": "A wrist?! Just a wrist? No arms, no body? Scary! The toy girl with hair is a doll.",
+     "chip_ok": "I want a doll",
+     "icon": "🖐",
+     "lit": "wrist = part of your arm"
+    },
+    {
+     "w": "L",
+     "t": "Does it need [[piles]]?",
+     "chip": "Does it need piles?"
+    },
+    {
+     "w": "T",
+     "t": "Piles? That's a medical problem! Don't ask! The little power things for toys are batteries.",
+     "chip_ok": "Does it need batteries?",
+     "icon": "🩺",
+     "lit": "piles = a medical problem"
+    },
+    {
+     "w": "T",
+     "t": "Two mistakes and we're just in the toy store! Lily, the shop assistant is laughing. But don't worry, everybody makes mistakes. That's how we learn!"
+    },
+    {
+     "w": "L",
+     "t": "And a [[head-breaker]] for my son.",
+     "chip": "A head-breaker"
+    },
+    {
+     "w": "T",
+     "t": "A head-breaker? Is it a weapon? Ouch! The game with many little pieces is a puzzle.",
+     "chip_ok": "A puzzle",
+     "icon": "🔨",
+     "lit": "head-breaker = a weapon"
+    },
+    {
+     "w": "L",
+     "t": "Do you have a [[game of table]]?",
+     "chip": "A game of table"
+    },
+    {
+     "w": "T",
+     "t": "Game of table? Is the table playing? A game like chess or Monopoly is a board game.",
+     "chip_ok": "A board game",
+     "icon": "🪑",
+     "lit": "game of table = the table plays"
+    },
+    {
+     "w": "L",
+     "t": "And a box of [[colors]] for drawing.",
+     "chip": "A box of colors"
+    },
+    {
+     "w": "T",
+     "t": "A box of colors? Colors are not in a box, they're everywhere! The wax pencils for kids are crayons.",
+     "chip_ok": "A box of crayons",
+     "icon": "🌈",
+     "lit": "colors = red, blue, green"
+    },
+    {
+     "w": "L",
+     "t": "And a [[skate]] with two wheels.",
+     "chip": "A skate"
+    },
+    {
+     "w": "T",
+     "t": "A skate? For ice? Or a skateboard? The toy you stand on with a handle is a scooter.",
+     "chip_ok": "A scooter",
+     "icon": "⛸",
+     "lit": "skate = for ice"
+    },
+    {
+     "w": "L",
+     "t": "Oh! A [[teledirected car]]!",
+     "chip": "A teledirected car"
+    },
+    {
+     "w": "T",
+     "t": "Teledirected? Sounds like a TV show! A car you drive with buttons is a remote-control car.",
+     "chip_ok": "A remote-control car",
+     "icon": "📺",
+     "lit": "tele = television"
+    },
+    {
+     "ask": "Quick test! How would you say it? Does it need piles?",
+     "answer": "Does it need batteries?"
+    }
+   ],
+   "intro": "Next stop, the toy store! It's her niece's birthday on Sunday, and Lily needs the perfect gift. And a gift for her son too, of course!"
+  },
+  {
+   "name": "AT THE BEACH",
+   "scene": "beach",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ugh, there's [[arena]] in my shoes!",
+     "chip": "Arena in my shoes"
+    },
+    {
+     "w": "T",
+     "t": "Arena? Like for gladiators? Are there lions in your shoes? The beach stuff is sand.",
+     "chip_ok": "Sand in my shoes",
+     "icon": "🦁",
+     "lit": "arena = for gladiators"
+    },
+    {
+     "w": "L",
+     "t": "Where is the [[cube]] for the sand?",
+     "chip": "The cube for the sand"
+    },
+    {
+     "w": "T",
+     "t": "A cube? Like a Rubik's cube? The thing to carry sand and water is a bucket.",
+     "chip_ok": "The bucket",
+     "icon": "🧊",
+     "lit": "cube = a square shape"
+    },
+    {
+     "w": "L",
+     "t": "Where are his [[diving glasses]]?",
+     "chip": "His diving glasses"
+    },
+    {
+     "w": "T",
+     "t": "Diving glasses? Like reading glasses for fish? The things you wear to see underwater are goggles.",
+     "chip_ok": "His goggles",
+     "icon": "🐟",
+     "lit": "glasses = for reading"
+    },
+    {
+     "w": "L",
+     "t": "He can't swim yet. Put on his [[little sleeves]].",
+     "chip": "His little sleeves"
+    },
+    {
+     "w": "T",
+     "t": "Little sleeves? From a tiny shirt? The things on his arms for swimming are armbands. Or water wings.",
+     "chip_ok": "His armbands",
+     "icon": "👕",
+     "lit": "sleeves = part of a shirt"
+    },
+    {
+     "w": "L",
+     "t": "And give him a [[floater]]!",
+     "chip": "Give him a floater"
+    },
+    {
+     "w": "T",
+     "t": "A floater? Something that floats in the toilet? Ew! The big round thing for swimming is a float. Or a rubber ring.",
+     "chip_ok": "A rubber ring",
+     "icon": "🚽",
+     "lit": "floater = toilet stuff"
+    },
+    {
+     "w": "T",
+     "t": "Plot twist! The next mistake is a little gross. Ready?"
+    },
+    {
+     "w": "L",
+     "t": "Look! My son can [[swim like a dog]]!",
+     "chip": "Swim like a dog"
+    },
+    {
+     "w": "T",
+     "t": "Like a dog? Woof woof, splash! Funny, but the name of that baby swimming style is doggy paddle.",
+     "chip_ok": "Doggy paddle",
+     "icon": "🐕",
+     "lit": "like a dog = barking"
+    },
+    {
+     "w": "L",
+     "t": "Let's play with the [[balloon]]!",
+     "chip": "Play with the balloon"
+    },
+    {
+     "w": "T",
+     "t": "A balloon? For a birthday party? It will fly away! For football or volleyball, it's a ball.",
+     "chip_ok": "Play with the ball",
+     "icon": "🎈",
+     "lit": "balloon = for parties"
+    },
+    {
+     "w": "L",
+     "t": "Watch out! He has a [[pistol of water]]!",
+     "chip": "A pistol of water"
+    },
+    {
+     "w": "T",
+     "t": "A pistol of water? Sounds like a cowboy movie! Hands up! The toy that shoots water is a water gun.",
+     "chip_ok": "A water gun",
+     "icon": "🤠",
+     "lit": "pistol of = cowboy movie"
+    },
+    {
+     "w": "L",
+     "t": "Look, the kids are flying a [[comet]]!",
+     "chip": "Flying a comet"
+    },
+    {
+     "w": "T",
+     "t": "A comet? From space? With a fire tail? Are the kids astronauts? On a string in the wind, it's a kite.",
+     "chip_ok": "Flying a kite",
+     "icon": "☄",
+     "lit": "comet = a rock in space"
+    },
+    {
+     "w": "L",
+     "t": "And then the water park, with a big [[toboggan]]!",
+     "chip": "A big toboggan"
+    },
+    {
+     "w": "T",
+     "t": "A toboggan? In the snow? At the beach? The thing you slide down at the water park is a slide. Or a water slide.",
+     "chip_ok": "A big water slide",
+     "icon": "🛷",
+     "lit": "toboggan = a snow sled"
+    },
+    {
+     "ask": "Quick test! How would you say it? There's arena in my shoes.",
+     "answer": "There's sand in my shoes."
+    }
+   ],
+   "intro": "Sun, sand and kids! After the toy store, the family goes to the beach. The beach is fun, but some words are really dangerous!"
+  },
+  {
+   "name": "AT THE CAFÉ",
+   "scene": "cafe",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Can we have a [[throne]] for the baby?",
+     "chip": "A throne for the baby"
+    },
+    {
+     "w": "T",
+     "t": "A throne? Is the baby a king? Your royal highness, the baby! The tall chair for babies is a high chair.",
+     "chip_ok": "A high chair",
+     "icon": "👑",
+     "lit": "throne = a king's chair"
+    },
+    {
+     "w": "L",
+     "t": "The kids want [[tortillas]] with syrup.",
+     "chip": "Tortillas with syrup"
+    },
+    {
+     "w": "T",
+     "t": "Tortillas? Mexican wraps with syrup? Strange! Round sweet breakfast cakes are pancakes.",
+     "chip_ok": "Pancakes with syrup",
+     "icon": "🌮",
+     "lit": "tortilla = a Mexican wrap"
+    },
+    {
+     "w": "L",
+     "t": "And a [[vase]] of water, please.",
+     "chip": "A vase of water"
+    },
+    {
+     "w": "T",
+     "t": "A vase? For flowers? Do you want to drink from a flower pot? You want a glass of water.",
+     "chip_ok": "A glass of water",
+     "icon": "💐",
+     "lit": "vase = for flowers"
+    },
+    {
+     "w": "L",
+     "t": "And a chocolate [[beaten]].",
+     "chip": "A chocolate beaten"
+    },
+    {
+     "w": "T",
+     "t": "Beaten? Who hit the chocolate? Poor chocolate! A cold drink with milk and ice cream is a milkshake.",
+     "chip_ok": "A chocolate milkshake",
+     "icon": "🥊",
+     "lit": "beaten = hit hard"
+    },
+    {
+     "w": "L",
+     "t": "And for me, a [[mixed sandwich]].",
+     "chip": "A mixed sandwich"
+    },
+    {
+     "w": "T",
+     "t": "A mixed sandwich? Mixed with what? Everything? A sandwich with ham and cheese is a ham and cheese sandwich. Or a grilled cheese.",
+     "chip_ok": "A ham and cheese sandwich",
+     "icon": "🥪",
+     "lit": "mixed = everything together"
+    },
+    {
+     "w": "L",
+     "t": "What [[savour]] is the ice cream?",
+     "chip": "What savour?"
+    },
+    {
+     "w": "T",
+     "t": "Savour means to enjoy slowly. Mmm, I savour my coffee. Chocolate or vanilla is a flavor.",
+     "chip_ok": "What flavor?",
+     "icon": "😌",
+     "lit": "savour = enjoy slowly"
+    },
+    {
+     "w": "L",
+     "t": "And a piece of that [[biscuit]] cake.",
+     "chip": "A biscuit cake"
+    },
+    {
+     "w": "T",
+     "t": "A biscuit is a cookie! The soft yellow cake is a sponge cake.",
+     "chip_ok": "A sponge cake",
+     "icon": "🍪",
+     "lit": "biscuit = a cookie"
+    },
+    {
+     "ask": "Quick test! How would you say it? A chocolate beaten, please.",
+     "answer": "A chocolate milkshake, please."
+    }
+   ],
+   "intro": "Finally, the café! Everyone is hungry and tired after the beach. Let's order snacks for the kids, and maybe a coffee for Lily."
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "The baby has hippo.",
+     "The baby has hiccups."
+    ],
+    [
+     "Did you do your duties?",
+     "Did you do your homework?"
+    ],
+    [
+     "Can I borrow your gum?",
+     "Can I borrow your eraser?"
+    ],
+    [
+     "Tell me a history.",
+     "Tell me a story."
+    ],
+    [
+     "I want a wrist for my daughter.",
+     "I want a doll for my daughter."
+    ],
+    [
+     "Does it need piles?",
+     "Does it need batteries?"
+    ],
+    [
+     "There's arena in my shoes.",
+     "There's sand in my shoes."
+    ],
+    [
+     "They're flying a comet.",
+     "They're flying a kite."
+    ],
+    [
+     "A throne for the baby.",
+     "A high chair for the baby."
+    ],
+    [
+     "A chocolate beaten.",
+     "A chocolate milkshake."
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Oh no... the baby has hippo again! I mean, hiccups!"
+    }
+   ]
+  }
+ ]
+}

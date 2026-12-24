@@ -1999,5 +1999,126 @@
     "t": "Dinner is served! Chicken from the oven, spices in the soup, and chocolate cake. No trumpets!"
    }
   ]
+ },
+ {
+  "id": "phone7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "OCCUPIED LINE?!",
+   "bad": "The line is occupied",
+   "good": "The line is busy",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, I called the phone company, but the line is [[occupied]]!",
+    "chip": "The line is occupied",
+    "hook": "IS THE PHONE IN THE BATHROOM?!"
+   },
+   {
+    "w": "T",
+    "t": "Occupied? Like a bathroom door? Is your phone on the toilet? The line is busy.",
+    "chip_ok": "The line is busy"
+   },
+   {
+    "w": "T",
+    "t": "Try again! Someone answers.",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "Hello? Who [[speaks]]?",
+    "chip": "Who speaks?"
+   },
+   {
+    "w": "T",
+    "t": "Who speaks? Everybody speaks! It's a phone, not a parrot! Say, who's calling? Or, who is this?",
+    "chip_ok": "Who's calling?"
+   },
+   {
+    "w": "T",
+    "t": "What's the problem?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "In my apartment, I have no [[coverage]].",
+    "chip": "I have no coverage"
+   },
+   {
+    "w": "T",
+    "t": "Coverage? Like insurance? Or a blanket? For a phone, you have no signal.",
+    "chip_ok": "I have no signal"
+   },
+   {
+    "w": "T",
+    "t": "The man is very quiet.",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "Sir, can you speak [[more high]]?",
+    "chip": "Speak more high"
+   },
+   {
+    "w": "T",
+    "t": "More high? Like an opera singer? La la la! Should he stand on a chair? You want him to speak louder.",
+    "chip_ok": "Speak louder"
+   },
+   {
+    "w": "T",
+    "t": "What does he say?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "He says my [[apparatus]] is too old.",
+    "chip": "My apparatus is old"
+   },
+   {
+    "w": "T",
+    "t": "Apparatus? Is it a science lab machine? Your phone is just a phone. Or a device.",
+    "chip_ok": "My phone is old"
+   },
+   {
+    "w": "T",
+    "t": "And the price?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Maybe I'll change my [[tariff]].",
+    "chip": "Change my tariff"
+   },
+   {
+    "w": "T",
+    "t": "A tariff is a tax between countries! Are you starting a trade war? Change your plan.",
+    "chip_ok": "Change my plan"
+   },
+   {
+    "w": "T",
+    "t": "And then?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Wait, please don't [[hang]]!",
+    "chip": "Don't hang"
+   },
+   {
+    "w": "T",
+    "t": "Don't hang? Like a picture on the wall? You mean, please don't hang up!",
+    "chip_ok": "Don't hang up"
+   },
+   {
+    "w": "L",
+    "t": "He hung up. The line is busy again. Not occupied, Ben. Busy!"
+   }
+  ]
  }
 ]

@@ -6,925 +6,925 @@
    "id": "tz",
    "lang": "frf",
    "text": "Rien, il a juste besoin de son tir !",
-   "pause": 0.15
+   "pause": 0.35
   },
   {
    "id": "tz2",
    "lang": "fr",
    "text": "Son tir ?! On n'est pas à la chasse ! On dit : son vaccin !",
-   "pause": 0.3
+   "pause": 0.5
   },
   {
    "id": "s1",
    "lang": "fr",
    "text": "Chapitre un : Léa visite un musée à Paris. L'art, c'est beau… le français, un peu moins !",
-   "pause": 0.3
+   "pause": 0.5
   },
   {
    "id": "1a",
    "lang": "fr",
    "text": "Bonjour ! Je peux vous aider ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "1b",
    "lang": "frf",
    "text": "Oui ! Un billet pour l'exhibition, s'il vous plaît.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "1c",
    "lang": "fr",
    "text": "L'exhibition ?! Attention, ça veut dire autre chose ! Au musée, on dit : un billet pour l'exposition !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "1e",
    "lang": "frf",
    "text": "Un billet pour l'exposition !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "2a",
    "lang": "fr",
    "text": "Voilà ! Vous voulez laisser votre manteau ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "2b",
    "lang": "frf",
    "text": "Oui ! Où est la garde-robe ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "2q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "2c",
    "lang": "fr",
    "text": "La garde-robe ? C'est chez toi, dans ta chambre ! Au musée, on dit : le vestiaire.",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "2e",
    "lang": "frf",
    "text": "Le vestiaire.",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "3a",
    "lang": "fr",
    "text": "Vous voulez un guide ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "3b",
    "lang": "frf",
    "text": "Oui ! Je voudrais faire un tour guidé.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "3c",
    "lang": "fr",
    "text": "Un tour ? On va tourner en rond ? Au musée, on dit : une visite guidée.",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "3e",
    "lang": "frf",
    "text": "Une visite guidée.",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "4a",
    "lang": "fr",
    "text": "Regardez ce tableau de Monet !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "4b",
    "lang": "frf",
    "text": "Oh ! Ce peintre est très fameux !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "4q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "4c",
    "lang": "fr",
    "text": "Fameux, c'est pour un bon gâteau ! Pour un artiste connu, on dit : il est très célèbre !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "4e",
    "lang": "frf",
    "text": "Il est très célèbre !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "5a",
    "lang": "fr",
    "text": "Et cette sculpture, elle vous plaît ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "5b",
    "lang": "frf",
    "text": "Oui, c'est une pièce d'art magnifique !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "5c",
    "lang": "fr",
    "text": "Une pièce ? De théâtre ? On dit : une œuvre d'art !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "5e",
    "lang": "frf",
    "text": "Une œuvre d'art !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "6a",
    "lang": "fr",
    "text": "Et ces vases grecs, là-bas ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "6b",
    "lang": "frf",
    "text": "Ils sont très antiques !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "6q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "6c",
    "lang": "fr",
    "text": "Antiques ? On dit : ils sont très anciens !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "6e",
    "lang": "frf",
    "text": "Ils sont très anciens !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "7a",
    "lang": "fr",
    "text": "Désolé, le musée ferme dans cinq minutes !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "7b",
    "lang": "frf",
    "text": "Déjà ?! Le temps vole !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "7c",
    "lang": "fr",
    "text": "Le temps vole ? Il a des ailes ?! On dit : le temps passe vite ! À bientôt !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "7e",
    "lang": "frf",
    "text": "Le temps passe vite !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "s2",
    "lang": "fr",
    "text": "Chapitre deux : Léa emmène son chien chez le vétérinaire. Le pauvre vétérinaire…",
-   "pause": 0.3
+   "pause": 0.5
   },
   {
    "id": "8a",
    "lang": "fr",
    "text": "Bonjour ! Qu'est-ce qui arrive à votre chien ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "8b",
    "lang": "frf",
    "text": "Rien, il a juste besoin de son tir !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "8c",
    "lang": "fr",
    "text": "Son tir ?! On n'est pas à la chasse ! Pour protéger un animal, on dit : son vaccin !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "8e",
    "lang": "frf",
    "text": "Son vaccin !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "9a",
    "lang": "fr",
    "text": "D'accord. Il est sage, à la maison ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "9b",
    "lang": "frf",
    "text": "Non ! Il écorce toute la nuit !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "9q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "9c",
    "lang": "fr",
    "text": "Il écorce ? C'est un arbre, ton chien ? Pour un chien, on dit : il aboie !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "9e",
    "lang": "frf",
    "text": "Il aboie !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "10a",
    "lang": "fr",
    "text": "Il marche bien ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "10b",
    "lang": "frf",
    "text": "Non, il a mal à son pied.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "10c",
    "lang": "fr",
    "text": "Son pied ? Il porte des chaussures ? Pour un animal, on dit : il a mal à la patte.",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "10e",
    "lang": "frf",
    "text": "Il a mal à la patte.",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "11a",
    "lang": "fr",
    "text": "Et votre chat, il va bien ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "11b",
    "lang": "frf",
    "text": "Non, il perd tous ses cheveux !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "11q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "11c",
    "lang": "fr",
    "text": "Ses cheveux ? Il va chez le coiffeur ? Pour un animal, on dit : il perd ses poils !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "11e",
    "lang": "frf",
    "text": "Il perd ses poils !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "12a",
    "lang": "fr",
    "text": "Votre chien doit bouger plus.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "12b",
    "lang": "frf",
    "text": "D'accord, je vais le marcher tous les jours.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "12c",
    "lang": "fr",
    "text": "Le marcher ? On dit : je vais le promener !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "12e",
    "lang": "frf",
    "text": "Je vais le promener !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "13a",
    "lang": "fr",
    "text": "Et qu'est-ce qu'il mange ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "13b",
    "lang": "frf",
    "text": "De la nourriture pour chiens.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "13q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "13c",
    "lang": "fr",
    "text": "C'est vrai, mais en France, on dit : des croquettes.",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "13e",
    "lang": "frf",
    "text": "Des croquettes.",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "14a",
    "lang": "fr",
    "text": "Voilà, c'est fini ! Il a été parfait.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "14b",
    "lang": "frf",
    "text": "Oh, qui est un bon garçon ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "14c",
    "lang": "fr",
    "text": "Un bon garçon ? C'est un chien, pas ton fils ! Pour un animal calme, on dit : il est très sage !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "14e",
    "lang": "frf",
    "text": "Il est très sage !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "s3",
    "lang": "fr",
    "text": "Chapitre trois : il fait beau ! Léa passe la journée à la plage.",
-   "pause": 0.3
+   "pause": 0.5
   },
   {
    "id": "15a",
    "lang": "fr",
    "text": "Léa ! Tu ne vas pas dans l'eau ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "15b",
    "lang": "frf",
    "text": "Non ! Il y a des poissons gelée partout !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "15c",
    "lang": "fr",
    "text": "Des poissons en gelée ?! Comme un dessert ? Ce sont des méduses !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "15e",
    "lang": "frf",
    "text": "Des méduses !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "16a",
    "lang": "fr",
    "text": "Tu as mis de la crème ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "16b",
    "lang": "frf",
    "text": "Oui, de la lotion de soleil !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "16q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "16c",
    "lang": "fr",
    "text": "De la lotion de soleil ? Pour protéger la peau, on dit : de la crème solaire !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "16e",
    "lang": "frf",
    "text": "De la crème solaire !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "17a",
    "lang": "fr",
    "text": "Mais tu es toute rouge !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "17b",
    "lang": "frf",
    "text": "Oui, j'ai pris une brûlure de soleil.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "17c",
    "lang": "fr",
    "text": "Une brûlure ? Tu as touché le soleil ?! On dit : j'ai pris un coup de soleil.",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "17e",
    "lang": "frf",
    "text": "J'ai pris un coup de soleil.",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "18a",
    "lang": "fr",
    "text": "Et ce monsieur sur la chaise haute ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "18b",
    "lang": "frf",
    "text": "C'est le sauveteur de vie !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "18q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "18c",
    "lang": "fr",
    "text": "Sauveteur de vie ? C'est un super-héros ? À la plage, on dit : le maître-nageur !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "18e",
    "lang": "frf",
    "text": "Le maître-nageur !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "19a",
    "lang": "fr",
    "text": "Tu veux faire du surf ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "19b",
    "lang": "frf",
    "text": "Oui ! Les ondes sont parfaites !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "19c",
    "lang": "fr",
    "text": "Les ondes ? C'est la radio ! On dit : les vagues !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "19e",
    "lang": "frf",
    "text": "Les vagues !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "20a",
    "lang": "fr",
    "text": "Et tu restes au soleil tout l'après-midi ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "20b",
    "lang": "frf",
    "text": "Oui, je veux devenir brune !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "20q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "20c",
    "lang": "fr",
    "text": "Brune ? On dit : je veux bronzer !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "20e",
    "lang": "frf",
    "text": "Je veux bronzer !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "21a",
    "lang": "fr",
    "text": "On prend une glace ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "21b",
    "lang": "frf",
    "text": "Oui ! Un cône à la fraise !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "21c",
    "lang": "fr",
    "text": "Un cône ? Comme sur la route ?! Pour une glace, on dit : un cornet à la fraise ! Miam !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "21e",
    "lang": "frf",
    "text": "Un cornet à la fraise !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "s4",
    "lang": "fr",
    "text": "Chapitre quatre : l'ordinateur de Léa ne marche plus. Elle appelle le service informatique !",
-   "pause": 0.3
+   "pause": 0.5
   },
   {
    "id": "22a",
    "lang": "fr",
    "text": "Service informatique, bonjour !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "22b",
    "lang": "frf",
    "text": "Bonjour ! Mon ordinateur s'est écrasé !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "22c",
    "lang": "fr",
    "text": "Écrasé ? Comme un avion ?! Pour un ordinateur, on dit : mon ordinateur a planté !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "22e",
    "lang": "frf",
    "text": "Mon ordinateur a planté !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "23a",
    "lang": "fr",
    "text": "Ah. Et l'écran, il fait quoi ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "23b",
    "lang": "frf",
    "text": "L'écran est gelé !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "23q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "23c",
    "lang": "fr",
    "text": "Gelé ? Tu l'as mis au congélateur ? On dit : l'écran est figé !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "23e",
    "lang": "frf",
    "text": "L'écran est figé !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "24a",
    "lang": "fr",
    "text": "Bon, d'abord, vous redémarrez.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "24b",
    "lang": "frf",
    "text": "D'accord ! Je le tourne off et on ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "24c",
    "lang": "fr",
    "text": "Off et on ? C'est du franglais ! On dit : je l'éteins et je le rallume !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "24e",
    "lang": "frf",
    "text": "Je l'éteins et je le rallume !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "25a",
    "lang": "fr",
    "text": "Il redémarre ? Connectez-vous.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "25b",
    "lang": "frf",
    "text": "Oh non ! J'ai oublié mon mot de passage !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "25q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "25c",
    "lang": "fr",
    "text": "Mot de passage ? Comme un piéton ? On dit : mon mot de passe !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "25e",
    "lang": "frf",
    "text": "Mon mot de passe !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "26a",
    "lang": "fr",
    "text": "Voilà, je l'ai réinitialisé. Et ensuite ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "26b",
    "lang": "frf",
    "text": "Je dois charger en bas un fichier.",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "26c",
    "lang": "fr",
    "text": "Charger en bas ? On dit : télécharger !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "26e",
    "lang": "frf",
    "text": "Télécharger !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "27a",
    "lang": "fr",
    "text": "Et quand vous avez fini ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "27b",
    "lang": "frf",
    "text": "Je sauve le document !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "27q",
    "lang": "fr",
    "text": "Et toi, comment tu dirais ça ?",
-   "pause": 1.4
+   "pause": 1.6
   },
   {
    "id": "27c",
    "lang": "fr",
    "text": "Le sauver ? Il est en danger ? On dit : j'enregistre le document !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "27e",
    "lang": "frf",
    "text": "J'enregistre le document !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "28a",
    "lang": "fr",
    "text": "Parfait ! Autre chose ?",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "28b",
    "lang": "frf",
    "text": "Oui… il y a un insecte dans le programme !",
-   "pause": 0.2
+   "pause": 0.4
   },
   {
    "id": "28c",
    "lang": "fr",
    "text": "Un insecte ?! Appelle le vétérinaire ! En informatique, on dit : un bug ! Bonne journée !",
-   "pause": 0.25
+   "pause": 0.45
   },
   {
    "id": "28e",
    "lang": "frf",
    "text": "Un bug !",
-   "pause": 1.1
+   "pause": 1.3
   },
   {
    "id": "rc",
    "lang": "fr",
    "text": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
-   "pause": 0.3
+   "pause": 0.5
   },
   {
    "id": "q1",
    "lang": "fr",
    "text": "Tu veux voir les tableaux d'un nouvel artiste au musée.",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q1r",
    "lang": "frf",
    "text": "Un billet pour l'exposition !",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "q2",
    "lang": "fr",
    "text": "Tu laisses ton manteau au musée.",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q2r",
    "lang": "frf",
    "text": "Le vestiaire.",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "q3",
    "lang": "fr",
    "text": "Le temps passe trop vite !",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q3r",
    "lang": "frf",
    "text": "Le temps passe vite !",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "q4",
    "lang": "fr",
    "text": "Ton chien a besoin de sa piqûre de protection.",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q4r",
    "lang": "frf",
    "text": "Son vaccin !",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "q5",
    "lang": "fr",
    "text": "Ton chien fait « ouaf ouaf » toute la nuit.",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q5r",
    "lang": "frf",
    "text": "Il aboie !",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "q6",
    "lang": "fr",
    "text": "Tu sors ton chien dans le parc.",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q6r",
    "lang": "frf",
    "text": "Je vais le promener !",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "q7",
    "lang": "fr",
    "text": "Ta peau est toute rouge après la plage.",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q7r",
    "lang": "frf",
    "text": "J'ai pris un coup de soleil.",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "q8",
    "lang": "fr",
    "text": "L'homme qui surveille la mer.",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q8r",
    "lang": "frf",
    "text": "Le maître-nageur !",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "q9",
    "lang": "fr",
    "text": "Ton ordinateur ne répond plus du tout.",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q9r",
    "lang": "frf",
    "text": "Mon ordinateur a planté !",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "q10",
    "lang": "fr",
    "text": "Tu oublies le code secret de ton ordinateur.",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q10r",
    "lang": "frf",
    "text": "Mon mot de passe !",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "q11",
    "lang": "fr",
    "text": "Tu gardes ton travail sur l'ordinateur.",
-   "pause": 1.5
+   "pause": 1.7
   },
   {
    "id": "q11r",
    "lang": "frf",
    "text": "J'enregistre le document !",
-   "pause": 0.5
+   "pause": 0.7
   },
   {
    "id": "out",
    "lang": "fr",
    "text": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
-   "pause": 0
+   "pause": 0.2
   }
  ]
 }

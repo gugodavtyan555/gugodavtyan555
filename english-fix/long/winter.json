@@ -1,0 +1,591 @@
+{
+ "id": "winter",
+ "title": "Don't Say \"My Flight Is Annulled\"! English False Friends for the Holidays: Airport, Gift Shop, Family Dinner & Ski Hotel",
+ "thumb": {
+  "words": "HOLIDAY TRIP!",
+  "good": "CANCELLED",
+  "bad": "ANNULLED",
+  "good_icon": "✈",
+  "bad_icon": "💍",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT THE AIRPORT",
+   "scene": "airport",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, it's a disaster! My flight is [[annulled]]!",
+     "chip": "My flight is annulled"
+    },
+    {
+     "w": "T",
+     "t": "Annulled? Like a marriage? Did your flight get divorced from the plane? You mean your flight is cancelled.",
+     "chip_ok": "My flight is cancelled",
+     "icon": "💍",
+     "lit": "annul = end a marriage"
+    },
+    {
+     "w": "T",
+     "t": "It's the holidays! Lily flies home, buys gifts, has dinner with the family, and then goes on a ski trip. Every stop has a word trap. Let's fix them all!"
+    },
+    {
+     "w": "L",
+     "t": "Okay, new flight. I need to [[invoice]] my bag.",
+     "chip": "Invoice my bag"
+    },
+    {
+     "w": "T",
+     "t": "Invoice? Is your bag a business now? Does it send bills? At the airport, you check in your bag.",
+     "chip_ok": "Check in my bag",
+     "icon": "🧾",
+     "lit": "invoice = a bill for money"
+    },
+    {
+     "w": "L",
+     "t": "Is the new flight [[directed]]?",
+     "chip": "Is the flight directed?"
+    },
+    {
+     "w": "T",
+     "t": "Directed? Like a movie? By Steven Spielberg? A flight with no stops is a direct flight. Or a nonstop flight.",
+     "chip_ok": "Is it a direct flight?",
+     "icon": "🎬",
+     "lit": "directed = made by a director"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, it's [[overweight]] baggage!",
+     "chip": "Overweight baggage"
+    },
+    {
+     "w": "T",
+     "t": "Overweight? Is your bag on a diet? No more cookies for the suitcase! Too much weight is excess baggage. You pay extra!",
+     "chip_ok": "Excess baggage",
+     "icon": "🍪",
+     "lit": "overweight = a heavy person"
+    },
+    {
+     "w": "L",
+     "t": "Where is my [[card of embark]]?",
+     "chip": "My card of embark"
+    },
+    {
+     "w": "T",
+     "t": "Card of embark? Sounds like a pirate card! Arr! It's your boarding pass.",
+     "chip_ok": "My boarding pass",
+     "icon": "🏴‍☠",
+     "lit": "embark = pirates on a ship"
+    },
+    {
+     "w": "L",
+     "t": "Which [[door of boarding]] is it?",
+     "chip": "The door of boarding"
+    },
+    {
+     "w": "T",
+     "t": "A door of boarding? It sounds like a door on a ship! In English, it's just the gate. Gate twelve, hurry!",
+     "chip_ok": "The gate",
+     "icon": "🚪",
+     "lit": "door = in a house"
+    },
+    {
+     "w": "L",
+     "t": "I want a [[passage]] seat, please.",
+     "chip": "A passage seat"
+    },
+    {
+     "w": "T",
+     "t": "A passage? Like a passage from a book? Shall I read it? The seat near the walkway is an aisle seat.",
+     "chip_ok": "An aisle seat",
+     "icon": "📖",
+     "lit": "passage = part of a book"
+    },
+    {
+     "w": "L",
+     "t": "Excuse me, [[hostess]]! A water, please!",
+     "chip": "Excuse me, hostess!"
+    },
+    {
+     "w": "T",
+     "t": "Hostess? Is this a party? Is she serving snacks at her house? On a plane, she's a flight attendant.",
+     "chip_ok": "Excuse me, flight attendant",
+     "icon": "🎉",
+     "lit": "hostess = she gives a party"
+    },
+    {
+     "w": "L",
+     "t": "We landed! Now I must [[recollect]] my bags.",
+     "chip": "Recollect my bags"
+    },
+    {
+     "w": "T",
+     "t": "Recollect means remember! Do you remember your bags? I hope so! You pick up your bags.",
+     "chip_ok": "Pick up my bags",
+     "icon": "🧠",
+     "lit": "recollect = remember"
+    },
+    {
+     "ask": "Quick test! How would you say it? I need to invoice my bag.",
+     "answer": "I need to check in my bag."
+    }
+   ]
+  },
+  {
+   "name": "AT THE GIFT SHOP",
+   "scene": "store",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Hello! I [[search]] a gift for my mom.",
+     "chip": "I search a gift"
+    },
+    {
+     "w": "T",
+     "t": "You search? Are you the police? Search the room! Say, I'm looking for a gift.",
+     "chip_ok": "I'm looking for a gift",
+     "icon": "🔦",
+     "lit": "search = police look everywhere"
+    },
+    {
+     "w": "L",
+     "t": "Maybe a gold [[collar]]?",
+     "chip": "A gold collar"
+    },
+    {
+     "w": "T",
+     "t": "A collar? Like for a dog? Woof! Your mom is not a poodle! You mean a gold necklace.",
+     "chip_ok": "A gold necklace",
+     "icon": "🐕",
+     "lit": "collar = for a dog"
+    },
+    {
+     "w": "L",
+     "t": "And some silver [[pendants]].",
+     "chip": "Silver pendants"
+    },
+    {
+     "w": "T",
+     "t": "A pendant hangs on a necklace. Earrings go in your ears! You mean silver earrings.",
+     "chip_ok": "Silver earrings",
+     "icon": "👂",
+     "lit": "pendant = on a necklace"
+    },
+    {
+     "w": "L",
+     "t": "For my dad, a leather [[purse]].",
+     "chip": "A purse for my dad"
+    },
+    {
+     "w": "T",
+     "t": "A purse? Your dad will look fabulous with a little handbag! For men, it's a wallet.",
+     "chip_ok": "A wallet for my dad",
+     "icon": "👛",
+     "lit": "purse = a lady's handbag"
+    },
+    {
+     "w": "L",
+     "t": "And a [[clock]] for his wrist.",
+     "chip": "A clock for his wrist"
+    },
+    {
+     "w": "T",
+     "t": "A clock on his wrist? Like a big kitchen clock? Very heavy! Tick tock! It's a watch.",
+     "chip_ok": "A watch for his wrist",
+     "icon": "⏰",
+     "lit": "clock = on the wall"
+    },
+    {
+     "w": "L",
+     "t": "And a [[colony]] for my uncle.",
+     "chip": "A colony for my uncle"
+    },
+    {
+     "w": "T",
+     "t": "A colony? You're giving your uncle a whole country? Wow! The perfume for men is cologne.",
+     "chip_ok": "Cologne for my uncle",
+     "icon": "🗺",
+     "lit": "colony = a country under another"
+    },
+    {
+     "w": "L",
+     "t": "Can you [[envelop]] it, please?",
+     "chip": "Can you envelop it?"
+    },
+    {
+     "w": "T",
+     "t": "Envelop? Like a fog over the city? Spooky! You want them to wrap it.",
+     "chip_ok": "Can you wrap it?",
+     "icon": "🌫",
+     "lit": "envelop = cover like fog"
+    },
+    {
+     "w": "L",
+     "t": "With red [[paper of gift]].",
+     "chip": "Paper of gift"
+    },
+    {
+     "w": "T",
+     "t": "Paper of gift? Sounds like a legal document! It's wrapping paper. Or gift wrap.",
+     "chip_ok": "Wrapping paper",
+     "icon": "📜",
+     "lit": "paper of = documents"
+    },
+    {
+     "w": "L",
+     "t": "And a big [[lace]] on top.",
+     "chip": "A big lace"
+    },
+    {
+     "w": "T",
+     "t": "Lace? Like on grandma's curtains? The pretty knot on top is a bow.",
+     "chip_ok": "A big bow",
+     "icon": "🪟",
+     "lit": "lace = fabric with holes"
+    },
+    {
+     "w": "L",
+     "t": "If she doesn't like it, can I [[change]] it?",
+     "chip": "Can I change it?"
+    },
+    {
+     "w": "T",
+     "t": "Change it? Into what, a frog? Abracadabra! In a store, you exchange it.",
+     "chip_ok": "Can I exchange it?",
+     "icon": "🐸",
+     "lit": "change = turn into something else"
+    },
+    {
+     "ask": "Quick test! How would you say it? Maybe a gold collar?",
+     "answer": "Maybe a gold necklace?"
+    }
+   ],
+   "intro": "Lily is finally home! Now she needs gifts for the whole family: mom, dad and her uncle. Careful, the gift shop is full of traps."
+  },
+  {
+   "name": "AT THE FAMILY DINNER",
+   "scene": "home",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, all my [[familiars]] are here!",
+     "chip": "All my familiars"
+    },
+    {
+     "w": "T",
+     "t": "Familiars? Like a witch's black cat? Spooky! Your aunts, uncles and cousins are your relatives.",
+     "chip_ok": "All my relatives",
+     "icon": "🐈‍⬛",
+     "lit": "familiar = a witch's cat"
+    },
+    {
+     "w": "L",
+     "t": "This is my [[sister in politics]].",
+     "chip": "My sister in politics"
+    },
+    {
+     "w": "T",
+     "t": "In politics? Is she running for president? Vote for her! Your brother's wife is your sister-in-law.",
+     "chip_ok": "My sister-in-law",
+     "icon": "🗳",
+     "lit": "politics = elections"
+    },
+    {
+     "w": "T",
+     "t": "Plot twist! The next one makes the whole family laugh."
+    },
+    {
+     "w": "L",
+     "t": "My aunt is so [[gracious]]! She tells jokes all night.",
+     "chip": "She's so gracious"
+    },
+    {
+     "w": "T",
+     "t": "Gracious means kind and polite, like a queen. Someone who makes you laugh is funny.",
+     "chip_ok": "She's so funny",
+     "icon": "👑",
+     "lit": "gracious = polite like a queen"
+    },
+    {
+     "w": "L",
+     "t": "Pass me the [[fountain]] with the turkey.",
+     "chip": "Pass me the fountain"
+    },
+    {
+     "w": "T",
+     "t": "A fountain? On the table? Water everywhere! The big plate for food is a serving dish.",
+     "chip_ok": "Pass me the serving dish",
+     "icon": "⛲",
+     "lit": "fountain = water in a park"
+    },
+    {
+     "w": "L",
+     "t": "I love grandma's [[pure of potato]].",
+     "chip": "Pure of potato"
+    },
+    {
+     "w": "T",
+     "t": "Pure? Clean, holy potatoes? Blessed by a priest? When you crush potatoes with butter, it's mashed potatoes.",
+     "chip_ok": "Mashed potatoes",
+     "icon": "😇",
+     "lit": "pure = clean"
+    },
+    {
+     "w": "L",
+     "t": "Let's light the [[sails]] on the table.",
+     "chip": "Light the sails"
+    },
+    {
+     "w": "T",
+     "t": "Sails? Are we on a boat? Don't light the boat on fire! You mean candles.",
+     "chip_ok": "Light the candles",
+     "icon": "⛵",
+     "lit": "sail = on a boat"
+    },
+    {
+     "w": "L",
+     "t": "Everybody, raise your glass! [[Health]]!",
+     "chip": "Health!"
+    },
+    {
+     "w": "T",
+     "t": "Health? Are you a doctor? Did someone sneeze? When you raise your glass, you say cheers!",
+     "chip_ok": "Cheers!",
+     "icon": "🩺",
+     "lit": "health = doctor stuff"
+    },
+    {
+     "w": "L",
+     "t": "I ate so much, I need to [[repose]].",
+     "chip": "I need to repose"
+    },
+    {
+     "w": "T",
+     "t": "Repose? That's a poetry word! In real life, you lie down. Or have a rest.",
+     "chip_ok": "I need to lie down",
+     "icon": "🛌",
+     "lit": "repose = old poetry word"
+    },
+    {
+     "w": "L",
+     "t": "Smile, everybody! It's the [[photo of family]]!",
+     "chip": "The photo of family"
+    },
+    {
+     "w": "T",
+     "t": "Photo of family? Sounds like a museum painting. Just say family photo. Say cheese!",
+     "chip_ok": "The family photo",
+     "icon": "🖼",
+     "lit": "photo of = museum style"
+    },
+    {
+     "w": "L",
+     "t": "Give my [[memories]] to your mom!",
+     "chip": "Give my memories"
+    },
+    {
+     "w": "T",
+     "t": "Memories? Of what? Your old school days? You mean give my regards. Or give her my love.",
+     "chip_ok": "Give my regards",
+     "icon": "🧠",
+     "lit": "memories = things you remember"
+    },
+    {
+     "ask": "Quick test! How would you say it? This is my sister in politics.",
+     "answer": "This is my sister-in-law."
+    }
+   ],
+   "intro": "Christmas dinner time! The whole family is at the table, the turkey is ready, and Lily is talking a lot. What could go wrong?"
+  },
+  {
+   "name": "AT THE SKI HOTEL",
+   "scene": "hotel",
+   "lines": [
+    {
+     "w": "L",
+     "t": "We're at a beautiful [[station of ski]]!",
+     "chip": "A station of ski"
+    },
+    {
+     "w": "L",
+     "t": "Now I need a big [[chocolate hot]].",
+     "chip": "A chocolate hot"
+    },
+    {
+     "w": "T",
+     "t": "Chocolate hot? Is the chocolate on fire? In English, the adjective comes first. A big hot chocolate!",
+     "chip_ok": "A big hot chocolate",
+     "icon": "🔥",
+     "lit": "chocolate hot = burning chocolate"
+    },
+    {
+     "w": "T",
+     "t": "A station? Like for trains? Choo choo! The place with hotels and slopes is a ski resort.",
+     "chip_ok": "A ski resort",
+     "icon": "🚉",
+     "lit": "station = for trains"
+    },
+    {
+     "w": "L",
+     "t": "Can you help me with my [[equipage]]?",
+     "chip": "Help with my equipage"
+    },
+    {
+     "w": "T",
+     "t": "Equipage? Is that a horse carriage? Where are the horses? Your bags are your luggage.",
+     "chip_ok": "Help with my luggage",
+     "icon": "🐴",
+     "lit": "equipage = a horse carriage"
+    },
+    {
+     "w": "L",
+     "t": "And my big [[valise]].",
+     "chip": "My big valise"
+    },
+    {
+     "w": "T",
+     "t": "Valise? That's a word from grandpa's old books! Today, everybody says suitcase.",
+     "chip_ok": "My big suitcase",
+     "icon": "👴",
+     "lit": "valise = an old word"
+    },
+    {
+     "w": "L",
+     "t": "Where can I buy a [[forfait]]?",
+     "chip": "Buy a forfait"
+    },
+    {
+     "w": "T",
+     "t": "Forfait? It sounds like forfeit, when you lose a game! You buy a ski pass.",
+     "chip_ok": "Buy a ski pass",
+     "icon": "🏳",
+     "lit": "forfeit = lose the game"
+    },
+    {
+     "w": "L",
+     "t": "I booked a [[monitor]] for tomorrow.",
+     "chip": "I booked a monitor"
+    },
+    {
+     "w": "T",
+     "t": "A monitor? Like a computer screen? It can't teach you to ski! It's a ski instructor.",
+     "chip_ok": "A ski instructor",
+     "icon": "🖥",
+     "lit": "monitor = a computer screen"
+    },
+    {
+     "w": "L",
+     "t": "Does the hotel have a [[climatized]] pool?",
+     "chip": "A climatized pool"
+    },
+    {
+     "w": "T",
+     "t": "Climatized? Is the pool in a different climate? Tropical? For warm water, it's a heated pool.",
+     "chip_ok": "A heated pool",
+     "icon": "🌴",
+     "lit": "climatized = a new climate"
+    },
+    {
+     "w": "L",
+     "t": "Is this [[track]] easy?",
+     "chip": "Is this track easy?"
+    },
+    {
+     "w": "T",
+     "t": "A track? Like for trains again? Or running? For skiing, it's a slope. Or a run.",
+     "chip_ok": "Is this slope easy?",
+     "icon": "🏃",
+     "lit": "track = for running"
+    },
+    {
+     "w": "L",
+     "t": "Brr! I [[have cold]]!",
+     "chip": "I have cold"
+    },
+    {
+     "w": "T",
+     "t": "You have a cold? Take some medicine! Or do you mean you're cold? Then put on a jacket!",
+     "chip_ok": "I'm cold",
+     "icon": "🤧",
+     "lit": "have a cold = you're sick"
+    },
+    {
+     "w": "L",
+     "t": "Ouch! I [[fell me]]!",
+     "chip": "I fell me"
+    },
+    {
+     "w": "T",
+     "t": "You fell you? Who pushed who? In English, just say I fell. Or I fell down.",
+     "chip_ok": "I fell",
+     "icon": "🤸",
+     "lit": "fell me = you pushed yourself"
+    },
+    {
+     "ask": "Quick test! How would you say it? Where can I buy a forfait?",
+     "answer": "Where can I buy a ski pass?"
+    }
+   ],
+   "intro": "After Christmas, Lily goes on a ski trip in the mountains. New place, new mistakes! Let's see if she can survive the snow."
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "My flight is annulled.",
+     "My flight is cancelled."
+    ],
+    [
+     "Where is my card of embark?",
+     "Where is my boarding pass?"
+    ],
+    [
+     "Excuse me, hostess!",
+     "Excuse me, flight attendant!"
+    ],
+    [
+     "A leather purse for my dad.",
+     "A leather wallet for my dad."
+    ],
+    [
+     "Can you envelop it?",
+     "Can you wrap it?"
+    ],
+    [
+     "All my familiars are here.",
+     "All my relatives are here."
+    ],
+    [
+     "Pass me the fountain.",
+     "Pass me the serving dish."
+    ],
+    [
+     "Everybody, health!",
+     "Everybody, cheers!"
+    ],
+    [
+     "I booked a monitor.",
+     "I booked a ski instructor."
+    ],
+    [
+     "I have cold.",
+     "I'm cold."
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Happy holidays, everybody! And no annulled flights!"
+    }
+   ]
+  }
+ ]
+}

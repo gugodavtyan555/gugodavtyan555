@@ -1,0 +1,411 @@
+{
+ "mode": "dialogue",
+ "land": true,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": "ABONNE-TOI !"
+ },
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ],
+ "chip0": "🎂 L'ANNIVERSAIRE",
+ "rcChip": "🎯 À TOI DE JOUER",
+ "scenes": [
+  [
+   1,
+   "🎂 L'ANNIVERSAIRE"
+  ],
+  [
+   2,
+   "⛺ AU CAMPING"
+  ],
+  [
+   3,
+   "🦁 AU ZOO"
+  ],
+  [
+   4,
+   "🌻 AU JARDIN"
+  ],
+  [
+   5,
+   "🎯 À TOI DE JOUER"
+  ]
+ ],
+ "chapters": [
+  {
+   "s": "s1",
+   "theme": {
+    "g1": "#f472b6",
+    "g2": "#4a1033",
+    "dk": "#1c0513",
+    "awn": "#db2777",
+    "awd": "#831843"
+   }
+  },
+  {
+   "s": "s2",
+   "theme": {
+    "g1": "#4ade80",
+    "g2": "#0f2e1c",
+    "dk": "#04140b",
+    "awn": "#16a34a",
+    "awd": "#14532d"
+   }
+  },
+  {
+   "s": "s3",
+   "theme": {
+    "g1": "#facc15",
+    "g2": "#3b1d06",
+    "dk": "#140a02",
+    "awn": "#b45309",
+    "awd": "#713f12"
+   }
+  },
+  {
+   "s": "s4",
+   "theme": {
+    "g1": "#a3e635",
+    "g2": "#1a2e05",
+    "dk": "#0a1402",
+    "awn": "#65a30d",
+    "awd": "#365314"
+   }
+  },
+  {
+   "s": "rc",
+   "theme": {
+    "g1": "#22c55e",
+    "g2": "#14532d",
+    "dk": "#04140a",
+    "awn": "#22c55e",
+    "awd": "#166534"
+   }
+  }
+ ],
+ "cdq": true,
+ "teaser": {
+  "wrong": "Avec la faucheuse",
+  "n": null
+ },
+ "recapMap": [
+  {
+   "wrong": "",
+   "right": "J'ai trente ans"
+  },
+  {
+   "wrong": "",
+   "right": "J'ai soufflé les bougies"
+  },
+  {
+   "wrong": "",
+   "right": "J'ai fait un vœu"
+  },
+  {
+   "wrong": "",
+   "right": "Monter la tente"
+  },
+  {
+   "wrong": "",
+   "right": "Un briquet"
+  },
+  {
+   "wrong": "",
+   "right": "Une étoile filante"
+  },
+  {
+   "wrong": "",
+   "right": "Les manchots"
+  },
+  {
+   "wrong": "",
+   "right": "Sa trompe"
+  },
+  {
+   "wrong": "",
+   "right": "J'ai la main verte"
+  },
+  {
+   "wrong": "",
+   "right": "Avec la tondeuse"
+  },
+  {
+   "wrong": "",
+   "right": "Les mauvaises herbes"
+  }
+ ],
+ "cover": {
+  "pill": "",
+  "a": "",
+  "b": "",
+  "stamp": ""
+ },
+ "chips": [
+  "🎂 L'ANNIVERSAIRE",
+  "🎂 L'ANNIVERSAIRE",
+  "🎂 L'ANNIVERSAIRE",
+  "🎂 L'ANNIVERSAIRE",
+  "🎂 L'ANNIVERSAIRE",
+  "🎂 L'ANNIVERSAIRE",
+  "🎂 L'ANNIVERSAIRE",
+  "⛺ AU CAMPING",
+  "⛺ AU CAMPING",
+  "⛺ AU CAMPING",
+  "⛺ AU CAMPING",
+  "⛺ AU CAMPING",
+  "⛺ AU CAMPING",
+  "⛺ AU CAMPING",
+  "🦁 AU ZOO",
+  "🦁 AU ZOO",
+  "🦁 AU ZOO",
+  "🦁 AU ZOO",
+  "🦁 AU ZOO",
+  "🦁 AU ZOO",
+  "🦁 AU ZOO",
+  "🌻 AU JARDIN",
+  "🌻 AU JARDIN",
+  "🌻 AU JARDIN",
+  "🌻 AU JARDIN",
+  "🌻 AU JARDIN",
+  "🌻 AU JARDIN",
+  "🌻 AU JARDIN"
+ ],
+ "disp": {
+  "tz": "[[Oui, je vais la couper avec la faucheuse !]]",
+  "1b": "[[Merci ! Aujourd'hui, je suis trente !]]",
+  "1c": "Tu es trente ? Trente personnes ?! Pour l'âge, on dit : {{j'ai trente ans !}}",
+  "1e": "{{J'ai trente ans !}}",
+  "2b": "[[Oui ! Ils ont chanté « Heureux anniversaire » !]]",
+  "2c": "Presque ! Mais la chanson, c'est : {{« Joyeux anniversaire » !}}",
+  "2e": "{{« Joyeux anniversaire » !}}",
+  "3b": "[[Délicieux ! Avec beaucoup de givre dessus !]]",
+  "3c": "Du givre ? Comme sur la voiture en hiver ?! Sur un gâteau, c'est {{du glaçage !}}",
+  "3e": "{{Du glaçage !}}",
+  "4b": "[[J'ai explosé toutes les bougies !]]",
+  "4c": "Explosé ?! C'est un anniversaire ou une bombe ? On dit : {{j'ai soufflé les bougies !}}",
+  "4e": "{{J'ai soufflé les bougies !}}",
+  "5b": "[[Oui, j'ai fait un souhait !]]",
+  "5c": "Un souhait, c'est presque ça ! Avec les bougies, on dit : {{j'ai fait un vœu !}}",
+  "5e": "{{J'ai fait un vœu !}}",
+  "6b": "[[Oui, une carte de jour de naissance !]]",
+  "6c": "Jour de naissance ? C'est très long ! On dit : {{une carte d'anniversaire !}}",
+  "6e": "{{Une carte d'anniversaire !}}",
+  "7b": "[[Oui ! J'ai eu un bon temps !]]",
+  "7c": "Un bon temps ? Il a fait beau ? On dit : {{je me suis bien amusée !}}",
+  "7e": "{{Je me suis bien amusée !}}",
+  "8b": "[[Oui ! Tu m'aides à mettre en haut la tente ?]]",
+  "8c": "Mettre en haut ? Sur l'arbre ?! Pour une tente, on dit : {{monter la tente !}}",
+  "8e": "{{Monter la tente !}}",
+  "9b": "[[Oui, j'ai mon sac de dormir !]]",
+  "9c": "Ton sac de dormir ? Il dort, ton sac ? On dit : {{mon sac de couchage !}}",
+  "9e": "{{Mon sac de couchage !}}",
+  "10b": "[[Oui ! Tu as un plus léger ?]]",
+  "10c": "Plus léger que quoi ?! Pour allumer le feu, on dit : {{un briquet !}}",
+  "10e": "{{Un briquet !}}",
+  "11b": "[[Aïe ! Un moustique m'a mordue !]]",
+  "11c": "Mordue ? Il a des dents, ton moustique ?! On dit : {{un moustique m'a piquée !}}",
+  "11e": "{{Un moustique m'a piquée !}}",
+  "12b": "[[Oui ! On toaste les marshmallows !]]",
+  "12c": "C'est du franglais, ça ! En France, on dit : {{on fait griller des guimauves !}}",
+  "12e": "{{On fait griller des guimauves !}}",
+  "13b": "[[Oh ! Une étoile tirante !]]",
+  "13c": "Tirante ? Elle tire sur qui ?! Une étoile qui passe vite, c'est {{une étoile filante !}}",
+  "13e": "{{Une étoile filante !}}",
+  "14b": "[[Bonne nuit ! Dors serré !]]",
+  "14c": "Serré ? Dans le sac de couchage ? Le soir, on dit : {{fais de beaux rêves !}}",
+  "14e": "{{Fais de beaux rêves !}}",
+  "15b": "[[L'éléphant ! Regarde son long nez !]]",
+  "15c": "Son nez ? C'est un peu plus que ça ! Pour un éléphant, on dit : {{sa trompe !}}",
+  "15e": "{{Sa trompe !}}",
+  "16b": "[[Oh, les pingouins ! Trop mignons !]]",
+  "16c": "Attention, piège ! Ceux du pôle Sud, ce sont {{des manchots !}}",
+  "16e": "{{Des manchots !}}",
+  "17b": "[[Le zèbre ! J'adore ses lignes noires !]]",
+  "17c": "Des lignes ? C'est un cahier ?! Sur un zèbre, on dit : {{des rayures !}}",
+  "17e": "{{Des rayures !}}",
+  "18b": "[[Oui, c'est une espèce endangée !]]",
+  "18c": "Endangée ?! Ce mot n'existe pas ! On dit : {{une espèce en voie de disparition !}}",
+  "18e": "{{Une espèce en voie de disparition !}}",
+  "19b": "[[Normal, il change sa peau !]]",
+  "19c": "Il change de peau ? Comme de chemise ? Pour un serpent, on dit : {{il fait sa mue !}}",
+  "19e": "{{Il fait sa mue !}}",
+  "20b": "[[Dans son sac, sur son ventre !]]",
+  "20c": "Son sac ? Il va faire les courses ?! Pour un kangourou, on dit : {{dans sa poche !}}",
+  "20e": "{{Dans sa poche !}}",
+  "21b": "[[Il ouvre sa queue comme un éventail !]]",
+  "21c": "Joli ! Mais il y a une expression : {{le paon fait la roue !}}",
+  "21e": "{{Le paon fait la roue !}}",
+  "22b": "[[Merci ! J'ai les doigts verts !]]",
+  "22c": "Les doigts verts ?! Tu es malade ? En France, on dit : {{j'ai la main verte !}}",
+  "22e": "{{J'ai la main verte !}}",
+  "23b": "[[Des tomates ! Je mets les graines dans la saleté.]]",
+  "23c": "La saleté ? Ton jardin n'est pas sale ! On dit : {{dans la terre.}}",
+  "23e": "{{Dans la terre.}}",
+  "24b": "[[Oui, je vais la couper avec la faucheuse !]]",
+  "24c": "La Faucheuse ?! C'est la mort, avec sa grande faux ! Pour l'herbe, on dit : {{la tondeuse !}}",
+  "24e": "{{La tondeuse !}}",
+  "25b": "[[Oui, trop d'herbes méchantes !]]",
+  "25c": "Méchantes ? Elles t'ont mordue ? On dit : {{les mauvaises herbes !}}",
+  "25e": "{{Les mauvaises herbes !}}",
+  "26b": "[[Ce sont des fleurs de soleil !]]",
+  "26c": "Des fleurs de soleil ? Joli, mais on dit : {{des tournesols !}}",
+  "26e": "{{Des tournesols !}}",
+  "27b": "[[Passe-moi le peigne pour les feuilles !]]",
+  "27c": "Le peigne ?! Tu coiffes le jardin ? Pour les feuilles, on dit : {{le râteau !}}",
+  "27e": "{{Le râteau !}}",
+  "28b": "[[Oui ! C'est mon endroit heureux !]]",
+  "28c": "Ton endroit heureux ? En français, on dit : {{c'est mon petit coin de paradis !}}",
+  "28e": "{{C'est mon petit coin de paradis !}}",
+  "q1r": "{{J'ai trente ans !}}",
+  "q2r": "{{J'ai soufflé les bougies !}}",
+  "q3r": "{{J'ai fait un vœu !}}",
+  "q4r": "{{Monter la tente !}}",
+  "q5r": "{{Un briquet !}}",
+  "q6r": "{{Une étoile filante !}}",
+  "q7r": "{{Des manchots !}}",
+  "q8r": "{{Sa trompe !}}",
+  "q9r": "{{J'ai la main verte !}}",
+  "q10r": "{{La tondeuse !}}",
+  "q11r": "{{Les mauvaises herbes !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Je suis trente",
+   "right": "J'ai trente ans"
+  },
+  {
+   "wrong": "Heureux anniversaire",
+   "right": "Joyeux anniversaire"
+  },
+  {
+   "wrong": "Du givre sur le gâteau",
+   "right": "Du glaçage sur le gâteau"
+  },
+  {
+   "wrong": "J'ai explosé les bougies",
+   "right": "J'ai soufflé les bougies"
+  },
+  {
+   "wrong": "J'ai fait un souhait",
+   "right": "J'ai fait un vœu"
+  },
+  {
+   "wrong": "Une carte de jour de naissance",
+   "right": "Une carte d'anniversaire"
+  },
+  {
+   "wrong": "J'ai eu un bon temps",
+   "right": "Je me suis bien amusée"
+  },
+  {
+   "wrong": "Mettre en haut la tente",
+   "right": "Monter la tente"
+  },
+  {
+   "wrong": "Mon sac de dormir",
+   "right": "Mon sac de couchage"
+  },
+  {
+   "wrong": "Un plus léger",
+   "right": "Un briquet"
+  },
+  {
+   "wrong": "Un moustique m'a mordue",
+   "right": "Un moustique m'a piquée"
+  },
+  {
+   "wrong": "On toaste les marshmallows",
+   "right": "On fait griller des guimauves"
+  },
+  {
+   "wrong": "Une étoile tirante",
+   "right": "Une étoile filante"
+  },
+  {
+   "wrong": "Dors serré !",
+   "right": "Fais de beaux rêves !"
+  },
+  {
+   "wrong": "Son long nez",
+   "right": "Sa trompe"
+  },
+  {
+   "wrong": "Les pingouins (du pôle Sud)",
+   "right": "Les manchots"
+  },
+  {
+   "wrong": "Ses lignes noires",
+   "right": "Ses rayures noires"
+  },
+  {
+   "wrong": "Une espèce endangée",
+   "right": "Une espèce en voie de disparition"
+  },
+  {
+   "wrong": "Il change sa peau",
+   "right": "Il fait sa mue"
+  },
+  {
+   "wrong": "Dans son sac",
+   "right": "Dans sa poche"
+  },
+  {
+   "wrong": "Il ouvre sa queue",
+   "right": "Il fait la roue"
+  },
+  {
+   "wrong": "J'ai les doigts verts",
+   "right": "J'ai la main verte"
+  },
+  {
+   "wrong": "Dans la saleté",
+   "right": "Dans la terre"
+  },
+  {
+   "wrong": "Avec la faucheuse",
+   "right": "Avec la tondeuse"
+  },
+  {
+   "wrong": "Les herbes méchantes",
+   "right": "Les mauvaises herbes"
+  },
+  {
+   "wrong": "Des fleurs de soleil",
+   "right": "Des tournesols"
+  },
+  {
+   "wrong": "Le peigne pour les feuilles",
+   "right": "Le râteau"
+  },
+  {
+   "wrong": "C'est mon endroit heureux",
+   "right": "C'est mon petit coin de paradis"
+  }
+ ]
+}

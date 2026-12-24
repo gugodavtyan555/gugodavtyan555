@@ -1,0 +1,930 @@
+{
+ "lead": 0.3,
+ "tail": 1.5,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui, je vais la couper avec la faucheuse !",
+   "pause": 0.35
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "La Faucheuse ?! C'est la mort, avec sa grande faux ! Pour l'herbe, on dit : la tondeuse !",
+   "pause": 0.5
+  },
+  {
+   "id": "s1",
+   "lang": "fr",
+   "text": "Chapitre un : c'est l'anniversaire de Léa ! Des bougies, un gâteau… et beaucoup d'erreurs !",
+   "pause": 0.5
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Joyeux anniversaire, Léa ! Tu as quel âge ?",
+   "pause": 0.4
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Merci ! Aujourd'hui, je suis trente !",
+   "pause": 0.4
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Tu es trente ? Trente personnes ?! Pour l'âge, on dit : j'ai trente ans !",
+   "pause": 0.45
+  },
+  {
+   "id": "1e",
+   "lang": "frf",
+   "text": "J'ai trente ans !",
+   "pause": 1.3
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Et tes amis ont chanté pour toi ?",
+   "pause": 0.4
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui ! Ils ont chanté « Heureux anniversaire » !",
+   "pause": 0.4
+  },
+  {
+   "id": "2q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Presque ! Mais la chanson, c'est : « Joyeux anniversaire » !",
+   "pause": 0.45
+  },
+  {
+   "id": "2e",
+   "lang": "frf",
+   "text": "« Joyeux anniversaire » !",
+   "pause": 1.3
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et le gâteau, il était comment ?",
+   "pause": 0.4
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Délicieux ! Avec beaucoup de givre dessus !",
+   "pause": 0.4
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Du givre ? Comme sur la voiture en hiver ?! Sur un gâteau, c'est du glaçage !",
+   "pause": 0.45
+  },
+  {
+   "id": "3e",
+   "lang": "frf",
+   "text": "Du glaçage !",
+   "pause": 1.3
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Et les bougies ?",
+   "pause": 0.4
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "J'ai explosé toutes les bougies !",
+   "pause": 0.4
+  },
+  {
+   "id": "4q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Explosé ?! C'est un anniversaire ou une bombe ? On dit : j'ai soufflé les bougies !",
+   "pause": 0.45
+  },
+  {
+   "id": "4e",
+   "lang": "frf",
+   "text": "J'ai soufflé les bougies !",
+   "pause": 1.3
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Bravo ! Et tu as fait quelque chose avant ?",
+   "pause": 0.4
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Oui, j'ai fait un souhait !",
+   "pause": 0.4
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Un souhait, c'est presque ça ! Avec les bougies, on dit : j'ai fait un vœu !",
+   "pause": 0.45
+  },
+  {
+   "id": "5e",
+   "lang": "frf",
+   "text": "J'ai fait un vœu !",
+   "pause": 1.3
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Tu as reçu une carte de ta grand-mère ?",
+   "pause": 0.4
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Oui, une carte de jour de naissance !",
+   "pause": 0.4
+  },
+  {
+   "id": "6q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Jour de naissance ? C'est très long ! On dit : une carte d'anniversaire !",
+   "pause": 0.45
+  },
+  {
+   "id": "6e",
+   "lang": "frf",
+   "text": "Une carte d'anniversaire !",
+   "pause": 1.3
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Alors, c'était une bonne soirée ?",
+   "pause": 0.4
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Oui ! J'ai eu un bon temps !",
+   "pause": 0.4
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Un bon temps ? Il a fait beau ? On dit : je me suis bien amusée !",
+   "pause": 0.45
+  },
+  {
+   "id": "7e",
+   "lang": "frf",
+   "text": "Je me suis bien amusée !",
+   "pause": 1.3
+  },
+  {
+   "id": "s2",
+   "lang": "fr",
+   "text": "Chapitre deux : Léa part camper dans la forêt. La nature, c'est beau… le français, moins !",
+   "pause": 0.5
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Voilà le camping ! On s'installe ici ?",
+   "pause": 0.4
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "Oui ! Tu m'aides à mettre en haut la tente ?",
+   "pause": 0.4
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Mettre en haut ? Sur l'arbre ?! Pour une tente, on dit : monter la tente !",
+   "pause": 0.45
+  },
+  {
+   "id": "8e",
+   "lang": "frf",
+   "text": "Monter la tente !",
+   "pause": 1.3
+  },
+  {
+   "id": "9a",
+   "lang": "fr",
+   "text": "Et pour dormir, tu as tout ?",
+   "pause": 0.4
+  },
+  {
+   "id": "9b",
+   "lang": "frf",
+   "text": "Oui, j'ai mon sac de dormir !",
+   "pause": 0.4
+  },
+  {
+   "id": "9q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "9c",
+   "lang": "fr",
+   "text": "Ton sac de dormir ? Il dort, ton sac ? On dit : mon sac de couchage !",
+   "pause": 0.45
+  },
+  {
+   "id": "9e",
+   "lang": "frf",
+   "text": "Mon sac de couchage !",
+   "pause": 1.3
+  },
+  {
+   "id": "10a",
+   "lang": "fr",
+   "text": "On fait un feu de camp ?",
+   "pause": 0.4
+  },
+  {
+   "id": "10b",
+   "lang": "frf",
+   "text": "Oui ! Tu as un plus léger ?",
+   "pause": 0.4
+  },
+  {
+   "id": "10c",
+   "lang": "fr",
+   "text": "Plus léger que quoi ?! Pour allumer le feu, on dit : un briquet !",
+   "pause": 0.45
+  },
+  {
+   "id": "10e",
+   "lang": "frf",
+   "text": "Un briquet !",
+   "pause": 1.3
+  },
+  {
+   "id": "11a",
+   "lang": "fr",
+   "text": "Hé, pourquoi tu te grattes ?",
+   "pause": 0.4
+  },
+  {
+   "id": "11b",
+   "lang": "frf",
+   "text": "Aïe ! Un moustique m'a mordue !",
+   "pause": 0.4
+  },
+  {
+   "id": "11q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "11c",
+   "lang": "fr",
+   "text": "Mordue ? Il a des dents, ton moustique ?! On dit : un moustique m'a piquée !",
+   "pause": 0.45
+  },
+  {
+   "id": "11e",
+   "lang": "frf",
+   "text": "Un moustique m'a piquée !",
+   "pause": 1.3
+  },
+  {
+   "id": "12a",
+   "lang": "fr",
+   "text": "On mange un petit dessert ?",
+   "pause": 0.4
+  },
+  {
+   "id": "12b",
+   "lang": "frf",
+   "text": "Oui ! On toaste les marshmallows !",
+   "pause": 0.4
+  },
+  {
+   "id": "12c",
+   "lang": "fr",
+   "text": "C'est du franglais, ça ! En France, on dit : on fait griller des guimauves !",
+   "pause": 0.45
+  },
+  {
+   "id": "12e",
+   "lang": "frf",
+   "text": "On fait griller des guimauves !",
+   "pause": 1.3
+  },
+  {
+   "id": "13a",
+   "lang": "fr",
+   "text": "Regarde le ciel, toutes ces étoiles !",
+   "pause": 0.4
+  },
+  {
+   "id": "13b",
+   "lang": "frf",
+   "text": "Oh ! Une étoile tirante !",
+   "pause": 0.4
+  },
+  {
+   "id": "13q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "13c",
+   "lang": "fr",
+   "text": "Tirante ? Elle tire sur qui ?! Une étoile qui passe vite, c'est une étoile filante !",
+   "pause": 0.45
+  },
+  {
+   "id": "13e",
+   "lang": "frf",
+   "text": "Une étoile filante !",
+   "pause": 1.3
+  },
+  {
+   "id": "14a",
+   "lang": "fr",
+   "text": "Allez, il est tard. Bonne nuit, Léa !",
+   "pause": 0.4
+  },
+  {
+   "id": "14b",
+   "lang": "frf",
+   "text": "Bonne nuit ! Dors serré !",
+   "pause": 0.4
+  },
+  {
+   "id": "14c",
+   "lang": "fr",
+   "text": "Serré ? Dans le sac de couchage ? Le soir, on dit : fais de beaux rêves !",
+   "pause": 0.45
+  },
+  {
+   "id": "14e",
+   "lang": "frf",
+   "text": "Fais de beaux rêves !",
+   "pause": 1.3
+  },
+  {
+   "id": "s3",
+   "lang": "fr",
+   "text": "Chapitre trois : Léa visite le zoo. Les animaux sont surpris… et Pierre aussi !",
+   "pause": 0.5
+  },
+  {
+   "id": "15a",
+   "lang": "fr",
+   "text": "Bienvenue au zoo ! Tu regardes quoi ?",
+   "pause": 0.4
+  },
+  {
+   "id": "15b",
+   "lang": "frf",
+   "text": "L'éléphant ! Regarde son long nez !",
+   "pause": 0.4
+  },
+  {
+   "id": "15c",
+   "lang": "fr",
+   "text": "Son nez ? C'est un peu plus que ça ! Pour un éléphant, on dit : sa trompe !",
+   "pause": 0.45
+  },
+  {
+   "id": "15e",
+   "lang": "frf",
+   "text": "Sa trompe !",
+   "pause": 1.3
+  },
+  {
+   "id": "16a",
+   "lang": "fr",
+   "text": "Et là-bas, dans l'eau froide ?",
+   "pause": 0.4
+  },
+  {
+   "id": "16b",
+   "lang": "frf",
+   "text": "Oh, les pingouins ! Trop mignons !",
+   "pause": 0.4
+  },
+  {
+   "id": "16q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "16c",
+   "lang": "fr",
+   "text": "Attention, piège ! Ceux du pôle Sud, ce sont des manchots !",
+   "pause": 0.45
+  },
+  {
+   "id": "16e",
+   "lang": "frf",
+   "text": "Des manchots !",
+   "pause": 1.3
+  },
+  {
+   "id": "17a",
+   "lang": "fr",
+   "text": "Et cet animal, à côté ?",
+   "pause": 0.4
+  },
+  {
+   "id": "17b",
+   "lang": "frf",
+   "text": "Le zèbre ! J'adore ses lignes noires !",
+   "pause": 0.4
+  },
+  {
+   "id": "17c",
+   "lang": "fr",
+   "text": "Des lignes ? C'est un cahier ?! Sur un zèbre, on dit : des rayures !",
+   "pause": 0.45
+  },
+  {
+   "id": "17e",
+   "lang": "frf",
+   "text": "Des rayures !",
+   "pause": 1.3
+  },
+  {
+   "id": "18a",
+   "lang": "fr",
+   "text": "Regarde ce panda, il est rare !",
+   "pause": 0.4
+  },
+  {
+   "id": "18b",
+   "lang": "frf",
+   "text": "Oui, c'est une espèce endangée !",
+   "pause": 0.4
+  },
+  {
+   "id": "18q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "18c",
+   "lang": "fr",
+   "text": "Endangée ?! Ce mot n'existe pas ! On dit : une espèce en voie de disparition !",
+   "pause": 0.45
+  },
+  {
+   "id": "18e",
+   "lang": "frf",
+   "text": "Une espèce en voie de disparition !",
+   "pause": 1.3
+  },
+  {
+   "id": "19a",
+   "lang": "fr",
+   "text": "Et ce serpent ? Il a l'air bizarre.",
+   "pause": 0.4
+  },
+  {
+   "id": "19b",
+   "lang": "frf",
+   "text": "Normal, il change sa peau !",
+   "pause": 0.4
+  },
+  {
+   "id": "19c",
+   "lang": "fr",
+   "text": "Il change de peau ? Comme de chemise ? Pour un serpent, on dit : il fait sa mue !",
+   "pause": 0.45
+  },
+  {
+   "id": "19e",
+   "lang": "frf",
+   "text": "Il fait sa mue !",
+   "pause": 1.3
+  },
+  {
+   "id": "20a",
+   "lang": "fr",
+   "text": "Et le kangourou, où est son bébé ?",
+   "pause": 0.4
+  },
+  {
+   "id": "20b",
+   "lang": "frf",
+   "text": "Dans son sac, sur son ventre !",
+   "pause": 0.4
+  },
+  {
+   "id": "20q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "20c",
+   "lang": "fr",
+   "text": "Son sac ? Il va faire les courses ?! Pour un kangourou, on dit : dans sa poche !",
+   "pause": 0.45
+  },
+  {
+   "id": "20e",
+   "lang": "frf",
+   "text": "Dans sa poche !",
+   "pause": 1.3
+  },
+  {
+   "id": "21a",
+   "lang": "fr",
+   "text": "Oh, regarde le paon !",
+   "pause": 0.4
+  },
+  {
+   "id": "21b",
+   "lang": "frf",
+   "text": "Il ouvre sa queue comme un éventail !",
+   "pause": 0.4
+  },
+  {
+   "id": "21c",
+   "lang": "fr",
+   "text": "Joli ! Mais il y a une expression : le paon fait la roue !",
+   "pause": 0.45
+  },
+  {
+   "id": "21e",
+   "lang": "frf",
+   "text": "Le paon fait la roue !",
+   "pause": 1.3
+  },
+  {
+   "id": "s4",
+   "lang": "fr",
+   "text": "Chapitre quatre : Léa nous montre son jardin. Attention aux outils !",
+   "pause": 0.5
+  },
+  {
+   "id": "22a",
+   "lang": "fr",
+   "text": "Léa, ton jardin est magnifique !",
+   "pause": 0.4
+  },
+  {
+   "id": "22b",
+   "lang": "frf",
+   "text": "Merci ! J'ai les doigts verts !",
+   "pause": 0.4
+  },
+  {
+   "id": "22c",
+   "lang": "fr",
+   "text": "Les doigts verts ?! Tu es malade ? En France, on dit : j'ai la main verte !",
+   "pause": 0.45
+  },
+  {
+   "id": "22e",
+   "lang": "frf",
+   "text": "J'ai la main verte !",
+   "pause": 1.3
+  },
+  {
+   "id": "23a",
+   "lang": "fr",
+   "text": "Qu'est-ce que tu plantes là ?",
+   "pause": 0.4
+  },
+  {
+   "id": "23b",
+   "lang": "frf",
+   "text": "Des tomates ! Je mets les graines dans la saleté.",
+   "pause": 0.4
+  },
+  {
+   "id": "23q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "23c",
+   "lang": "fr",
+   "text": "La saleté ? Ton jardin n'est pas sale ! On dit : dans la terre.",
+   "pause": 0.45
+  },
+  {
+   "id": "23e",
+   "lang": "frf",
+   "text": "Dans la terre.",
+   "pause": 1.3
+  },
+  {
+   "id": "24a",
+   "lang": "fr",
+   "text": "Et l'herbe est très haute !",
+   "pause": 0.4
+  },
+  {
+   "id": "24b",
+   "lang": "frf",
+   "text": "Oui, je vais la couper avec la faucheuse !",
+   "pause": 0.4
+  },
+  {
+   "id": "24c",
+   "lang": "fr",
+   "text": "La Faucheuse ?! C'est la mort, avec sa grande faux ! Pour l'herbe, on dit : la tondeuse !",
+   "pause": 0.45
+  },
+  {
+   "id": "24e",
+   "lang": "frf",
+   "text": "La tondeuse !",
+   "pause": 1.3
+  },
+  {
+   "id": "25a",
+   "lang": "fr",
+   "text": "Il y a beaucoup de plantes, ici, non ?",
+   "pause": 0.4
+  },
+  {
+   "id": "25b",
+   "lang": "frf",
+   "text": "Oui, trop d'herbes méchantes !",
+   "pause": 0.4
+  },
+  {
+   "id": "25q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "25c",
+   "lang": "fr",
+   "text": "Méchantes ? Elles t'ont mordue ? On dit : les mauvaises herbes !",
+   "pause": 0.45
+  },
+  {
+   "id": "25e",
+   "lang": "frf",
+   "text": "Les mauvaises herbes !",
+   "pause": 1.3
+  },
+  {
+   "id": "26a",
+   "lang": "fr",
+   "text": "Et ces grandes fleurs jaunes ?",
+   "pause": 0.4
+  },
+  {
+   "id": "26b",
+   "lang": "frf",
+   "text": "Ce sont des fleurs de soleil !",
+   "pause": 0.4
+  },
+  {
+   "id": "26c",
+   "lang": "fr",
+   "text": "Des fleurs de soleil ? Joli, mais on dit : des tournesols !",
+   "pause": 0.45
+  },
+  {
+   "id": "26e",
+   "lang": "frf",
+   "text": "Des tournesols !",
+   "pause": 1.3
+  },
+  {
+   "id": "27a",
+   "lang": "fr",
+   "text": "Et toutes ces feuilles par terre ?",
+   "pause": 0.4
+  },
+  {
+   "id": "27b",
+   "lang": "frf",
+   "text": "Passe-moi le peigne pour les feuilles !",
+   "pause": 0.4
+  },
+  {
+   "id": "27q",
+   "lang": "fr",
+   "text": "Et toi, comment tu dirais ça ?",
+   "pause": 1.6
+  },
+  {
+   "id": "27c",
+   "lang": "fr",
+   "text": "Le peigne ?! Tu coiffes le jardin ? Pour les feuilles, on dit : le râteau !",
+   "pause": 0.45
+  },
+  {
+   "id": "27e",
+   "lang": "frf",
+   "text": "Le râteau !",
+   "pause": 1.3
+  },
+  {
+   "id": "28a",
+   "lang": "fr",
+   "text": "Tu passes beaucoup de temps ici ?",
+   "pause": 0.4
+  },
+  {
+   "id": "28b",
+   "lang": "frf",
+   "text": "Oui ! C'est mon endroit heureux !",
+   "pause": 0.4
+  },
+  {
+   "id": "28c",
+   "lang": "fr",
+   "text": "Ton endroit heureux ? En français, on dit : c'est mon petit coin de paradis !",
+   "pause": 0.45
+  },
+  {
+   "id": "28e",
+   "lang": "frf",
+   "text": "C'est mon petit coin de paradis !",
+   "pause": 1.3
+  },
+  {
+   "id": "rc",
+   "lang": "fr",
+   "text": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+   "pause": 0.5
+  },
+  {
+   "id": "q1",
+   "lang": "fr",
+   "text": "Quelqu'un te demande ton âge.",
+   "pause": 1.7
+  },
+  {
+   "id": "q1r",
+   "lang": "frf",
+   "text": "J'ai trente ans !",
+   "pause": 0.7
+  },
+  {
+   "id": "q2",
+   "lang": "fr",
+   "text": "Tu fais « fff » sur le gâteau.",
+   "pause": 1.7
+  },
+  {
+   "id": "q2r",
+   "lang": "frf",
+   "text": "J'ai soufflé les bougies !",
+   "pause": 0.7
+  },
+  {
+   "id": "q3",
+   "lang": "fr",
+   "text": "Tu fais un souhait avant de souffler.",
+   "pause": 1.7
+  },
+  {
+   "id": "q3r",
+   "lang": "frf",
+   "text": "J'ai fait un vœu !",
+   "pause": 0.7
+  },
+  {
+   "id": "q4",
+   "lang": "fr",
+   "text": "Tu installes ta maison de toile au camping.",
+   "pause": 1.7
+  },
+  {
+   "id": "q4r",
+   "lang": "frf",
+   "text": "Monter la tente !",
+   "pause": 0.7
+  },
+  {
+   "id": "q5",
+   "lang": "fr",
+   "text": "Tu veux allumer le feu.",
+   "pause": 1.7
+  },
+  {
+   "id": "q5r",
+   "lang": "frf",
+   "text": "Un briquet !",
+   "pause": 0.7
+  },
+  {
+   "id": "q6",
+   "lang": "fr",
+   "text": "Tu vois une lumière qui traverse le ciel.",
+   "pause": 1.7
+  },
+  {
+   "id": "q6r",
+   "lang": "frf",
+   "text": "Une étoile filante !",
+   "pause": 0.7
+  },
+  {
+   "id": "q7",
+   "lang": "fr",
+   "text": "Les oiseaux noirs et blancs du pôle Sud.",
+   "pause": 1.7
+  },
+  {
+   "id": "q7r",
+   "lang": "frf",
+   "text": "Des manchots !",
+   "pause": 0.7
+  },
+  {
+   "id": "q8",
+   "lang": "fr",
+   "text": "Le long nez de l'éléphant.",
+   "pause": 1.7
+  },
+  {
+   "id": "q8r",
+   "lang": "frf",
+   "text": "Sa trompe !",
+   "pause": 0.7
+  },
+  {
+   "id": "q9",
+   "lang": "fr",
+   "text": "Tu es très bon en jardinage.",
+   "pause": 1.7
+  },
+  {
+   "id": "q9r",
+   "lang": "frf",
+   "text": "J'ai la main verte !",
+   "pause": 0.7
+  },
+  {
+   "id": "q10",
+   "lang": "fr",
+   "text": "La machine pour couper l'herbe.",
+   "pause": 1.7
+  },
+  {
+   "id": "q10r",
+   "lang": "frf",
+   "text": "La tondeuse !",
+   "pause": 0.7
+  },
+  {
+   "id": "q11",
+   "lang": "fr",
+   "text": "Les plantes que personne ne veut dans le jardin.",
+   "pause": 1.7
+  },
+  {
+   "id": "q11r",
+   "lang": "frf",
+   "text": "Les mauvaises herbes !",
+   "pause": 0.7
+  },
+  {
+   "id": "out",
+   "lang": "fr",
+   "text": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+   "pause": 0.2
+  }
+ ]
+}

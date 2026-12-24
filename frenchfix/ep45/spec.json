@@ -1,0 +1,400 @@
+{
+ "teaser": {
+  "chapter": 4,
+  "item": 3,
+  "react": "La Faucheuse ?! C'est la mort, avec sa grande faux ! Pour l'herbe, on dit : la tondeuse !"
+ },
+ "ask": "Et toi, comment tu dirais ça ?",
+ "chapters": [
+  {
+   "title": "🎂 L'ANNIVERSAIRE",
+   "hook": "Chapitre un : c'est l'anniversaire de Léa ! Des bougies, un gâteau… et beaucoup d'erreurs !",
+   "theme": {
+    "g1": "#f472b6",
+    "g2": "#4a1033",
+    "dk": "#1c0513",
+    "awn": "#db2777",
+    "awd": "#831843"
+   },
+   "items": [
+    {
+     "a": "Joyeux anniversaire, Léa ! Tu as quel âge ?",
+     "wrong": "Merci ! Aujourd'hui, je suis trente !",
+     "c": "Tu es trente ? Trente personnes ?! Pour l'âge, on dit : {{j'ai trente ans !}}",
+     "right": "J'ai trente ans !",
+     "cw": "Je suis trente",
+     "cr": "J'ai trente ans"
+    },
+    {
+     "a": "Et tes amis ont chanté pour toi ?",
+     "wrong": "Oui ! Ils ont chanté « Heureux anniversaire » !",
+     "c": "Presque ! Mais la chanson, c'est : {{« Joyeux anniversaire » !}}",
+     "right": "« Joyeux anniversaire » !",
+     "cw": "Heureux anniversaire",
+     "cr": "Joyeux anniversaire"
+    },
+    {
+     "a": "Et le gâteau, il était comment ?",
+     "wrong": "Délicieux ! Avec beaucoup de givre dessus !",
+     "c": "Du givre ? Comme sur la voiture en hiver ?! Sur un gâteau, c'est {{du glaçage !}}",
+     "right": "Du glaçage !",
+     "cw": "Du givre sur le gâteau",
+     "cr": "Du glaçage sur le gâteau"
+    },
+    {
+     "a": "Et les bougies ?",
+     "wrong": "J'ai explosé toutes les bougies !",
+     "c": "Explosé ?! C'est un anniversaire ou une bombe ? On dit : {{j'ai soufflé les bougies !}}",
+     "right": "J'ai soufflé les bougies !",
+     "cw": "J'ai explosé les bougies",
+     "cr": "J'ai soufflé les bougies"
+    },
+    {
+     "a": "Bravo ! Et tu as fait quelque chose avant ?",
+     "wrong": "Oui, j'ai fait un souhait !",
+     "c": "Un souhait, c'est presque ça ! Avec les bougies, on dit : {{j'ai fait un vœu !}}",
+     "right": "J'ai fait un vœu !",
+     "cw": "J'ai fait un souhait",
+     "cr": "J'ai fait un vœu"
+    },
+    {
+     "a": "Tu as reçu une carte de ta grand-mère ?",
+     "wrong": "Oui, une carte de jour de naissance !",
+     "c": "Jour de naissance ? C'est très long ! On dit : {{une carte d'anniversaire !}}",
+     "right": "Une carte d'anniversaire !",
+     "cw": "Une carte de jour de naissance",
+     "cr": "Une carte d'anniversaire"
+    },
+    {
+     "a": "Alors, c'était une bonne soirée ?",
+     "wrong": "Oui ! J'ai eu un bon temps !",
+     "c": "Un bon temps ? Il a fait beau ? On dit : {{je me suis bien amusée !}}",
+     "right": "Je me suis bien amusée !",
+     "cw": "J'ai eu un bon temps",
+     "cr": "Je me suis bien amusée"
+    }
+   ]
+  },
+  {
+   "title": "⛺ AU CAMPING",
+   "hook": "Chapitre deux : Léa part camper dans la forêt. La nature, c'est beau… le français, moins !",
+   "theme": {
+    "g1": "#4ade80",
+    "g2": "#0f2e1c",
+    "dk": "#04140b",
+    "awn": "#16a34a",
+    "awd": "#14532d"
+   },
+   "items": [
+    {
+     "a": "Voilà le camping ! On s'installe ici ?",
+     "wrong": "Oui ! Tu m'aides à mettre en haut la tente ?",
+     "c": "Mettre en haut ? Sur l'arbre ?! Pour une tente, on dit : {{monter la tente !}}",
+     "right": "Monter la tente !",
+     "cw": "Mettre en haut la tente",
+     "cr": "Monter la tente"
+    },
+    {
+     "a": "Et pour dormir, tu as tout ?",
+     "wrong": "Oui, j'ai mon sac de dormir !",
+     "c": "Ton sac de dormir ? Il dort, ton sac ? On dit : {{mon sac de couchage !}}",
+     "right": "Mon sac de couchage !",
+     "cw": "Mon sac de dormir",
+     "cr": "Mon sac de couchage"
+    },
+    {
+     "a": "On fait un feu de camp ?",
+     "wrong": "Oui ! Tu as un plus léger ?",
+     "c": "Plus léger que quoi ?! Pour allumer le feu, on dit : {{un briquet !}}",
+     "right": "Un briquet !",
+     "cw": "Un plus léger",
+     "cr": "Un briquet"
+    },
+    {
+     "a": "Hé, pourquoi tu te grattes ?",
+     "wrong": "Aïe ! Un moustique m'a mordue !",
+     "c": "Mordue ? Il a des dents, ton moustique ?! On dit : {{un moustique m'a piquée !}}",
+     "right": "Un moustique m'a piquée !",
+     "cw": "Un moustique m'a mordue",
+     "cr": "Un moustique m'a piquée"
+    },
+    {
+     "a": "On mange un petit dessert ?",
+     "wrong": "Oui ! On toaste les marshmallows !",
+     "c": "C'est du franglais, ça ! En France, on dit : {{on fait griller des guimauves !}}",
+     "right": "On fait griller des guimauves !",
+     "cw": "On toaste les marshmallows",
+     "cr": "On fait griller des guimauves"
+    },
+    {
+     "a": "Regarde le ciel, toutes ces étoiles !",
+     "wrong": "Oh ! Une étoile tirante !",
+     "c": "Tirante ? Elle tire sur qui ?! Une étoile qui passe vite, c'est {{une étoile filante !}}",
+     "right": "Une étoile filante !",
+     "cw": "Une étoile tirante",
+     "cr": "Une étoile filante"
+    },
+    {
+     "a": "Allez, il est tard. Bonne nuit, Léa !",
+     "wrong": "Bonne nuit ! Dors serré !",
+     "c": "Serré ? Dans le sac de couchage ? Le soir, on dit : {{fais de beaux rêves !}}",
+     "right": "Fais de beaux rêves !",
+     "cw": "Dors serré !",
+     "cr": "Fais de beaux rêves !"
+    }
+   ]
+  },
+  {
+   "title": "🦁 AU ZOO",
+   "hook": "Chapitre trois : Léa visite le zoo. Les animaux sont surpris… et Pierre aussi !",
+   "theme": {
+    "g1": "#facc15",
+    "g2": "#3b1d06",
+    "dk": "#140a02",
+    "awn": "#b45309",
+    "awd": "#713f12"
+   },
+   "items": [
+    {
+     "a": "Bienvenue au zoo ! Tu regardes quoi ?",
+     "wrong": "L'éléphant ! Regarde son long nez !",
+     "c": "Son nez ? C'est un peu plus que ça ! Pour un éléphant, on dit : {{sa trompe !}}",
+     "right": "Sa trompe !",
+     "cw": "Son long nez",
+     "cr": "Sa trompe"
+    },
+    {
+     "a": "Et là-bas, dans l'eau froide ?",
+     "wrong": "Oh, les pingouins ! Trop mignons !",
+     "c": "Attention, piège ! Ceux du pôle Sud, ce sont {{des manchots !}}",
+     "right": "Des manchots !",
+     "cw": "Les pingouins (du pôle Sud)",
+     "cr": "Les manchots"
+    },
+    {
+     "a": "Et cet animal, à côté ?",
+     "wrong": "Le zèbre ! J'adore ses lignes noires !",
+     "c": "Des lignes ? C'est un cahier ?! Sur un zèbre, on dit : {{des rayures !}}",
+     "right": "Des rayures !",
+     "cw": "Ses lignes noires",
+     "cr": "Ses rayures noires"
+    },
+    {
+     "a": "Regarde ce panda, il est rare !",
+     "wrong": "Oui, c'est une espèce endangée !",
+     "c": "Endangée ?! Ce mot n'existe pas ! On dit : {{une espèce en voie de disparition !}}",
+     "right": "Une espèce en voie de disparition !",
+     "cw": "Une espèce endangée",
+     "cr": "Une espèce en voie de disparition"
+    },
+    {
+     "a": "Et ce serpent ? Il a l'air bizarre.",
+     "wrong": "Normal, il change sa peau !",
+     "c": "Il change de peau ? Comme de chemise ? Pour un serpent, on dit : {{il fait sa mue !}}",
+     "right": "Il fait sa mue !",
+     "cw": "Il change sa peau",
+     "cr": "Il fait sa mue"
+    },
+    {
+     "a": "Et le kangourou, où est son bébé ?",
+     "wrong": "Dans son sac, sur son ventre !",
+     "c": "Son sac ? Il va faire les courses ?! Pour un kangourou, on dit : {{dans sa poche !}}",
+     "right": "Dans sa poche !",
+     "cw": "Dans son sac",
+     "cr": "Dans sa poche"
+    },
+    {
+     "a": "Oh, regarde le paon !",
+     "wrong": "Il ouvre sa queue comme un éventail !",
+     "c": "Joli ! Mais il y a une expression : {{le paon fait la roue !}}",
+     "right": "Le paon fait la roue !",
+     "cw": "Il ouvre sa queue",
+     "cr": "Il fait la roue"
+    }
+   ]
+  },
+  {
+   "title": "🌻 AU JARDIN",
+   "hook": "Chapitre quatre : Léa nous montre son jardin. Attention aux outils !",
+   "theme": {
+    "g1": "#a3e635",
+    "g2": "#1a2e05",
+    "dk": "#0a1402",
+    "awn": "#65a30d",
+    "awd": "#365314"
+   },
+   "items": [
+    {
+     "a": "Léa, ton jardin est magnifique !",
+     "wrong": "Merci ! J'ai les doigts verts !",
+     "c": "Les doigts verts ?! Tu es malade ? En France, on dit : {{j'ai la main verte !}}",
+     "right": "J'ai la main verte !",
+     "cw": "J'ai les doigts verts",
+     "cr": "J'ai la main verte"
+    },
+    {
+     "a": "Qu'est-ce que tu plantes là ?",
+     "wrong": "Des tomates ! Je mets les graines dans la saleté.",
+     "c": "La saleté ? Ton jardin n'est pas sale ! On dit : {{dans la terre.}}",
+     "right": "Dans la terre.",
+     "cw": "Dans la saleté",
+     "cr": "Dans la terre"
+    },
+    {
+     "a": "Et l'herbe est très haute !",
+     "wrong": "Oui, je vais la couper avec la faucheuse !",
+     "c": "La Faucheuse ?! C'est la mort, avec sa grande faux ! Pour l'herbe, on dit : {{la tondeuse !}}",
+     "right": "La tondeuse !",
+     "cw": "Avec la faucheuse",
+     "cr": "Avec la tondeuse"
+    },
+    {
+     "a": "Il y a beaucoup de plantes, ici, non ?",
+     "wrong": "Oui, trop d'herbes méchantes !",
+     "c": "Méchantes ? Elles t'ont mordue ? On dit : {{les mauvaises herbes !}}",
+     "right": "Les mauvaises herbes !",
+     "cw": "Les herbes méchantes",
+     "cr": "Les mauvaises herbes"
+    },
+    {
+     "a": "Et ces grandes fleurs jaunes ?",
+     "wrong": "Ce sont des fleurs de soleil !",
+     "c": "Des fleurs de soleil ? Joli, mais on dit : {{des tournesols !}}",
+     "right": "Des tournesols !",
+     "cw": "Des fleurs de soleil",
+     "cr": "Des tournesols"
+    },
+    {
+     "a": "Et toutes ces feuilles par terre ?",
+     "wrong": "Passe-moi le peigne pour les feuilles !",
+     "c": "Le peigne ?! Tu coiffes le jardin ? Pour les feuilles, on dit : {{le râteau !}}",
+     "right": "Le râteau !",
+     "cw": "Le peigne pour les feuilles",
+     "cr": "Le râteau"
+    },
+    {
+     "a": "Tu passes beaucoup de temps ici ?",
+     "wrong": "Oui ! C'est mon endroit heureux !",
+     "c": "Ton endroit heureux ? En français, on dit : {{c'est mon petit coin de paradis !}}",
+     "right": "C'est mon petit coin de paradis !",
+     "cw": "C'est mon endroit heureux",
+     "cr": "C'est mon petit coin de paradis"
+    }
+   ]
+  }
+ ],
+ "test": {
+  "title": "🎯 À TOI DE JOUER",
+  "hook": "Dernier chapitre : à toi de jouer ! Je te donne la situation, et toi, tu dis la bonne phrase.",
+  "theme": {
+   "g1": "#22c55e",
+   "g2": "#14532d",
+   "dk": "#04140a",
+   "awn": "#22c55e",
+   "awd": "#166534"
+  },
+  "items": [
+   {
+    "prompt": "Quelqu'un te demande ton âge.",
+    "ref": [
+     1,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu fais « fff » sur le gâteau.",
+    "ref": [
+     1,
+     4
+    ]
+   },
+   {
+    "prompt": "Tu fais un souhait avant de souffler.",
+    "ref": [
+     1,
+     5
+    ]
+   },
+   {
+    "prompt": "Tu installes ta maison de toile au camping.",
+    "ref": [
+     2,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu veux allumer le feu.",
+    "ref": [
+     2,
+     3
+    ]
+   },
+   {
+    "prompt": "Tu vois une lumière qui traverse le ciel.",
+    "ref": [
+     2,
+     6
+    ]
+   },
+   {
+    "prompt": "Les oiseaux noirs et blancs du pôle Sud.",
+    "ref": [
+     3,
+     2
+    ]
+   },
+   {
+    "prompt": "Le long nez de l'éléphant.",
+    "ref": [
+     3,
+     1
+    ]
+   },
+   {
+    "prompt": "Tu es très bon en jardinage.",
+    "ref": [
+     4,
+     1
+    ]
+   },
+   {
+    "prompt": "La machine pour couper l'herbe.",
+    "ref": [
+     4,
+     3
+    ]
+   },
+   {
+    "prompt": "Les plantes que personne ne veut dans le jardin.",
+    "ref": [
+     4,
+     4
+    ]
+   }
+  ]
+ },
+ "outro": "Bravo ! Et toi, combien de bonnes réponses ? Écris ton score en commentaire !",
+ "theme": {
+  "g1": "#2563eb",
+  "g2": "#1e3a8a",
+  "dk": "#0b1024",
+  "awn": "#e63946",
+  "awd": "#8d1f2c",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🇫🇷",
+   "🥖",
+   "☕"
+  ]
+ },
+ "react": [
+  "😂",
+  "😳",
+  "🤯",
+  "🙈",
+  "😅",
+  "🔥"
+ ]
+}

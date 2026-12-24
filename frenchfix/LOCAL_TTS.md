@@ -13,3 +13,11 @@ python3.12 -m venv /opt/cbvenv && /opt/cbvenv/bin/pip install chatterbox-tts "se
 pip install pyspellchecker   # for textcheck.py
 ```
 mix: `python3 mix.py <ep> <ep>/music.mp3`
+
+## Voice clean-up — MANDATORY for every video (owner, 2026-12-24: "never allow such sounds again")
+Chatterbox sometimes leaves noise / breath / babble after Léa's last word, or garbles short lines.
+After tts.py and BEFORE mix/render, always run:
+  /opt/asrvenv/bin/python checkvoice.py <ep> --fix   → cuts noise after/before the words, deletes garbled clips
+  /opt/cbvenv/bin/python tts.py <ep>                 → regenerates deleted clips, rebuilds timeline + voice.wav
+  /opt/asrvenv/bin/python checkvoice.py <ep>         → must end with "flagged 0" (repeat the 3 steps with SEEDOFF=<n> if not)
+Setup (new container): python3 -m venv /opt/asrvenv && /opt/asrvenv/bin/pip install faster-whisper

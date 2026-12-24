@@ -1,0 +1,567 @@
+{
+ "id": "dating",
+ "title": "Don't Say \"You're My Half Orange\"! English False Friends for Dating: Café, Cinema, Restaurant & Meeting the Parents",
+ "thumb": {
+  "words": "FIRST DATE!",
+  "good": "SOULMATE",
+  "bad": "HALF ORANGE",
+  "good_icon": "💞",
+  "bad_icon": "🍊",
+  "good_who": "T",
+  "bad_who": "L"
+ },
+ "chapters": [
+  {
+   "name": "AT THE CAFÉ",
+   "scene": "cafe",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Ben, I met a wonderful guy. I think he's my [[half orange]]!",
+     "chip": "He's my half orange"
+    },
+    {
+     "w": "T",
+     "t": "Your half orange?! Is he a fruit? Are you making a fruit salad together? The perfect person for you is your soulmate.",
+     "chip_ok": "He's my soulmate",
+     "icon": "🍊",
+     "lit": "half orange = a piece of fruit"
+    },
+    {
+     "w": "T",
+     "t": "Love is in the air! Lily has a new boyfriend. A café, the cinema, a fancy restaurant, and then the scariest part: meeting his parents. Every date has a word trap. Let's fix them!"
+    },
+    {
+     "w": "L",
+     "t": "Our first meeting was a [[blind appointment]].",
+     "chip": "A blind appointment"
+    },
+    {
+     "w": "T",
+     "t": "A blind appointment? With the eye doctor? When friends set you up with a stranger, it's a blind date.",
+     "chip_ok": "A blind date",
+     "icon": "👓",
+     "lit": "appointment = with a doctor"
+    },
+    {
+     "w": "L",
+     "t": "I told him, I'm [[solitary]].",
+     "chip": "I'm solitary"
+    },
+    {
+     "w": "T",
+     "t": "Solitary? Like a prisoner alone in a cell? Or a lonely wolf? Ow-ooo! You mean you're single.",
+     "chip_ok": "I'm single",
+     "icon": "🐺",
+     "lit": "solitary = totally alone"
+    },
+    {
+     "w": "L",
+     "t": "And my [[ancient]] boyfriend was terrible.",
+     "chip": "My ancient boyfriend"
+    },
+    {
+     "w": "T",
+     "t": "Ancient? Is he a mummy from Egypt? Three thousand years old? You mean your ex-boyfriend. Or just your ex.",
+     "chip_ok": "My ex-boyfriend",
+     "icon": "🏺",
+     "lit": "ancient = thousands of years old"
+    },
+    {
+     "w": "L",
+     "t": "He asked me, what are your [[affections]]?",
+     "chip": "What are your affections?"
+    },
+    {
+     "w": "T",
+     "t": "Affections? Like hugs and kisses? On a first date? Slow down! He asked about your hobbies.",
+     "chip_ok": "What are your hobbies?",
+     "icon": "🤗",
+     "lit": "affection = love and hugs"
+    },
+    {
+     "w": "L",
+     "t": "My job is very [[stressing]].",
+     "chip": "My job is stressing"
+    },
+    {
+     "w": "T",
+     "t": "Stressing is what you do, like I'm stressing about the exam. Your job is stressful.",
+     "chip_ok": "My job is stressful",
+     "icon": "😩",
+     "lit": "stressing = what you are doing"
+    },
+    {
+     "w": "L",
+     "t": "He [[remembers me]] my favorite actor!",
+     "chip": "He remembers me my actor"
+    },
+    {
+     "w": "T",
+     "t": "He remembers you? I hope so, you just met! When he looks like someone, he reminds you of him.",
+     "chip_ok": "He reminds me of my actor",
+     "icon": "🧠",
+     "lit": "remember = in your head"
+    },
+    {
+     "w": "L",
+     "t": "Our next date makes me so much [[illusion]]!",
+     "chip": "It makes me illusion"
+    },
+    {
+     "w": "T",
+     "t": "Illusion? Like a magic trick? Abracadabra, the guy disappears? You mean you're really looking forward to it.",
+     "chip_ok": "I'm looking forward to it",
+     "icon": "🎩",
+     "lit": "illusion = magic trick"
+    },
+    {
+     "w": "L",
+     "t": "Ben, I'm totally [[crazy for]] him.",
+     "chip": "I'm crazy for him"
+    },
+    {
+     "w": "T",
+     "t": "Crazy for him? Sounds like a lost sentence! In English, you're crazy about him. About!",
+     "chip_ok": "I'm crazy about him",
+     "icon": "🤪",
+     "lit": "for = wrong little word"
+    },
+    {
+     "w": "L",
+     "t": "I think I [[fell in love of]] him.",
+     "chip": "I fell in love of him"
+    },
+    {
+     "w": "T",
+     "t": "Fell in love of? You fall in love with someone. With! Like you and your half orange. Sorry, soulmate!",
+     "chip_ok": "I fell in love with him",
+     "icon": "❤",
+     "lit": "of = wrong little word"
+    },
+    {
+     "ask": "Quick test! How would you say it? I'm solitary.",
+     "answer": "I'm single."
+    }
+   ]
+  },
+  {
+   "name": "AT THE CINEMA",
+   "scene": "cinema",
+   "lines": [
+    {
+     "w": "L",
+     "t": "He wants to watch a [[film of love]].",
+     "chip": "A film of love"
+    },
+    {
+     "w": "T",
+     "t": "A film of love? Sounds like a sad poem from a book! A funny love story is a romantic comedy. A rom-com!",
+     "chip_ok": "A romantic comedy",
+     "icon": "💌",
+     "lit": "film of love = a poem"
+    },
+    {
+     "w": "L",
+     "t": "Is the movie [[doubled]] or in English?",
+     "chip": "Is it doubled?"
+    },
+    {
+     "w": "T",
+     "t": "Doubled? Two movies at the same time? Double trouble! When the voices are in another language, it's dubbed.",
+     "chip_ok": "Is it dubbed?",
+     "icon": "✌",
+     "lit": "doubled = two times"
+    },
+    {
+     "w": "L",
+     "t": "Did you see the [[advance]]?",
+     "chip": "Did you see the advance?"
+    },
+    {
+     "w": "T",
+     "t": "An advance? Money before your salary? The short video before a movie is a trailer.",
+     "chip_ok": "Did you see the trailer?",
+     "icon": "💰",
+     "lit": "advance = money early"
+    },
+    {
+     "w": "L",
+     "t": "It's the [[continuation]] of my favorite film!",
+     "chip": "The continuation"
+    },
+    {
+     "w": "T",
+     "t": "A continuation? Sounds like a boring legal word! The next movie in a series is a sequel. Part two!",
+     "chip_ok": "The sequel",
+     "icon": "📄",
+     "lit": "continuation = a formal word"
+    },
+    {
+     "w": "L",
+     "t": "Let's sit in the [[row of behind]].",
+     "chip": "The row of behind"
+    },
+    {
+     "w": "T",
+     "t": "Row of behind? Sounds like a funny sentence from a robot! The last row is the back row. Romantic!",
+     "chip_ok": "The back row",
+     "icon": "🤖",
+     "lit": "row of behind = robot English"
+    },
+    {
+     "w": "L",
+     "t": "The movie [[endures]] three hours!",
+     "chip": "It endures three hours"
+    },
+    {
+     "w": "T",
+     "t": "Endures? Like torture? Okay, maybe for three hours! But a movie lasts three hours. Or it's three hours long.",
+     "chip_ok": "It lasts three hours",
+     "icon": "⛓",
+     "lit": "endure = survive pain"
+    },
+    {
+     "w": "L",
+     "t": "I love the [[sound band]].",
+     "chip": "I love the sound band"
+    },
+    {
+     "w": "T",
+     "t": "A sound band? Is it a rock group? Guitars and drums? The music of a movie is the soundtrack.",
+     "chip_ok": "I love the soundtrack",
+     "icon": "🎸",
+     "lit": "band = a music group"
+    },
+    {
+     "w": "L",
+     "t": "And the [[effects specials]] are amazing!",
+     "chip": "The effects specials"
+    },
+    {
+     "w": "T",
+     "t": "Effects specials? In English, the adjective comes first. Special effects! Boom!",
+     "chip_ok": "The special effects",
+     "icon": "💥",
+     "lit": "effects specials = wrong order"
+    },
+    {
+     "w": "L",
+     "t": "Don't [[destroy]] the end for me!",
+     "chip": "Don't destroy the end"
+    },
+    {
+     "w": "T",
+     "t": "Destroy? With a hammer? Smash the screen? When you tell the end of a movie, you spoil it. No spoilers!",
+     "chip_ok": "Don't spoil the end",
+     "icon": "🔨",
+     "lit": "destroy = break into pieces"
+    },
+    {
+     "ask": "Quick test! How would you say it? Did you see the advance?",
+     "answer": "Did you see the trailer?"
+    }
+   ],
+   "intro": "Second date! Lily and her boyfriend go to the movies. But her English goes to the movies too!"
+  },
+  {
+   "name": "AT THE RESTAURANT",
+   "scene": "restaurant",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Good evening! A table for me and my [[couple]].",
+     "chip": "Me and my couple"
+    },
+    {
+     "w": "T",
+     "t": "Your couple? Are you two people or four people? The person you're dating is your partner. Or your boyfriend.",
+     "chip_ok": "Me and my partner",
+     "icon": "👫",
+     "lit": "couple = two people together"
+    },
+    {
+     "w": "L",
+     "t": "We'd like the [[menu tasting]], please.",
+     "chip": "The menu tasting"
+    },
+    {
+     "w": "T",
+     "t": "Menu tasting? Are you going to eat the menu? Paper is not delicious! It's the tasting menu.",
+     "chip_ok": "The tasting menu",
+     "icon": "📃",
+     "lit": "menu tasting = eat the paper"
+    },
+    {
+     "w": "L",
+     "t": "To start, the [[fruits of the sea]].",
+     "chip": "The fruits of the sea"
+    },
+    {
+     "w": "T",
+     "t": "Fruits of the sea? Bananas swimming in the ocean? Shrimp, crab and lobster are seafood.",
+     "chip_ok": "The seafood",
+     "icon": "🍌",
+     "lit": "fruits = bananas and apples"
+    },
+    {
+     "w": "T",
+     "t": "Plot twist! The next one could cause a panic in the restaurant."
+    },
+    {
+     "w": "L",
+     "t": "And a salad with [[champignons]].",
+     "chip": "A salad with champignons"
+    },
+    {
+     "w": "T",
+     "t": "Champions? Did your salad win a football match? We are the champions! In English, they're mushrooms.",
+     "chip_ok": "A salad with mushrooms",
+     "icon": "🏆",
+     "lit": "sounds like champions"
+    },
+    {
+     "w": "L",
+     "t": "Careful, is the sauce [[piquant]]?",
+     "chip": "Is it piquant?"
+    },
+    {
+     "w": "T",
+     "t": "Piquant is a fancy word in old cookbooks. If it burns your mouth, say spicy. Hot, hot!",
+     "chip_ok": "Is it spicy?",
+     "icon": "🧑‍🍳",
+     "lit": "piquant = an old fancy word"
+    },
+    {
+     "w": "L",
+     "t": "Oh no, my fish has [[spines]]!",
+     "chip": "My fish has spines"
+    },
+    {
+     "w": "T",
+     "t": "Spines? Like a cactus? Or a porcupine? Ouch! A fish has bones.",
+     "chip_ok": "My fish has bones",
+     "icon": "🌵",
+     "lit": "spine = on a cactus"
+    },
+    {
+     "w": "L",
+     "t": "And a bottle of [[tinted]] wine.",
+     "chip": "Tinted wine"
+    },
+    {
+     "w": "T",
+     "t": "Tinted? Like car windows? Sunglasses for the wine? It's red wine. Or white wine.",
+     "chip_ok": "Red wine",
+     "icon": "🕶",
+     "lit": "tinted = dark car windows"
+    },
+    {
+     "w": "L",
+     "t": "For dessert, a box of [[bombons]].",
+     "chip": "A box of bombons"
+    },
+    {
+     "w": "T",
+     "t": "Bombons? Bombs?! Call the police! Everybody out! Sweet little candies are chocolates.",
+     "chip_ok": "A box of chocolates",
+     "icon": "💣",
+     "lit": "bombons = sounds like bombs"
+    },
+    {
+     "w": "L",
+     "t": "Excuse me, can you bring the [[account]]?",
+     "chip": "Bring the account"
+    },
+    {
+     "w": "T",
+     "t": "An account? Your bank account? Do you want to open one at dinner? When you pay, you ask for the check. Or the bill.",
+     "chip_ok": "Bring the check",
+     "icon": "🏦",
+     "lit": "account = in a bank"
+    },
+    {
+     "ask": "Quick test! How would you say it? Oh no, my fish has spines!",
+     "answer": "Oh no, my fish has bones!"
+    }
+   ],
+   "intro": "Third date: a fancy restaurant with candles and violins. Lily wants to be perfect!"
+  },
+  {
+   "name": "AT HIS PARENTS' HOUSE",
+   "scene": "home",
+   "lines": [
+    {
+     "w": "L",
+     "t": "Hello! Nice to [[know]] you!",
+     "chip": "Nice to know you"
+    },
+    {
+     "w": "T",
+     "t": "Nice to know you? You don't know them yet! The first time, you say nice to meet you.",
+     "chip_ok": "Nice to meet you",
+     "icon": "🤝",
+     "lit": "know = after a long time"
+    },
+    {
+     "w": "L",
+     "t": "Should I [[take out]] my shoes?",
+     "chip": "Take out my shoes"
+    },
+    {
+     "w": "T",
+     "t": "Take out? Like a pizza? Shoes to go? When you remove your shoes at the door, you take them off.",
+     "chip_ok": "Take off my shoes",
+     "icon": "🍕",
+     "lit": "take out = food to go"
+    },
+    {
+     "w": "L",
+     "t": "Do you have [[brothers]]?",
+     "chip": "Do you have brothers?"
+    },
+    {
+     "w": "T",
+     "t": "Brothers? Only boys? Brothers and sisters together are siblings.",
+     "chip_ok": "Do you have siblings?",
+     "icon": "👦",
+     "lit": "brothers = only boys"
+    },
+    {
+     "w": "L",
+     "t": "My parents are very [[severe]].",
+     "chip": "My parents are severe"
+    },
+    {
+     "w": "T",
+     "t": "Severe? Like a storm? A severe headache? Parents with lots of rules are strict.",
+     "chip_ok": "My parents are strict",
+     "icon": "🌩",
+     "lit": "severe = a big storm"
+    },
+    {
+     "w": "L",
+     "t": "We never [[discuss]].",
+     "chip": "We never discuss"
+    },
+    {
+     "w": "T",
+     "t": "You never discuss? You never talk about anything? Boring! When you fight with words, you argue.",
+     "chip_ok": "We never argue",
+     "icon": "🗣",
+     "lit": "discuss = calm talking"
+    },
+    {
+     "w": "L",
+     "t": "Your son [[conquered]] me!",
+     "chip": "He conquered me"
+    },
+    {
+     "w": "T",
+     "t": "Conquered? Like Napoleon with an army? Did he take your country? You mean he won your heart.",
+     "chip_ok": "He won my heart",
+     "icon": "⚔",
+     "lit": "conquer = win a war"
+    },
+    {
+     "w": "L",
+     "t": "One day we want three [[sons]].",
+     "chip": "Three sons"
+    },
+    {
+     "w": "T",
+     "t": "Only sons? No daughters? Boys and girls together are children. Or kids.",
+     "chip_ok": "Three children",
+     "icon": "👶",
+     "lit": "sons = only boys"
+    },
+    {
+     "w": "L",
+     "t": "Let me help you [[collect]] the table.",
+     "chip": "Collect the table"
+    },
+    {
+     "w": "T",
+     "t": "Collect the table? Are you taking it home? You can't steal the table! After dinner, you clear the table.",
+     "chip_ok": "Clear the table",
+     "icon": "🪑",
+     "lit": "collect = take for yourself"
+    },
+    {
+     "w": "L",
+     "t": "This day is a beautiful [[souvenir]].",
+     "chip": "A beautiful souvenir"
+    },
+    {
+     "w": "T",
+     "t": "A souvenir? A fridge magnet? A little Eiffel Tower? Something you remember is a memory.",
+     "chip_ok": "A beautiful memory",
+     "icon": "🗼",
+     "lit": "souvenir = a magnet you buy"
+    },
+    {
+     "ask": "Quick test! How would you say it? Let me help you collect the table.",
+     "answer": "Let me help you clear the table."
+    }
+   ],
+   "intro": "The big moment: dinner at his parents' house. Lily is very nervous. And nervous people make mistakes!"
+  },
+  {
+   "name": "YOUR TEST",
+   "intro": "Now it's your turn! Fix each sentence before the timer ends!",
+   "scene": "quiz",
+   "quiz": [
+    [
+     "He's my half orange.",
+     "He's my soulmate."
+    ],
+    [
+     "I'm solitary.",
+     "I'm single."
+    ],
+    [
+     "My ancient boyfriend.",
+     "My ex-boyfriend."
+    ],
+    [
+     "Is the movie doubled?",
+     "Is the movie dubbed?"
+    ],
+    [
+     "Don't destroy the end!",
+     "Don't spoil the end!"
+    ],
+    [
+     "The fruits of the sea.",
+     "The seafood."
+    ],
+    [
+     "Bring the account, please.",
+     "Bring the check, please."
+    ],
+    [
+     "Nice to know you.",
+     "Nice to meet you."
+    ],
+    [
+     "My parents are severe.",
+     "My parents are strict."
+    ],
+    [
+     "Let me collect the table.",
+     "Let me clear the table."
+    ]
+   ],
+   "outro": [
+    {
+     "w": "T",
+     "t": "How many did you get right? Write your score in the comments!"
+    },
+    {
+     "w": "L",
+     "t": "Ten out of ten! Now I'm going to call my half orange... I mean, my soulmate!"
+    }
+   ]
+  }
+ ]
+}

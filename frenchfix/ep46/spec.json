@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#22d3ee",
+  "g2": "#083344",
+  "dk": "#031a22",
+  "awn": "#0891b2",
+  "awd": "#155e75",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "👓"
+  ]
+ },
+ "react": [
+  "😂",
+  "👓",
+  "😳",
+  "🙈",
+  "😅",
+  "🦇"
+ ],
+ "cover": {
+  "pill": "👓 CHEZ L'OPTICIEN",
+  "a": "Aveugle comme",
+  "b": "UNE CHAUVE-SOURIS ?!"
+ },
+ "hookTxt": "Aveugle comme… une chauve-souris ?! 🦇",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "Léa ! Tu ne m'as pas dit bonjour !",
+   "wrong": "Pardon ! Sans lunettes, je suis aveugle comme une chauve-souris !",
+   "c": "Une chauve-souris ?! Elle vole la nuit, elle ! En français, on dit : je suis myope comme une taupe !",
+   "dispb": "Pardon ! Sans lunettes, [[je suis aveugle comme une chauve-souris !]]",
+   "dispc": "Une chauve-souris ?! Elle vole la nuit, elle ! En français, on dit : {{je suis myope comme une taupe !}}",
+   "cw": "Aveugle comme une chauve-souris",
+   "cr": "Myope comme une taupe"
+  },
+  {
+   "a": "Bonjour ! Vous avez rendez-vous ?",
+   "wrong": "Oui, pour un examen des yeux.",
+   "c": "On ne va pas examiner tes yeux comme au musée ! Chez l'opticien, on dit : un examen de la vue.",
+   "dispb": "Oui, [[pour un examen des yeux.]]",
+   "dispc": "On ne va pas examiner tes yeux comme au musée ! Chez l'opticien, on dit : {{un examen de la vue.}}",
+   "cw": "Un examen des yeux",
+   "cr": "Un examen de la vue"
+  },
+  {
+   "a": "Vous préférez des lunettes ou autre chose ?",
+   "wrong": "Je voudrais des contacts, s'il vous plaît.",
+   "c": "Des contacts ? Tu veux mon numéro de téléphone ? Pour les yeux, on dit : des lentilles de contact !",
+   "dispb": "Je voudrais [[des contacts, s'il vous plaît.]]",
+   "dispc": "Des contacts ? Tu veux mon numéro de téléphone ? Pour les yeux, on dit : {{des lentilles de contact !}}",
+   "cw": "Des contacts",
+   "cr": "Des lentilles de contact"
+  },
+  {
+   "a": "Regardez ces lunettes rouges !",
+   "wrong": "Oh oui ! J'adore ce cadre !",
+   "c": "Un cadre ? Tu veux accrocher un tableau ? Pour des lunettes, on dit : cette monture !",
+   "dispb": "Oh oui ! [[J'adore ce cadre !]]",
+   "dispc": "Un cadre ? Tu veux accrocher un tableau ? Pour des lunettes, on dit : {{cette monture !}}",
+   "cw": "Ce cadre",
+   "cr": "Cette monture"
+  },
+  {
+   "a": "Elles vous vont ?",
+   "wrong": "Non, elles sont lâches.",
+   "c": "Lâches ? Elles ont peur ?! On dit : elles sont trop grandes.",
+   "dispb": "Non, [[elles sont lâches.]]",
+   "dispc": "Lâches ? Elles ont peur ?! On dit : {{elles sont trop grandes.}}",
+   "cw": "Elles sont lâches",
+   "cr": "Elles sont trop grandes"
+  },
+  {
+   "a": "Et celles-ci ?",
+   "wrong": "Parfait ! Est-ce que je regarde bien ?",
+   "c": "Tu regardes bien, oui ! Mais on dit : est-ce que ça me va ?",
+   "dispb": "Parfait ! [[Est-ce que je regarde bien ?]]",
+   "dispc": "Tu regardes bien, oui ! Mais on dit : {{est-ce que ça me va ?}}",
+   "cw": "Est-ce que je regarde bien ?",
+   "cr": "Est-ce que ça me va ?"
+  },
+  {
+   "a": "Et pour cet été, il vous faut autre chose ?",
+   "wrong": "Oui ! Des verres de soleil !",
+   "c": "Des verres ? Pour boire du soleil ?! On dit : des lunettes de soleil ! Allez, à bientôt !",
+   "dispb": "Oui ! [[Des verres de soleil !]]",
+   "dispc": "Des verres ? Pour boire du soleil ?! On dit : {{des lunettes de soleil !}} Allez, à bientôt !",
+   "cw": "Des verres de soleil",
+   "cr": "Des lunettes de soleil"
+  }
+ ]
+}

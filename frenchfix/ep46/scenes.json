@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Aveugle comme… une chauve-souris ?! 🦇",
+ "teaser": {
+  "wrong": "Aveugle comme une chauve-souris",
+  "right": "Myope comme une taupe",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#22d3ee",
+  "g2": "#083344",
+  "dk": "#031a22",
+  "awn": "#0891b2",
+  "awd": "#155e75",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "👓"
+  ]
+ },
+ "react": [
+  "😂",
+  "👓",
+  "😳",
+  "🙈",
+  "😅",
+  "🦇"
+ ],
+ "cover": {
+  "a": "Aveugle comme",
+  "pill": "👓 CHEZ L'OPTICIEN",
+  "b": "UNE CHAUVE-SOURIS ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Pardon ! Sans lunettes, [[je suis aveugle comme une chauve-souris !]]",
+  "tz2": "Une chauve-souris ?! Elle vole la nuit, elle ! En français, on dit : {{je suis myope comme une taupe !}}",
+  "1b": "Oui, [[pour un examen des yeux.]]",
+  "1c": "On ne va pas examiner tes yeux comme au musée ! Chez l'opticien, on dit : {{un examen de la vue.}}",
+  "2b": "Je voudrais [[des contacts, s'il vous plaît.]]",
+  "2c": "Des contacts ? Tu veux mon numéro de téléphone ? Pour les yeux, on dit : {{des lentilles de contact !}}",
+  "3b": "Oh oui ! [[J'adore ce cadre !]]",
+  "3c": "Un cadre ? Tu veux accrocher un tableau ? Pour des lunettes, on dit : {{cette monture !}}",
+  "4b": "Non, [[elles sont lâches.]]",
+  "4c": "Lâches ? Elles ont peur ?! On dit : {{elles sont trop grandes.}}",
+  "5b": "Parfait ! [[Est-ce que je regarde bien ?]]",
+  "5c": "Tu regardes bien, oui ! Mais on dit : {{est-ce que ça me va ?}}",
+  "6b": "Oui ! [[Des verres de soleil !]]",
+  "6c": "Des verres ? Pour boire du soleil ?! On dit : {{des lunettes de soleil !}} Allez, à bientôt !"
+ },
+ "dlg": [
+  {
+   "wrong": "Un examen des yeux",
+   "right": "Un examen de la vue"
+  },
+  {
+   "wrong": "Des contacts",
+   "right": "Des lentilles de contact"
+  },
+  {
+   "wrong": "Ce cadre",
+   "right": "Cette monture"
+  },
+  {
+   "wrong": "Elles sont lâches",
+   "right": "Elles sont trop grandes"
+  },
+  {
+   "wrong": "Est-ce que je regarde bien ?",
+   "right": "Est-ce que ça me va ?"
+  },
+  {
+   "wrong": "Des verres de soleil",
+   "right": "Des lunettes de soleil"
+  }
+ ]
+}

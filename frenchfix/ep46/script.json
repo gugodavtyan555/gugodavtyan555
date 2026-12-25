@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Pardon ! Sans lunettes, je suis aveugle comme une chauve-souris !",
+   "pause": 0.15,
+   "say": "Pardon ! Sans lunettes, je suis aveugle comme une chauve-souris !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Une chauve-souris ?! Elle vole la nuit, elle ! En français, on dit : je suis myope comme une taupe !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Bonjour ! Vous avez rendez-vous ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Oui, pour un examen des yeux.",
+   "pause": 0.2,
+   "say": "Oui, pour un examen des yeux."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "On ne va pas examiner tes yeux comme au musée ! Chez l'opticien, on dit : un examen de la vue.",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Vous préférez des lunettes ou autre chose ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Je voudrais des contacts, s'il vous plaît.",
+   "pause": 0.2,
+   "say": "Je voudrais des contacts, s'il vous plaît."
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Des contacts ? Tu veux mon numéro de téléphone ? Pour les yeux, on dit : des lentilles de contact !",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Regardez ces lunettes rouges !",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oh oui ! J'adore ce cadre !",
+   "pause": 0.2,
+   "say": "Oh oui ! J'adore ce cadre !"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Un cadre ? Tu veux accrocher un tableau ? Pour des lunettes, on dit : cette monture !",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Elles vous vont ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Non, elles sont lâches.",
+   "pause": 0.15,
+   "say": "Non, elles sont lâches."
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Lâches ? Elles ont peur ?! On dit : elles sont trop grandes.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Et celles-ci ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Parfait ! Est-ce que je regarde bien ?",
+   "pause": 0.15,
+   "say": "Parfait ! Est-ce que je regarde bien ?"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Tu regardes bien, oui ! Mais on dit : est-ce que ça me va ?",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Et pour cet été, il vous faut autre chose ?",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Oui ! Des verres de soleil !",
+   "pause": 0.2,
+   "say": "Oui ! Des verres de soleil !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Des verres ? Pour boire du soleil ?! On dit : des lunettes de soleil ! Allez, à bientôt !",
+   "pause": 0.2
+  }
+ ]
+}

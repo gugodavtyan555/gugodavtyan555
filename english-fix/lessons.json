@@ -2120,5 +2120,126 @@
     "t": "He hung up. The line is busy again. Not occupied, Ben. Busy!"
    }
   ]
+ },
+ {
+  "id": "books7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "READ HIS DIARY?!",
+   "bad": "I read the diary",
+   "good": "I read the newspaper",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, every morning I read the [[diary]] with my coffee.",
+    "chip": "I read the diary",
+    "hook": "WHOSE SECRETS?!"
+   },
+   {
+    "w": "T",
+    "t": "The diary?! Your sister's secrets? Terrible! You mean the newspaper.",
+    "chip_ok": "I read the newspaper"
+   },
+   {
+    "w": "T",
+    "t": "Okay! Let's go to the bookstore.",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "I love books from this [[editorial]].",
+    "chip": "This editorial"
+   },
+   {
+    "w": "T",
+    "t": "An editorial is an opinion article in a newspaper! The company that makes books is a publisher.",
+    "chip_ok": "This publisher"
+   },
+   {
+    "w": "T",
+    "t": "What do you like to read?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "I love [[black novels]]!",
+    "chip": "Black novels"
+   },
+   {
+    "w": "T",
+    "t": "Black novels? Black pages? Read them in the dark? Detective stories are crime novels.",
+    "chip_ok": "Crime novels"
+   },
+   {
+    "w": "T",
+    "t": "And your sister?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "She only reads [[pink novels]].",
+    "chip": "Pink novels"
+   },
+   {
+    "w": "T",
+    "t": "Pink novels? Pink paper? Love stories with kisses are romance novels.",
+    "chip_ok": "Romance novels"
+   },
+   {
+    "w": "T",
+    "t": "Who's your favorite?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "The main [[personage]] is so funny!",
+    "chip": "The main personage"
+   },
+   {
+    "w": "T",
+    "t": "Personage? A fancy word for a VIP! A person in a story is a character.",
+    "chip_ok": "The main character"
+   },
+   {
+    "w": "T",
+    "t": "Are you buying the next one?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Yes, the second [[tome]].",
+    "chip": "The second tome"
+   },
+   {
+    "w": "T",
+    "t": "A tome? A giant heavy book for wizards? The second book in a series is volume two.",
+    "chip_ok": "Volume two"
+   },
+   {
+    "w": "T",
+    "t": "Anything else?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "And a cute [[page marker]].",
+    "chip": "A page marker"
+   },
+   {
+    "w": "T",
+    "t": "A page marker? Sounds like a yellow pen! The little card that keeps your page is a bookmark.",
+    "chip_ok": "A bookmark"
+   },
+   {
+    "w": "L",
+    "t": "Perfect! Crime novels and a bookmark. And no reading diaries!"
+   }
+  ]
  }
 ]

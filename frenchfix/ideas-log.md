@@ -66,3 +66,4 @@ Format: date · status · title · hook · formula/theme
   · camping: mettre en haut la tente→monter, sac de dormir→sac de couchage, un plus léger→briquet, moustique m'a mordue→piquée, toaster les marshmallows→griller des guimauves, étoile tirante→filante, dors serré→fais de beaux rêves
   · zoo: long nez→trompe, pingouins→manchots, lignes→rayures, endangée→en voie de disparition, change sa peau→fait sa mue, sac du kangourou→poche, ouvre sa queue→fait la roue
   · jardin: doigts verts→main verte, saleté→terre, faucheuse→tondeuse, herbes méchantes→mauvaises herbes, fleurs de soleil→tournesols, peigne pour les feuilles→râteau, endroit heureux→petit coin de paradis
+2026-12-25 · PRODUCED (ep46 Short 65.9 s, no music, voices cleaned) · 👓 Chez l'opticien: aveugle comme une chauve-souris→myope comme une taupe, examen des yeux→de la vue, contacts→lentilles de contact, cadre→monture, lâches→trop grandes, je regarde bien→ça me va, verres de soleil→lunettes de soleil

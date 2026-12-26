@@ -2241,5 +2241,126 @@
     "t": "Perfect! Crime novels and a bookmark. And no reading diaries!"
    }
   ]
+ },
+ {
+  "id": "taxi7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "WHAT PARADE?!",
+   "bad": "Stop at the parade",
+   "good": "Stop at the bus stop",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Driver, please stop at the next bus [[parade]]!",
+    "chip": "Stop at the parade",
+    "hook": "WITH A MARCHING BAND?!"
+   },
+   {
+    "w": "T",
+    "t": "A parade?! With music and balloons and a marching band? Where? You mean the bus stop.",
+    "chip_ok": "Stop at the bus stop"
+   },
+   {
+    "w": "T",
+    "t": "Okay, where do we go?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "First, go [[right]]. Don't turn!",
+    "chip": "Go right, don't turn"
+   },
+   {
+    "w": "T",
+    "t": "Right? But right is a turn! You can't go right without turning! If you don't turn, you go straight.",
+    "chip_ok": "Go straight"
+   },
+   {
+    "w": "T",
+    "t": "Then?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "Stop at the red [[semaphore]].",
+    "chip": "The red semaphore"
+   },
+   {
+    "w": "T",
+    "t": "A semaphore? Sailors waving flags on a ship? Ahoy! Red, yellow, green is a traffic light.",
+    "chip_ok": "The red traffic light"
+   },
+   {
+    "w": "T",
+    "t": "And after the light?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "Turn left at the [[rotunda]].",
+    "chip": "At the rotunda"
+   },
+   {
+    "w": "T",
+    "t": "A rotunda? A big building with a dome? Do I drive inside? It's a roundabout.",
+    "chip_ok": "At the roundabout"
+   },
+   {
+    "w": "T",
+    "t": "Can I turn here?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "No! It's [[unique sense]].",
+    "chip": "It's unique sense"
+   },
+   {
+    "w": "T",
+    "t": "Unique sense? Like a special sixth sense? A street for one direction is a one-way street.",
+    "chip_ok": "It's a one-way street"
+   },
+   {
+    "w": "T",
+    "t": "Oh no, the road is closed!",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Take the [[deviation]].",
+    "chip": "Take the deviation"
+   },
+   {
+    "w": "T",
+    "t": "Deviation? That's a boring math word! Standard deviation! The other road around is a detour.",
+    "chip_ok": "Take the detour"
+   },
+   {
+    "w": "T",
+    "t": "Here we are!",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Drop me at the [[zebra pass]].",
+    "chip": "At the zebra pass"
+   },
+   {
+    "w": "T",
+    "t": "A zebra pass? Are zebras crossing the street? The white lines for people are a crosswalk.",
+    "chip_ok": "At the crosswalk"
+   },
+   {
+    "w": "L",
+    "t": "Thanks! Go straight, roundabout, detour. And no parades today!"
+   }
+  ]
  }
 ]

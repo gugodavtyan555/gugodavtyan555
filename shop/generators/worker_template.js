@@ -93,13 +93,12 @@ h2{margin-top:28px;font-size:18px}table{border-collapse:collapse;width:100%;back
 const xml = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));
 
 function pinsFeed(url, slug) {
-  const list = FEEDS[slug].items;
-  const day = Math.max(0, Math.floor((Date.now() - RSS_START_DATE) / 86400000));
-  const last = Math.min(list.length - 1, day);
+  const day = Math.floor((Date.now() - RSS_START_DATE) / 86400000);
+  const released = FEEDS[slug].items.filter(([, d]) => d <= day).slice(-RSS_WINDOW).reverse();
   const items = [];
-  for (let k = last; k >= Math.max(0, last - RSS_WINDOW + 1); k--) {
-    const pin = PINS[list[k]];
-    const date = new Date(RSS_START_DATE + k * 86400000).toUTCString();
+  for (const [pos, d] of released) {
+    const pin = PINS[pos];
+    const date = new Date(RSS_START_DATE + d * 86400000).toUTCString();
     const desc = pin.description + (pin.keywords ? ` Ideas for: ${pin.keywords}.` : '');
     const guid = pin.image_url.split('/').pop().replace(/\.jpg$/, '');
     items.push(`<item><title>${xml(pin.title)}</title><link>${xml(pin.link)}</link><description>${xml(desc)}</description>

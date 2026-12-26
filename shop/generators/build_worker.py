@@ -45,12 +45,20 @@ def main():
     # 123-147 were published by the Make scenario; 148 went into the first feed (/pins.xml); 55-122 (Make idle,
     # Nov 23 - Dec 9) and 149+ (Make stopped Dec 15) were never created.
     raw = json.loads((ROOT / "pins" / "pins.json").read_text())
+    # Each item is [queue position, release day]; day 0 = 2026-12-17 (RSS_START_DATE in the worker), one per day per
+    # board. Pins added later (positions 232+, Dec 26 refill) start no earlier than REFILL_DAY so they are not all
+    # released at once on boards whose feed had already run out.
+    REFILL_DAY = 9  # 2026-12-26
     feeds = {}
     for i, x in enumerate(raw):
         if 55 <= i <= 122 or i >= 149:
             slug = re.sub(r"[^a-z0-9]+", "-", x["board"].lower()).strip("-")
-            feeds.setdefault(slug, {"board": x["board"], "items": []})["items"].append(i)
-    feeds["_all"] = {"board": "", "items": [148]}  # /pins.xml: frozen at the one pin it already released
+            items = feeds.setdefault(slug, {"board": x["board"], "items": []})["items"]
+            day = items[-1][1] + 1 if items else 0
+            if i >= 232:
+                day = max(day, REFILL_DAY)
+            items.append([i, day])
+    feeds["_all"] = {"board": "", "items": [[148, 0]]}  # /pins.xml: frozen at the one pin it already released
     js = js.replace("/*FILES*/", json.dumps(files), 1).replace("/*GO*/", json.dumps(go), 1).replace("/*PINS*/", json.dumps(pins), 1)
     js = js.replace("/*FEEDS*/", json.dumps(feeds), 1)
     OUT.parent.mkdir(exist_ok=True)

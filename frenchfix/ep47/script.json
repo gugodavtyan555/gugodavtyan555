@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Oui ! Ce soir, j'ai un rendez-vous, et je dois ferrer ma chemise !",
+   "pause": 0.15,
+   "say": "Oui ! Ce soir, j'ai un rendez-vous, et je dois ferrer ma chemise !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Ferrer ?! Comme un cheval ?! Pour une chemise, on dit : je dois repasser ma chemise !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Tu as tout ce qu'il faut pour la machine ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Non, j'ai oublié le savon pour les vêtements !",
+   "pause": 0.2,
+   "say": "Non, j'ai oublié le savon pour les vêtements !"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Le savon, c'est pour les mains ! Pour la machine, on dit : la lessive !",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Tiens, prends la mienne. Et autre chose ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Oui, tu as du ramollisseur de tissu ?",
+   "pause": 0.2,
+   "say": "Oui, tu as du ramollisseur de tissu ?"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Du ramollisseur ?! Ça fait peur ! Pour un linge tout doux, on dit : de l'adoucissant !",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et tes vêtements sales, ils sont où ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Ils sont dans le panier sale.",
+   "pause": 0.2,
+   "say": "Ils sont dans le panier sale."
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Le panier n'est pas sale, c'est le linge ! On dit : le panier à linge.",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Oh non… regarde ton pull !",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Oh non ! Il s'est contracté !",
+   "pause": 0.15,
+   "say": "Oh non ! Il s'est contracté !"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Contracté ? C'est un muscle ? On dit : il a rétréci !",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Et maintenant, ça sèche où ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Où est le sécheur ?",
+   "pause": 0.15,
+   "say": "Où, est le sécheur ?"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Presque ! La machine, c'est : le sèche-linge !",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Voilà ! Tout est sec. Tu es contente ?",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Non… regarde, ma chemise est toute ridée !",
+   "pause": 0.2,
+   "say": "Non… regarde, ma chemise, est toute ridée !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Ridée ? Elle est vieille, ta chemise ?! Pour un tissu, on dit : elle est toute froissée ! Allez, au fer !",
+   "pause": 0.2
+  }
+ ]
+}

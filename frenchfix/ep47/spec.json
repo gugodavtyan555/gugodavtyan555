@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#818cf8",
+  "g2": "#1e1b4b",
+  "dk": "#0b0a26",
+  "awn": "#4f46e5",
+  "awd": "#312e81",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🧺"
+  ]
+ },
+ "react": [
+  "😂",
+  "🧺",
+  "😳",
+  "🙈",
+  "😅",
+  "🐴"
+ ],
+ "cover": {
+  "pill": "🧺 À LA LAVERIE",
+  "a": "Elle veut",
+  "b": "FERRER SA CHEMISE ?!"
+ },
+ "hookTxt": "Ferrer sa chemise… comme un cheval ?! 🐴",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "Léa ! Tu es pressée ?",
+   "wrong": "Oui ! Ce soir, j'ai un rendez-vous, et je dois ferrer ma chemise !",
+   "c": "Ferrer ?! Comme un cheval ?! Pour une chemise, on dit : je dois repasser ma chemise !",
+   "dispb": "Oui ! Ce soir, j'ai un rendez-vous, et [[je dois ferrer ma chemise !]]",
+   "dispc": "Ferrer ?! Comme un cheval ?! Pour une chemise, on dit : {{je dois repasser ma chemise !}}",
+   "cw": "Ferrer ma chemise",
+   "cr": "Repasser ma chemise"
+  },
+  {
+   "a": "Tu as tout ce qu'il faut pour la machine ?",
+   "wrong": "Non, j'ai oublié le savon pour les vêtements !",
+   "c": "Le savon, c'est pour les mains ! Pour la machine, on dit : la lessive !",
+   "dispb": "Non, j'ai oublié [[le savon pour les vêtements !]]",
+   "dispc": "Le savon, c'est pour les mains ! Pour la machine, on dit : {{la lessive !}}",
+   "cw": "Le savon pour les vêtements",
+   "cr": "La lessive"
+  },
+  {
+   "a": "Tiens, prends la mienne. Et autre chose ?",
+   "wrong": "Oui, tu as du ramollisseur de tissu ?",
+   "c": "Du ramollisseur ?! Ça fait peur ! Pour un linge tout doux, on dit : de l'adoucissant !",
+   "dispb": "Oui, tu as [[du ramollisseur de tissu ?]]",
+   "dispc": "Du ramollisseur ?! Ça fait peur ! Pour un linge tout doux, on dit : {{de l'adoucissant !}}",
+   "cw": "Du ramollisseur de tissu",
+   "cr": "De l'adoucissant"
+  },
+  {
+   "a": "Et tes vêtements sales, ils sont où ?",
+   "wrong": "Ils sont dans le panier sale.",
+   "c": "Le panier n'est pas sale, c'est le linge ! On dit : le panier à linge.",
+   "dispb": "Ils sont [[dans le panier sale.]]",
+   "dispc": "Le panier n'est pas sale, c'est le linge ! On dit : {{le panier à linge.}}",
+   "cw": "Le panier sale",
+   "cr": "Le panier à linge"
+  },
+  {
+   "a": "Oh non… regarde ton pull !",
+   "wrong": "Oh non ! Il s'est contracté !",
+   "c": "Contracté ? C'est un muscle ? On dit : il a rétréci !",
+   "dispb": "Oh non ! [[Il s'est contracté !]]",
+   "dispc": "Contracté ? C'est un muscle ? On dit : {{il a rétréci !}}",
+   "cw": "Il s'est contracté",
+   "cr": "Il a rétréci"
+  },
+  {
+   "a": "Et maintenant, ça sèche où ?",
+   "wrong": "Où est le sécheur ?",
+   "c": "Presque ! La machine, c'est : le sèche-linge !",
+   "dispb": "Où est [[le sécheur ?]]",
+   "dispc": "Presque ! La machine, c'est : {{le sèche-linge !}}",
+   "cw": "Le sécheur",
+   "cr": "Le sèche-linge"
+  },
+  {
+   "a": "Voilà ! Tout est sec. Tu es contente ?",
+   "wrong": "Non… regarde, ma chemise est toute ridée !",
+   "c": "Ridée ? Elle est vieille, ta chemise ?! Pour un tissu, on dit : elle est toute froissée ! Allez, au fer !",
+   "dispb": "Non… regarde, [[ma chemise est toute ridée !]]",
+   "dispc": "Ridée ? Elle est vieille, ta chemise ?! Pour un tissu, on dit : {{elle est toute froissée !}} Allez, au fer !",
+   "cw": "Ma chemise est ridée",
+   "cr": "Ma chemise est froissée"
+  }
+ ]
+}

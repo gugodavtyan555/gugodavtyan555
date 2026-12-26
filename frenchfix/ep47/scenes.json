@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Ferrer sa chemise… comme un cheval ?! 🐴",
+ "teaser": {
+  "wrong": "Ferrer ma chemise",
+  "right": "Repasser ma chemise",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#818cf8",
+  "g2": "#1e1b4b",
+  "dk": "#0b0a26",
+  "awn": "#4f46e5",
+  "awd": "#312e81",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🧺"
+  ]
+ },
+ "react": [
+  "😂",
+  "🧺",
+  "😳",
+  "🙈",
+  "😅",
+  "🐴"
+ ],
+ "cover": {
+  "a": "Elle veut",
+  "pill": "🧺 À LA LAVERIE",
+  "b": "FERRER SA CHEMISE ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Oui ! Ce soir, j'ai un rendez-vous, et [[je dois ferrer ma chemise !]]",
+  "tz2": "Ferrer ?! Comme un cheval ?! Pour une chemise, on dit : {{je dois repasser ma chemise !}}",
+  "1b": "Non, j'ai oublié [[le savon pour les vêtements !]]",
+  "1c": "Le savon, c'est pour les mains ! Pour la machine, on dit : {{la lessive !}}",
+  "2b": "Oui, tu as [[du ramollisseur de tissu ?]]",
+  "2c": "Du ramollisseur ?! Ça fait peur ! Pour un linge tout doux, on dit : {{de l'adoucissant !}}",
+  "3b": "Ils sont [[dans le panier sale.]]",
+  "3c": "Le panier n'est pas sale, c'est le linge ! On dit : {{le panier à linge.}}",
+  "4b": "Oh non ! [[Il s'est contracté !]]",
+  "4c": "Contracté ? C'est un muscle ? On dit : {{il a rétréci !}}",
+  "5b": "Où est [[le sécheur ?]]",
+  "5c": "Presque ! La machine, c'est : {{le sèche-linge !}}",
+  "6b": "Non… regarde, [[ma chemise est toute ridée !]]",
+  "6c": "Ridée ? Elle est vieille, ta chemise ?! Pour un tissu, on dit : {{elle est toute froissée !}} Allez, au fer !"
+ },
+ "dlg": [
+  {
+   "wrong": "Le savon pour les vêtements",
+   "right": "La lessive"
+  },
+  {
+   "wrong": "Du ramollisseur de tissu",
+   "right": "De l'adoucissant"
+  },
+  {
+   "wrong": "Le panier sale",
+   "right": "Le panier à linge"
+  },
+  {
+   "wrong": "Il s'est contracté",
+   "right": "Il a rétréci"
+  },
+  {
+   "wrong": "Le sécheur",
+   "right": "Le sèche-linge"
+  },
+  {
+   "wrong": "Ma chemise est ridée",
+   "right": "Ma chemise est froissée"
+  }
+ ]
+}

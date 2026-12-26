@@ -31,7 +31,7 @@
   {
    "id": "1c",
    "lang": "fr",
-   "text": "Le savon, c'est pour les mains ! Pour la machine, on dit : la lessive !",
+   "text": "Le savon, c'est pour les mains, pas pour les chaussettes ! Pour la machine, on dit : la lessive !",
    "pause": 0.35
   },
   {
@@ -50,7 +50,7 @@
   {
    "id": "2c",
    "lang": "fr",
-   "text": "Du ramollisseur ?! Ça fait peur ! Pour un linge tout doux, on dit : de l'adoucissant !",
+   "text": "Du ramollisseur ?! On dirait un produit de science-fiction ! Pour un linge tout doux, on dit : de l'adoucissant !",
    "pause": 0.35
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "3c",
    "lang": "fr",
-   "text": "Le panier n'est pas sale, c'est le linge ! On dit : le panier à linge.",
+   "text": "Le panier n'est pas sale, Léa, c'est le linge qui est sale ! On dit : le panier à linge.",
    "pause": 0.35
   },
   {

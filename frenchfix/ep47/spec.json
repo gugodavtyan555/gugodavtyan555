@@ -42,27 +42,27 @@
   {
    "a": "Tu as tout ce qu'il faut pour la machine ?",
    "wrong": "Non, j'ai oublié le savon pour les vêtements !",
-   "c": "Le savon, c'est pour les mains ! Pour la machine, on dit : la lessive !",
+   "c": "Le savon, c'est pour les mains, pas pour les chaussettes ! Pour la machine, on dit : la lessive !",
    "dispb": "Non, j'ai oublié [[le savon pour les vêtements !]]",
-   "dispc": "Le savon, c'est pour les mains ! Pour la machine, on dit : {{la lessive !}}",
+   "dispc": "Le savon, c'est pour les mains, pas pour les chaussettes ! Pour la machine, on dit : {{la lessive !}}",
    "cw": "Le savon pour les vêtements",
    "cr": "La lessive"
   },
   {
    "a": "Tiens, prends la mienne. Et autre chose ?",
    "wrong": "Oui, tu as du ramollisseur de tissu ?",
-   "c": "Du ramollisseur ?! Ça fait peur ! Pour un linge tout doux, on dit : de l'adoucissant !",
+   "c": "Du ramollisseur ?! On dirait un produit de science-fiction ! Pour un linge tout doux, on dit : de l'adoucissant !",
    "dispb": "Oui, tu as [[du ramollisseur de tissu ?]]",
-   "dispc": "Du ramollisseur ?! Ça fait peur ! Pour un linge tout doux, on dit : {{de l'adoucissant !}}",
+   "dispc": "Du ramollisseur ?! On dirait un produit de science-fiction ! Pour un linge tout doux, on dit : {{de l'adoucissant !}}",
    "cw": "Du ramollisseur de tissu",
    "cr": "De l'adoucissant"
   },
   {
    "a": "Et tes vêtements sales, ils sont où ?",
    "wrong": "Ils sont dans le panier sale.",
-   "c": "Le panier n'est pas sale, c'est le linge ! On dit : le panier à linge.",
+   "c": "Le panier n'est pas sale, Léa, c'est le linge qui est sale ! On dit : le panier à linge.",
    "dispb": "Ils sont [[dans le panier sale.]]",
-   "dispc": "Le panier n'est pas sale, c'est le linge ! On dit : {{le panier à linge.}}",
+   "dispc": "Le panier n'est pas sale, Léa, c'est le linge qui est sale ! On dit : {{le panier à linge.}}",
    "cw": "Le panier sale",
    "cr": "Le panier à linge"
   },

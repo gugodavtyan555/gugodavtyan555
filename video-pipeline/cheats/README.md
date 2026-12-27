@@ -1,4 +1,4 @@
-# GTA ГИД — Чит-коды в GTA 6 (Short, 1:00)
+# GTA ГИД — Чит-коды в GTA 6 (Short, 1:02)
 
 ## Վերնագիր (YouTube/TikTok → Title)
 Чит-коды в GTA 6: как открыть и ввести 🔓
@@ -26,7 +26,7 @@ GTA 6, ГТА 6, чит коды GTA 6, читы GTA 6, GTA 6 читы, как �
 ---
 ## Աղբյուրներ և լիցենզիաներ (պահիր, եթե copyright հարց լինի)
 - Կադրեր: միայն Rockstar Games-ի պաշտոնական մեդիա — GTAVI_Out_Now.mp4, GTAVI_Launch_Trailer.mp4, GTAVI_Screenshots.zip (media-rockstargames-com.akamaized.net, rockstargames.com/VI/media էջից)
-- Ձայն: Qwen3-TTS (Alibaba Qwen) — Apache 2.0 լիցենզիա, կոմերցիոն օգտագործումը թույլատրված է. ձայնի տեմբրը վերցված է Piper «denis» ձայնից (CC0 տվյալներ, ազատ օգտագործման), իրական հայտնի մարդու ձայն չի կլոնավորվել
+- Ձայն: Qwen3-TTS (Alibaba Qwen) — Apache 2.0 լիցենզիա, կոմերցիոն օգտագործումը թույլատրված է. ձայնը ստեղծված է Qwen3-TTS VoiceDesign-ով (սինթետիկ ձայն, իրական մարդու ձայն չի կլոնավորվել), մշակված եթերային շղթայով, ձայնաչափը -14 LUFS
 - Երաժշտություն և SFX: ամբողջովին կոդով սինթեզված (music.py), առանց սեմփլերի — copyright չկա
 - Փաստեր: dotesports.com/gta/guides/gta-6-cheats, shacknews.com/article/151400/gta6-how-unlock-cheats, keengamer.com (GTA 6 all cheat codes), theloadout.com (gta-6-cheats-all-61-codes)
 - YouTube «Altered content»: պետք չէ (AI պատկեր չկա, միայն AI ձայն)

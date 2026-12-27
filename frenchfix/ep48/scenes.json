@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Des chiens chauds… chez le boucher ?! 🐶",
+ "teaser": {
+  "wrong": "Des chiens chauds",
+  "right": "Des saucisses pour hot-dogs",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#f87171",
+  "g2": "#450a0a",
+  "dk": "#1c0404",
+  "awn": "#dc2626",
+  "awd": "#7f1d1d",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🥩"
+  ]
+ },
+ "react": [
+  "😂",
+  "🥩",
+  "😳",
+  "🙈",
+  "😅",
+  "🐶"
+ ],
+ "cover": {
+  "a": "Elle demande",
+  "pill": "🥩 CHEZ LE BOUCHER",
+  "b": "DES CHIENS CHAUDS ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Bonjour ! [[Vous avez des chiens chauds ?]]",
+  "tz2": "Des chiens chauds ?! Chez le boucher ?! Pauvres toutous ! On dit : {{des saucisses pour hot-dogs !}}",
+  "1b": "Je voudrais [[de la viande de vache.]]",
+  "1c": "De la vache ? Avec ses cloches et son lait ? Chez le boucher, on dit : {{du bœuf !}}",
+  "2b": "Je voudrais [[de la poitrine de poulet.]]",
+  "2c": "La poitrine, c'est un peu bizarre, même pour un poulet ! On dit : {{du blanc de poulet !}}",
+  "3b": "Oui ! Donnez-moi [[des côtes de bébé mouton.]]",
+  "3c": "Bébé mouton ?! Oh, le pauvre petit ! Le jeune mouton, ça s'appelle : {{de l'agneau !}}",
+  "4b": "Je prends [[de la viande moulue.]]",
+  "4c": "Moulue ? Comme le café ? On dit : {{de la viande hachée.}}",
+  "5b": "C'est [[pour quatre peuples !]]",
+  "5c": "Quatre peuples ? Toute l'Europe ?! On dit : {{pour quatre personnes.}}",
+  "6b": "Voilà vingt euros. [[Gardez le change !]]",
+  "6c": "Le change ? On n'est pas à la banque ! On dit : {{gardez la monnaie !}} Merci, mademoiselle !"
+ },
+ "dlg": [
+  {
+   "wrong": "De la viande de vache",
+   "right": "Du bœuf"
+  },
+  {
+   "wrong": "De la poitrine de poulet",
+   "right": "Du blanc de poulet"
+  },
+  {
+   "wrong": "Des côtes de bébé mouton",
+   "right": "Des côtes d'agneau"
+  },
+  {
+   "wrong": "De la viande moulue",
+   "right": "De la viande hachée"
+  },
+  {
+   "wrong": "Pour quatre peuples",
+   "right": "Pour quatre personnes"
+  },
+  {
+   "wrong": "Gardez le change",
+   "right": "Gardez la monnaie"
+  }
+ ]
+}

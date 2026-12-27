@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Bonjour ! Vous avez des chiens chauds ?",
+   "pause": 0.15,
+   "say": "Bonjour ! Vous avez des chiens chauds ?"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Des chiens chauds ?! Chez le boucher ?! Pauvres toutous ! On dit : des saucisses pour hot-dogs !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Ah, d'accord ! Et avec ça ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Je voudrais de la viande de vache.",
+   "pause": 0.2,
+   "say": "Je voudrais de la viande de vache."
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "De la vache ? Avec ses cloches et son lait ? Chez le boucher, on dit : du bœuf !",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Très bien. Et pour le poulet ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Je voudrais de la poitrine de poulet.",
+   "pause": 0.2,
+   "say": "Je voudrais de la poitrine de poulet."
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "La poitrine, c'est un peu bizarre, même pour un poulet ! On dit : du blanc de poulet !",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Vous faites un plat spécial ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Oui ! Donnez-moi des côtes de bébé mouton.",
+   "pause": 0.2,
+   "say": "Oui ! Donnez-moi des côtes de bébé mouton."
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Bébé mouton ?! Oh, le pauvre petit ! Le jeune mouton, ça s'appelle : de l'agneau !",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Et pour les boulettes ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Je prends de la viande moulue.",
+   "pause": 0.15,
+   "say": "Je prends de la viande moulue."
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Moulue ? Comme le café ? On dit : de la viande hachée.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "C'est pour combien de personnes ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "C'est pour quatre peuples !",
+   "pause": 0.15,
+   "say": "C'est pour quatre peuples !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Quatre peuples ? Toute l'Europe ?! On dit : pour quatre personnes.",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Ça fait dix-huit euros, s'il vous plaît.",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Voilà vingt euros. Gardez le change !",
+   "pause": 0.2,
+   "say": "Voilà vingt euros. Gardez le change !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Le change ? On n'est pas à la banque ! On dit : gardez la monnaie ! Merci, mademoiselle !",
+   "pause": 0.2
+  }
+ ]
+}

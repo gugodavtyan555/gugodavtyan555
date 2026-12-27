@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#f87171",
+  "g2": "#450a0a",
+  "dk": "#1c0404",
+  "awn": "#dc2626",
+  "awd": "#7f1d1d",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🥩"
+  ]
+ },
+ "react": [
+  "😂",
+  "🥩",
+  "😳",
+  "🙈",
+  "😅",
+  "🐶"
+ ],
+ "cover": {
+  "pill": "🥩 CHEZ LE BOUCHER",
+  "a": "Elle demande",
+  "b": "DES CHIENS CHAUDS ?!"
+ },
+ "hookTxt": "Des chiens chauds… chez le boucher ?! 🐶",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "Bonjour, mademoiselle ! Qu'est-ce que je vous sers ?",
+   "wrong": "Bonjour ! Vous avez des chiens chauds ?",
+   "c": "Des chiens chauds ?! Chez le boucher ?! Pauvres toutous ! On dit : des saucisses pour hot-dogs !",
+   "dispb": "Bonjour ! [[Vous avez des chiens chauds ?]]",
+   "dispc": "Des chiens chauds ?! Chez le boucher ?! Pauvres toutous ! On dit : {{des saucisses pour hot-dogs !}}",
+   "cw": "Des chiens chauds",
+   "cr": "Des saucisses pour hot-dogs"
+  },
+  {
+   "a": "Ah, d'accord ! Et avec ça ?",
+   "wrong": "Je voudrais de la viande de vache.",
+   "c": "De la vache ? Avec ses cloches et son lait ? Chez le boucher, on dit : du bœuf !",
+   "dispb": "Je voudrais [[de la viande de vache.]]",
+   "dispc": "De la vache ? Avec ses cloches et son lait ? Chez le boucher, on dit : {{du bœuf !}}",
+   "cw": "De la viande de vache",
+   "cr": "Du bœuf"
+  },
+  {
+   "a": "Très bien. Et pour le poulet ?",
+   "wrong": "Je voudrais de la poitrine de poulet.",
+   "c": "La poitrine, c'est un peu bizarre, même pour un poulet ! On dit : du blanc de poulet !",
+   "dispb": "Je voudrais [[de la poitrine de poulet.]]",
+   "dispc": "La poitrine, c'est un peu bizarre, même pour un poulet ! On dit : {{du blanc de poulet !}}",
+   "cw": "De la poitrine de poulet",
+   "cr": "Du blanc de poulet"
+  },
+  {
+   "a": "Vous faites un plat spécial ?",
+   "wrong": "Oui ! Donnez-moi des côtes de bébé mouton.",
+   "c": "Bébé mouton ?! Oh, le pauvre petit ! Le jeune mouton, ça s'appelle : de l'agneau !",
+   "dispb": "Oui ! Donnez-moi [[des côtes de bébé mouton.]]",
+   "dispc": "Bébé mouton ?! Oh, le pauvre petit ! Le jeune mouton, ça s'appelle : {{de l'agneau !}}",
+   "cw": "Des côtes de bébé mouton",
+   "cr": "Des côtes d'agneau"
+  },
+  {
+   "a": "Et pour les boulettes ?",
+   "wrong": "Je prends de la viande moulue.",
+   "c": "Moulue ? Comme le café ? On dit : de la viande hachée.",
+   "dispb": "Je prends [[de la viande moulue.]]",
+   "dispc": "Moulue ? Comme le café ? On dit : {{de la viande hachée.}}",
+   "cw": "De la viande moulue",
+   "cr": "De la viande hachée"
+  },
+  {
+   "a": "C'est pour combien de personnes ?",
+   "wrong": "C'est pour quatre peuples !",
+   "c": "Quatre peuples ? Toute l'Europe ?! On dit : pour quatre personnes.",
+   "dispb": "C'est [[pour quatre peuples !]]",
+   "dispc": "Quatre peuples ? Toute l'Europe ?! On dit : {{pour quatre personnes.}}",
+   "cw": "Pour quatre peuples",
+   "cr": "Pour quatre personnes"
+  },
+  {
+   "a": "Ça fait dix-huit euros, s'il vous plaît.",
+   "wrong": "Voilà vingt euros. Gardez le change !",
+   "c": "Le change ? On n'est pas à la banque ! On dit : gardez la monnaie ! Merci, mademoiselle !",
+   "dispb": "Voilà vingt euros. [[Gardez le change !]]",
+   "dispc": "Le change ? On n'est pas à la banque ! On dit : {{gardez la monnaie !}} Merci, mademoiselle !",
+   "cw": "Gardez le change",
+   "cr": "Gardez la monnaie"
+  }
+ ]
+}

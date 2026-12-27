@@ -25,6 +25,10 @@ const BLOG_PRODUCT = {
 };
 
 const BOARDS = {
+  'vision-board-kit-2027': 'Vision Board 2027',
+  'glow-up-challenge-2027': 'Vision Board 2027',
+  'reading-journal': 'Reading Journal Ideas',
+  'coquette-wall-art': 'Coquette Aesthetic',
   'word-search-large-print': 'Puzzle Books',
   'sudoku-puzzle-book': 'Puzzle Books',
   'mazes-for-kids': 'Puzzle Books',
@@ -497,6 +501,35 @@ const PINS20 = [
   ['habit-tracker-2027', 'Weekly Habit Tracker Printable', 'Simple circles', 'Fill in a circle each day you do a habit.', 'weekly habit tracker, habit printable, routines, self discipline'],
 ];
 
+// Batch 21 (Dec 27, 2026): trend printables in the soft aesthetic style.
+const PINS21 = [
+  ['vision-board-kit-2027', '2027 Vision Board Kit', 'printable · 184 cutouts', 'Board templates, goal pages, affirmations and word cutouts in a soft beige aesthetic. Make your board this weekend.', 'vision board 2027, vision board ideas, manifestation, new year goals'],
+  ['vision-board-kit-2027', 'Vision Board Party Printables', 'girls night idea', 'Print the kit, grab magazines and glue sticks and make your 2027 boards together.', 'vision board party, girls night ideas, new year party, vision board kit'],
+  ['vision-board-kit-2027', 'Vision Board Words to Print', '120 word cutouts', 'Dream, glow, abundance, travel, soft life: aesthetic words ready to cut and glue.', 'vision board words, vision board cutouts, aesthetic printables, manifest 2027'],
+  ['vision-board-kit-2027', 'Affirmation Cards for 2027', '40 cards', 'Soft, beautiful affirmations to stick on your board, mirror or desk.', 'affirmation cards, positive affirmations, manifestation, self love'],
+  ['vision-board-kit-2027', 'My Word of the Year', 'start here', 'Pick one word to guide your year, then build your vision board around it.', 'word of the year, new year intentions, goal setting, vision board'],
+  ['vision-board-kit-2027', '2027 Bucket List Printable', '50 dreams', 'Write 50 things to do, see and try this year. Part of the vision board kit.', 'bucket list 2027, new year bucket list, goals printable, life goals'],
+  ['glow-up-challenge-2027', '30-Day Glow Up Challenge', 'self-care printable', 'One small task a day: water, walks, skincare, journaling and a digital detox.', 'glow up challenge, 30 day challenge, self care ideas, that girl'],
+  ['glow-up-challenge-2027', 'Self-Care Menu Printable', '5 minutes to half a day', 'Pick a little treat for your mind and body whenever you need it.', 'self care menu, self care ideas, wellness printable, me time'],
+  ['glow-up-challenge-2027', 'Glow Up Habit Tracker', 'water · sleep · skincare', 'Track the small habits that make the biggest difference.', 'habit tracker, glow up tips, wellness tracker, healthy habits'],
+  ['glow-up-challenge-2027', 'Your Softest Year Starts Now', 'glow up era', 'A gentle 30-day reset for mind, body, money and home.', 'glow up era, soft life, new year reset, self improvement'],
+  ['glow-up-challenge-2027', 'Morning and Night Skincare Routine', 'printable', 'Plan your routine and the products to try, inside the glow-up challenge.', 'skincare routine, skincare printable, self care, beauty routine'],
+  ['glow-up-challenge-2027', 'January Reset Checklist', '30 small steps', 'Declutter, hydrate, move and rest: a cosy way to start the year.', 'january reset, new year checklist, self care challenge, wellness'],
+  ['reading-journal', 'Reading Journal Printable', 'booktok approved', 'Track every book, write reviews and colour in a 100-book bookshelf.', 'reading journal, booktok, book tracker, reading log'],
+  ['reading-journal', '100 Books Challenge', 'colour a spine', 'Colour in a book spine for every book you finish this year.', '100 books challenge, reading challenge 2027, bookshelf tracker, book lover'],
+  ['reading-journal', 'Book Review Template', '24 review pages', 'Rating, genre, what you loved and the quote you will never forget.', 'book review template, reading journal ideas, book notes, booktok'],
+  ['reading-journal', 'TBR List Printable', 'to be read', 'Keep every recommendation in one cosy list, plus a series tracker.', 'tbr list, to be read, book list, reading goals'],
+  ['reading-journal', 'Reading Goals for 2027', 'cosy reading year', 'Set your number, genres to try and reading habits to build.', 'reading goals, reading challenge, book goals 2027, read more books'],
+  ['reading-journal', 'Gift for Book Lovers', 'printable journal', 'A reading journal to print and bind: perfect for a bookish friend.', 'gift for book lovers, bookish gifts, reading journal, book club'],
+  ['coquette-wall-art', 'Coquette Wall Art Set', 'pink bows · cherries', 'Six soft pink prints for a girly bedroom, dorm or vanity corner.', 'coquette aesthetic, coquette room decor, pink bow, girly room'],
+  ['coquette-wall-art', 'Pink Bow Print', 'pretty little things', 'A dreamy pink bow print with sparkles. Part of a set of six.', 'pink bow, bow aesthetic, coquette print, pink wall art'],
+  ['coquette-wall-art', 'Cherry On Top Print', 'coquette', 'Cherries with a little pink bow: sweet, simple and so pretty framed.', 'cherry print, cherry aesthetic, kitchen art, coquette decor'],
+  ['coquette-wall-art', 'Bonjour Ma Belle Print', 'parisian pink', 'A soft pink French print for your bedroom or vanity.', 'bonjour print, parisian decor, pink aesthetic, girly wall art'],
+  ['coquette-wall-art', 'Dorm Room Wall Art', 'print at home', 'Affordable coquette prints you can print and frame in minutes.', 'dorm room decor, dorm wall art, college room, aesthetic room'],
+  ['coquette-wall-art', 'Pink Gallery Wall Ideas', 'set of 6', 'Bows, cherries, hearts and gingham that look perfect together.', 'pink gallery wall, gallery wall ideas, coquette room, pink decor'],
+];
+const AESTHETIC = new Set(['vision-board-kit-2027', 'glow-up-challenge-2027', 'reading-journal', 'coquette-wall-art']);
+
 const THEMES = [
   { bg: '#EEF4F0', ink: '#1F2A37', accent: '#2F7D5B', band: '#2F7D5B', bandInk: '#FFFFFF' },
   { bg: '#FBF3E8', ink: '#2B2118', accent: '#B5622E', band: '#2B2118', bandInk: '#FBF3E8' },
@@ -504,8 +537,29 @@ const THEMES = [
   { bg: '#F1EEF8', ink: '#251F3A', accent: '#5B4B9A', band: '#5B4B9A', bandInk: '#FFFFFF' },
 ];
 
+function aestheticHtml(pin, i) {
+  const [ref, headline, kicker] = pin;
+  const p = data.products.find((x) => x.id === ref);
+  const img = 'data:image/png;base64,' + fs.readFileSync(path.join(ROOT, 'site', 'img', ref + '.png')).toString('base64');
+  const bg = ['#F7F1EA', '#FAF0EE', '#F3ECE4'][i % 3];
+  const acc = ref === 'coquette-wall-art' ? '#C25C78' : ['#B98A7E', '#C27A86', '#8C6E5D'][i % 3];
+  return `<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:1000px;height:1500px;background:${bg};font-family:'Liberation Sans',sans-serif;color:#3D3431;overflow:hidden;position:relative}
+.k{position:absolute;left:0;right:0;top:96px;text-align:center;font-size:24px;letter-spacing:.34em;text-transform:uppercase;color:#9A8B80}
+h1{position:absolute;left:70px;right:70px;top:150px;text-align:center;font-family:'FreeSerif',serif;font-style:italic;font-weight:400;font-size:${headline.length > 30 ? 92 : 108}px;line-height:1.02}
+.shot{position:absolute;left:60px;right:60px;bottom:230px;height:720px;border-radius:40px;overflow:hidden;box-shadow:0 30px 70px rgba(61,52,49,.18)}
+.shot img{position:absolute;left:-700px;top:-150px;width:1600px}
+.pill{position:absolute;left:0;right:0;bottom:96px;text-align:center}
+.pill b{display:inline-block;background:${acc};color:#fff;font-family:'FreeSerif',serif;font-style:italic;font-weight:400;font-size:40px;padding:14px 40px;border-radius:999px}
+.pill span{display:block;margin-top:14px;font-size:20px;letter-spacing:.28em;text-transform:uppercase;color:#9A8B80}
+</style></head><body><div class="k">${kicker}</div><h1>${headline}</h1>
+<div class="shot"><img src="${img}"></div>
+<div class="pill"><b>instant download · $${p.price}</b><span>Penny &amp; Plan · penny-and-plan.pages.dev</span></div></body></html>`;
+}
+
 function html(pin, i) {
   const [ref, headline, kicker] = pin;
+  if (AESTHETIC.has(ref)) return aestheticHtml(pin, i);
   const t = THEMES[i % THEMES.length];
   const pid = ref.startsWith('blog:') ? null : ref;
   const imgId = pid || BLOG_PRODUCT[ref.slice(5)];
@@ -529,7 +583,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1000, height: 1500 }, deviceScaleFactor: 1 });
   const rows = [];
-  const ALL = [...PINS, ...PINS2, ...PINS3, ...PINS4, ...PINS5, ...PINS6, ...PINS7, ...PINS8, ...PINS9, ...PINS10, ...PINS11, ...PINS12, ...PINS13, ...PINS14, ...PINS15, ...PINS16, ...PINS17, ...PINS18, ...PINS19, ...PINS20];
+  const ALL = [...PINS, ...PINS2, ...PINS3, ...PINS4, ...PINS5, ...PINS6, ...PINS7, ...PINS8, ...PINS9, ...PINS10, ...PINS11, ...PINS12, ...PINS13, ...PINS14, ...PINS15, ...PINS16, ...PINS17, ...PINS18, ...PINS19, ...PINS20, ...PINS21];
   for (let i = 0; i < ALL.length; i++) {
     const [ref, headline, , description, keywords] = ALL[i];
     const file = `pin-${String(i + 1).padStart(2, '0')}-${ref.replace('blog:', '')}.jpg`;
@@ -542,6 +596,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   }
   await browser.close();
   // Batch 19 rows are set aside so the earlier batch maths (counted from the end of rows) stays the same.
+  const r21 = rows.splice(rows.length - PINS21.length);
   const r20 = rows.splice(rows.length - PINS20.length);
   const r19 = rows.splice(rows.length - PINS19.length);
   // Batch 1: interleave so consecutive pins show different products.
@@ -647,6 +702,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   const queued = new Set(order.map((r) => r.media));
   order.splice(order.length, 0, ...f19.filter((r) => !queued.has(r.media)));
   order.push(...r20);  // Batch 20 is appended after batch 19
+  order.push(...r21);  // Batch 21 after that
   fs.writeFileSync(path.join(OUT, 'pins.json'), JSON.stringify(order.map((r) => ({
     title: r.title, description: r.description, link: r.link, image_url: r.media, board: r.board,
     alt_text: r.title + ' - ' + r.description.split('. ')[0] + '.', keywords: r.keywords,

@@ -42,27 +42,27 @@
   {
    "a": "Ah, d'accord ! Et avec ça ?",
    "wrong": "Je voudrais de la viande de vache.",
-   "c": "De la vache ? Avec ses cloches et son lait ? Chez le boucher, on dit : du bœuf !",
+   "c": "De la vache ? Avec ses cloches, ses taches et son lait ? Chez le boucher, on dit : du bœuf !",
    "dispb": "Je voudrais [[de la viande de vache.]]",
-   "dispc": "De la vache ? Avec ses cloches et son lait ? Chez le boucher, on dit : {{du bœuf !}}",
+   "dispc": "De la vache ? Avec ses cloches, ses taches et son lait ? Chez le boucher, on dit : {{du bœuf !}}",
    "cw": "De la viande de vache",
    "cr": "Du bœuf"
   },
   {
    "a": "Très bien. Et pour le poulet ?",
    "wrong": "Je voudrais de la poitrine de poulet.",
-   "c": "La poitrine, c'est un peu bizarre, même pour un poulet ! On dit : du blanc de poulet !",
+   "c": "La poitrine ? C'est un peu bizarre, même pour un poulet, tu ne trouves pas ? On dit : du blanc de poulet !",
    "dispb": "Je voudrais [[de la poitrine de poulet.]]",
-   "dispc": "La poitrine, c'est un peu bizarre, même pour un poulet ! On dit : {{du blanc de poulet !}}",
+   "dispc": "La poitrine ? C'est un peu bizarre, même pour un poulet, tu ne trouves pas ? On dit : {{du blanc de poulet !}}",
    "cw": "De la poitrine de poulet",
    "cr": "Du blanc de poulet"
   },
   {
    "a": "Vous faites un plat spécial ?",
    "wrong": "Oui ! Donnez-moi des côtes de bébé mouton.",
-   "c": "Bébé mouton ?! Oh, le pauvre petit ! Le jeune mouton, ça s'appelle : de l'agneau !",
+   "c": "Bébé mouton ?! Oh, le pauvre petit, il cherche sa maman ! Le jeune mouton, ça s'appelle : de l'agneau !",
    "dispb": "Oui ! Donnez-moi [[des côtes de bébé mouton.]]",
-   "dispc": "Bébé mouton ?! Oh, le pauvre petit ! Le jeune mouton, ça s'appelle : {{de l'agneau !}}",
+   "dispc": "Bébé mouton ?! Oh, le pauvre petit, il cherche sa maman ! Le jeune mouton, ça s'appelle : {{de l'agneau !}}",
    "cw": "Des côtes de bébé mouton",
    "cr": "Des côtes d'agneau"
   },

@@ -2362,5 +2362,126 @@
     "t": "Thanks! Go straight, roundabout, detour. And no parades today!"
    }
   ]
+ },
+ {
+  "id": "concert7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "FESTIVAL CARTEL?!",
+   "bad": "The festival cartel",
+   "good": "The festival lineup",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, look! The festival [[cartel]] is amazing!",
+    "chip": "The festival cartel",
+    "hook": "DRUG LORDS?!"
+   },
+   {
+    "w": "T",
+    "t": "A cartel?! Drug lords at a music festival? Call the police! You mean the festival lineup.",
+    "chip_ok": "The festival lineup"
+   },
+   {
+    "w": "T",
+    "t": "Who's playing?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "My favorite band! Their new [[disco]] is great.",
+    "chip": "Their new disco"
+   },
+   {
+    "w": "T",
+    "t": "Disco? Are we in the seventies? Dancing in shiny pants? A collection of songs is an album.",
+    "chip_ok": "Their new album"
+   },
+   {
+    "w": "T",
+    "t": "Do you have tickets?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "No! The tickets are [[exhausted]].",
+    "chip": "Tickets are exhausted"
+   },
+   {
+    "w": "T",
+    "t": "Exhausted? Are the tickets tired? Do they need a nap? You mean they're sold out.",
+    "chip_ok": "Tickets are sold out"
+   },
+   {
+    "w": "T",
+    "t": "Oh no! What about tomorrow?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "Tomorrow they [[essay]] at the club.",
+    "chip": "They essay at the club"
+   },
+   {
+    "w": "T",
+    "t": "Essay? Are they writing school homework? When a band practices, they rehearse.",
+    "chip_ok": "They rehearse at the club"
+   },
+   {
+    "w": "T",
+    "t": "Who's in the band?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "The [[cantor]] has a great voice.",
+    "chip": "The cantor"
+   },
+   {
+    "w": "T",
+    "t": "A cantor sings in a synagogue! In a rock band, it's the singer.",
+    "chip_ok": "The singer"
+   },
+   {
+    "w": "T",
+    "t": "And the others?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Her brother plays the [[low]].",
+    "chip": "He plays the low"
+   },
+   {
+    "w": "T",
+    "t": "The low? The opposite of the high? The big guitar with deep notes is the bass.",
+    "chip_ok": "He plays the bass"
+   },
+   {
+    "w": "T",
+    "t": "Can we meet them?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Yes! After the show, they come out on the [[scenario]].",
+    "chip": "On the scenario"
+   },
+   {
+    "w": "T",
+    "t": "A scenario? Like a plan for the future? The place where bands play is the stage.",
+    "chip_ok": "On the stage"
+   },
+   {
+    "w": "L",
+    "t": "Lineup, album, sold out, stage... I'm ready to rock! No cartels this time!"
+   }
+  ]
  }
 ]

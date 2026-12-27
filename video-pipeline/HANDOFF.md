@@ -50,3 +50,9 @@ Story series «13 лет ожидания» parts 2–3 not made; daily routine 
 - ElevenLabs: NEW free account (key via request_credential, proxy-injected); v3 TTS ≈0.58 credit/char; **music generation also eats credits** (≈13/s) — avoid. Free tier ≠ commercial use. Generated music in `dl/music/{retro,epic}.mp3` (gone in new container; regenerate via `/v1/music`, `force_instrumental`).
 - Netlify account is out of credits (deploys blocked) → full-quality big files cannot be hosted; deliver ≤55 MB (720p ≈0.6 Mbps for 10 min) via SendUserFile.
 - Trailer assets: A=Trailer1 (card «ROCKSTAR GAMES PRESENTS»+black frames at ~14–18.3 s → use ≥18.4), L=Launch (black at 66.75–67 s).
+
+## Update (27 Dec 2026) — cheats Short, new voice/music rules
+- User: never ElevenLabs for narration; no more music uploads → voice = Qwen3-TTS (Apache 2.0): 1.7B VoiceDesign makes ref.wav ("молодой русский парень…"), 0.6B Base clones it per segment on CPU (~4x realtime); 2 takes each, check with faster-whisper small (`cheats/tts.py`, `cheats/asr.py`), trim with silenceremove start_silence (else first consonant is cut), atempo 1.07.
+- Music = own procedural synth `cheats/music.py OUT SECONDS 100` (no samples); mix/duck/soft SFX `cheats/audio.py`.
+- `cheats/render.py` = compact Short renderer (captions in script spelling timed from ASR, top pills, 3D number, phone/D-pad/button graphics). Scene cuts must be detected at full fps (threshold 0.18) — 10 fps proxies miss cuts.
+- Official "Out Now" video (29 s) is new footage; Launch Trailer partly reused.

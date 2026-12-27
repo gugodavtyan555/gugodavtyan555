@@ -56,3 +56,4 @@ Story series «13 лет ожидания» parts 2–3 not made; daily routine 
 - Music = own procedural synth `cheats/music.py OUT SECONDS 100` (no samples); mix/duck/soft SFX `cheats/audio.py`.
 - `cheats/render.py` = compact Short renderer (captions in script spelling timed from ASR, top pills, 3D number, phone/D-pad/button graphics). Scene cuts must be detected at full fps (threshold 0.18) — 10 fps proxies miss cuts.
 - Official "Out Now" video (29 s) is new footage; Launch Trailer partly reused.
+- 27 Dec later: user said the VoiceDesign voice sounded like a child (F0 ≈330 Hz). New voice = Qwen3-TTS 0.6B Base cloning Piper ru_RU «denis» (CC0) reference `tts2.py` (REFW=p_denis.wav): adult, F0 ≈120–140 Hz, fast blogger pace, no atempo. Check pitch with `f0.py` (median should be < 150 Hz).

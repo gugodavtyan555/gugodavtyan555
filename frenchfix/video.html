@@ -233,7 +233,18 @@ if(SC.mode==='dialogue'){
   let sh=0;for(let k=1;k<=K;k++){const b=S[k+'b'],c=S[k+'c'];if(t>=b.end-.1&&t<c.start+1.2)sh=1}if(S.tz&&t>=S.tz.end-.1&&t<S.tz2.end)sh=1;
   document.querySelectorAll('#dav-m .eyew').forEach(e=>{e.setAttribute('rx',sh?21:17);e.setAttribute('ry',sh?25:20)});
   document.querySelectorAll('#dav-m .pup').forEach(e=>{if(!e.dataset.r)e.dataset.r=e.getAttribute('r');e.setAttribute('r',(e.dataset.r*(sh?.72:1)).toFixed(1))});
-  const pu=rt===undefined?0:Math.max(0,1-(t-rt)/.35);$('#dlg').style.transform=`scale(${(1+.012*Math.sin(t*.35)+.03*pu).toFixed(4)})`;
+  const pu=rt===undefined?0:Math.max(0,1-(t-rt)/.35);
+  if(SC.fast){// owner 2026-12-28: no static frames — speaker pops forward, a new push-in on every line, shake right after Léa's mistake
+   let cur=null;for(const g of TL.segments)if(t>=g.start-.05&&t<g.end+.1)cur=g;
+   const fe=cur&&cur.lang==='frf',me=cur&&cur.lang==='fr',e=cur?c01((t-cur.start+.05)/.18):0,bob=Math.sin(t*9)*6;
+   const dm=$('#dav-m'),df=$('#dav-f');
+   dm.style.transform=`translateY(${me?-26*e+bob:0}px) scale(${me?1+.12*e:.94})`;dm.style.filter=fe?'brightness(.72)':'none';
+   df.style.transform=`translateY(${fe?-26*e+bob:0}px) scale(${fe?1+.12*e:.94})`;df.style.filter=me?'brightness(.72)':'none';
+   let shk=0;for(const g of TL.segments)if(g.lang==='frf'&&t>=g.end-.05&&t<g.end+.4)shk=1-(t-g.end+.05)/.45;
+   const sx=shk*14*Math.sin(t*95),sy=shk*10*Math.cos(t*80),pin=cur?.045*c01((t-cur.start)/Math.max(.6,cur.end-cur.start)):0;
+   $('#dlg').style.transformOrigin=fe?'72% 42%':'28% 42%';
+   $('#dlg').style.transform=`translate(${sx.toFixed(1)}px,${sy.toFixed(1)}px) scale(${(1+pin+.03*pu).toFixed(4)})`;
+  }else $('#dlg').style.transform=`scale(${(1+.012*Math.sin(t*.35)+.03*pu).toFixed(4)})`;
  };
  const bgf=t=>$('#bg').style.background=`radial-gradient(900px 900px at ${200+150*Math.sin(t*.5)}px ${300+120*Math.cos(t*.4)}px,${THc.g1} 0%,transparent 70%),radial-gradient(900px 900px at ${(LAND?1500:900)+140*Math.cos(t*.45)}px ${(LAND?850:1650)+120*Math.sin(t*.35)}px,${THc.g2} 0%,transparent 70%),${THc.dk}`;
  window.render=t=>{

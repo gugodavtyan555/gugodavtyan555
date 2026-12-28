@@ -6,6 +6,7 @@ TikTok data (ep49): 98 % For You, but 61 % left by 0:04, avg watch 7.2 s of 66 s
 - Cover stays at the very start but only ~0.15 s (coverEnd .06 + 0.08 s fade).
 - "Tu dirais ça ? 🤔" (hookTxt) on screen from 0.1 s; Léa's mistake starts at 0.3 s, ≤ 2 s, no lead-in words.
 - Pierre's setup lines ("a") are ≤ 3 words (« Et ton dos ? »); punchline + correction ≤ ~70 characters.
+- No static frames (video.html, SC.fast): the speaker pops forward (scale + bob), the other is dimmed, a new push-in on every line, a shake right after each of Léa's mistakes.
 - Pauses 0.05–0.15 s. Budget ≈ 280–400 characters.
 - Rules below about 7 mistakes / 65–75 s / N°5–N°6 apply only to the old (non-fast) format.
 

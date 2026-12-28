@@ -1,0 +1,57 @@
+{
+ "lead": 0.3,
+ "tail": 0.8,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "J'ai fait un slip sur la glace !",
+   "pause": 0.1,
+   "say": "J'ai fait un slip sur la glace !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Un slip ?! C'est une culotte, Léa ! On dit : j'ai glissé !",
+   "pause": 0.2
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Et ton dos ?",
+   "pause": 0.05
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "J'ai beaucoup de pain !",
+   "pause": 0.1,
+   "say": "J'ai beaucoup de pain !"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Du pain ? Une baguette dans le dos ?! On dit : j'ai très mal !",
+   "pause": 0.15
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Et le docteur ?",
+   "pause": 0.05
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Il était très rude !",
+   "pause": 0.1,
+   "say": "Il était très rude !"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Rude ? Comme l'hiver ?! Pour une personne, on dit : il était malpoli !",
+   "pause": 0.15
+  }
+ ]
+}

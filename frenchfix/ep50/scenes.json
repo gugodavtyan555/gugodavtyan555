@@ -1,5 +1,6 @@
 {
  "mode": "dialogue",
+ "fast": true,
  "coverEnd": 0.06,
  "hookTxt": "Tu dirais ça ? 🤔",
  "teaser": {

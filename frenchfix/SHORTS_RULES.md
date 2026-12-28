@@ -1,4 +1,14 @@
 # French Fix — Shorts rules (from the owner, 2026-12-06)
+
+## NEW FORMAT from 2026-12-28 (owner approved) — replaces the 65–75 s / 7 mistakes rule below
+TikTok data (ep49): 98 % For You, but 61 % left by 0:04, avg watch 7.2 s of 66 s, 1.33 % watched to the end → TikTok stopped at ~130 views.
+- spec "fast": true → 20–30 s, exactly 3 mistakes (hook N°1 + N°2 + N°3).
+- Cover stays at the very start but only ~0.15 s (coverEnd .06 + 0.08 s fade).
+- "Tu dirais ça ? 🤔" (hookTxt) on screen from 0.1 s; Léa's mistake starts at 0.3 s, ≤ 2 s, no lead-in words.
+- Pierre's setup lines ("a") are ≤ 3 words (« Et ton dos ? »); punchline + correction ≤ ~70 characters.
+- Pauses 0.05–0.15 s. Budget ≈ 280–400 characters.
+- Rules below about 7 mistakes / 65–75 s / N°5–N°6 apply only to the old (non-fast) format.
+
 1. Length 65–75 s with 7 mistakes (always over 1 minute — owner's update 2026-12-07). Fast, tight speech, no extra pauses.
 2. Hook in the first 2–3 s (0:00–0:05): the funniest mistake + shocked reaction + its short correction right away. It is mistake N°1 and is NEVER repeated later in the video; then go straight to the next new mistake.
 2a. During the hook a small «N°1» badge (top-right, not covering the scene) marks it as mistake N°1, so numbering always runs N°1…N°7 like the 7 progress bars.

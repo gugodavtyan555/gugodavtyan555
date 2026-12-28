@@ -30,3 +30,4 @@ video-pipeline/top5: 63.7 s, 1440x2560. Music: Pixabay "Brazilian Phonk" by Mond
 
 ## Vice City story (17 Nov)
 video-pipeline/doc: 175 s documentary Short, voice Callum, music Pixabay "The Mountain - synthwave" + "Kulakovka - dark synthwave" (user-downloaded), AI clips from Veo/Flow (user-made), Wikimedia photos (credits in assets/pack/CREDITS.md), official Rockstar images/footage. Facts verified: 17.5M sales (Take-Two figure), 125k Mariel, Guinness 90,421,491 views, delays 2 May 2025 / 6 Nov 2025.
+2026-12-28 · PRODUCED (long 16:9, 9:56) · GTA 6 спустя месяц: что изменилось и что будет дальше · «Шестьдесят миллионов копий. За двадцать один день.» · продажи (Take-Two/Alinea), рекорды стримов и Billboard, TGA 8/9, патчи 23.11/30.11/8.12, Ирак, утечка, фейковые ПК-версии, снег=мод, Online лето 2027 (слухи), ПК без даты

@@ -1,0 +1,89 @@
+{
+ "mode": "dialogue",
+ "coverEnd": 0.15,
+ "hookTxt": "Crier sa tête… dehors ?! 😱",
+ "teaser": {
+  "wrong": "J'ai crié ma tête dehors",
+  "right": "J'ai crié à tue-tête",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#e879f9",
+  "g2": "#3b0764",
+  "dk": "#170326",
+  "awn": "#c026d3",
+  "awd": "#701a75",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🎢"
+  ]
+ },
+ "react": [
+  "😂",
+  "🎢",
+  "😳",
+  "🙈",
+  "😅",
+  "🍭"
+ ],
+ "cover": {
+  "a": "Elle a crié",
+  "pill": "🎢 AU PARC D'ATTRACTIONS",
+  "b": "SA TÊTE DEHORS ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "Normal ! Dans le manège, [[j'ai crié ma tête dehors !]]",
+  "tz2": "Ta tête dehors ?! Elle est encore sur tes épaules, ta tête ! On dit : {{j'ai crié à tue-tête !}}",
+  "1b": "Génial ! On refait [[le rouleau-coaster ?]]",
+  "1c": "Le rouleau ? Pour la pâtisserie ? En français, on dit : {{les montagnes russes !}}",
+  "2b": "D'accord ! Allons sur [[la roue de Ferris !]]",
+  "2c": "Ferris ? C'est qui, ce monsieur ? En France, on dit tout simplement : {{la grande roue !}}",
+  "3b": "Les petites voitures ! [[Les voitures pare-chocs !]]",
+  "3c": "Pare-chocs ? Tu parles comme un garagiste ! Les voitures qui se cognent, ce sont {{les autos tamponneuses !}}",
+  "4b": "Non ! [[J'ai peur des hauteurs.]]",
+  "4c": "Peur des hauteurs ? On dit : {{j'ai le vertige.}}",
+  "5b": "Oui ! [[Du coton de sucre !]]",
+  "5c": "Du coton ? On ne mange pas un tee-shirt ! On dit : {{de la barbe à papa !}}",
+  "6b": "Ouh là… [[je me sens malade…]]",
+  "6c": "Malade ? Non, c'est la barbe à papa et les manèges ! On dit : {{j'ai mal au cœur !}} Allez, on rentre !"
+ },
+ "dlg": [
+  {
+   "wrong": "Le rouleau-coaster",
+   "right": "Les montagnes russes"
+  },
+  {
+   "wrong": "La roue de Ferris",
+   "right": "La grande roue"
+  },
+  {
+   "wrong": "Les voitures pare-chocs",
+   "right": "Les autos tamponneuses"
+  },
+  {
+   "wrong": "J'ai peur des hauteurs",
+   "right": "J'ai le vertige"
+  },
+  {
+   "wrong": "Du coton de sucre",
+   "right": "De la barbe à papa"
+  },
+  {
+   "wrong": "Je me sens malade (nausée)",
+   "right": "J'ai mal au cœur"
+  }
+ ]
+}

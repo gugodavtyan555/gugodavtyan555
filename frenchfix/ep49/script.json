@@ -1,0 +1,133 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Normal ! Dans le manège, j'ai crié ma tête dehors !",
+   "pause": 0.15,
+   "say": "Normal ! Dans le manège, j'ai crié ma tête dehors !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Ta tête dehors ?! Elle est encore sur tes épaules, ta tête ! On dit : j'ai crié à tue-tête !",
+   "pause": 0.3
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Alors, c'était bien ?",
+   "pause": 0.1
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Génial ! On refait le rouleau-coaster ?",
+   "pause": 0.2,
+   "say": "Génial ! On refait le rouleau-coaster ?"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Le rouleau ? Pour la pâtisserie ? En français, on dit : les montagnes russes !",
+   "pause": 0.35
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Non merci ! On fait quelque chose de calme ?",
+   "pause": 0.1
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "D'accord ! Allons sur la roue de Ferris !",
+   "pause": 0.2,
+   "say": "D'accord ! Allons sur la roue de Ferris !"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Ferris ? C'est qui, ce monsieur ? En France, on dit tout simplement : la grande roue !",
+   "pause": 0.35
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et après, on fait quoi ?",
+   "pause": 0.1
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Les petites voitures ! Les voitures pare-chocs !",
+   "pause": 0.2,
+   "say": "Les petites voitures ! Les voitures pare-chocs !"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Pare-chocs ? Tu parles comme un garagiste ! Les voitures qui se cognent, ce sont les autos tamponneuses !",
+   "pause": 0.35
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Tu veux monter dans la tour ?",
+   "pause": 0.1
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Non ! J'ai peur des hauteurs.",
+   "pause": 0.15,
+   "say": "Non ! J'ai peur des hauteurs."
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Peur des hauteurs ? On dit : j'ai le vertige.",
+   "pause": 0.2
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Tu veux un petit goûter ?",
+   "pause": 0.1
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Oui ! Du coton de sucre !",
+   "pause": 0.15,
+   "say": "Oui ! Du coton de sucre !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Du coton ? On ne mange pas un tee-shirt ! On dit : de la barbe à papa !",
+   "pause": 0.2
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Léa ? Tu es toute verte !",
+   "pause": 0.1
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Ouh là… je me sens malade…",
+   "pause": 0.2,
+   "say": "Ouh là… je me sens malade…"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Malade ? Non, c'est la barbe à papa et les manèges ! On dit : j'ai mal au cœur ! Allez, on rentre !",
+   "pause": 0.2
+  }
+ ]
+}

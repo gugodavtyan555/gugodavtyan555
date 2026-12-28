@@ -1,0 +1,97 @@
+{
+ "theme": {
+  "g1": "#e879f9",
+  "g2": "#3b0764",
+  "dk": "#170326",
+  "awn": "#c026d3",
+  "awd": "#701a75",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🎢"
+  ]
+ },
+ "react": [
+  "😂",
+  "🎢",
+  "😳",
+  "🙈",
+  "😅",
+  "🍭"
+ ],
+ "cover": {
+  "pill": "🎢 AU PARC D'ATTRACTIONS",
+  "a": "Elle a crié",
+  "b": "SA TÊTE DEHORS ?!"
+ },
+ "hookTxt": "Crier sa tête… dehors ?! 😱",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "Léa ! Tu as une voix toute bizarre !",
+   "wrong": "Normal ! Dans le manège, j'ai crié ma tête dehors !",
+   "c": "Ta tête dehors ?! Elle est encore sur tes épaules, ta tête ! On dit : j'ai crié à tue-tête !",
+   "dispb": "Normal ! Dans le manège, [[j'ai crié ma tête dehors !]]",
+   "dispc": "Ta tête dehors ?! Elle est encore sur tes épaules, ta tête ! On dit : {{j'ai crié à tue-tête !}}",
+   "cw": "J'ai crié ma tête dehors",
+   "cr": "J'ai crié à tue-tête"
+  },
+  {
+   "a": "Alors, c'était bien ?",
+   "wrong": "Génial ! On refait le rouleau-coaster ?",
+   "c": "Le rouleau ? Pour la pâtisserie ? En français, on dit : les montagnes russes !",
+   "dispb": "Génial ! On refait [[le rouleau-coaster ?]]",
+   "dispc": "Le rouleau ? Pour la pâtisserie ? En français, on dit : {{les montagnes russes !}}",
+   "cw": "Le rouleau-coaster",
+   "cr": "Les montagnes russes"
+  },
+  {
+   "a": "Non merci ! On fait quelque chose de calme ?",
+   "wrong": "D'accord ! Allons sur la roue de Ferris !",
+   "c": "Ferris ? C'est qui, ce monsieur ? En France, on dit tout simplement : la grande roue !",
+   "dispb": "D'accord ! Allons sur [[la roue de Ferris !]]",
+   "dispc": "Ferris ? C'est qui, ce monsieur ? En France, on dit tout simplement : {{la grande roue !}}",
+   "cw": "La roue de Ferris",
+   "cr": "La grande roue"
+  },
+  {
+   "a": "Et après, on fait quoi ?",
+   "wrong": "Les petites voitures ! Les voitures pare-chocs !",
+   "c": "Pare-chocs ? Tu parles comme un garagiste ! Les voitures qui se cognent, ce sont les autos tamponneuses !",
+   "dispb": "Les petites voitures ! [[Les voitures pare-chocs !]]",
+   "dispc": "Pare-chocs ? Tu parles comme un garagiste ! Les voitures qui se cognent, ce sont {{les autos tamponneuses !}}",
+   "cw": "Les voitures pare-chocs",
+   "cr": "Les autos tamponneuses"
+  },
+  {
+   "a": "Tu veux monter dans la tour ?",
+   "wrong": "Non ! J'ai peur des hauteurs.",
+   "c": "Peur des hauteurs ? On dit : j'ai le vertige.",
+   "dispb": "Non ! [[J'ai peur des hauteurs.]]",
+   "dispc": "Peur des hauteurs ? On dit : {{j'ai le vertige.}}",
+   "cw": "J'ai peur des hauteurs",
+   "cr": "J'ai le vertige"
+  },
+  {
+   "a": "Tu veux un petit goûter ?",
+   "wrong": "Oui ! Du coton de sucre !",
+   "c": "Du coton ? On ne mange pas un tee-shirt ! On dit : de la barbe à papa !",
+   "dispb": "Oui ! [[Du coton de sucre !]]",
+   "dispc": "Du coton ? On ne mange pas un tee-shirt ! On dit : {{de la barbe à papa !}}",
+   "cw": "Du coton de sucre",
+   "cr": "De la barbe à papa"
+  },
+  {
+   "a": "Léa ? Tu es toute verte !",
+   "wrong": "Ouh là… je me sens malade…",
+   "c": "Malade ? Non, c'est la barbe à papa et les manèges ! On dit : j'ai mal au cœur ! Allez, on rentre !",
+   "dispb": "Ouh là… [[je me sens malade…]]",
+   "dispc": "Malade ? Non, c'est la barbe à papa et les manèges ! On dit : {{j'ai mal au cœur !}} Allez, on rentre !",
+   "cw": "Je me sens malade (nausée)",
+   "cr": "J'ai mal au cœur"
+  }
+ ]
+}

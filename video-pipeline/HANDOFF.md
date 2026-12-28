@@ -90,3 +90,11 @@ Story series «13 лет ожидания» parts 2–3 not made; daily routine 
 - CPU: Qwen3-TTS on 4 CPUs is ~4.5x realtime ONLY when nothing else runs; any parallel ffmpeg made it ~60x slower (torch spin-wait). Run TTS alone, THREADS env in tts.py.
 - Music `month1/music.py TIMELINE OUT`: one 100 bpm groove, mood per chapter, riser+impact into each chapter card. Mix `audio.py` (duck 0.11/0.38), final `final.sh` (concat, loudnorm -14, 2-pass 5 Mbps).
 - Cover `thumb.py` (Launch Trailer 63.6 s, Lucia at sunset, «МЕСЯЦ СПУСТЯ»). Scene contact sheets `sheets.py`.
+
+## Update (28 Dec 2026) — Raul story Short (viral "HANS_sebastian" style)
+- User sent 4 viral TikToks (HANS_sebastian, own GTA 6 gameplay): hook = warning/«что будет, если», 2nd-person fast story, twist ending, cuts every ~2 s, word-by-word captions with yellow/pink key words, small game-UI overlays. We can only use Rockstar official media.
+- `raoul/`: «Кто на самом деле предал Рауля в GTA 6» (1:05). Facts: beebom 27.11.2026, games.gg 1.12.2026, allthings.how Sunset walkthrough, rockstargames.com/VI/raul (Valentina sold Raul to Capt. Méndez; dies on his houseboat in ch.4 «Sunset»; can't be saved).
+- Raul in official media: Extended Look X 894–915 (van, glasses), X 999–1004 (van with Jason+Lucia), screenshots Raul_Bautista_01..04. Shot plan in `raoul/plan.py` (exec'd by render.py), stills via IMG(n).
+- `raoul/render.py` = details camera + still images + auto-lift of dark shots (gamma 0.7/0.82) + viral captions (2 words, key words *marked* in script disp, alternating yellow/pink) + pills/trust meter/wanted stars. Keep 4K source windows ≤ ~6 s (OOM-killed at 9 s on 15 GB RAM). OpenCV 5 lacks CascadeClassifier → venv uses opencv-python-headless<5.
+- Music `raoul/music.py OUT SEC 140 TWIST` dark trap Am-F-Dm-E with riser+impact at the twist word. Voice rb_13 clone as before.
+- Scene contact sheets of A/T/L/X with timestamps: /tmp/scr/sheets.py approach (catalog.json scenes → mid frame).

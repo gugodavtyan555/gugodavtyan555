@@ -2483,5 +2483,126 @@
     "t": "Lineup, album, sold out, stage... I'm ready to rock! No cartels this time!"
    }
   ]
+ },
+ {
+  "id": "camp7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "TOAST CLOUDS?!",
+   "bad": "Toast clouds on the fire",
+   "good": "Toast marshmallows",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, tonight we'll toast [[clouds]] on the fire!",
+    "chip": "Toast clouds",
+    "hook": "FROM THE SKY?!"
+   },
+   {
+    "w": "T",
+    "t": "Clouds?! Did you catch them from the sky? With a big net? The soft white candy is marshmallows.",
+    "chip_ok": "Toast marshmallows"
+   },
+   {
+    "w": "T",
+    "t": "Where are we sleeping?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "At a [[camping]] near the lake.",
+    "chip": "At a camping"
+   },
+   {
+    "w": "T",
+    "t": "Camping is the activity! The place where you put tents is a campsite.",
+    "chip_ok": "At a campsite"
+   },
+   {
+    "w": "T",
+    "t": "What do we need?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "First, our big [[campaign shop]].",
+    "chip": "Our campaign shop"
+   },
+   {
+    "w": "T",
+    "t": "A campaign shop? Are we selling election posters in the forest? Vote for me! It's a tent.",
+    "chip_ok": "Our big tent"
+   },
+   {
+    "w": "T",
+    "t": "What about the dark?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "I'll bring a [[lantern]].",
+    "chip": "I'll bring a lantern"
+   },
+   {
+    "w": "T",
+    "t": "A lantern? Like a pirate with an oil lamp? The small light with batteries is a flashlight.",
+    "chip_ok": "I'll bring a flashlight"
+   },
+   {
+    "w": "T",
+    "t": "And for your hands?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "And a [[frontal]] on my head.",
+    "chip": "A frontal on my head"
+   },
+   {
+    "w": "T",
+    "t": "A frontal? Like the front of the brain? The light you wear on your head is a headlamp.",
+    "chip_ok": "A headlamp"
+   },
+   {
+    "w": "T",
+    "t": "What do we do tomorrow?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "We'll hike to the [[cascade]].",
+    "chip": "Hike to the cascade"
+   },
+   {
+    "w": "T",
+    "t": "Cascade? That's a fancy poem word! Water falling from rocks is a waterfall.",
+    "chip_ok": "Hike to the waterfall"
+   },
+   {
+    "w": "T",
+    "t": "And at night?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Look! A [[fugitive star]]!",
+    "chip": "A fugitive star"
+   },
+   {
+    "w": "T",
+    "t": "A fugitive star? Is it running from the police? Stop, star! It's a shooting star. Make a wish!",
+    "chip_ok": "A shooting star"
+   },
+   {
+    "w": "L",
+    "t": "My wish? Tent, flashlight and marshmallows. And no clouds on the fire!"
+   }
+  ]
  }
 ]

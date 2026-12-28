@@ -35,3 +35,4 @@
 | 2026-12-25 | books7 | short | Bookstore & reading: false friends | diary/newspaper, editorial/publisher, black novels/crime novels, pink novels/romance novels, personage/character, tome/volume, page marker/bookmark |
 | 2026-12-26 | taxi7 | short | Taxi ride & directions: false friends | parade/bus stop, right/straight, semaphore/traffic light, rotunda/roundabout, unique sense/one-way street, deviation/detour, zebra pass/crosswalk |
 | 2026-12-27 | concert7 | short | Concert & music: false friends | cartel/lineup, disco/album, exhausted/sold out, essay/rehearse, cantor/singer, low/bass, scenario/stage |
+| 2026-12-28 | camp7 | short | Camping trip: false friends | clouds/marshmallows, camping/campsite, campaign shop/tent, lantern/flashlight, frontal/headlamp, cascade/waterfall, fugitive star/shooting star |

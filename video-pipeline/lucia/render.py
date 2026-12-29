@@ -47,7 +47,8 @@ for i, sg in enumerate(segs):
     pl = PLAN[sg['id']]; L = [p['b'] - p['a'] for p in pl]; acc = a; cuts = [a]
     for k in range(len(pl) - 1): acc += (b - a) * L[k] / sum(L); cuts.append(acc)
     cuts.append(b)
-    for k, (stem, dt) in ANCH.get(sg['id'], {}).items():
+    for _ in range(len(pl)):   # repeat: an anchor blocked by a not-yet-anchored neighbour gets placed too
+      for k, (stem, dt) in ANCH.get(sg['id'], {}).items():
         if k >= len(pl): continue
         wt = next((w[1] for w in sg['words'] if w[0].lower().strip('.,!?—–«»: ').startswith(stem)), None)
         if wt is not None and cuts[k - 1] + 0.8 < wt + dt < cuts[k + 1] - 0.8: cuts[k] = wt + dt

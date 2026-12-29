@@ -73,3 +73,4 @@ Format: date · status · title · hook · formula/theme
 2026-12-28 · PRODUCED (ep50 FAST Short 20.6 s, 3 mistakes, cover ~0.15 s) · 🩹 Chez le kiné: fait un slip→j'ai glissé, beaucoup de pain→très mal, très rude→malpoli
 2026-12-29 · PRODUCED (ep51 FAST Short 22.5 s, 3 mistakes) · 🎭 Avant le spectacle: casse-toi une jambe→merde !, papillons dans l'estomac→le trac, sur la lune→aux anges
 2026-12-29 · PRODUCED (ep51b ONE-JOKE remake of ep51, 6.9 s, for French natives) · casse-toi une jambe→merde !
+2026-12-29 · PRODUCED (ep52 1-MIN SKETCH for French natives, 62.2 s, 9 jokes) · 🥂 Nouvel An chez tes parents: gaspillée→pompette, bonne nouvelle année→bonne année, gros fromage→gros bonnet, animaux de fête→fêtards, froid aux pieds→je me dégonfle, crackers de feu→pétards, nourriture poubelle→malbouffe, frapper le sac→au dodo, mal de la pendaison→gueule de bois

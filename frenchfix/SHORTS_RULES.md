@@ -1,6 +1,13 @@
 # French Fix — Shorts rules (from the owner, 2026-12-06)
 
-## TEST FORMAT "one joke" from 2026-12-29 (owner chose option A)
+## CURRENT FORMAT from 2026-12-29 (owner: "make a 1-minute viral video") — 1-MIN SKETCH for French natives (example ep52)
+- ~60–65 s, 8–9 literal-translation jokes in ONE funny situation, told as a sketch (« Quand ta copine anglaise fête le Nouvel An chez tes parents 😂 »).
+- spec: "fast": true, "bighook": true (big 2–3-line hook text from 0.1 s), cover ~0.15 s, N° transitions + progress bars kept.
+- Pierre's setup lines ≤ 3 words; Pierre = shocked JOKE first, then a very short correction {{…}} (≤ ~75 chars total). No lesson tone.
+- Caption: humour hashtags, « Tu as déjà entendu pire ? 👇 ».
+- The 7-s one-joke test (ep51b) was rejected as too short.
+
+## (old) TEST FORMAT "one joke" from 2026-12-29 (owner chose option A)
 TikTok data (ep50): viewers are mostly NATIVE French speakers (France 34 %, Belgium, Algeria, Switzerland, Morocco…), likes peak at 0:01 (the joke), they leave when the lesson starts (avg 4.8 s of 21 s).
 → Humour for French natives: ONE mistake per video, ~7–12 s, loops. hookTxt like « Quand ta copine anglaise parle français 😂 » (big, 2 lines, video.html SC.one), no N°1 badge / progress bar, spec "tail": .35 so it loops.
 Pierre = shocked joke + very short correction. Caption: humour hashtags (#humour #anglais #traductionlitterale #pourtoi), question « Tu as déjà entendu pire ? 👇 ». Example: ep51b.

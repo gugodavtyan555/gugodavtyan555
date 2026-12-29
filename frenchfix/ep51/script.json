@@ -1,0 +1,57 @@
+{
+ "lead": 0.3,
+ "tail": 0.8,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Pierre ! Casse-toi une jambe !",
+   "pause": 0.1,
+   "say": "Pierre ! Casse-toi une jambe !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Une jambe ?! Tu veux m'envoyer à l'hôpital ?! Au théâtre, on dit : merde !",
+   "pause": 0.2
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Et toi, ça va ?",
+   "pause": 0.05
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "J'ai des papillons dans l'estomac !",
+   "pause": 0.1,
+   "say": "J'ai des papillons dans l'estomac !"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Des papillons ?! Tu as mangé quoi ? Avant de jouer, on dit : j'ai le trac !",
+   "pause": 0.15
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Et après ?",
+   "pause": 0.05
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Bravo ! Je suis sur la lune !",
+   "pause": 0.1,
+   "say": "Bravo ! Je suis sur la lune !"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Sur la lune ? Sans fusée ?! Quand on est très heureux, on dit : je suis aux anges !",
+   "pause": 0.15
+  }
+ ]
+}

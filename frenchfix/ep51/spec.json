@@ -1,0 +1,62 @@
+{
+ "theme": {
+  "g1": "#f43f5e",
+  "g2": "#4c0519",
+  "dk": "#1a0209",
+  "awn": "#be123c",
+  "awd": "#881337",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🎭"
+  ]
+ },
+ "react": [
+  "😂",
+  "🎭",
+  "😳",
+  "🙈",
+  "😅",
+  "🦋"
+ ],
+ "cover": {
+  "pill": "🎭 AVANT LE SPECTACLE",
+  "a": "Elle lui casse",
+  "b": "UNE JAMBE ?!"
+ },
+ "hookTxt": "Tu dirais ça ? 🤔",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "",
+   "wrong": "Pierre ! Casse-toi une jambe !",
+   "c": "Une jambe ?! Tu veux m'envoyer à l'hôpital ?! Au théâtre, on dit : merde !",
+   "dispb": "[[Pierre ! Casse-toi une jambe !]]",
+   "dispc": "Une jambe ?! Tu veux m'envoyer à l'hôpital ?! Au théâtre, on dit : {{merde !}}",
+   "cw": "Casse-toi une jambe !",
+   "cr": "Merde ! (au théâtre)"
+  },
+  {
+   "a": "Et toi, ça va ?",
+   "wrong": "J'ai des papillons dans l'estomac !",
+   "c": "Des papillons ?! Tu as mangé quoi ? Avant de jouer, on dit : j'ai le trac !",
+   "dispb": "[[J'ai des papillons dans l'estomac !]]",
+   "dispc": "Des papillons ?! Tu as mangé quoi ? Avant de jouer, on dit : {{j'ai le trac !}}",
+   "cw": "Des papillons dans l'estomac",
+   "cr": "J'ai le trac"
+  },
+  {
+   "a": "Et après ?",
+   "wrong": "Bravo ! Je suis sur la lune !",
+   "c": "Sur la lune ? Sans fusée ?! Quand on est très heureux, on dit : je suis aux anges !",
+   "dispb": "[[Bravo ! Je suis sur la lune !]]",
+   "dispc": "Sur la lune ? Sans fusée ?! Quand on est très heureux, on dit : {{je suis aux anges !}}",
+   "cw": "Je suis sur la lune",
+   "cr": "Je suis aux anges"
+  }
+ ],
+ "fast": true
+}

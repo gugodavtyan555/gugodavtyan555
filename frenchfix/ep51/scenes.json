@@ -1,0 +1,66 @@
+{
+ "mode": "dialogue",
+ "fast": true,
+ "coverEnd": 0.06,
+ "hookTxt": "Tu dirais ça ? 🤔",
+ "teaser": {
+  "wrong": "Casse-toi une jambe !",
+  "right": "Merde ! (au théâtre)",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#f43f5e",
+  "g2": "#4c0519",
+  "dk": "#1a0209",
+  "awn": "#be123c",
+  "awd": "#881337",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🎭"
+  ]
+ },
+ "react": [
+  "😂",
+  "🎭",
+  "😳",
+  "🙈",
+  "😅",
+  "🦋"
+ ],
+ "cover": {
+  "a": "Elle lui casse",
+  "pill": "🎭 AVANT LE SPECTACLE",
+  "b": "UNE JAMBE ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "[[Pierre ! Casse-toi une jambe !]]",
+  "tz2": "Une jambe ?! Tu veux m'envoyer à l'hôpital ?! Au théâtre, on dit : {{merde !}}",
+  "1b": "[[J'ai des papillons dans l'estomac !]]",
+  "1c": "Des papillons ?! Tu as mangé quoi ? Avant de jouer, on dit : {{j'ai le trac !}}",
+  "2b": "[[Bravo ! Je suis sur la lune !]]",
+  "2c": "Sur la lune ? Sans fusée ?! Quand on est très heureux, on dit : {{je suis aux anges !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Des papillons dans l'estomac",
+   "right": "J'ai le trac"
+  },
+  {
+   "wrong": "Je suis sur la lune",
+   "right": "Je suis aux anges"
+  }
+ ]
+}

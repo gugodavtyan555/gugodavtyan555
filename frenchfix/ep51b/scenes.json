@@ -1,0 +1,54 @@
+{
+ "mode": "dialogue",
+ "fast": true,
+ "one": true,
+ "coverEnd": 0.06,
+ "hookTxt": "Quand ta copine anglaise parle français 😂",
+ "teaser": {
+  "wrong": "Casse-toi une jambe !",
+  "right": "Merde !",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#f43f5e",
+  "g2": "#4c0519",
+  "dk": "#1a0209",
+  "awn": "#be123c",
+  "awd": "#881337",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🎭"
+  ]
+ },
+ "react": [
+  "😂",
+  "🎭",
+  "😳",
+  "🙈",
+  "😅",
+  "🦋"
+ ],
+ "cover": {
+  "a": "Elle lui souhaite",
+  "pill": "🎭 AVANT LE SPECTACLE",
+  "b": "UNE JAMBE CASSÉE ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "[[Pierre ! Casse-toi une jambe !]]",
+  "tz2": "Une jambe ?! Tu veux m'envoyer à l'hôpital ?! Ici, on dit : {{merde !}}"
+ },
+ "dlg": []
+}

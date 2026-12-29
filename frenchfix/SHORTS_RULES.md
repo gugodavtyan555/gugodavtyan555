@@ -1,5 +1,10 @@
 # French Fix — Shorts rules (from the owner, 2026-12-06)
 
+## TEST FORMAT "one joke" from 2026-12-29 (owner chose option A)
+TikTok data (ep50): viewers are mostly NATIVE French speakers (France 34 %, Belgium, Algeria, Switzerland, Morocco…), likes peak at 0:01 (the joke), they leave when the lesson starts (avg 4.8 s of 21 s).
+→ Humour for French natives: ONE mistake per video, ~7–12 s, loops. hookTxt like « Quand ta copine anglaise parle français 😂 » (big, 2 lines, video.html SC.one), no N°1 badge / progress bar, spec "tail": .35 so it loops.
+Pierre = shocked joke + very short correction. Caption: humour hashtags (#humour #anglais #traductionlitterale #pourtoi), question « Tu as déjà entendu pire ? 👇 ». Example: ep51b.
+
 ## NEW FORMAT from 2026-12-28 (owner approved) — replaces the 65–75 s / 7 mistakes rule below
 TikTok data (ep49): 98 % For You, but 61 % left by 0:04, avg watch 7.2 s of 66 s, 1.33 % watched to the end → TikTok stopped at ~130 views.
 - spec "fast": true → 20–30 s, exactly 3 mistakes (hook N°1 + N°2 + N°3).

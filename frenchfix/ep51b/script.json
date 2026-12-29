@@ -1,0 +1,19 @@
+{
+ "lead": 0.3,
+ "tail": 0.35,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Pierre ! Casse-toi une jambe !",
+   "pause": 0.1,
+   "say": "Pierre ! Casse-toi une jambe !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Une jambe ?! Tu veux m'envoyer à l'hôpital ?! Ici, on dit : merde !",
+   "pause": 0.2
+  }
+ ]
+}

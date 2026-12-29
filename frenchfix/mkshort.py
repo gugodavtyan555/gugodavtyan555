@@ -28,7 +28,7 @@ for k, x in enumerate(rest, 1):
     if x.get("dispb"): disp[f"{k}b"] = x["dispb"]
     if x.get("dispc"): disp[f"{k}c"] = x["dispc"]
 json.dump({"lead": .3, "tail": S.get("tail", .8 if FAST else 1.2), "segments": segs}, open(f"{ep}/script.json", "w"), ensure_ascii=False, indent=1)
-json.dump({"mode": "dialogue", "fast": FAST, "one": len(it) == 1, "coverEnd": .06 if FAST else .15, "hookTxt": S["hookTxt"], "teaser": {"wrong": tz["cw"], "right": tz["cr"], "n": 1}, "nOffset": 1,
+json.dump({"mode": "dialogue", "fast": FAST, "one": len(it) == 1, "bighook": S.get("bighook", False), "coverEnd": .06 if FAST else .15, "hookTxt": S["hookTxt"], "teaser": {"wrong": tz["cw"], "right": tz["cr"], "n": 1}, "nOffset": 1,
            "hook": ["", ""], "items": [], "outro": {"q": "", "cta": ""}, "theme": S["theme"], "react": S.get("react"),
            "cover": {"a": "Léa a dit :", **S["cover"], "stamp": "ERREUR"}, "disp": disp,
            "dlg": [{"wrong": x["cw"], "right": x["cr"]} for x in rest]}, open(f"{ep}/scenes.json", "w"), ensure_ascii=False, indent=1)

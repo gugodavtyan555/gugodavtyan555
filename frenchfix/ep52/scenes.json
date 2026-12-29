@@ -1,0 +1,104 @@
+{
+ "mode": "dialogue",
+ "fast": true,
+ "one": false,
+ "bighook": true,
+ "coverEnd": 0.06,
+ "hookTxt": "Quand ta copine anglaise fête le Nouvel An chez tes parents 😂",
+ "teaser": {
+  "wrong": "Je suis gaspillée",
+  "right": "Je suis pompette",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#facc15",
+  "g2": "#1e1b4b",
+  "dk": "#0a0820",
+  "awn": "#ca8a04",
+  "awd": "#713f12",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🥂"
+  ]
+ },
+ "react": [
+  "😂",
+  "🥂",
+  "😳",
+  "🙈",
+  "🎆",
+  "🤦"
+ ],
+ "cover": {
+  "a": "Ta copine anglaise",
+  "pill": "🥂 NOUVEL AN CHEZ TES PARENTS",
+  "b": "EST « GASPILLÉE » ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "[[Je suis complètement gaspillée !]]",
+  "tz2": "Gaspillée ?! Comme les restes du repas ?! On dit : {{je suis pompette !}}",
+  "1b": "[[Bonne nouvelle année !]]",
+  "1c": "Une nouvelle ? C'est le journal de vingt heures ?! On dit : {{bonne année !}}",
+  "2b": "[[Ton père est un gros fromage !]]",
+  "2c": "Un gros fromage ?! Il va être vexé… On dit : {{c'est un gros bonnet !}}",
+  "3b": "[[Ce sont des animaux de fête !]]",
+  "3c": "Des animaux ?! Ma mère n'est pas un zoo ! On dit : {{de vrais fêtards !}}",
+  "4b": "[[Non… j'ai froid aux pieds !]]",
+  "4c": "Mets des chaussettes ! On dit : {{je me dégonfle !}}",
+  "5b": "[[Regarde les crackers de feu !]]",
+  "5c": "Des crackers ?! On les mange ? On dit : {{les pétards !}}",
+  "6b": "[[Plus de nourriture poubelle !]]",
+  "6c": "Poubelle ?! Chez ma mère ?! Elle va te tuer ! On dit : {{la malbouffe !}}",
+  "7b": "[[Je vais frapper le sac !]]",
+  "7c": "Frapper le sac ?! Il ne t'a rien fait ! On dit : {{je vais au dodo !}}",
+  "8b": "[[J'aurai le mal de la pendaison…]]",
+  "8c": "La pendaison ?! C'est une fête, pas un drame ! On dit : {{la gueule de bois !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Bonne nouvelle année",
+   "right": "Bonne année"
+  },
+  {
+   "wrong": "Un gros fromage",
+   "right": "Un gros bonnet"
+  },
+  {
+   "wrong": "Des animaux de fête",
+   "right": "De vrais fêtards"
+  },
+  {
+   "wrong": "J'ai froid aux pieds",
+   "right": "Je me dégonfle"
+  },
+  {
+   "wrong": "Les crackers de feu",
+   "right": "Les pétards"
+  },
+  {
+   "wrong": "La nourriture poubelle",
+   "right": "La malbouffe"
+  },
+  {
+   "wrong": "Frapper le sac",
+   "right": "Aller au dodo"
+  },
+  {
+   "wrong": "Le mal de la pendaison",
+   "right": "La gueule de bois"
+  }
+ ]
+}

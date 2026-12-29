@@ -1,0 +1,117 @@
+{
+ "theme": {
+  "g1": "#facc15",
+  "g2": "#1e1b4b",
+  "dk": "#0a0820",
+  "awn": "#ca8a04",
+  "awd": "#713f12",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "🥂"
+  ]
+ },
+ "react": [
+  "😂",
+  "🥂",
+  "😳",
+  "🙈",
+  "🎆",
+  "🤦"
+ ],
+ "cover": {
+  "pill": "🥂 NOUVEL AN CHEZ TES PARENTS",
+  "a": "Ta copine anglaise",
+  "b": "EST « GASPILLÉE » ?!"
+ },
+ "hookTxt": "Quand ta copine anglaise fête le Nouvel An chez tes parents 😂",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "",
+   "wrong": "Je suis complètement gaspillée !",
+   "c": "Gaspillée ?! Comme les restes du repas ?! On dit : je suis pompette !",
+   "dispb": "[[Je suis complètement gaspillée !]]",
+   "dispc": "Gaspillée ?! Comme les restes du repas ?! On dit : {{je suis pompette !}}",
+   "cw": "Je suis gaspillée",
+   "cr": "Je suis pompette"
+  },
+  {
+   "a": "Minuit !",
+   "wrong": "Bonne nouvelle année !",
+   "c": "Une nouvelle ? C'est le journal de vingt heures ?! On dit : bonne année !",
+   "dispb": "[[Bonne nouvelle année !]]",
+   "dispc": "Une nouvelle ? C'est le journal de vingt heures ?! On dit : {{bonne année !}}",
+   "cw": "Bonne nouvelle année",
+   "cr": "Bonne année"
+  },
+  {
+   "a": "Et mon père ?",
+   "wrong": "Ton père est un gros fromage !",
+   "c": "Un gros fromage ?! Il va être vexé… On dit : c'est un gros bonnet !",
+   "dispb": "[[Ton père est un gros fromage !]]",
+   "dispc": "Un gros fromage ?! Il va être vexé… On dit : {{c'est un gros bonnet !}}",
+   "cw": "Un gros fromage",
+   "cr": "Un gros bonnet"
+  },
+  {
+   "a": "Et mes parents ?",
+   "wrong": "Ce sont des animaux de fête !",
+   "c": "Des animaux ?! Ma mère n'est pas un zoo ! On dit : de vrais fêtards !",
+   "dispb": "[[Ce sont des animaux de fête !]]",
+   "dispc": "Des animaux ?! Ma mère n'est pas un zoo ! On dit : {{de vrais fêtards !}}",
+   "cw": "Des animaux de fête",
+   "cr": "De vrais fêtards"
+  },
+  {
+   "a": "On danse ?",
+   "wrong": "Non… j'ai froid aux pieds !",
+   "c": "Mets des chaussettes ! On dit : je me dégonfle !",
+   "dispb": "[[Non… j'ai froid aux pieds !]]",
+   "dispc": "Mets des chaussettes ! On dit : {{je me dégonfle !}}",
+   "cw": "J'ai froid aux pieds",
+   "cr": "Je me dégonfle"
+  },
+  {
+   "a": "Et dehors ?",
+   "wrong": "Regarde les crackers de feu !",
+   "c": "Des crackers ?! On les mange ? On dit : les pétards !",
+   "dispb": "[[Regarde les crackers de feu !]]",
+   "dispc": "Des crackers ?! On les mange ? On dit : {{les pétards !}}",
+   "cw": "Les crackers de feu",
+   "cr": "Les pétards"
+  },
+  {
+   "a": "Ta résolution ?",
+   "wrong": "Plus de nourriture poubelle !",
+   "c": "Poubelle ?! Chez ma mère ?! Elle va te tuer ! On dit : la malbouffe !",
+   "dispb": "[[Plus de nourriture poubelle !]]",
+   "dispc": "Poubelle ?! Chez ma mère ?! Elle va te tuer ! On dit : {{la malbouffe !}}",
+   "cw": "La nourriture poubelle",
+   "cr": "La malbouffe"
+  },
+  {
+   "a": "Tu dors ici ?",
+   "wrong": "Je vais frapper le sac !",
+   "c": "Frapper le sac ?! Il ne t'a rien fait ! On dit : je vais au dodo !",
+   "dispb": "[[Je vais frapper le sac !]]",
+   "dispc": "Frapper le sac ?! Il ne t'a rien fait ! On dit : {{je vais au dodo !}}",
+   "cw": "Frapper le sac",
+   "cr": "Aller au dodo"
+  },
+  {
+   "a": "Et demain ?",
+   "wrong": "J'aurai le mal de la pendaison…",
+   "c": "La pendaison ?! C'est une fête, pas un drame ! On dit : la gueule de bois !",
+   "dispb": "[[J'aurai le mal de la pendaison…]]",
+   "dispc": "La pendaison ?! C'est une fête, pas un drame ! On dit : {{la gueule de bois !}}",
+   "cw": "Le mal de la pendaison",
+   "cr": "La gueule de bois"
+  }
+ ],
+ "fast": true,
+ "bighook": true
+}

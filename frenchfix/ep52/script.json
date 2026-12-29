@@ -1,0 +1,171 @@
+{
+ "lead": 0.3,
+ "tail": 0.8,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Je suis complètement gaspillée !",
+   "pause": 0.1,
+   "say": "Je suis complètement gaspillée !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Gaspillée ?! Comme les restes du repas ?! On dit : je suis pompette !",
+   "pause": 0.2
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Minuit !",
+   "pause": 0.05
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Bonne nouvelle année !",
+   "pause": 0.1,
+   "say": "Bonne nouvelle année !"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Une nouvelle ? C'est le journal de vingt heures ?! On dit : bonne année !",
+   "pause": 0.15
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Et mon père ?",
+   "pause": 0.05
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Ton père est un gros fromage !",
+   "pause": 0.1,
+   "say": "Ton père, est un gros fromage !"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Un gros fromage ?! Il va être vexé… On dit : c'est un gros bonnet !",
+   "pause": 0.15
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et mes parents ?",
+   "pause": 0.05
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Ce sont des animaux de fête !",
+   "pause": 0.1,
+   "say": "Ce sont des animaux de fête !"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Des animaux ?! Ma mère n'est pas un zoo ! On dit : de vrais fêtards !",
+   "pause": 0.15
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "On danse ?",
+   "pause": 0.05
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Non… j'ai froid aux pieds !",
+   "pause": 0.1,
+   "say": "Non… j'ai froid aux pieds !"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Mets des chaussettes ! On dit : je me dégonfle !",
+   "pause": 0.15
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Et dehors ?",
+   "pause": 0.05
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Regarde les crackers de feu !",
+   "pause": 0.1,
+   "say": "Regarde les crackers de feu !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Des crackers ?! On les mange ? On dit : les pétards !",
+   "pause": 0.15
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Ta résolution ?",
+   "pause": 0.05
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Plus de nourriture poubelle !",
+   "pause": 0.1,
+   "say": "Plus de nourriture poubelle !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Poubelle ?! Chez ma mère ?! Elle va te tuer ! On dit : la malbouffe !",
+   "pause": 0.15
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Tu dors ici ?",
+   "pause": 0.05
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Je vais frapper le sac !",
+   "pause": 0.1,
+   "say": "Je vais frapper le sac !"
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Frapper le sac ?! Il ne t'a rien fait ! On dit : je vais au dodo !",
+   "pause": 0.15
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Et demain ?",
+   "pause": 0.05
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "J'aurai le mal de la pendaison…",
+   "pause": 0.1,
+   "say": "J'aurai le mal de la pendaison…"
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "La pendaison ?! C'est une fête, pas un drame ! On dit : la gueule de bois !",
+   "pause": 0.15
+  }
+ ]
+}

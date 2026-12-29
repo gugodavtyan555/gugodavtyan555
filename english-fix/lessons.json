@@ -2604,5 +2604,126 @@
     "t": "My wish? Tent, flashlight and marshmallows. And no clouds on the fire!"
    }
   ]
+ },
+ {
+  "id": "feel7",
+  "title": "ENGLISH FIX",
+  "cover": {
+   "hook": "DISGUSTED?!",
+   "bad": "I'm so disgusted",
+   "good": "I'm so upset",
+   "emo": {
+    "T": "shocked",
+    "L": "embarrassed"
+   }
+  },
+  "outro": "Which word surprised you most? Comment below!",
+  "lines": [
+   {
+    "w": "L",
+    "t": "Ben, my best friend forgot my birthday. I'm so [[disgusted]]!",
+    "chip": "I'm so disgusted",
+    "hook": "DID YOU EAT SOMETHING GROSS?!"
+   },
+   {
+    "w": "T",
+    "t": "Disgusted?! Did you eat something gross? Yuck! When you feel sad and angry, you're upset.",
+    "chip_ok": "I'm so upset"
+   },
+   {
+    "w": "T",
+    "t": "Are you okay?",
+    "num": 2
+   },
+   {
+    "w": "L",
+    "t": "I'm a little [[preoccupied]] about her.",
+    "chip": "I'm preoccupied"
+   },
+   {
+    "w": "T",
+    "t": "Preoccupied means your mind is busy. When you're nervous about someone, you're worried.",
+    "chip_ok": "I'm worried about her"
+   },
+   {
+    "w": "T",
+    "t": "What is she like?",
+    "num": 3
+   },
+   {
+    "w": "L",
+    "t": "She's very [[bizarre]]. She isn't scared of anything!",
+    "chip": "She's very bizarre"
+   },
+   {
+    "w": "T",
+    "t": "Bizarre? Weird? Strange? Not scared of anything means she's brave!",
+    "chip_ok": "She's very brave"
+   },
+   {
+    "w": "T",
+    "t": "And her boyfriend?",
+    "num": 4
+   },
+   {
+    "w": "L",
+    "t": "He's a [[vulgar]] guy. Nothing special.",
+    "chip": "A vulgar guy"
+   },
+   {
+    "w": "T",
+    "t": "Vulgar? Does he say rude words? Nothing special is ordinary. An ordinary guy.",
+    "chip_ok": "An ordinary guy"
+   },
+   {
+    "w": "T",
+    "t": "Is she smart?",
+    "num": 5
+   },
+   {
+    "w": "L",
+    "t": "Yes, but a little [[candid]]. She believes everything!",
+    "chip": "A little candid"
+   },
+   {
+    "w": "T",
+    "t": "Candid means honest and direct. If she believes everything, she's naive.",
+    "chip_ok": "A little naive"
+   },
+   {
+    "w": "T",
+    "t": "And you?",
+    "num": 6
+   },
+   {
+    "w": "L",
+    "t": "Well, sometimes I'm [[insensible]].",
+    "chip": "I'm insensible"
+   },
+   {
+    "w": "T",
+    "t": "Insensible? Like you fainted? If you hurt people's feelings, you're insensitive.",
+    "chip_ok": "I'm insensitive"
+   },
+   {
+    "w": "T",
+    "t": "How's your grandpa?",
+    "num": 7
+   },
+   {
+    "w": "L",
+    "t": "Great! He's ninety and very [[sane]]!",
+    "chip": "He's very sane"
+   },
+   {
+    "w": "T",
+    "t": "Sane? Well, I hope he's not crazy! But if he's never sick, he's healthy.",
+    "chip_ok": "He's very healthy"
+   },
+   {
+    "w": "L",
+    "t": "Okay! Upset, worried, brave and healthy. Now I'm not disgusted, I'm happy!"
+   }
+  ]
  }
 ]

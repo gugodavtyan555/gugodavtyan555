@@ -1,0 +1,171 @@
+{
+ "lead": 0.3,
+ "tail": 0.8,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Tuons deux oiseaux avec une pierre !",
+   "pause": 0.1,
+   "say": "Tuons deux oiseaux avec une pierre !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Tuer des oiseaux ?! On est en réunion, pas à la chasse ! On dit : faire d'une pierre deux coups !",
+   "pause": 0.2
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Le contrat ?",
+   "pause": 0.05
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Ne comptons pas nos poulets !",
+   "pause": 0.1,
+   "say": "Ne comptons pas nos poulets !"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "Des poulets ?! On n'est pas à la ferme ! On dit : ne vendons pas la peau de l'ours !",
+   "pause": 0.15
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Mon idée ?",
+   "pause": 0.05
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Tu as frappé le clou sur la tête !",
+   "pause": 0.1,
+   "say": "Tu as frappé le clou sur la tête !"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Frappé sur la tête ?! J'appelle les RH ! On dit : tu as mis dans le mille !",
+   "pause": 0.15
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Et le budget ?",
+   "pause": 0.05
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Il faut mordre la balle !",
+   "pause": 0.1,
+   "say": "Il faut mordre la balle !"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Mordre une balle ?! Tu vas te casser les dents ! On dit : il faut serrer les dents !",
+   "pause": 0.15
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "On va vite ?",
+   "pause": 0.05
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Ne coupons pas les coins !",
+   "pause": 0.1,
+   "say": "Ne coupons pas les coins !"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Les coins de quoi ? De la table ?! On dit : ne bâclons pas le travail !",
+   "pause": 0.15
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Une augmentation ?",
+   "pause": 0.05
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Une fois dans une lune bleue !",
+   "pause": 0.1,
+   "say": "Une fois dans une lune bleue !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Une lune bleue ?! Arrête le café ! On dit : tous les trente-six du mois !",
+   "pause": 0.15
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "Encore du travail ?",
+   "pause": 0.05
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "C'est la paille qui casse le dos du chameau !",
+   "pause": 0.1,
+   "say": "C'est la paille qui casse le dos du chameau !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Un chameau ?! Dans l'open space ?! On dit : c'est la goutte d'eau qui fait déborder le vase !",
+   "pause": 0.15
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "La surprise ?",
+   "pause": 0.05
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Oups ! Le chat est sorti du sac !",
+   "pause": 0.1,
+   "say": "Oups ! Le chat est sorti du sac !"
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Un chat ?! Dans ton sac ?! On dit : tu as vendu la mèche !",
+   "pause": 0.15
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Et moi ?",
+   "pause": 0.05
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "J'ai un os à choisir avec toi !",
+   "pause": 0.1,
+   "say": "J'ai un os à choisir avec toi !"
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Un os ?! Je ne suis pas un chien ! On dit : j'ai un compte à régler avec toi !",
+   "pause": 0.15
+  }
+ ]
+}

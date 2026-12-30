@@ -1,0 +1,117 @@
+{
+ "theme": {
+  "g1": "#60a5fa",
+  "g2": "#172554",
+  "dk": "#070d1f",
+  "awn": "#2563eb",
+  "awd": "#1e3a8a",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💼"
+  ]
+ },
+ "react": [
+  "😂",
+  "💼",
+  "😳",
+  "🙈",
+  "🐔",
+  "🤦"
+ ],
+ "cover": {
+  "pill": "💼 EN RÉUNION",
+  "a": "Elle veut tuer",
+  "b": "DEUX OISEAUX ?!"
+ },
+ "hookTxt": "Quand ta collègue anglaise parle en réunion 😂",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "",
+   "wrong": "Tuons deux oiseaux avec une pierre !",
+   "c": "Tuer des oiseaux ?! On est en réunion, pas à la chasse ! On dit : faire d'une pierre deux coups !",
+   "dispb": "[[Tuons deux oiseaux avec une pierre !]]",
+   "dispc": "Tuer des oiseaux ?! On est en réunion, pas à la chasse ! On dit : {{faire d'une pierre deux coups !}}",
+   "cw": "Tuer deux oiseaux avec une pierre",
+   "cr": "Faire d'une pierre deux coups"
+  },
+  {
+   "a": "Le contrat ?",
+   "wrong": "Ne comptons pas nos poulets !",
+   "c": "Des poulets ?! On n'est pas à la ferme ! On dit : ne vendons pas la peau de l'ours !",
+   "dispb": "[[Ne comptons pas nos poulets !]]",
+   "dispc": "Des poulets ?! On n'est pas à la ferme ! On dit : {{ne vendons pas la peau de l'ours !}}",
+   "cw": "Compter ses poulets",
+   "cr": "Vendre la peau de l'ours"
+  },
+  {
+   "a": "Mon idée ?",
+   "wrong": "Tu as frappé le clou sur la tête !",
+   "c": "Frappé sur la tête ?! J'appelle les RH ! On dit : tu as mis dans le mille !",
+   "dispb": "[[Tu as frappé le clou sur la tête !]]",
+   "dispc": "Frappé sur la tête ?! J'appelle les RH ! On dit : {{tu as mis dans le mille !}}",
+   "cw": "Frapper le clou sur la tête",
+   "cr": "Mettre dans le mille"
+  },
+  {
+   "a": "Et le budget ?",
+   "wrong": "Il faut mordre la balle !",
+   "c": "Mordre une balle ?! Tu vas te casser les dents ! On dit : il faut serrer les dents !",
+   "dispb": "[[Il faut mordre la balle !]]",
+   "dispc": "Mordre une balle ?! Tu vas te casser les dents ! On dit : {{il faut serrer les dents !}}",
+   "cw": "Mordre la balle",
+   "cr": "Serrer les dents"
+  },
+  {
+   "a": "On va vite ?",
+   "wrong": "Ne coupons pas les coins !",
+   "c": "Les coins de quoi ? De la table ?! On dit : ne bâclons pas le travail !",
+   "dispb": "[[Ne coupons pas les coins !]]",
+   "dispc": "Les coins de quoi ? De la table ?! On dit : {{ne bâclons pas le travail !}}",
+   "cw": "Couper les coins",
+   "cr": "Bâcler le travail"
+  },
+  {
+   "a": "Une augmentation ?",
+   "wrong": "Une fois dans une lune bleue !",
+   "c": "Une lune bleue ?! Arrête le café ! On dit : tous les trente-six du mois !",
+   "dispb": "[[Une fois dans une lune bleue !]]",
+   "dispc": "Une lune bleue ?! Arrête le café ! On dit : {{tous les trente-six du mois !}}",
+   "cw": "Une fois dans une lune bleue",
+   "cr": "Tous les trente-six du mois"
+  },
+  {
+   "a": "Encore du travail ?",
+   "wrong": "C'est la paille qui casse le dos du chameau !",
+   "c": "Un chameau ?! Dans l'open space ?! On dit : c'est la goutte d'eau qui fait déborder le vase !",
+   "dispb": "[[C'est la paille qui casse le dos du chameau !]]",
+   "dispc": "Un chameau ?! Dans l'open space ?! On dit : {{c'est la goutte d'eau qui fait déborder le vase !}}",
+   "cw": "La paille et le chameau",
+   "cr": "La goutte d'eau qui fait déborder le vase"
+  },
+  {
+   "a": "La surprise ?",
+   "wrong": "Oups ! Le chat est sorti du sac !",
+   "c": "Un chat ?! Dans ton sac ?! On dit : tu as vendu la mèche !",
+   "dispb": "[[Oups ! Le chat est sorti du sac !]]",
+   "dispc": "Un chat ?! Dans ton sac ?! On dit : {{tu as vendu la mèche !}}",
+   "cw": "Le chat est sorti du sac",
+   "cr": "Vendre la mèche"
+  },
+  {
+   "a": "Et moi ?",
+   "wrong": "J'ai un os à choisir avec toi !",
+   "c": "Un os ?! Je ne suis pas un chien ! On dit : j'ai un compte à régler avec toi !",
+   "dispb": "[[J'ai un os à choisir avec toi !]]",
+   "dispc": "Un os ?! Je ne suis pas un chien ! On dit : {{j'ai un compte à régler avec toi !}}",
+   "cw": "Un os à choisir",
+   "cr": "Un compte à régler"
+  }
+ ],
+ "fast": true,
+ "bighook": true
+}

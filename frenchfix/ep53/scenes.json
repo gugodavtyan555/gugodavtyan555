@@ -1,0 +1,104 @@
+{
+ "mode": "dialogue",
+ "fast": true,
+ "one": false,
+ "bighook": true,
+ "coverEnd": 0.06,
+ "hookTxt": "Quand ta collègue anglaise parle en réunion 😂",
+ "teaser": {
+  "wrong": "Tuer deux oiseaux avec une pierre",
+  "right": "Faire d'une pierre deux coups",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#60a5fa",
+  "g2": "#172554",
+  "dk": "#070d1f",
+  "awn": "#2563eb",
+  "awd": "#1e3a8a",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💼"
+  ]
+ },
+ "react": [
+  "😂",
+  "💼",
+  "😳",
+  "🙈",
+  "🐔",
+  "🤦"
+ ],
+ "cover": {
+  "a": "Elle veut tuer",
+  "pill": "💼 EN RÉUNION",
+  "b": "DEUX OISEAUX ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "[[Tuons deux oiseaux avec une pierre !]]",
+  "tz2": "Tuer des oiseaux ?! On est en réunion, pas à la chasse ! On dit : {{faire d'une pierre deux coups !}}",
+  "1b": "[[Ne comptons pas nos poulets !]]",
+  "1c": "Des poulets ?! On n'est pas à la ferme ! On dit : {{ne vendons pas la peau de l'ours !}}",
+  "2b": "[[Tu as frappé le clou sur la tête !]]",
+  "2c": "Frappé sur la tête ?! J'appelle les RH ! On dit : {{tu as mis dans le mille !}}",
+  "3b": "[[Il faut mordre la balle !]]",
+  "3c": "Mordre une balle ?! Tu vas te casser les dents ! On dit : {{il faut serrer les dents !}}",
+  "4b": "[[Ne coupons pas les coins !]]",
+  "4c": "Les coins de quoi ? De la table ?! On dit : {{ne bâclons pas le travail !}}",
+  "5b": "[[Une fois dans une lune bleue !]]",
+  "5c": "Une lune bleue ?! Arrête le café ! On dit : {{tous les trente-six du mois !}}",
+  "6b": "[[C'est la paille qui casse le dos du chameau !]]",
+  "6c": "Un chameau ?! Dans l'open space ?! On dit : {{c'est la goutte d'eau qui fait déborder le vase !}}",
+  "7b": "[[Oups ! Le chat est sorti du sac !]]",
+  "7c": "Un chat ?! Dans ton sac ?! On dit : {{tu as vendu la mèche !}}",
+  "8b": "[[J'ai un os à choisir avec toi !]]",
+  "8c": "Un os ?! Je ne suis pas un chien ! On dit : {{j'ai un compte à régler avec toi !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "Compter ses poulets",
+   "right": "Vendre la peau de l'ours"
+  },
+  {
+   "wrong": "Frapper le clou sur la tête",
+   "right": "Mettre dans le mille"
+  },
+  {
+   "wrong": "Mordre la balle",
+   "right": "Serrer les dents"
+  },
+  {
+   "wrong": "Couper les coins",
+   "right": "Bâcler le travail"
+  },
+  {
+   "wrong": "Une fois dans une lune bleue",
+   "right": "Tous les trente-six du mois"
+  },
+  {
+   "wrong": "La paille et le chameau",
+   "right": "La goutte d'eau qui fait déborder le vase"
+  },
+  {
+   "wrong": "Le chat est sorti du sac",
+   "right": "Vendre la mèche"
+  },
+  {
+   "wrong": "Un os à choisir",
+   "right": "Un compte à régler"
+  }
+ ]
+}

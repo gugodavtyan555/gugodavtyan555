@@ -113,7 +113,13 @@ class Shot:
             if len(kk) > 3 and kk[3] and math.log(fw / kk[3]) > ZCAP * s.n / FPS * 0.88: kk[3] = fw / math.exp(ZCAP * s.n / FPS * 0.88)
         tk = [i for i, k in enumerate(s.keys) if k[1] is not None and k[4]]
         if tk or s.k > 1: s.small = [np.frombuffer(f, np.uint8).reshape(SH, SW, 3) for f in decode(s.path, sp['a'], dur, f'scale={SW}:{SH}', SW, SH)[:m]]
-        if tk:
+        if tk and 'path' in sp:   # measured path of the detail (template match per source frame): (t, x, y) in 4K pixels
+            from scipy.signal import savgol_filter
+            P = np.array([p[:3] for p in json.load(open(os.path.join(HERE, sp['path'])))]); P[:, 1] = savgol_filter(P[:, 1], 9, 2); P[:, 2] = savgol_filter(P[:, 2], 9, 2)
+            for i in tk:
+                ts_ = [sp['a'] + s.pos(j) / FPS for j in range(s.n)]
+                s.tr[i] = np.stack([np.interp(ts_, P[:, 0], P[:, 1]) - s.keys[i][1], np.interp(ts_, P[:, 0], P[:, 2]) - s.keys[i][2]], 1)
+        elif tk:
             import cv2
             g = [cv2.cvtColor(s.small_image(s.pos(j)), cv2.COLOR_RGB2GRAY) for j in range(s.n)]
             tpos = (sp['tref'] - sp['a']) * FPS if 'tref' in sp else s.o   # key coordinates were measured at tref
@@ -164,6 +170,11 @@ class Shot:
         if idx in s.tr:   # then follow the detail without any clamping, so the lock is never broken
             tr = s.tr[idx][min(j, len(s.tr[idx]) - 1)]; cx += float(tr[0]); cy += float(tr[1])
         return cx, cy, w
+    def mark_at(s, idx, j):
+        """where the hidden detail really is (key point + measured motion, never clamped like the camera)."""
+        k = s.keys[idx]; cx, cy, w = k[1], k[2], k[3]
+        if idx in s.tr: tr = s.tr[idx][min(j, len(s.tr[idx]) - 1)]; cx += float(tr[0]); cy += float(tr[1])
+        return cx, cy, w
     def cam(s, j):
         """camera (cx, cy, w) and segment progress for output frame j."""
         u = j / max(1, s.n - 1); fi = s.pos(j); K = s.keys
@@ -190,8 +201,8 @@ class Shot:
         out.paste(fg, (X0, Y0))
         ring = None
         if q in s.sp.get('ring', []) and p < 0.9:   # mark the hiding place while the camera travels to it
-            kx, ky, kw = s.key_at(q, j); kh = kw * 0.42
-            r = ((kx - kw * 0.28 - cx) * sc + W / 2, (ky - kh / 2 - cy) * sc + H / 2, (kx + kw * 0.28 - cx) * sc + W / 2, (ky + kh / 2 - cy) * sc + H / 2)
+            kx, ky, kw = s.mark_at(q, j); rx, ry = s.sp.get('rbox', (0.28, 0.21)); kh = kw * ry * 2
+            r = ((kx - kw * rx - cx) * sc + W / 2, (ky - kh / 2 - cy) * sc + H / 2, (kx + kw * rx - cx) * sc + W / 2, (ky + kh / 2 - cy) * sc + H / 2)
             r = (max(14, r[0]), max(14, r[1]), min(W - 14, r[2]), min(H - 14, r[3]))
             if r[2] - r[0] > 40 and r[3] - r[1] > 40: ring = (r, 1 - p / 0.9, j / max(1, s.n - 1))
         ts = s.sp['a'] + fi / FPS
@@ -273,7 +284,7 @@ RED_ = (235, 40, 55)
 W_ = (255, 255, 255)
 PILL = {'s00': tag('НИКТО НЕ ЗАМЕТИЛ', 62, 'warn', RED_, W_), 's01': tag('СЕКРЕТ #1', 72, None), 's02': tag('СЕКРЕТ #2', 72, None),
         's03': tag('СЕКРЕТ #3', 72, None), 's04': tag('ГЛАВНЫЙ СЕКРЕТ', 66, 'warn', RED_, W_), 's05': tag('ИЩИ САМ', 72, None)}
-SUBP = {'s01': chip('БАНК ИЗ GTA 5 · GTA ONLINE'), 's02': chip('ТРЕЙЛЕР 2 · RUSTY ANCHOR'), 's03': chip('ГЕЙМПЛЕЙ ROCKSTAR · РЕКЛАМА PRAIRIE'),
+SUBP = {'s02': chip('ТРЕЙЛЕР 2 · RUSTY ANCHOR'), 's03': chip('ГЕЙМПЛЕЙ ROCKSTAR · РЕКЛАМА PRAIRIE'),
         's04': chip('НАШЁЛ ФАНАТ · REDDIT')}
 LOGO = Image.open(os.path.join(HERE, '..', 'assets', 'logo.png')).convert('RGBA'); LOGO = LOGO.resize((int(LOGO.width * 220 / LOGO.height), 220))
 SUB = tag('ПОДПИШИСЬ', 84, None, RED_, (255, 255, 255))
@@ -349,7 +360,7 @@ if ONLY:   # quick test of a few shots: frames back to back, mini timeline with 
         for j in range(sh['n']):
             fr, ring, ts, _ = src.frame(j); t = (sh['f0'] + j) / FPS; im = fr.convert('RGBA'); im.alpha_composite(overlay(t, seg_at(t), sh, ring, ts, sh['k'])); enc.stdin.write(im.convert('RGB').tobytes()); fi += 1
         del src
-    enc.stdin.close(); enc.wait(); json.dump(dict(shots=mini), open(os.path.splitext(OUT)[0] + '.timeline.json', 'w'), default=str); sys.exit()
+    enc.stdin.close(); enc.wait(); json.dump(dict(shots=mini), open(os.path.splitext(OUT)[0] + '.mini.json', 'w'), default=str); sys.exit()
 enc = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', OUT + '.video.mp4'], stdin=subprocess.PIPE)
 camlog = []; fi = 0
 if not os.path.exists(COVER):

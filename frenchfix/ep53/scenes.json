@@ -56,16 +56,14 @@
   "2c": "Frappé sur la tête ?! J'appelle les RH ! On dit : {{tu as mis dans le mille !}}",
   "3b": "[[Il faut mordre la balle !]]",
   "3c": "Mordre une balle ?! Tu vas te casser les dents ! On dit : {{il faut serrer les dents !}}",
-  "4b": "[[Ne coupons pas les coins !]]",
-  "4c": "Les coins de quoi ? De la table ?! On dit : {{ne bâclons pas le travail !}}",
-  "5b": "[[Une fois dans une lune bleue !]]",
-  "5c": "Une lune bleue ?! Arrête le café ! On dit : {{tous les trente-six du mois !}}",
-  "6b": "[[C'est la paille qui casse le dos du chameau !]]",
-  "6c": "Un chameau ?! Dans l'open space ?! On dit : {{c'est la goutte d'eau qui fait déborder le vase !}}",
-  "7b": "[[Oups ! Le chat est sorti du sac !]]",
-  "7c": "Un chat ?! Dans ton sac ?! On dit : {{tu as vendu la mèche !}}",
-  "8b": "[[J'ai un os à choisir avec toi !]]",
-  "8c": "Un os ?! Je ne suis pas un chien ! On dit : {{j'ai un compte à régler avec toi !}}"
+  "4b": "[[Une fois dans une lune bleue !]]",
+  "4c": "Une lune bleue ?! Arrête le café ! On dit : {{tous les trente-six du mois !}}",
+  "5b": "[[C'est la paille qui casse le dos du chameau !]]",
+  "5c": "Un chameau ?! Dans l'open space ?! On dit : {{c'est la goutte d'eau qui fait déborder le vase !}}",
+  "6b": "[[Oups ! Le chat est sorti du sac !]]",
+  "6c": "Un chat ?! Dans ton sac ?! On dit : {{tu as vendu la mèche !}}",
+  "7b": "[[J'ai un os à choisir avec toi !]]",
+  "7c": "Un os ?! Je ne suis pas un chien ! On dit : {{j'ai un compte à régler avec toi !}}"
  },
  "dlg": [
   {
@@ -79,10 +77,6 @@
   {
    "wrong": "Mordre la balle",
    "right": "Serrer les dents"
-  },
-  {
-   "wrong": "Couper les coins",
-   "right": "Bâcler le travail"
   },
   {
    "wrong": "Une fois dans une lune bleue",

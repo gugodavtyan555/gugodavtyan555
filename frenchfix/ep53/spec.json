@@ -67,15 +67,6 @@
    "cr": "Serrer les dents"
   },
   {
-   "a": "On va vite ?",
-   "wrong": "Ne coupons pas les coins !",
-   "c": "Les coins de quoi ? De la table ?! On dit : ne bâclons pas le travail !",
-   "dispb": "[[Ne coupons pas les coins !]]",
-   "dispc": "Les coins de quoi ? De la table ?! On dit : {{ne bâclons pas le travail !}}",
-   "cw": "Couper les coins",
-   "cr": "Bâcler le travail"
-  },
-  {
    "a": "Une augmentation ?",
    "wrong": "Une fois dans une lune bleue !",
    "c": "Une lune bleue ?! Arrête le café ! On dit : tous les trente-six du mois !",

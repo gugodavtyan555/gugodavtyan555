@@ -75,94 +75,75 @@
   {
    "id": "4a",
    "lang": "fr",
-   "text": "On va vite ?",
-   "pause": 0.05
-  },
-  {
-   "id": "4b",
-   "lang": "frf",
-   "text": "Ne coupons pas les coins !",
-   "pause": 0.1,
-   "say": "Ne coupons pas les coins !"
-  },
-  {
-   "id": "4c",
-   "lang": "fr",
-   "text": "Les coins de quoi ? De la table ?! On dit : ne bâclons pas le travail !",
-   "pause": 0.15
-  },
-  {
-   "id": "5a",
-   "lang": "fr",
    "text": "Une augmentation ?",
    "pause": 0.05
   },
   {
-   "id": "5b",
+   "id": "4b",
    "lang": "frf",
    "text": "Une fois dans une lune bleue !",
    "pause": 0.1,
    "say": "Une fois dans une lune bleue !"
   },
   {
-   "id": "5c",
+   "id": "4c",
    "lang": "fr",
    "text": "Une lune bleue ?! Arrête le café ! On dit : tous les trente-six du mois !",
    "pause": 0.15
   },
   {
-   "id": "6a",
+   "id": "5a",
    "lang": "fr",
    "text": "Encore du travail ?",
    "pause": 0.05
   },
   {
-   "id": "6b",
+   "id": "5b",
    "lang": "frf",
    "text": "C'est la paille qui casse le dos du chameau !",
    "pause": 0.1,
    "say": "C'est la paille qui casse le dos du chameau !"
   },
   {
-   "id": "6c",
+   "id": "5c",
    "lang": "fr",
    "text": "Un chameau ?! Dans l'open space ?! On dit : c'est la goutte d'eau qui fait déborder le vase !",
    "pause": 0.15
   },
   {
-   "id": "7a",
+   "id": "6a",
    "lang": "fr",
    "text": "La surprise ?",
    "pause": 0.05
   },
   {
-   "id": "7b",
+   "id": "6b",
    "lang": "frf",
    "text": "Oups ! Le chat est sorti du sac !",
    "pause": 0.1,
    "say": "Oups ! Le chat est sorti du sac !"
   },
   {
-   "id": "7c",
+   "id": "6c",
    "lang": "fr",
    "text": "Un chat ?! Dans ton sac ?! On dit : tu as vendu la mèche !",
    "pause": 0.15
   },
   {
-   "id": "8a",
+   "id": "7a",
    "lang": "fr",
    "text": "Et moi ?",
    "pause": 0.05
   },
   {
-   "id": "8b",
+   "id": "7b",
    "lang": "frf",
    "text": "J'ai un os à choisir avec toi !",
    "pause": 0.1,
    "say": "J'ai un os à choisir avec toi !"
   },
   {
-   "id": "8c",
+   "id": "7c",
    "lang": "fr",
    "text": "Un os ?! Je ne suis pas un chien ! On dit : j'ai un compte à régler avec toi !",
    "pause": 0.15

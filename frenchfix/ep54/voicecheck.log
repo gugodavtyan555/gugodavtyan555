@@ -1,0 +1,3 @@
+TAIL 1a match 1.00 dur 0.91 head -0.30 tail 0.67 | Moi ? | HEARD: moi
+TEXT 6a match 0.67 dur 1.78 head -0.30 tail -0.16 | C'est vrai ? | HEARD: C'est vrai ? C'est vrai ?
+clips 26 flagged 2 trimmed 0 deleted for regeneration 0

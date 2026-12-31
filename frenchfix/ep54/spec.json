@@ -40,7 +40,7 @@
    "cr": "Tu m'as ignorée"
   },
   {
-   "a": "Moi ?",
+   "a": "Quoi, moi ?",
    "wrong": "Ne me donne pas l'épaule froide !",
    "c": "L'épaule froide ?! Mets un pull ! On dit : ne me fais pas la tête !",
    "dispb": "[[Ne me donne pas l'épaule froide !]]",
@@ -85,7 +85,7 @@
    "cr": "Folle amoureuse"
   },
   {
-   "a": "C'est vrai ?",
+   "a": "Vraiment, Léa ?",
    "wrong": "Tu es la pomme de mon œil !",
    "c": "Une pomme dans l'œil ?! Appelle l'ophtalmo ! On dit : la prunelle de mes yeux !",
    "dispb": "[[Tu es la pomme de mon œil !]]",

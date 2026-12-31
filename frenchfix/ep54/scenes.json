@@ -1,0 +1,104 @@
+{
+ "mode": "dialogue",
+ "fast": true,
+ "one": false,
+ "bighook": true,
+ "coverEnd": 0.06,
+ "hookTxt": "Quand ta copine anglaise fait une scène de ménage 😂",
+ "teaser": {
+  "wrong": "Tu m'as fait un fantôme",
+  "right": "Tu m'as ignorée",
+  "n": 1
+ },
+ "nOffset": 1,
+ "hook": [
+  "",
+  ""
+ ],
+ "items": [],
+ "outro": {
+  "q": "",
+  "cta": ""
+ },
+ "theme": {
+  "g1": "#fb7185",
+  "g2": "#3f0a1d",
+  "dk": "#17030b",
+  "awn": "#e11d48",
+  "awd": "#881337",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💔"
+  ]
+ },
+ "react": [
+  "😂",
+  "💔",
+  "😳",
+  "🙈",
+  "👻",
+  "🤦"
+ ],
+ "cover": {
+  "a": "Il lui a fait",
+  "pill": "💔 SCÈNE DE MÉNAGE",
+  "b": "UN FANTÔME ?!",
+  "stamp": "ERREUR"
+ },
+ "disp": {
+  "tz": "[[Tu m'as fait un fantôme !]]",
+  "tz2": "Un fantôme ?! Halloween, c'est fini ! On dit : {{tu m'as ignorée !}}",
+  "1b": "[[Ne me donne pas l'épaule froide !]]",
+  "1c": "L'épaule froide ?! Mets un pull ! On dit : {{ne me fais pas la tête !}}",
+  "2b": "[[Pas les yeux de chiot !]]",
+  "2c": "Un chiot ?! C'est mignon, ça ! On dit : {{les yeux de chien battu !}}",
+  "3b": "[[Tu veux ton gâteau et le manger aussi !]]",
+  "3c": "Mais j'aime le gâteau, moi ! On dit : {{le beurre et l'argent du beurre !}}",
+  "4b": "[[Tu me rends folle des noix !]]",
+  "4c": "Des noix ?! Je suis un écureuil ?! On dit : {{tu me rends dingue !}}",
+  "5b": "[[Je suis tombée tête sur talons !]]",
+  "5c": "Tête sur talons ?! Tu t'es fait mal ?! On dit : {{je suis folle amoureuse !}}",
+  "6b": "[[Tu es la pomme de mon œil !]]",
+  "6c": "Une pomme dans l'œil ?! Appelle l'ophtalmo ! On dit : {{la prunelle de mes yeux !}}",
+  "7b": "[[Je mange mes mots !]]",
+  "7c": "Tes mots ?! Ils sont bons, au moins ? On dit : {{je retire ce que j'ai dit !}}",
+  "8b": "[[Ne pleurons pas sur le lait renversé !]]",
+  "8c": "Quel lait ?! On n'a même pas de chat ! On dit : {{ce qui est fait est fait !}}"
+ },
+ "dlg": [
+  {
+   "wrong": "L'épaule froide",
+   "right": "Faire la tête"
+  },
+  {
+   "wrong": "Les yeux de chiot",
+   "right": "Les yeux de chien battu"
+  },
+  {
+   "wrong": "Le gâteau et le manger",
+   "right": "Le beurre et l'argent du beurre"
+  },
+  {
+   "wrong": "Folle des noix",
+   "right": "Tu me rends dingue"
+  },
+  {
+   "wrong": "Tête sur talons",
+   "right": "Folle amoureuse"
+  },
+  {
+   "wrong": "La pomme de mon œil",
+   "right": "La prunelle de mes yeux"
+  },
+  {
+   "wrong": "Je mange mes mots",
+   "right": "Je retire ce que j'ai dit"
+  },
+  {
+   "wrong": "Le lait renversé",
+   "right": "Ce qui est fait est fait"
+  }
+ ]
+}

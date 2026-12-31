@@ -1,0 +1,171 @@
+{
+ "lead": 0.3,
+ "tail": 0.8,
+ "segments": [
+  {
+   "id": "tz",
+   "lang": "frf",
+   "text": "Tu m'as fait un fantôme !",
+   "pause": 0.1,
+   "say": "Tu m'as fait un fantôme !"
+  },
+  {
+   "id": "tz2",
+   "lang": "fr",
+   "text": "Un fantôme ?! Halloween, c'est fini ! On dit : tu m'as ignorée !",
+   "pause": 0.2
+  },
+  {
+   "id": "1a",
+   "lang": "fr",
+   "text": "Moi ?",
+   "pause": 0.05
+  },
+  {
+   "id": "1b",
+   "lang": "frf",
+   "text": "Ne me donne pas l'épaule froide !",
+   "pause": 0.1,
+   "say": "Ne me donne pas l'épaule froide !"
+  },
+  {
+   "id": "1c",
+   "lang": "fr",
+   "text": "L'épaule froide ?! Mets un pull ! On dit : ne me fais pas la tête !",
+   "pause": 0.15
+  },
+  {
+   "id": "2a",
+   "lang": "fr",
+   "text": "Pardon…",
+   "pause": 0.05
+  },
+  {
+   "id": "2b",
+   "lang": "frf",
+   "text": "Pas les yeux de chiot !",
+   "pause": 0.1,
+   "say": "Pas les yeux de chiot !"
+  },
+  {
+   "id": "2c",
+   "lang": "fr",
+   "text": "Un chiot ?! C'est mignon, ça ! On dit : les yeux de chien battu !",
+   "pause": 0.15
+  },
+  {
+   "id": "3a",
+   "lang": "fr",
+   "text": "Mais pourquoi ?",
+   "pause": 0.05
+  },
+  {
+   "id": "3b",
+   "lang": "frf",
+   "text": "Tu veux ton gâteau et le manger aussi !",
+   "pause": 0.1,
+   "say": "Tu veux ton gâteau, et le manger aussi !"
+  },
+  {
+   "id": "3c",
+   "lang": "fr",
+   "text": "Mais j'aime le gâteau, moi ! On dit : le beurre et l'argent du beurre !",
+   "pause": 0.15
+  },
+  {
+   "id": "4a",
+   "lang": "fr",
+   "text": "Et toi ?",
+   "pause": 0.05
+  },
+  {
+   "id": "4b",
+   "lang": "frf",
+   "text": "Tu me rends folle des noix !",
+   "pause": 0.1,
+   "say": "Tu me rends folle des noix !"
+  },
+  {
+   "id": "4c",
+   "lang": "fr",
+   "text": "Des noix ?! Je suis un écureuil ?! On dit : tu me rends dingue !",
+   "pause": 0.15
+  },
+  {
+   "id": "5a",
+   "lang": "fr",
+   "text": "Tu m'aimes ?",
+   "pause": 0.05
+  },
+  {
+   "id": "5b",
+   "lang": "frf",
+   "text": "Je suis tombée tête sur talons !",
+   "pause": 0.1,
+   "say": "Je suis tombée tête sur talons !"
+  },
+  {
+   "id": "5c",
+   "lang": "fr",
+   "text": "Tête sur talons ?! Tu t'es fait mal ?! On dit : je suis folle amoureuse !",
+   "pause": 0.15
+  },
+  {
+   "id": "6a",
+   "lang": "fr",
+   "text": "C'est vrai ?",
+   "pause": 0.05
+  },
+  {
+   "id": "6b",
+   "lang": "frf",
+   "text": "Tu es la pomme de mon œil !",
+   "pause": 0.1,
+   "say": "Tu, es la pomme de mon œil !"
+  },
+  {
+   "id": "6c",
+   "lang": "fr",
+   "text": "Une pomme dans l'œil ?! Appelle l'ophtalmo ! On dit : la prunelle de mes yeux !",
+   "pause": 0.15
+  },
+  {
+   "id": "7a",
+   "lang": "fr",
+   "text": "Et ta colère ?",
+   "pause": 0.05
+  },
+  {
+   "id": "7b",
+   "lang": "frf",
+   "text": "Je mange mes mots !",
+   "pause": 0.1,
+   "say": "Je mange mes mots !"
+  },
+  {
+   "id": "7c",
+   "lang": "fr",
+   "text": "Tes mots ?! Ils sont bons, au moins ? On dit : je retire ce que j'ai dit !",
+   "pause": 0.15
+  },
+  {
+   "id": "8a",
+   "lang": "fr",
+   "text": "Alors, on oublie ?",
+   "pause": 0.05
+  },
+  {
+   "id": "8b",
+   "lang": "frf",
+   "text": "Ne pleurons pas sur le lait renversé !",
+   "pause": 0.1,
+   "say": "Ne pleurons pas sur le lait renversé !"
+  },
+  {
+   "id": "8c",
+   "lang": "fr",
+   "text": "Quel lait ?! On n'a même pas de chat ! On dit : ce qui est fait est fait !",
+   "pause": 0.15
+  }
+ ]
+}

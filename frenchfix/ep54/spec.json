@@ -1,0 +1,117 @@
+{
+ "theme": {
+  "g1": "#fb7185",
+  "g2": "#3f0a1d",
+  "dk": "#17030b",
+  "awn": "#e11d48",
+  "awd": "#881337",
+  "c1": "#9a5a2b",
+  "c2": "#6e3a18",
+  "c3": "#4a230d",
+  "items": [
+   "💔"
+  ]
+ },
+ "react": [
+  "😂",
+  "💔",
+  "😳",
+  "🙈",
+  "👻",
+  "🤦"
+ ],
+ "cover": {
+  "pill": "💔 SCÈNE DE MÉNAGE",
+  "a": "Il lui a fait",
+  "b": "UN FANTÔME ?!"
+ },
+ "hookTxt": "Quand ta copine anglaise fait une scène de ménage 😂",
+ "teaser": {
+  "item": 1
+ },
+ "items": [
+  {
+   "a": "",
+   "wrong": "Tu m'as fait un fantôme !",
+   "c": "Un fantôme ?! Halloween, c'est fini ! On dit : tu m'as ignorée !",
+   "dispb": "[[Tu m'as fait un fantôme !]]",
+   "dispc": "Un fantôme ?! Halloween, c'est fini ! On dit : {{tu m'as ignorée !}}",
+   "cw": "Tu m'as fait un fantôme",
+   "cr": "Tu m'as ignorée"
+  },
+  {
+   "a": "Moi ?",
+   "wrong": "Ne me donne pas l'épaule froide !",
+   "c": "L'épaule froide ?! Mets un pull ! On dit : ne me fais pas la tête !",
+   "dispb": "[[Ne me donne pas l'épaule froide !]]",
+   "dispc": "L'épaule froide ?! Mets un pull ! On dit : {{ne me fais pas la tête !}}",
+   "cw": "L'épaule froide",
+   "cr": "Faire la tête"
+  },
+  {
+   "a": "Pardon…",
+   "wrong": "Pas les yeux de chiot !",
+   "c": "Un chiot ?! C'est mignon, ça ! On dit : les yeux de chien battu !",
+   "dispb": "[[Pas les yeux de chiot !]]",
+   "dispc": "Un chiot ?! C'est mignon, ça ! On dit : {{les yeux de chien battu !}}",
+   "cw": "Les yeux de chiot",
+   "cr": "Les yeux de chien battu"
+  },
+  {
+   "a": "Mais pourquoi ?",
+   "wrong": "Tu veux ton gâteau et le manger aussi !",
+   "c": "Mais j'aime le gâteau, moi ! On dit : le beurre et l'argent du beurre !",
+   "dispb": "[[Tu veux ton gâteau et le manger aussi !]]",
+   "dispc": "Mais j'aime le gâteau, moi ! On dit : {{le beurre et l'argent du beurre !}}",
+   "cw": "Le gâteau et le manger",
+   "cr": "Le beurre et l'argent du beurre"
+  },
+  {
+   "a": "Et toi ?",
+   "wrong": "Tu me rends folle des noix !",
+   "c": "Des noix ?! Je suis un écureuil ?! On dit : tu me rends dingue !",
+   "dispb": "[[Tu me rends folle des noix !]]",
+   "dispc": "Des noix ?! Je suis un écureuil ?! On dit : {{tu me rends dingue !}}",
+   "cw": "Folle des noix",
+   "cr": "Tu me rends dingue"
+  },
+  {
+   "a": "Tu m'aimes ?",
+   "wrong": "Je suis tombée tête sur talons !",
+   "c": "Tête sur talons ?! Tu t'es fait mal ?! On dit : je suis folle amoureuse !",
+   "dispb": "[[Je suis tombée tête sur talons !]]",
+   "dispc": "Tête sur talons ?! Tu t'es fait mal ?! On dit : {{je suis folle amoureuse !}}",
+   "cw": "Tête sur talons",
+   "cr": "Folle amoureuse"
+  },
+  {
+   "a": "C'est vrai ?",
+   "wrong": "Tu es la pomme de mon œil !",
+   "c": "Une pomme dans l'œil ?! Appelle l'ophtalmo ! On dit : la prunelle de mes yeux !",
+   "dispb": "[[Tu es la pomme de mon œil !]]",
+   "dispc": "Une pomme dans l'œil ?! Appelle l'ophtalmo ! On dit : {{la prunelle de mes yeux !}}",
+   "cw": "La pomme de mon œil",
+   "cr": "La prunelle de mes yeux"
+  },
+  {
+   "a": "Et ta colère ?",
+   "wrong": "Je mange mes mots !",
+   "c": "Tes mots ?! Ils sont bons, au moins ? On dit : je retire ce que j'ai dit !",
+   "dispb": "[[Je mange mes mots !]]",
+   "dispc": "Tes mots ?! Ils sont bons, au moins ? On dit : {{je retire ce que j'ai dit !}}",
+   "cw": "Je mange mes mots",
+   "cr": "Je retire ce que j'ai dit"
+  },
+  {
+   "a": "Alors, on oublie ?",
+   "wrong": "Ne pleurons pas sur le lait renversé !",
+   "c": "Quel lait ?! On n'a même pas de chat ! On dit : ce qui est fait est fait !",
+   "dispb": "[[Ne pleurons pas sur le lait renversé !]]",
+   "dispc": "Quel lait ?! On n'a même pas de chat ! On dit : {{ce qui est fait est fait !}}",
+   "cw": "Le lait renversé",
+   "cr": "Ce qui est fait est fait"
+  }
+ ],
+ "fast": true,
+ "bighook": true
+}

@@ -288,7 +288,7 @@ PILL = {'s00': tag('НЕ ВЕРЬ УЛЫБКЕ', 66, 'warn', RED_, W_), 's01': t
         's03': tag('ЛИЦО №2: ОПАСНОЕ', 62, 'warn', RED_, W_), 's04': tag('ТЮРЬМА ЛЕОНИДЫ', 64, 'warn', RED_, W_), 's05': tag('НЕ ПРОБЛЕМА', 66, 'x', RED_, W_),
         's06': tag('ГЛАВА 3', 70, None), 's07': tag('ЭТО ЛОВУШКА', 66, 'warn', RED_, W_), 's08': tag('ПРЯМО К РАУЛЮ', 64, 'warn', RED_, W_),
         's09': tag('РЕШАЕШЬ ТЫ', 70, 'check', GREEN), 's10': tag('ПРОФИЛЬ ЛЮЧИИ', 64, 'check', GREEN), 's11': tag('А ТЫ БЫ ПОВЕРИЛ?', 62, None)}
-SUBP = {'s02': chip('ПАРИК · ЧУЖОЕ ИМЯ'), 's03': chip('ОФИЦИАЛЬНАЯ БИОГРАФИЯ ROCKSTAR'), 's06': chip('МИССИЯ «THE MISSING LINK»'), 's07': chip('МОНТИ ОПОИЛИ'),
+SUBP = {'s03': chip('ОФИЦИАЛЬНАЯ БИОГРАФИЯ ROCKSTAR'), 's06': chip('МИССИЯ «THE MISSING LINK»'), 's07': chip('МОНТИ ОПОИЛИ'),
         's10': chip('ОТДЕЛЬНО ОТ ДЖЕЙСОНА')}
 LOGO = Image.open(os.path.join(HERE, '..', 'assets', 'logo.png')).convert('RGBA'); LOGO = LOGO.resize((int(LOGO.width * 220 / LOGO.height), 220))
 SUB = tag('ПОДПИШИСЬ', 84, None, RED_, (255, 255, 255))

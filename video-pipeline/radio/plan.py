@@ -20,7 +20,7 @@ PLAN = {
  's04': [push('X', 508.0, 513.0, 1920, 1250, None, 2300), push('X', 1122.5, 1127.4, 1920, 1000, None, 2200)],   # driving with the radio on «ток-радио» -> Lucia driving at night
  's05': [still(AM % 1, 1920, 1100, 2300, 3.0), still(AM % 5, 1920, 1080, 2300, 3.0)],   # Ambrosia town street «Амброзия» -> car dashboard in Ambrosia = campaign ad on the car radio
  's06': [push("X", 1096.0, 1099.6, 1920, 1080, None, 2400), push('X', 1104.1, 1108.4, 1920, 1080, None, 2400)],   # people filming on phones «подкаст» -> livestream UI on the street «название»
- 's07': [push('A', 32.62, 34.08, 1920, 1080, None, 2200), push('T', 155.9, 159.9, 1920, 1080, None, 2400), pan(R + 'radio_bg.jpg', (1920, 1080, 3000), (1920, 1150, 1700), 3.0)],   # neon Vice City night «станцию Kaleidoscope» -> official radio-page art (night street party) «голос Шрама»
+ 's07': [push('A', 32.62, 34.08, 1920, 1080, None, 2200), push('A', 31.05, 32.55, 1920, 1080, None, 2600), push('T', 153.0, 156.2, 1920, 1000, None, 2600), pan(R + 'radio_bg.jpg', (1920, 1080, 3000), (1920, 1150, 1700), 3.0)],   # neon Vice City night «поворот» -> night aerial of Vice City «станцию Kaleidoscope» -> sunset skyline «обладатель Оскара» -> official radio-page art (night street party) «голос Шрама»
  's08': [pan(R + 'grid6.jpg', (1920, 1080, 1700), (1920, 1080, 2600), 3.0)],   # station icons «какую станцию включишь первой?»
 }
 ANCH = {'s00': {1: ('бет', -0.1)},
@@ -30,5 +30,5 @@ ANCH = {'s00': {1: ('бет', -0.1)},
         's04': {1: ('певиц', -0.1)},
         's05': {1: ('кандидат', -0.1)},
         's06': {1: ('назван', -0.1)},
-        's07': {1: ('станц', -0.1), 2: ('да', -0.1)}}
+        's07': {1: ('станц', -0.1), 2: ('обладат', -0.1), 3: ('да', -0.1)}}
 COVER_SHOT = 0; COVER_TEXT = ('ДИЧЬ', 'НА РАДИО', 'GTA 6 • РАДИО')

@@ -6,7 +6,7 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),{ex
  const b=await chromium.launch(),P=only?1:6;
  const list=only?only.split(',').map(s=>Math.round(+s*fps)):[...Array(total).keys()];
  await Promise.all([...Array(P).keys()].map(async p=>{const pg=await b.newPage({viewport:{width:1080,height:1920}});
-  await pg.addInitScript(d=>{window.DATA=d},DATA);await pg.goto('file://'+path.resolve(__dirname,'video.html'));
+  await pg.addInitScript(d=>{window.DATA=d},DATA);await pg.goto('file://'+path.resolve(__dirname,process.env.PAGE||'video.html'));
   await pg.evaluate(()=>document.fonts.load('100px Anton'));pg.on('pageerror',e=>{console.error(e);process.exit(1)});
   for(let i=p;i<list.length;i+=P){const f=list[i];await pg.evaluate(t=>render(t),f/fps);
    await pg.screenshot({path:`${fr}/${String(only?i:f).padStart(5,'0')}.jpg`,type:'jpeg',quality:95})}}));

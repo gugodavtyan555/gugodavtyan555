@@ -8,7 +8,7 @@ S = json.load(open(f"{ep}/script.json"))
 import numpy as np, wave, re
 PIPER = os.environ.get("PIPER_DIR", "/opt/piper")
 VOICES = os.environ.get("VOICES_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "voices"))
-VO = {"fr": ("cb", "pierre_ref_928.wav"), "frf": ("cb", "fr_f1.flac")}
+VO = {"fr": ("cb", "pierre_ref_928.wav"), "frf": ("cb", "fr_f1.flac"), "en": ("cb", "pierre_ref_928.wav"), "enf": ("cb", "fr_f1.flac")}   # en/enf = same voices speaking English (French accent) for the quiz format
 _M = {}
 def synth(text, lang):
     eng, v = VO[lang]
@@ -19,7 +19,7 @@ def synth(text, lang):
         import torch; sr = _M["cb"].sr; best = None
         for att in range(5):   # reject cut-off / rambling takes by speaking rate
             torch.manual_seed(7 + att * 31 + int(os.environ.get("SEEDOFF", 0)))
-            a = _M["cb"].generate(text, language_id="fr", audio_prompt_path=f"{VOICES}/{v}", exaggeration=.6, cfg_weight=.5).squeeze().numpy()
+            a = _M["cb"].generate(text, language_id="en" if lang.startswith("en") else "fr", audio_prompt_path=f"{VOICES}/{v}", exaggeration=.6, cfg_weight=.5).squeeze().numpy()
             nz = np.where(np.abs(a) > .02 * np.max(np.abs(a)))[0]; a = a[max(0, nz[0] - 720):nz[-1] + 720]   # trim before judging the rate
             du = len(a) / sr; rate = len(text) / du; ok = (.6 < du < 1.9) if len(text) < 16 else (9 < rate < 20.5); err = 0 if ok else abs(rate - 14)
             if best is None or err < best[0]: best = (err, a)

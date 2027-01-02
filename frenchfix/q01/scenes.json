@@ -1,0 +1,119 @@
+{
+ "mode": "quiz",
+ "count": 2.6,
+ "hook": [
+  "ONLY 3% GET 6/6",
+  "CAN YOU? 🇫🇷"
+ ],
+ "qs": [
+  {
+   "fr": "Coûter un bras.",
+   "lit": "To cost an arm",
+   "emoji": "💪",
+   "en": "Literally: to cost an arm. What does it mean?",
+   "opts": [
+    "Very cheap",
+    "Very expensive",
+    "Very painful"
+   ],
+   "ok": 1,
+   "ans": "B! It means very expensive.",
+   "bg": [
+    "#ff8a3d",
+    "#7a1f00"
+   ]
+  },
+  {
+   "fr": "Poser un lapin.",
+   "lit": "To put down a rabbit",
+   "emoji": "🐰",
+   "en": "To put down a rabbit?! Quick, guess!",
+   "opts": [
+    "To stand someone up",
+    "To cook dinner",
+    "To adopt a pet"
+   ],
+   "ok": 0,
+   "lea": "B! To cook dinner, obviously!",
+   "leaPick": 1,
+   "ans": "No, Léa! It's A: to stand someone up.",
+   "bg": [
+    "#4ade80",
+    "#064e3b"
+   ]
+  },
+  {
+   "fr": "Avoir le cafard.",
+   "lit": "To have the cockroach",
+   "emoji": "🪳",
+   "en": "To have the cockroach?! What does it mean?",
+   "opts": [
+    "To be hungry",
+    "To be dirty",
+    "To feel down"
+   ],
+   "ok": 2,
+   "ans": "It's C: to feel sad and down.",
+   "bg": [
+    "#60a5fa",
+    "#172554"
+   ]
+  },
+  {
+   "fr": "Avoir un poil dans la main.",
+   "lit": "To have a hair in the hand",
+   "emoji": "✋",
+   "en": "A hair in the hand?! Think fast!",
+   "opts": [
+    "To be lucky",
+    "To be lazy",
+    "To be hairy"
+   ],
+   "ok": 1,
+   "lea": "C! He is just very hairy!",
+   "leaPick": 2,
+   "ans": "No! It's B: to be super lazy.",
+   "bg": [
+    "#c084fc",
+    "#3b0764"
+   ]
+  },
+  {
+   "fr": "Tomber dans les pommes.",
+   "lit": "To fall in the apples",
+   "emoji": "🍎",
+   "en": "To fall in the apples?! Any idea?",
+   "opts": [
+    "To faint",
+    "To go shopping",
+    "To fall in love"
+   ],
+   "ok": 0,
+   "ans": "It's A: to faint!",
+   "bg": [
+    "#f87171",
+    "#450a0a"
+   ]
+  },
+  {
+   "fr": "Les carottes sont cuites.",
+   "lit": "The carrots are cooked",
+   "emoji": "🥕",
+   "en": "The hardest one. The carrots are cooked?!",
+   "opts": [
+    "Dinner is ready",
+    "It's hopeless",
+    "I'm a chef"
+   ],
+   "ok": 1,
+   "lea": "A! Dinner is ready! Yummy!",
+   "leaPick": 0,
+   "ans": "No! It's B: it's hopeless. Like your score, Léa!",
+   "bg": [
+    "#facc15",
+    "#422006"
+   ],
+   "hard": true
+  }
+ ]
+}

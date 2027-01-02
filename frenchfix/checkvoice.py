@@ -10,9 +10,9 @@ import json, sys, os, re, difflib, unicodedata, subprocess, hashlib, numpy as np
 from faster_whisper import WhisperModel
 from num2words import num2words
 ep, FIX = sys.argv[1], "--fix" in sys.argv
-VO = {"fr": ("cb", "pierre_ref_928.wav"), "frf": ("cb", "fr_f1.flac")}   # same as tts.py
+VO = {"fr": ("cb", "pierre_ref_928.wav"), "frf": ("cb", "fr_f1.flac"), "en": ("cb", "pierre_ref_928.wav"), "enf": ("cb", "fr_f1.flac")}   # same as tts.py
 m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
-norm = lambda s: _norm(re.sub(r"\d+", lambda m: num2words(int(m.group()), lang="fr"), s))
+norm = lambda s, L="fr": _norm(re.sub(r"\d+", lambda m: num2words(int(m.group()), lang=L), s))
 _norm = lambda s: re.sub(r"[^a-z0-9]", "", "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("œ", "oe")) if unicodedata.category(c) != "Mn"))
 pcm = lambda f, sr: np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", str(sr), "-f", "s16le", "-"], capture_output=True).stdout, "<i2").astype(np.float32) / 32768
 seen, bad, fixed, dele = set(), 0, 0, 0
@@ -21,9 +21,9 @@ for s in json.load(open(f"{ep}/script.json"))["segments"]:
     mp3, js = f"{ep}/audio/{h}.mp3", f"{ep}/audio/{h}.json"
     if h in seen or not os.path.exists(mp3): continue
     seen.add(h); x = pcm(mp3, 16000); pad = np.zeros(4800, np.float32)
-    segs, _ = m.transcribe(np.concatenate([pad, x, pad]), language="fr", word_timestamps=True, beam_size=5, condition_on_previous_text=False, vad_filter=False)
+    segs, _ = m.transcribe(np.concatenate([pad, x, pad]), language=s["lang"][:2], word_timestamps=True, beam_size=5, condition_on_previous_text=False, vad_filter=False)
     ws = [w for g in segs for w in g.words]; heard = "".join(w.word for w in ws).strip()
-    r = difflib.SequenceMatcher(None, norm(s["text"]), norm(heard), autojunk=False).ratio(); d = len(x) / 16000
+    r = difflib.SequenceMatcher(None, norm(s["text"], s["lang"][:2]), norm(heard, s["lang"][:2]), autojunk=False).ratio(); d = len(x) / 16000
     a0 = ws[0].start - .3 if ws else 0; a1 = ws[-1].end - .3 if ws else d; head, tail = a0, d - a1
     f = [n for n, c in (("TEXT", r < .8), ("HEAD", head > .45), ("TAIL", tail > .4)) if c]
     if not f: continue

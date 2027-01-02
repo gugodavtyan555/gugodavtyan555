@@ -1,0 +1,144 @@
+{
+ "lead": 0.15,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "in",
+   "lang": "en",
+   "text": "Only three percent of people get all six. Ready?",
+   "pause": 0.2
+  },
+  {
+   "id": "f1",
+   "lang": "fr",
+   "text": "Coûter un bras.",
+   "pause": 0.15
+  },
+  {
+   "id": "e1",
+   "lang": "en",
+   "text": "Literally: to cost an arm. What does it mean?",
+   "pause": 2.6
+  },
+  {
+   "id": "r1",
+   "lang": "en",
+   "text": "B! It means very expensive.",
+   "pause": 0.45
+  },
+  {
+   "id": "f2",
+   "lang": "fr",
+   "text": "Poser un lapin.",
+   "pause": 0.15
+  },
+  {
+   "id": "e2",
+   "lang": "en",
+   "text": "To put down a rabbit?! Quick, guess!",
+   "pause": 2.6
+  },
+  {
+   "id": "l2",
+   "lang": "enf",
+   "text": "B! To cook dinner, obviously!",
+   "pause": 0.1
+  },
+  {
+   "id": "r2",
+   "lang": "en",
+   "text": "No, Léa! It's A: to stand someone up.",
+   "pause": 0.45
+  },
+  {
+   "id": "f3",
+   "lang": "fr",
+   "text": "Avoir le cafard.",
+   "pause": 0.15
+  },
+  {
+   "id": "e3",
+   "lang": "en",
+   "text": "To have the cockroach?! What does it mean?",
+   "pause": 2.6
+  },
+  {
+   "id": "r3",
+   "lang": "en",
+   "text": "It's C: to feel sad and down.",
+   "pause": 0.45
+  },
+  {
+   "id": "f4",
+   "lang": "fr",
+   "text": "Avoir un poil dans la main.",
+   "pause": 0.15
+  },
+  {
+   "id": "e4",
+   "lang": "en",
+   "text": "A hair in the hand?! Think fast!",
+   "pause": 2.6
+  },
+  {
+   "id": "l4",
+   "lang": "enf",
+   "text": "C! He is just very hairy!",
+   "pause": 0.1
+  },
+  {
+   "id": "r4",
+   "lang": "en",
+   "text": "No! It's B: to be super lazy.",
+   "pause": 0.45
+  },
+  {
+   "id": "f5",
+   "lang": "fr",
+   "text": "Tomber dans les pommes.",
+   "pause": 0.15
+  },
+  {
+   "id": "e5",
+   "lang": "en",
+   "text": "To fall in the apples?! Any idea?",
+   "pause": 2.6
+  },
+  {
+   "id": "r5",
+   "lang": "en",
+   "text": "It's A: to faint!",
+   "pause": 0.45
+  },
+  {
+   "id": "f6",
+   "lang": "fr",
+   "text": "Les carottes sont cuites.",
+   "pause": 0.15
+  },
+  {
+   "id": "e6",
+   "lang": "en",
+   "text": "The hardest one. The carrots are cooked?!",
+   "pause": 2.6
+  },
+  {
+   "id": "l6",
+   "lang": "enf",
+   "text": "A! Dinner is ready! Yummy!",
+   "pause": 0.1
+  },
+  {
+   "id": "r6",
+   "lang": "en",
+   "text": "No! It's B: it's hopeless. Like your score, Léa!",
+   "pause": 0.45
+  },
+  {
+   "id": "out",
+   "lang": "en",
+   "text": "How many did you get? Comment your score!",
+   "pause": 0
+  }
+ ]
+}

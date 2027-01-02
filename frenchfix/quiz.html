@@ -16,6 +16,14 @@
 #hook .h1{font-family:Anton;font-size:150px;line-height:1.05;text-align:center;text-shadow:0 12px 0 rgba(0,0,0,.35)}#hook .h2{margin-top:30px;font-family:Anton,'Noto Color Emoji';font-size:130px;background:#ffd43b;color:#0b1030;padding:0 44px 10px;transform:rotate(-3deg);box-shadow:0 16px 0 #ef4135}
 #out{top:330px;text-align:center;display:none}#out .o1{font-family:Anton;font-size:140px;line-height:1.05;text-shadow:0 12px 0 rgba(0,0,0,.35)}#out .o2{display:inline-block;margin-top:50px;font-family:Anton,'Noto Color Emoji';font-size:96px;background:#ffd43b;color:#0b1030;padding:4px 40px 12px;border-radius:24px;transform:rotate(-2deg);box-shadow:0 14px 0 #ef4135}
 .host{position:absolute;top:1490px;width:360px;height:408px;transform-origin:50% 100%}.host svg{width:360px;height:408px}#avm{left:30px}#avf{left:690px}
+#cover{position:absolute;inset:0;z-index:20;overflow:hidden;background:radial-gradient(900px 900px at 540px 760px,#3b5bff 0%,transparent 70%),linear-gradient(180deg,#0a1a6e 0%,#1d1560 45%,#b3122f 100%)}
+#cover .fl{position:absolute;top:0;left:0;width:1080px;height:26px;background:linear-gradient(90deg,#0055a4 33%,#fff 33% 66%,#ef4135 66%)}
+#cover .pl{position:absolute;top:150px;width:1080px;text-align:center}#cover .pl span{display:inline-block;background:#ef4135;font-weight:900;font-size:50px;letter-spacing:6px;padding:14px 44px;border-radius:60px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+#cover .t1{position:absolute;top:250px;width:1080px;text-align:center;font-family:Anton;font-size:190px;line-height:1;text-shadow:0 14px 0 rgba(0,0,0,.35)}
+#cover .t2{position:absolute;top:690px;width:1080px;text-align:center}#cover .t2 span{display:inline-block;font-family:Anton,'Noto Color Emoji';font-size:150px;background:#ffd43b;color:#0b1030;padding:0 50px 10px;transform:rotate(-3deg);box-shadow:0 18px 0 #ef4135,0 30px 50px rgba(0,0,0,.45)}
+#cover .e{position:absolute;font-size:170px;line-height:1;filter:drop-shadow(0 14px 18px rgba(0,0,0,.5))}
+#cover .h{position:absolute;top:1220px;width:560px;height:635px}#cover .h svg{width:560px;height:635px}
+#cover .q{position:absolute;top:1110px;left:430px;font-family:Anton;font-size:240px;color:#ffd43b;transform:rotate(12deg);text-shadow:0 12px 0 #ef4135}
 </style></head><body><div id="bg"></div>
 <div id="top" class="abs"><span id="pill"></span></div><div id="dots" class="abs"></div>
 <div id="card" class="abs"><div id="lbl">🇫🇷 FRENCH PEOPLE SAY:</div><div id="fr"></div></div>
@@ -24,10 +32,13 @@
 <div id="opts"></div><div id="out" class="abs"><div class="o1">HOW MANY<br>DID YOU GET?</div><div class="o2">👇 COMMENT YOUR SCORE</div></div>
 <div id="avm" class="host"></div><div id="avf" class="host"></div>
 <div id="hook" class="abs"><div class="h1"></div><div class="h2"></div></div>
+<div id="cover"><div class="fl"></div><div class="pl"><span>🇫🇷 FRENCH QUIZ</span></div><div class="t1"></div><div class="t2"><span></span></div>
+<span class="e" style="top:930px;left:30px;transform:rotate(-14deg)">🐰</span><span class="e" style="top:950px;left:870px;transform:rotate(12deg)">🥕</span><span class="e" style="top:1060px;left:230px;transform:rotate(8deg)">🍎</span><span class="e" style="top:1050px;left:660px;transform:rotate(-10deg)">🪳</span>
+<div class="h" id="cvm" style="left:-40px"></div><div class="h" id="cvf" style="left:560px"></div><div class="q">?</div></div>
 <script src="avatars.js"></script><script>
 const $=s=>document.querySelector(s),c01=x=>Math.max(0,Math.min(1,x)),back=x=>{x=c01(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const TL=DATA.timeline,SC=DATA.scenes,G={};TL.segments.forEach(s=>G[s.id]=s);const N=SC.qs.length;
-$('#avm').innerHTML=AVM;$('#avf').innerHTML=AVF;$('#hook .h1').textContent=SC.hook[0];$('#hook .h2').textContent=SC.hook[1];
+$('#avm').innerHTML=AVM;$('#cvm').innerHTML=AVM;$('#cvf').innerHTML=AVF;$('#cover .t1').innerHTML=SC.hook[0].replace(' GET','<br>GET');$('#cover .t2 span').textContent=SC.hook[1];$('#avf').innerHTML=AVF;$('#hook .h1').textContent=SC.hook[0];$('#hook .h2').textContent=SC.hook[1];
 $('#dots').innerHTML=SC.qs.map(()=>'<i></i>').join('');
 const envAt=(t,pred)=>{const g=TL.segments.find(s=>pred(s)&&t>=s.start&&t<s.end);if(!g)return 0;return g.env[Math.min(Math.floor((t-g.start)*30),g.env.length-1)]||0};
 let cur=-1;
@@ -37,6 +48,7 @@ function build(k){const q=SC.qs[k];$('#fr').textContent=q.fr.replace(/\.$/,'');$
  $('#opts').innerHTML=q.opts.map((o,i)=>`<div class="opt" style="top:${1060+i*140}px"><b>${'ABC'[i]}</b><span>${o}</span><span class="mk"></span></div>`).join('');
  document.querySelectorAll('#dots i').forEach((d,i)=>{d.style.background=i<k?'#22c55e':i==k?'#ffd43b':'rgba(255,255,255,.35)';d.style.transform=i==k?'scale(1.3)':''})}
 window.render=t=>{
+ const cvp=c01((t-.15)/.08),CV=$('#cover');CV.style.display=cvp<1?'':'none';CV.style.opacity=1-cvp;CV.style.transform=`scale(${1+.2*cvp})`;
  let k=0;for(let i=0;i<N;i++)if(t>=G['f'+(i+1)].start-.35)k=i;if(k!==cur){cur=k;build(k)}
  const q=SC.qs[k],n=k+1,f=G['f'+n],e=G['e'+n],l=G['l'+n],r=G['r'+n],out=G.out;
  const [c1,c2]=q.bg;$('#bg').style.background=`radial-gradient(1100px 1100px at ${540+160*Math.sin(t*.6)}px ${700+140*Math.cos(t*.5)}px,${c1} 0%,transparent 75%),${c2}`;

@@ -59,6 +59,8 @@ def main():
                 day = max(day, REFILL_DAY)
             if i >= 350:  # Dec 27 trend boards start that day
                 day = max(day, 10)
+            if i >= 374:  # Jan 2 refill: from that day, one per day after the board's last item
+                day = max(day, 16)
             items.append([i, day])
     feeds["_all"] = {"board": "", "items": [[148, 0]]}  # /pins.xml: frozen at the one pin it already released
     js = js.replace("/*FILES*/", json.dumps(files), 1).replace("/*GO*/", json.dumps(go), 1).replace("/*PINS*/", json.dumps(pins), 1)

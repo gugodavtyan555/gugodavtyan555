@@ -528,6 +528,105 @@ const PINS21 = [
   ['coquette-wall-art', 'Dorm Room Wall Art', 'print at home', 'Affordable coquette prints you can print and frame in minutes.', 'dorm room decor, dorm wall art, college room, aesthetic room'],
   ['coquette-wall-art', 'Pink Gallery Wall Ideas', 'set of 6', 'Bows, cherries, hearts and gingham that look perfect together.', 'pink gallery wall, gallery wall ideas, coquette room, pink decor'],
 ];
+// Batch 22 (Jan 2, 2027): 6 new pins for every board feed that ran out (not Christmas).
+const PINS22 = [
+  ['resume-templates', 'Resume Refresh for the New Year', 'January job search', 'Update your resume in one evening with five clean one-page designs.', 'new year resume, job search january, resume refresh, career goals'],
+  ['resume-templates', 'ATS-Friendly Resume Template', 'Simple layout', 'Clear headings and a single column that application systems read easily.', 'ats resume, ats friendly resume template, job application tips, resume'],
+  ['resume-templates', 'Resume Template for Nurses and Teachers', 'Any career', 'Sections for licences, certifications and experience. Word + Google Docs.', 'nurse resume, teacher resume, resume template, professional resume'],
+  ['resume-templates', 'One-Page Resume Examples', '5 designs', 'See how experience, skills and education fit on one page.', 'one page resume, resume examples, resume layout, resume design'],
+  ['resume-templates', 'Resume and Cover Letter Set', 'Matching designs', 'Look polished with a resume and cover letter that match.', 'resume and cover letter, matching cover letter, job search, career'],
+  ['resume-templates', 'Part-Time Job Resume Template', 'Students + parents', 'Simple resumes for part-time, seasonal and returning-to-work jobs.', 'part time job resume, return to work resume, simple resume, student job'],
+  ['wedding-planner-bundle', 'Wedding Planning Spreadsheet for 2027 Brides', 'All-in-one', 'Budget, guests, vendors, checklist and a countdown dashboard.', '2027 wedding, wedding planning spreadsheet, bride to be, wedding organization'],
+  ['wedding-planner-bundle', 'Wedding Seating Chart Helper', 'Guest list', 'Assign table numbers next to RSVPs and meal choices.', 'wedding seating chart, guest list tracker, wedding reception, wedding planning'],
+  ['free-wedding-checklist', 'Engagement Season Checklist', 'Free printable', 'Just got engaged over the holidays? Start with this 12-month checklist.', 'engagement season, just engaged, wedding checklist free, wedding timeline'],
+  ['wedding-planner-bundle', 'Wedding Budget Under $20k', 'Plan it smart', 'A budget sheet with suggested splits so the money goes where it matters.', 'wedding on a budget, budget wedding, wedding budget spreadsheet, affordable wedding'],
+  ['wedding-planner-bundle', 'Bridal Shower Game Ideas', '9 printables', 'Know the Bride, gift bingo, advice cards and a Purse Hunt.', 'bridal shower game ideas, bridal shower printables, shower games, bride'],
+  ['free-wedding-checklist', 'What to Do First After Getting Engaged', 'Free checklist', 'Budget, guest list, date and venue: the first four steps.', 'after engagement, wedding first steps, engagement tips, wedding planning'],
+  ['boho-wall-art', 'Boho Bedroom Wall Art', 'Earth tones', 'Warm sun, arches and leaves prints for a calm bedroom.', 'boho bedroom, bedroom wall art, earthy bedroom, boho decor'],
+  ['nursery-wall-art', 'Baby Shower Gift Idea: Nursery Prints', 'Printable', 'A set of six pastel nursery prints to frame as a thoughtful gift.', 'baby shower gift, nursery art gift, new baby gift, nursery prints'],
+  ['boho-wall-art', 'Neutral Wall Art Set of 6', 'Printable', 'Soft terracotta, sand and sage prints that go with any room.', 'neutral wall art, terracotta decor, minimalist art, printable set'],
+  ['nursery-wall-art', 'Adventure Awaits Nursery Print', 'Pastel mountains', 'A gentle mountain print, part of a six-print nursery set.', 'adventure awaits, mountain nursery, nursery decor, kids room print'],
+  ['boho-wall-art', 'Office Wall Art: Calm and Modern', 'Home office', 'Abstract prints that make a home office feel finished.', 'home office decor, office wall art, modern prints, workspace'],
+  ['nursery-wall-art', 'Moon and Stars Nursery Art', 'Dream big', 'Sweet moon print for a cosy, calm nursery.', 'moon nursery, stars nursery, dream big little one, nursery print'],
+  ['armenian-alphabet-kids', 'Armenian Letters for Little Learners', 'Ages 3–7', 'Colour and trace every letter with a simple example word.', 'armenian letters, armenian for children, learn armenian alphabet, armenian preschool'],
+  ['armenian-alphabet-kids', 'Teach Kids Armenian at Home', 'Printable pack', 'Fun, simple pages for parents who want to pass on the language.', 'teach armenian, armenian at home, armenian heritage, bilingual parenting'],
+  ['armenian-alphabet-kids', 'Armenian Alphabet Colouring Pages', '39 letters', 'Big letters to colour, plus tracing rows and flashcards.', 'armenian colouring, armenian printables, armenian kids activities, alphabet'],
+  ['armenian-alphabet-kids', 'Armenian Classroom Poster', 'Printable', 'The full alphabet on one bright poster for home or school.', 'armenian poster, armenian school, armenian classroom decor, hayeren'],
+  ['armenian-alphabet-kids', 'Armenian Flashcards Printable', 'Cut and learn', 'Flashcards for every letter, perfect for games and quick practice.', 'armenian flashcards, armenian learning, language flashcards, kids armenian'],
+  ['armenian-alphabet-kids', 'Hayeren for Kids', 'Letters + words', 'A gentle start to reading and writing Armenian.', 'hayeren, armenian language, armenian kids, diaspora families'],
+  ['word-search-large-print', 'Word Search Puzzles for Seniors', 'Large print', '50 themed puzzles with big letters and answers.', 'word search for seniors, large print puzzles, brain games, printable word search'],
+  ['sudoku-puzzle-book', 'Printable Sudoku Book', '120 puzzles', 'Easy to expert, every puzzle with one solution.', 'sudoku book, printable sudoku, brain teasers, puzzle lovers'],
+  ['mazes-for-kids', 'Mazes for Kids Ages 5–10', '60 mazes', 'Easy to hard mazes with solutions for quiet time.', 'mazes for kids, kids activity book, printable mazes, quiet activities'],
+  ['puzzle-bundle', 'Puzzle Book Bundle: 230 Puzzles', 'Save $4', 'Word search, sudoku and mazes in one download.', 'puzzle bundle, printable puzzles, activity book, family puzzles'],
+  ['free-puzzle-sampler', 'Free Puzzle Printables', 'Try them free', 'Word searches, sudoku and mazes with answers.', 'free puzzles, free printables, free sudoku, free word search'],
+  ['escape-room-clockwork-lab', 'Printable Escape Room Game', 'Kids 7–12', 'Six puzzles and a certificate for a family game night.', 'escape room printable, family game night, puzzles for kids, diy escape room'],
+  ['mandala-coloring-pages', 'Mandalas for a Calm January', 'Printable', 'Slow down with relaxing mandala coloring pages.', 'calm january, mandala coloring, relaxing printables, mindfulness'],
+  ['mandala-coloring-pages', 'Coloring Pages for Adults Printable', '40 designs', 'Easy to detailed mandalas. Print as many as you like.', 'coloring pages for adults, adult coloring printable, mandala designs, stress relief'],
+  ['mandala-coloring-pages', 'Mindful Coloring Routine', '10 minutes a day', 'A simple evening ritual: tea, pens and one mandala.', 'mindful coloring, evening routine, self care, relaxing hobby'],
+  ['mandala-coloring-pages', 'Mandala Coloring for Kids', 'Easy designs', 'Bold, simple mandalas for little hands.', 'mandala for kids, easy coloring pages, kids printables, calm activities'],
+  ['mandala-coloring-pages', 'Winter Coloring Pages', 'Snowflake mandalas', 'Cosy snowflake designs for cold days inside.', 'winter coloring, snowflake mandala, winter printables, cosy activities'],
+  ['mandala-coloring-pages', 'Screen-Free Evening Idea', 'Color together', 'Print mandalas for the whole family and switch off the screens.', 'screen free evening, family activities, coloring night, digital detox'],
+  ['kids-chore-reward-charts', 'New Year Chore Chart for Kids', 'Fresh start', 'Start the year with a simple chore system the whole family understands.', 'new year chore chart, family routine, kids chores, parenting'],
+  ['kids-chore-reward-charts', 'Chore Chart with Stickers', 'Printable', 'Kids put a sticker in each box when a chore is done.', 'sticker chore chart, kids chore chart, reward stickers, toddler chores'],
+  ['kids-chore-reward-charts', 'After-School Routine Chart', 'Calm afternoons', 'Snack, homework, tidy up, play: a checklist kids can follow.', 'after school routine, homework routine, kids checklist, routine chart'],
+  ['kids-chore-reward-charts', 'Star Reward Chart 30 Stars', 'Big goals', 'For bigger rewards: colour 30 stars to earn it.', 'reward chart 30 stars, star chart, behavior chart, kids motivation'],
+  ['kids-chore-reward-charts', 'Kids Responsibility Chart', 'Ages 3–12', 'Age-based chore lists that grow with your kids.', 'responsibility chart, chores by age, kids independence, parenting tips'],
+  ['kids-chore-reward-charts', 'Printable Routine Cards for Kids', 'Morning + bedtime', 'Simple routine charts for smoother mornings and calmer nights.', 'routine cards, kids routine printable, morning routine, bedtime routine'],
+  ['debt-payoff-planner', 'January Debt Payoff Plan', 'Start now', 'Enter your debts and see your debt-free month in minutes.', 'january debt plan, debt payoff, debt free, new year money'],
+  ['debt-free-ebook', 'Debt-Free Workbook for Beginners', '12 months', 'A simple step-by-step plan with monthly check-ins.', 'debt free workbook, beginner debt payoff, debt plan, money workbook'],
+  ['debt-payoff-planner', 'Debt Snowball Spreadsheet', 'Smallest first', 'See every payment month by month as the snowball grows.', 'debt snowball spreadsheet, snowball method, pay off debt, debt tracker'],
+  ['debt-payoff-planner', 'Debt Avalanche Calculator', 'Highest rate first', 'Compare avalanche and snowball and see the interest you save.', 'debt avalanche, debt calculator, interest savings, pay off debt fast'],
+  ['debt-free-ebook', 'Debt Payoff Motivation Trackers', 'Colour as you go', 'Watch balances fall with 10%-step progress trackers.', 'debt payoff tracker, debt motivation, debt free journey, progress tracker'],
+  ['blog:how-to-pay-off-credit-card-debt-fast', 'Pay Off Holiday Credit Card Debt', 'Free guide', 'Steps to clear December spending without stress.', 'holiday debt, credit card payoff, january money, debt tips'],
+  ['small-business-tracker', 'Business Expense Tracker 2027', 'Fresh start', 'A new tracker for every sale and expense from January 1.', 'business expense tracker, 2027 business, bookkeeping spreadsheet, small business'],
+  ['small-business-tracker', 'Profit and Loss Spreadsheet', 'Monthly', 'Income, expenses and profit by month with a dashboard.', 'profit and loss spreadsheet, p&l template, small business finance, business tools'],
+  ['blog:small-business-tax-prep-checklist', 'Tax Prep Checklist for Small Business', 'Free guide', 'What to gather before tax season, in one list.', 'tax prep checklist, small business taxes, tax season, freelancer'],
+  ['small-business-tracker', 'Simple Bookkeeping for Creatives', 'Artists + makers', 'Track sales, supplies and fees without accounting software.', 'creative business, bookkeeping for artists, maker business, handmade business'],
+  ['small-business-tracker', 'Mileage and Expense Log', 'Tax-time ready', 'Keep business expenses organised by category all year.', 'expense log, mileage tracker, business receipts, tax deductions'],
+  ['blog:track-small-business-income-expenses', 'Weekly Money Routine for Business Owners', 'Free guide', 'Ten minutes a week keeps your books up to date.', 'business money routine, bookkeeping habit, small business tips, finance routine'],
+  ['baby-shower-games', 'Baby Shower Games for Large Groups', '9 printables', 'Bingo, trivia and Guess the Price work for 10 or 50 guests.', 'baby shower games large group, baby shower ideas, shower printables, party games'],
+  ['baby-shower-games', 'Gender Neutral Baby Shower Ideas', 'Sage + blue', 'Soft, neutral games for any baby shower.', 'gender neutral baby shower, neutral shower games, baby shower theme, printables'],
+  ['baby-shower-games', 'Guess the Price Game', 'Baby items', 'Guests guess the price of 12 baby items. Answer sheet included.', 'guess the price, baby shower game, fun shower games, baby sprinkle'],
+  ['baby-shower-games', 'Baby Shower Keepsake Idea', 'Wishes for Baby', '40 wish and advice cards the parents can keep forever.', 'baby shower keepsake, wishes for baby cards, advice cards, baby book'],
+  ['baby-shower-games', 'Co-Ed Baby Shower Games', 'Everyone plays', 'Trivia, charades and Would You Rather for mixed groups.', 'coed baby shower, couples shower games, baby shower for dads, party ideas'],
+  ['baby-shower-games', 'Baby Sprinkle Games', 'Printable', 'Quick, easy games for a second or third baby celebration.', 'baby sprinkle, sprinkle games, second baby shower, baby party'],
+  ['kids-birthday-party-games', 'Birthday Party Games Printable', 'Ages 5–12', 'Nine games so the party runs itself.', 'birthday party games, kids party printables, party planning, birthday ideas'],
+  ['kids-birthday-party-games', 'Birthday Scavenger Hunt Clues', 'Rhyming clues', 'Hide 12 clues around the house; the last one finds the prize.', 'birthday scavenger hunt, treasure hunt clues, kids party games, indoor games'],
+  ['kids-birthday-party-games', 'Sleepover Party Games', 'Printable', 'Would You Rather, charades and bingo for a fun sleepover.', 'sleepover games, slumber party ideas, kids sleepover, party printables'],
+  ['kids-birthday-party-games', 'Birthday Party on a Budget', 'Print the games', 'Nine printable games keep the fun high and the cost low.', 'budget birthday party, cheap party ideas, kids party games, frugal party'],
+  ['kids-birthday-party-games', 'Classroom Birthday Activity', 'Teachers', 'Birthday interview cards and bingo for a class celebration.', 'classroom birthday, teacher birthday ideas, class party, birthday activity'],
+  ['kids-birthday-party-games', 'Birthday Time Capsule Questions', 'Keep every year', 'Ask the same 40 questions each birthday and compare answers.', 'birthday time capsule, birthday questions, memory keeping, kids traditions'],
+  ['preschool-kindergarten-worksheets', 'Alphabet Tracing Printables', 'A to Z', 'Big dashed letters, upper and lower case, a word for each letter.', 'alphabet tracing printables, abc worksheets, letter practice, preschool'],
+  ['preschool-kindergarten-worksheets', 'Preschool Learning at Home', '59 pages', 'Letters, numbers, counting and shapes in one pack.', 'preschool at home, learning printables, homeschool preschool, toddler learning'],
+  ['preschool-kindergarten-worksheets', 'Numbers 1–20 Worksheets', 'Trace + count', 'Trace numbers and number words and count pictures.', 'numbers 1 20, number worksheets, counting practice, preschool math'],
+  ['preschool-kindergarten-worksheets', 'Fine Motor Tracing Pages', 'Shapes + letters', 'Tracing pages that build pencil control.', 'fine motor activities, tracing pages, pre writing, preschool skills'],
+  ['preschool-kindergarten-worksheets', 'Kindergarten Prep Printables', 'Get ready', 'Everything to practise before the first day of school.', 'kindergarten prep, school readiness, preschool worksheets, kindergarten'],
+  ['preschool-kindergarten-worksheets', 'Rainy Day Learning Activities', 'Print and play', 'Tracing, counting and shapes for indoor days.', 'rainy day activities, indoor learning, preschool printables, kids worksheets'],
+  ['valentines-day-party-games', 'Valentine’s Class Party Kit', 'Printable', 'Bingo, trivia, scramble and kindness cards for the whole class.', 'valentines class party, valentines classroom, teacher valentines, class activities'],
+  ['valentines-day-party-games', 'Valentine’s Games for Kids', '9 games', 'Scavenger hunt, bingo, charades and more.', 'valentines games for kids, kids valentines, valentines printables, february activities'],
+  ['valentines-day-party-games', 'Valentine’s Day Family Night', 'Game night', 'Trivia, Would You Rather and a Left-Right game for the whole family.', 'valentines family night, family game night, valentines ideas, kids valentines'],
+  ['valentines-day-party-games', 'Valentine Kindness Challenge', 'Classroom SEL', '40 compliment prompts kids give to each other.', 'kindness challenge, valentines sel, classroom kindness, compliment cards'],
+  ['valentines-day-party-games', 'Valentine Bingo Printable', '30 cards', 'Different cards for every player and a caller sheet.', 'valentine bingo printable, bingo cards, valentines party games, class bingo'],
+  ['valentines-day-party-games', 'Valentine’s Morning Surprise Hunt', 'Rhyming clues', 'Twelve clues lead kids to a sweet Valentine surprise.', 'valentines surprise, valentines hunt, valentines morning ideas, kids treasure hunt'],
+  ['big-game-football-party-games', 'Football Squares Template', 'Printable', 'A 100-square grid with quarter-by-quarter winners.', 'football squares template, football pool, game day squares, big game party'],
+  ['big-game-football-party-games', 'Big Game Bingo', '30 cards', 'Plays, commercials and snacks for fans and non-fans.', 'big game bingo, football bingo cards, commercial bingo, party game'],
+  ['big-game-football-party-games', 'Game Day Prediction Cards', 'Before kickoff', 'Guests predict the coin toss, first score and more.', 'prediction cards, football predictions, game day games, party ideas'],
+  ['big-game-football-party-games', 'Football Party Ideas for Families', 'Kids too', 'Games that keep kids busy while adults watch the game.', 'football party ideas, family game day, kids football games, party printables'],
+  ['big-game-football-party-games', 'Big Game Watch Party Kit', 'Printable', 'Squares, predictions, trivia and a party checklist.', 'watch party, big game kit, football party kit, game day'],
+  ['big-game-football-party-games', 'Football Trivia Night', '40 questions', 'Host a trivia round at halftime with an answer key.', 'football trivia night, trivia questions, halftime games, sports quiz'],
+  ['reading-journal', 'Cosy Reading Journal', 'Printable', 'Track books, reviews and quotes in a soft beige journal.', 'cosy reading, reading journal printable, book journal, bookish aesthetic'],
+  ['reading-journal', 'Book Tracker 2027', 'Monthly log', 'Log every book you read this year, month by month.', 'book tracker 2027, reading log, reading goals, books to read'],
+  ['reading-journal', 'Book Club Notes Printable', 'Discuss', 'Questions, thoughts and next picks for your book club.', 'book club notes, book club ideas, reading group, book discussion'],
+  ['reading-journal', 'Series Tracker for Readers', 'Never lose your place', 'Track which book of every series you are on.', 'series tracker, book series, reading journal ideas, fantasy books'],
+  ['reading-journal', 'Favourite Quotes Journal Pages', 'Bookish', 'Keep the lines you never want to forget.', 'book quotes, quote journal, reading journal pages, booktok'],
+  ['reading-journal', 'Year in Books Wrap-Up', 'Reading recap', 'Favourite book, biggest surprise and most tears: your reading year.', 'reading wrap up, year in books, reading recap, book lover'],
+  ['coquette-wall-art', 'Coquette Bedroom Decor', 'Printable art', 'Pink bows, cherries and hearts for a dreamy bedroom.', 'coquette bedroom, coquette decor, pink bedroom ideas, girly room'],
+  ['coquette-wall-art', 'Pink Aesthetic Wall Prints', 'Set of 6', 'Soft pink prints to frame for your room or vanity.', 'pink aesthetic, pink wall prints, aesthetic room, printable art'],
+  ['coquette-wall-art', 'Bow Aesthetic Print', 'Coquette', 'A sweet ribbon print to add a soft touch to any wall.', 'bow aesthetic, ribbon print, coquette art, pink bow'],
+  ['coquette-wall-art', 'Heart and Pearls Print', 'You are so loved', 'A romantic pink heart with pearls for Valentine’s or every day.', 'heart print, pearls aesthetic, valentines decor, romantic wall art'],
+  ['coquette-wall-art', 'Gingham Bow Wall Art', 'Soft girl era', 'Pink gingham and a big bow: a cute, cosy print.', 'gingham print, soft girl aesthetic, pink gingham, cute wall art'],
+  ['coquette-wall-art', 'Vanity Wall Art Ideas', 'Printable', 'Bonjour, bows and cherries for your beauty corner.', 'vanity decor, beauty room, vanity wall art, coquette vanity'],
+];
 const AESTHETIC = new Set(['vision-board-kit-2027', 'glow-up-challenge-2027', 'reading-journal', 'coquette-wall-art']);
 
 const THEMES = [
@@ -583,7 +682,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1000, height: 1500 }, deviceScaleFactor: 1 });
   const rows = [];
-  const ALL = [...PINS, ...PINS2, ...PINS3, ...PINS4, ...PINS5, ...PINS6, ...PINS7, ...PINS8, ...PINS9, ...PINS10, ...PINS11, ...PINS12, ...PINS13, ...PINS14, ...PINS15, ...PINS16, ...PINS17, ...PINS18, ...PINS19, ...PINS20, ...PINS21];
+  const ALL = [...PINS, ...PINS2, ...PINS3, ...PINS4, ...PINS5, ...PINS6, ...PINS7, ...PINS8, ...PINS9, ...PINS10, ...PINS11, ...PINS12, ...PINS13, ...PINS14, ...PINS15, ...PINS16, ...PINS17, ...PINS18, ...PINS19, ...PINS20, ...PINS21, ...PINS22];
   for (let i = 0; i < ALL.length; i++) {
     const [ref, headline, , description, keywords] = ALL[i];
     const file = `pin-${String(i + 1).padStart(2, '0')}-${ref.replace('blog:', '')}.jpg`;
@@ -596,6 +695,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   }
   await browser.close();
   // Batch 19 rows are set aside so the earlier batch maths (counted from the end of rows) stays the same.
+  const r22 = rows.splice(rows.length - PINS22.length);
   const r21 = rows.splice(rows.length - PINS21.length);
   const r20 = rows.splice(rows.length - PINS20.length);
   const r19 = rows.splice(rows.length - PINS19.length);
@@ -703,6 +803,7 @@ h1{position:absolute;left:70px;right:70px;top:150px;font-size:${headline.length 
   order.splice(order.length, 0, ...f19.filter((r) => !queued.has(r.media)));
   order.push(...r20);  // Batch 20 is appended after batch 19
   order.push(...r21);  // Batch 21 after that
+  order.push(...r22);  // Batch 22
   fs.writeFileSync(path.join(OUT, 'pins.json'), JSON.stringify(order.map((r) => ({
     title: r.title, description: r.description, link: r.link, image_url: r.media, board: r.board,
     alt_text: r.title + ' - ' + r.description.split('. ')[0] + '.', keywords: r.keywords,

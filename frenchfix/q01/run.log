@@ -5,3 +5,8 @@ TAIL f5 match 0.97 dur 1.91 head -0.30 tail 0.77 | Tomber dans les pommes. | HEA
 TAIL r6 match 0.94 dur 4.27 head -0.30 tail 0.43 | No! It's B: it's hopeless. Like your score, Léa! | HEARD: No. It's B. It's hopeless. Let your score, Leia.
 clips 23 flagged 4 trimmed 4 deleted for regeneration 0
 total 69.586
+clips 23 flagged 0 trimmed 0 deleted for regeneration 0
+clips 23 flagged 0 trimmed 0 deleted for regeneration 0
+mix ok
+done 2088 frames
+69.571995
